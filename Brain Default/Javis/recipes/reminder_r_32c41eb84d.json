@@ -3,12 +3,12 @@
  "job": "reminder:r_32c41eb84d",
  "task_sha": "87f60a1b3159d8049ebfd8e1",
  "mode": "suggest",
- "skeleton": "[{\"args\": {\"type\": \"group\"}, \"tool\": \"zalo__zalo_list_threads\"}, {\"args\": {\"limit\": 200, \"since\": \"{{d0}}\", \"until\": \"{{d1}}\"}, \"tool\": \"zalo__zalo_search_history\"}, {\"args\": {\"queries\": [{\"use_case\": \"List Google Calendar events for today, read-only calendar agenda\"}], \"session\": {\"generate_id\": true}}, \"tool\": \"composio__COMPOSIO_SEARCH_TOOLS\"}, {\"args\": {\"ref\": \"{{ref1}}\", \"sql\": \"SELECT threadName, senderName, text, timestamp FROM records ORDER BY timestamp\"}, \"tool\": \"javis_query\"}, {\"args\": {\"ref\": \"{{ref2}}\", \"sql\": \"SELECT * FROM records\"}, \"tool\": \"javis_query\"}, {\"args\": {\"ref\": \"{{ref1}}\", \"sql\": \"SELECT threadName, senderName, text, timestamp FROM records ORDER BY timestamp LIMIT 77 OFFSET 61\"}, \"tool\": \"javis_query\"}, {\"args\": {\"ref\": \"{{ref1}}\", \"sql\": \"SELECT threadName, senderName, text, timestamp FROM records ORDER BY timestamp LIMIT 20 OFFSET 122\"}, \"tool\": \"javis_query\"}]",
+ "skeleton": "[{\"args\": {\"queries\": [{\"use_case\": \"List today's events from Google Calendar, read-only, for {{d0}}\"}], \"session\": {\"generate_id\": true}}, \"tool\": \"composio__COMPOSIO_SEARCH_TOOLS\"}, {\"args\": {}, \"tool\": \"zalo__zalo_list_threads\"}, {\"args\": {\"query\": \"Victory\"}, \"tool\": \"zalo__zalo_search_threads\"}, {\"args\": {\"query\": \"xuất hàng\"}, \"tool\": \"zalo__zalo_search_threads\"}, {\"args\": {\"since\": \"{{d1}}T00:00:00Z\", \"until\": \"{{d2}}T00:00:00Z\"}, \"tool\": \"zalo__zalo_search_history\"}, {\"args\": {\"ref\": \"{{ref4}}\", \"sql\": \"SELECT threadName, senderName, text, timestamp FROM records ORDER BY timestamp\"}, \"tool\": \"javis_query\"}]",
  "slots": [
   [
    [
     "literal",
-    "2026-11-27"
+    "2026-11-28"
    ],
    [
     "day",
@@ -18,20 +18,34 @@
   [
    [
     "literal",
-    "2026-11-27"
+    "2026-11-28"
    ],
    [
     "day",
     0
    ]
+  ],
+  [
+   [
+    "literal",
+    "2026-11-29"
+   ],
+   [
+    "day",
+    1
+   ],
+   [
+    "week_end",
+    0
+   ]
   ]
  ],
  "days": [
-  "2026-11-27"
+  "2026-11-28"
  ],
  "observations": 1,
  "replays": 0,
  "fails": 0,
- "recorded_at": 1795777350,
+ "recorded_at": 1795863689,
  "note": "Read calls Javis repeats for this recurring job before the model starts. Delete this file to forget it."
 }
