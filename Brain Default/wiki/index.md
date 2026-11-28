@@ -1,3 +1,4 @@
+- [[Nguồn Canon TS3100 - roster và bảo trì]] - Canon xác nhận danh sách 16 model TS3100 và quy trình maintenance/nozzle check; truy cập 2026-11-28.
 # Wiki Index
 
 - [[Lô Canon ngày 25-11-2026 - tiến độ đào sâu]] - Kết quả tính đến 2026-11-26: 21/30 model có trang tra cứu đạt nội dung có nguồn; 9 trang TS3100 còn giới hạn xác minh phạm vi SKU/hậu tố và bảo trì.

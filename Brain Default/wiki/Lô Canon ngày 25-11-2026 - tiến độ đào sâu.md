@@ -3,7 +3,7 @@ type: wiki
 status: active
 tags: [wiki, máy-in, canon, tiến-độ]
 created: 2026-11-25
-updated: 2026-11-26
+updated: 2026-11-28
 source: [[Nguồn Canon TS3100 - hướng dẫn và mã lỗi]]
 ---
 
@@ -32,3 +32,10 @@ Mục tiêu lượt: đào sâu 30 model Canon PIXMA, ưu tiên model phổ bi�
 
 Để đạt 30/30, xác minh roster SKU/hậu tố TS3100 đúng khu vực và manual bảo trì cho 9 biến thể; sau đó cập nhật các trang model chỉ khi hãng xác nhận phạm vi. Nếu nguồn hãng không phân biệt biến thể, giữ nguyên giới hạn rõ ràng. Đối TS5300, chỉ bổ sung bảo trì nếu manual nêu khác biệt theo hậu tố.
 
+
+
+## Tiếp tục ngày 2026-11-28
+
+Trong mục tiêu lượt 30 model, đã đào sâu thêm **9/30** model TS3100: TS3150, TS3151, TS3165, TS3160, TS3170, TS3190, TS3170S, TS3177S, TS3195. Canon Online Manual xác nhận cả chín tên model nằm trong roster TS3100; cũng đối chiếu thêm maintenance procedure, nozzle check, cleaning/deep cleaning và vệ sinh đáy máy. Chín trang model được cập nhật để bỏ giới hạn roster đã hết căn cứ và thêm nhánh xử lý chất lượng in/bảo trì. [[Nguồn Canon TS3100 - roster và bảo trì]]
+
+Còn **21/30** mục tiêu lượt này chưa được nghiên cứu model riêng. Chưa có service manual hoặc hướng sửa bộ hấp thụ mực; không hướng dẫn reset counter/tháo máy. Guide hãng là tài liệu dùng chung cho series, không xác nhận khác biệt bảo trì theo hậu tố.

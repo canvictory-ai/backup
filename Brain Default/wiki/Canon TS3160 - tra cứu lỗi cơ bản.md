@@ -1,9 +1,9 @@
 ---
 type: wiki
-status: draft
+status: active
 tags: [wiki, máy-in, canon, xử-lý-sự-cố]
 created: 2026-11-26
-updated: 2026-11-26
+updated: 2026-11-28
 source: "[[Nguồn Canon TS3100 - hướng dẫn và mã lỗi]]"
 aliases: [TS3160 lỗi, Canon TS3160 lỗi máy in]
 ---
@@ -12,7 +12,7 @@ aliases: [TS3160 lỗi, Canon TS3160 lỗi máy in]
 
 ## Phạm vi
 
-Canon có tài liệu TS3100 series; danh sách SKU/hậu tố đầy đủ của khu vực bán chưa xác minh trong lượt này. Trang này ghi nhận model theo lô, chỉ dùng quy trình dưới đây khi màn hình/nhãn máy xác nhận thiết bị thuộc TS3100 series; chưa suy rộng khác biệt linh kiện giữa hậu tố. [[Nguồn Canon TS3100 - hướng dẫn và mã lỗi]]
+Canon liệt kê chính xác **TS3160** trong danh mục Online Manual TS3100 series. Bảng lỗi và User Guide là cấp series; hãng không nêu khác biệt theo hậu tố trên trang danh mục, nên cần xác nhận tem máy đúng model và không suy khác biệt linh kiện. [[Nguồn Canon TS3100 - roster và bảo trì]]
 
 ## Lỗi đã đối chiếu
 
@@ -22,10 +22,14 @@ Canon có tài liệu TS3100 series; danh sách SKU/hậu tố đầy đủ củ
 - **1700 / 1712 / 1714, bộ hấp thụ mực gần đầy:** ghi mã; Canon xếp cảnh báo mức bảo trì, không hướng dẫn người dùng reset counter. Liên hệ kỹ thuật để đánh giá/thay thế. [[Nguồn Canon TS3100 - hướng dẫn và mã lỗi]]
 - **5100 hoặc B202-B205:** với 5100 hủy in, tắt máy, kiểm tra vật cản dễ tiếp cận quanh cụm FINE và lắp cartridge đúng; không chạm phim trong suốt. Nếu lỗi còn hoặc hiện B202-B205, rút nguồn và chuyển trung tâm dịch vụ. [[Nguồn Canon TS3100 - hướng dẫn và mã lỗi]]
 
+## Bảo trì và chất lượng in
+
+Nếu bản in nhạt/sọc hoặc thiếu màu, chạy nozzle check; chỉ khi thiếu nét/trắng ngang thì làm cleaning. Nếu hai lần cleaning chưa khắc phục, mới deep clean; thao tác tiêu hao mực. Nếu deep clean hai lần vẫn không cải thiện, Canon hướng dẫn thay FINE cartridge; nếu vẫn lỗi sau thay, yêu cầu service. Với vết mực mặt sau, dùng Bottom Plate Cleaning theo guide; tắt và rút điện trước khi lau phần bên trong. [[Nguồn Canon TS3100 - roster và bảo trì]]
+
 ## Quy tắc an toàn và chuyển kỹ thuật
 
 Ghi nguyên mã support code và thông báo hiển thị trước khi thao tác. Không suy mã service từ số nháy đèn. Chỉ mở các nắp người dùng được manual chỉ định; không tháo vỏ, chạm phim trong suốt hoặc cố kéo giấy mắc sâu. Nếu lỗi phần cứng quay lại sau một lần khởi động theo chỉ dẫn, có tiếng/mùi bất thường, giấy rách kẹt bên trong hoặc hãng yêu cầu service, dừng và chuyển kỹ thuật. [[Nguồn Canon TS3100 - hướng dẫn và mã lỗi]]
 
 ## Nguồn hãng
 
-[[Nguồn Canon TS3100 - hướng dẫn và mã lỗi]] ghi URL, mục manual, phạm vi và ngày truy cập 2026-11-26. HTML không số trang.
+[[Nguồn Canon TS3100 - hướng dẫn và mã lỗi]] ghi mã và kẹt giấy; [[Nguồn Canon TS3100 - roster và bảo trì]] xác nhận roster chính xác và bảo trì. HTML không số trang; truy cập 2026-11-28.

@@ -450,3 +450,10 @@ Bổ sung hướng dẫn xem video đính kèm khi khách hỏi lỗi và trả 
 - Tạo file Excel theo bố cục mẫu khách hàng gửi, số `BBĐCCN/2026-01/VIC-GEN`, cho Công ty TNHH Genesis Sports Technology, MST 0601205033.
 - Nhập 4 dòng hàng và số liệu hóa đơn GTGT 1C26TAA ngày 19/11/2026: tiền hàng 713.638 đồng, thuế GTGT 57.092 đồng, tổng cộng 770.730 đồng. Cột USD để trống vì hóa đơn chỉ có số liệu VND.
 - Ngày đối chiếu để `...`; số dư đã thanh toán/chưa thanh toán chưa thể hiện trên hóa đơn nên không tự kết luận. Sổ số văn bản cập nhật số tiếp theo `BBĐCCN/2026-02/VIC-ABC`. [[Sổ Theo Dõi Số Văn Bản Victory]] [[Mẫu Biên Bản Đối Chiếu Công Nợ Victory]]
+
+
+## [2026-11-28] research | Đào sâu tiếp 9 model Canon TS3100
+
+- Đọc index và kiểm tra roster Canon TS3100 hiện có. Đối chiếu Online Manual Canon xác nhận đủ 16 model trong series, bao gồm chín model còn để giới hạn roster; mở User Guide Maintenance Procedure, nozzle check, print head cleaning/deep cleaning và Bottom Plate Cleaning.
+- Cập nhật chín trang TS3150, TS3151, TS3165, TS3160, TS3170, TS3190, TS3170S, TS3177S, TS3195; thêm nguồn có URL, mục và ngày truy cập, phân biệt hướng dẫn chung của series với biến thể. Cập nhật index và tiến độ.
+- Kết quả lượt mục tiêu 30 model: 9/30 hoàn thành, 21 model còn lại chưa nghiên cứu. Không có service manual/qui trình thay bộ hấp thụ mực trong nguồn đã mở; không suy diễn thao tác sửa sâu. [[Lô Canon ngày 25-11-2026 - tiến độ đào sâu]] [[Nguồn Canon TS3100 - roster và bảo trì]]
