@@ -3,28 +3,8 @@
  "job": "reminder:r_32c41eb84d",
  "task_sha": "87f60a1b3159d8049ebfd8e1",
  "mode": "suggest",
- "skeleton": "[{\"args\": {\"queries\": [{\"use_case\": \"List today's events from Google Calendar, read-only, for {{d0}}\"}], \"session\": {\"generate_id\": true}}, \"tool\": \"composio__COMPOSIO_SEARCH_TOOLS\"}, {\"args\": {}, \"tool\": \"zalo__zalo_list_threads\"}, {\"args\": {\"query\": \"Victory\"}, \"tool\": \"zalo__zalo_search_threads\"}, {\"args\": {\"query\": \"xuất hàng\"}, \"tool\": \"zalo__zalo_search_threads\"}, {\"args\": {\"since\": \"{{d1}}T00:00:00Z\", \"until\": \"{{d2}}T00:00:00Z\"}, \"tool\": \"zalo__zalo_search_history\"}, {\"args\": {\"ref\": \"{{ref4}}\", \"sql\": \"SELECT threadName, senderName, text, timestamp FROM records ORDER BY timestamp\"}, \"tool\": \"javis_query\"}]",
+ "skeleton": "[{\"args\": {\"since\": \"{{d0}}T00:00:00Z\", \"until\": \"{{d1}}T00:00:00Z\"}, \"tool\": \"zalo__zalo_search_history\"}, {\"args\": {\"ref\": \"{{ref0}}\", \"sql\": \"SELECT threadName, senderName, timestamp, text FROM records ORDER BY timestamp\"}, \"tool\": \"javis_query\"}, {\"args\": {\"queries\": [{\"use_case\": \"List Google Calendar events for today, November 29 2026, include event times and titles\"}], \"session\": {\"generate_id\": true}}, \"tool\": \"composio__COMPOSIO_SEARCH_TOOLS\"}]",
  "slots": [
-  [
-   [
-    "literal",
-    "2026-11-28"
-   ],
-   [
-    "day",
-    0
-   ]
-  ],
-  [
-   [
-    "literal",
-    "2026-11-28"
-   ],
-   [
-    "day",
-    0
-   ]
-  ],
   [
    [
     "literal",
@@ -32,20 +12,38 @@
    ],
    [
     "day",
-    1
+    0
    ],
    [
     "week_end",
     0
    ]
+  ],
+  [
+   [
+    "literal",
+    "2026-11-30"
+   ],
+   [
+    "day",
+    1
+   ],
+   [
+    "week_start",
+    1
+   ],
+   [
+    "month_end",
+    0
+   ]
   ]
  ],
  "days": [
-  "2026-11-28"
+  "2026-11-29"
  ],
  "observations": 1,
  "replays": 0,
  "fails": 0,
- "recorded_at": 1795863689,
+ "recorded_at": 1795950084,
  "note": "Read calls Javis repeats for this recurring job before the model starts. Delete this file to forget it."
 }
