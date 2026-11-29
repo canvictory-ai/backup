@@ -1,22 +1,38 @@
 ---
 type: wiki
 status: active
-tags: [wiki, may-in]
+tags: [wiki, brother, may-in, model]
 created: 2026-11-24
-updated: 2026-11-24
-source: "[[Nguồn Brother DCP-L3515CDW - bảng lỗi cho đợt 100 mã]]"
+updated: 2026-11-29
+source: "[[Nguồn Brother DCP-L3515CDW - User Guide lỗi và kẹt giấy]]"
 ---
 
 # Brother MFC-L3740CDW - tra cứu lỗi theo model
 
-Áp dụng cho **Brother MFC-L3740CDW**. [[Nguồn Brother DCP-L3515CDW - bảng lỗi cho đợt 100 mã]]
+**Phạm vi:** MFC-L3740CDW. Nguồn hãng đặt model trong phạm vi family/bảng lỗi được mô tả tại [[Nguồn Brother DCP-L3515CDW - User Guide lỗi và kẹt giấy]]. Không suy rộng sang model/hậu tố ngoài roster.
 
-## Lỗi đã đối chiếu
+## Tra cứu lỗi
 
-Belt End Soon, Cooling Down, Manual Feed, No Paper T1, Jam Tray 1. Xem từng bước ở [[Brother nhóm DCP-L3515CDW - lỗi cơ bản]]. [[Nguồn Brother DCP-L3515CDW - bảng lỗi cho đợt 100 mã]]
+### Jam 2-sided
 
-## Khi khách hỏi tiếp
+Tháo khay duplex và mở nắp sau theo guide; gỡ nhẹ. Nếu giấy mắc sâu trong vùng nóng, để nguội và dừng nếu không tiếp cận an toàn. [[Nguồn Brother DCP-L3515CDW - User Guide lỗi và kẹt giấy]]
 
-Nếu khách nói máy tự dừng, xin nguyên dòng báo để phân biệt máy đang hạ nhiệt với cảnh báo tuổi thọ băng tải. Nếu có cảnh báo băng tải, kiểm tra đúng mã vật tư trước khi tư vấn thay. [[Brother nhóm DCP-L3515CDW - lỗi cơ bản]]
+### Jam Inside
 
-Nếu thông báo khác bảng hoặc vẫn lỗi sau bước an toàn, ghi model, nguyên mã và thao tác đã thử để chuyển kỹ thuật. Chưa có căn cứ chẩn đoán linh kiện cho từng ca.
+Chờ máy bật 10 phút cho quạt làm mát trước khi mở; tránh bề mặt nóng và điện cực. Lấy giấy chậm, nếu rách/mắc sâu hoặc còn cảnh báo thì chuyển kỹ thuật. [[Nguồn Brother DCP-L3515CDW - User Guide lỗi và kẹt giấy]]
+
+### No Paper T1
+
+Nạp giấy đúng cỡ và chỉnh thanh dẫn; nếu vẫn báo, không ép giấy vào khay, chuyển kiểm tra đường kéo giấy. [[Nguồn Brother DCP-L3515CDW - User Guide lỗi và kẹt giấy]]
+
+### Replace Toner / No Toner
+
+Đối chiếu màu và trạng thái; tháo lắp lại theo mục Replace Toner của model. Nếu báo vẫn còn sau khi lắp đúng hộp, chuyển kỹ thuật. [[Nguồn Brother DCP-L3515CDW - User Guide lỗi và kẹt giấy]]
+
+### Print Unable ##
+
+Tắt máy bằng nút nguồn, chờ vài phút rồi bật lại một lần; lỗi còn thì gọi hỗ trợ, không diễn giải chuỗi ## thành mã linh kiện. [[Nguồn Brother DCP-L3515CDW - User Guide lỗi và kẹt giấy]]
+
+## Giới hạn
+
+Đây là hướng dẫn người dùng theo User Guide, không phải service manual. Nếu lỗi cơ khí còn sau bước khởi động lại, giấy rách/mắc sâu, có tiếng bất thường hoặc cần tháo vỏ máy, dừng và chuyển kỹ thuật. Với thông báo có `##`, ghi lại nguyên văn, không tự giải mã.

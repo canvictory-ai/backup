@@ -1,22 +1,38 @@
 ---
 type: wiki
 status: active
-tags: [wiki, may-in]
+tags: [wiki, brother, may-in, model]
 created: 2026-11-24
-updated: 2026-11-24
-source: "[[Nguồn Brother HL-L3210CW - bảng lỗi cho đợt 100 mã]]"
+updated: 2026-11-29
+source: "[[Nguồn Brother HL-L3210CW - User Guide lỗi và giấy kẹt]]"
 ---
 
 # Brother HL-L3210CW - tra cứu lỗi theo model
 
-Áp dụng cho **Brother HL-L3210CW**. [[Nguồn Brother HL-L3210CW - bảng lỗi cho đợt 100 mã]]
+**Phạm vi:** HL-L3210CW. Nguồn hãng đặt model trong phạm vi family/bảng lỗi được mô tả tại [[Nguồn Brother HL-L3210CW - User Guide lỗi và giấy kẹt]]. Không suy rộng sang model/hậu tố ngoài roster.
 
-## Lỗi đã đối chiếu
+## Tra cứu lỗi
 
-Belt End Soon, Cooling Down, Manual Feed, No Paper T1, Jam Tray 1. Xem từng bước ở [[Brother nhóm HL-L3210CW - lỗi cơ bản]]. [[Nguồn Brother HL-L3210CW - bảng lỗi cho đợt 100 mã]]
+### Jam Tray 1
 
-## Khi khách hỏi tiếp
+Kéo khay ra và gỡ giấy nhẹ nhàng; kiểm tra còn mảnh giấy nhìn thấy không. Nếu sạch và báo hết, nạp giấy lại đúng thanh dẫn; nếu kẹt lặp lại, ghi vị trí và chuyển kỹ thuật. [[Nguồn Brother HL-L3210CW - User Guide lỗi và giấy kẹt]]
 
-Nếu khách nói máy tự dừng, xin nguyên dòng báo để phân biệt máy đang hạ nhiệt với cảnh báo tuổi thọ băng tải. Nếu có cảnh báo băng tải, kiểm tra đúng mã vật tư trước khi tư vấn thay. [[Brother nhóm HL-L3210CW - lỗi cơ bản]]
+### No Paper T1
 
-Nếu thông báo khác bảng hoặc vẫn lỗi sau bước an toàn, ghi model, nguyên mã và thao tác đã thử để chuyển kỹ thuật. Chưa có căn cứ chẩn đoán linh kiện cho từng ca.
+Nạp lại giấy, chỉnh thanh dẫn đúng khổ và không nạp quá vạch. Nếu vẫn báo dù giấy đặt đúng, dừng lặp thao tác và chuyển kỹ thuật. [[Nguồn Brother HL-L3210CW - User Guide lỗi và giấy kẹt]]
+
+### Cooling Down
+
+Chờ máy tự nguội và kiểm tra khe thoát khí không bị che. Nếu máy không tiếp tục sau khi nguội hoặc cảnh báo lặp lại, chuyển kỹ thuật. [[Nguồn Brother HL-L3210CW - User Guide lỗi và giấy kẹt]]
+
+### Jam Rear
+
+Chỉ mở nắp sau theo hướng dẫn model, gỡ giấy nhẹ nhàng; vùng fuser có thể nóng. Nếu giấy rách/mắc sâu hoặc còn báo, ngừng và chuyển kỹ thuật. [[Nguồn Brother HL-L3210CW - User Guide lỗi và giấy kẹt]]
+
+### Print Unable ##
+
+Tắt máy bằng nút nguồn, chờ vài phút rồi bật lại một lần. Nếu mã còn, không tự diễn giải ## hoặc tháo máy; chuyển kỹ thuật. [[Nguồn Brother HL-L3210CW - User Guide lỗi và giấy kẹt]]
+
+## Giới hạn
+
+Đây là hướng dẫn người dùng theo User Guide, không phải service manual. Nếu lỗi cơ khí còn sau bước khởi động lại, giấy rách/mắc sâu, có tiếng bất thường hoặc cần tháo vỏ máy, dừng và chuyển kỹ thuật. Với thông báo có `##`, ghi lại nguyên văn, không tự giải mã.

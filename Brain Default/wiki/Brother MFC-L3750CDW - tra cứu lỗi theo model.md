@@ -1,22 +1,38 @@
 ---
 type: wiki
 status: active
-tags: [wiki, may-in]
+tags: [wiki, brother, may-in, model]
 created: 2026-11-24
-updated: 2026-11-24
-source: "[[Nguồn Brother HL-L3290CDW - bảng lỗi cho đợt 100 mã]]"
+updated: 2026-11-29
+source: "[[Nguồn Brother DCP-L3510CDW - User Guide lỗi và kẹt giấy]]"
 ---
 
 # Brother MFC-L3750CDW - tra cứu lỗi theo model
 
-Áp dụng cho **Brother MFC-L3750CDW**. [[Nguồn Brother HL-L3290CDW - bảng lỗi cho đợt 100 mã]]
+**Phạm vi:** MFC-L3750CDW. Nguồn hãng đặt model trong phạm vi family/bảng lỗi được mô tả tại [[Nguồn Brother DCP-L3510CDW - User Guide lỗi và kẹt giấy]]. Không suy rộng sang model/hậu tố ngoài roster.
 
-## Lỗi đã đối chiếu
+## Tra cứu lỗi
 
-Belt End Soon, Cooling Down, Manual Feed, No Paper T1, Jam Tray 1. Xem từng bước ở [[Brother nhóm HL-L3290CDW - lỗi cơ bản]]. [[Nguồn Brother HL-L3290CDW - bảng lỗi cho đợt 100 mã]]
+### Jam Tray 1
 
-## Khi khách hỏi tiếp
+Kéo khay ra và gỡ giấy nhẹ; kiểm tra mảnh giấy còn sót. Nếu vẫn báo sau khi lắp khay chắc chắn, ghi vị trí kẹt và chuyển kỹ thuật. [[Nguồn Brother DCP-L3510CDW - User Guide lỗi và kẹt giấy]]
 
-Nếu khách nói máy tự dừng, xin nguyên dòng báo để phân biệt máy đang hạ nhiệt với cảnh báo tuổi thọ băng tải. Nếu có cảnh báo băng tải, kiểm tra đúng mã vật tư trước khi tư vấn thay. [[Brother nhóm HL-L3290CDW - lỗi cơ bản]]
+### No Paper T1
 
-Nếu thông báo khác bảng hoặc vẫn lỗi sau bước an toàn, ghi model, nguyên mã và thao tác đã thử để chuyển kỹ thuật. Chưa có căn cứ chẩn đoán linh kiện cho từng ca.
+Nạp giấy đúng khổ, chỉnh thanh dẫn sát giấy và không nạp quá mức. Nếu khay có giấy nhưng máy vẫn không kéo, dừng thử liên tục và chuyển kỹ thuật. [[Nguồn Brother DCP-L3510CDW - User Guide lỗi và kẹt giấy]]
+
+### Replace Toner / Toner Low
+
+Đọc đúng màu/mã thông báo; Toner Low vẫn có thể in theo guide. Khi Replace Toner, thay hộp đúng màu theo hướng dẫn model; nếu thông báo không mất, kiểm tra lắp đặt rồi chuyển kỹ thuật. [[Nguồn Brother DCP-L3510CDW - User Guide lỗi và kẹt giấy]]
+
+### Print Unable ##
+
+Tắt máy bằng nút nguồn, chờ vài phút rồi bật lại. Nếu còn lỗi, không đoán ý nghĩa ##, chuyển kỹ thuật. [[Nguồn Brother DCP-L3510CDW - User Guide lỗi và kẹt giấy]]
+
+### Jam Rear / Jam Inside
+
+Không kéo mạnh; vùng fuser có thể nóng. Chỉ gỡ giấy theo vị trí và hình minh họa trong guide; nếu giấy rách/mắc sâu hoặc báo lặp lại, chuyển kỹ thuật. [[Nguồn Brother DCP-L3510CDW - User Guide lỗi và kẹt giấy]]
+
+## Giới hạn
+
+Đây là hướng dẫn người dùng theo User Guide, không phải service manual. Nếu lỗi cơ khí còn sau bước khởi động lại, giấy rách/mắc sâu, có tiếng bất thường hoặc cần tháo vỏ máy, dừng và chuyển kỹ thuật. Với thông báo có `##`, ghi lại nguyên văn, không tự giải mã.

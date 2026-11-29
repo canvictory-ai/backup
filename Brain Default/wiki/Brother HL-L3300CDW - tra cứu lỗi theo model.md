@@ -1,22 +1,38 @@
 ---
 type: wiki
 status: active
-tags: [wiki, may-in]
+tags: [wiki, brother, may-in, model]
 created: 2026-11-24
-updated: 2026-11-24
-source: "[[Nguồn Brother HL-L3300CDW - bảng lỗi cho đợt 100 mã]]"
+updated: 2026-11-29
+source: "[[Nguồn Brother HL-L3300CDW - User Guide lỗi và kẹt giấy]]"
 ---
 
 # Brother HL-L3300CDW - tra cứu lỗi theo model
 
-Áp dụng cho **Brother HL-L3300CDW**. [[Nguồn Brother HL-L3300CDW - bảng lỗi cho đợt 100 mã]]
+**Phạm vi:** HL-L3300CDW. Nguồn hãng đặt model trong phạm vi family/bảng lỗi được mô tả tại [[Nguồn Brother HL-L3300CDW - User Guide lỗi và kẹt giấy]]. Không suy rộng sang model/hậu tố ngoài roster.
 
-## Lỗi đã đối chiếu
+## Tra cứu lỗi
 
-Belt End Soon, Cooling Down, Manual Feed, No Paper T1, Jam Tray 1. Xem từng bước ở [[Brother nhóm HL-L3300CDW - lỗi cơ bản]]. [[Nguồn Brother HL-L3300CDW - bảng lỗi cho đợt 100 mã]]
+### Jam 2-sided
 
-## Khi khách hỏi tiếp
+Tháo khay duplex/mở nắp sau theo hướng dẫn, rút giấy nhẹ; nếu mắc gần fuser, đợi nguội và chuyển kỹ thuật nếu không gỡ an toàn. [[Nguồn Brother HL-L3300CDW - User Guide lỗi và kẹt giấy]]
 
-Nếu khách nói máy tự dừng, xin nguyên dòng báo để phân biệt máy đang hạ nhiệt với cảnh báo tuổi thọ băng tải. Nếu có cảnh báo băng tải, kiểm tra đúng mã vật tư trước khi tư vấn thay. [[Brother nhóm HL-L3300CDW - lỗi cơ bản]]
+### Jam Inside
 
-Nếu thông báo khác bảng hoặc vẫn lỗi sau bước an toàn, ghi model, nguyên mã và thao tác đã thử để chuyển kỹ thuật. Chưa có căn cứ chẩn đoán linh kiện cho từng ca.
+Đợi quạt làm mát theo hướng dẫn; tránh vùng nóng và điện cực khi lấy giấy. Nếu giấy rách hoặc vẫn báo, chuyển kỹ thuật. [[Nguồn Brother HL-L3300CDW - User Guide lỗi và kẹt giấy]]
+
+### No Paper T1
+
+Nạp/căn lại giấy đúng cỡ, kiểm tra thanh dẫn. Nếu vẫn không kéo, báo kỹ thuật thay vì cố kéo giấy. [[Nguồn Brother HL-L3300CDW - User Guide lỗi và kẹt giấy]]
+
+### Toner Error / No Drum Unit
+
+Kiểm tra đúng hộp màu và lắp lại cụm theo guide. Nếu lặp lại, ngừng tháo lắp nhiều lần và chuyển kỹ thuật. [[Nguồn Brother HL-L3300CDW - User Guide lỗi và kẹt giấy]]
+
+### Print Unable ##
+
+Tắt máy một lần, chờ vài phút, bật lại. Nếu còn lỗi, giữ nguyên ## để kỹ thuật tra cứu; không tự giải mã. [[Nguồn Brother HL-L3300CDW - User Guide lỗi và kẹt giấy]]
+
+## Giới hạn
+
+Đây là hướng dẫn người dùng theo User Guide, không phải service manual. Nếu lỗi cơ khí còn sau bước khởi động lại, giấy rách/mắc sâu, có tiếng bất thường hoặc cần tháo vỏ máy, dừng và chuyển kỹ thuật. Với thông báo có `##`, ghi lại nguyên văn, không tự giải mã.

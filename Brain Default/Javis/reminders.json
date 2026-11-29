@@ -248,7 +248,7 @@
       "id": "r_b556ab05b4",
       "text": "Mỗi lượt đặt mục tiêu học kỹ thuật cho 30 model máy in, ưu tiên model Victory hay gặp. Đọc AGENTS.md và wiki/index.md, kiểm tra nội dung đã có. Nghiên cứu riêng từng model và hậu tố, ưu tiên tài liệu hãng đúng phiên bản, gồm hướng dẫn sử dụng, bảng mã lỗi và tài liệu bảo trì nếu có. Với từng model, ghi 3–5 lỗi có nguồn khi đủ tài liệu: mã hoặc triệu chứng, nguyên nhân khả dĩ, bước kiểm tra an toàn, bước tiếp theo theo từng kết quả, khi nào cần kỹ thuật kiểm tra trực tiếp. Làm rõ khác biệt theo biến thể và chỉ dẫn dùng chung có xác nhận từ hãng. Mỗi model cần mục tra cứu riêng, dùng liên kết tới phần dùng chung để tránh lặp. Với model đã có Wiki, đào sâu điểm còn thiếu. Lưu từng model đã đối chiếu vào Wiki Brain Default, kèm trang nguồn có URL, mục hoặc số trang nếu có và ngày truy cập. Cập nhật wiki/index.md, append wiki/log.md, đọc lại và xác minh liên kết. Nếu chưa đủ nguồn hoặc chưa đủ thời gian thì ghi rõ phần thiếu, báo số model hoàn thành thực tế và tiếp tục những model còn dang dở ở lượt sau. Báo kết quả tại khung chat của chủ.",
       "mode": "task",
-      "due_at": 1795971600.0,
+      "due_at": 1796058000.0,
       "chat_id": "web:cab401edd33448ddb7ebdfb6d29d11d3",
       "repeat_min": 0,
       "cron": "0 0 * * *",
@@ -261,17 +261,17 @@
       "call": false,
       "created_by": "javis_schedule",
       "created_at": 1795507033.4365563,
-      "fired_at": 1795885342.4316094,
-      "result": "Đã đối chiếu và cập nhật **9/30 model** Canon TS3100: TS3150, TS3151, TS3165, TS3160, TS3170, TS3190, TS3170S, TS3177S và TS3195. Canon xác nhận cả chín model thuộc roster TS3100; các trang tra cứu đã bổ sung hướng bảo trì và chất lượng in. Đã cập nhật [[wiki/index]], nhật ký và trang tiến độ.\n\nCòn 21 model chưa nghiên cứu trong mục tiêu lượt này. Nguồn đã đối chiếu chưa có service manual hoặc quy trình sửa bộ hấp thụ mực. [[Lô Canon ngày 25-11-2026 - tiến độ đào sâu]]",
+      "fired_at": 1795971885.26806,
+      "result": "Đã đối chiếu và cập nhật **26/30 model Brother** trong [[Lô Brother màu ngày 29-11-2026 - tiến độ đào sâu]]. Mỗi model có 5 tình huống lỗi, bước xử lý an toàn và điểm chuyển kỹ thuật; đã tạo 5 trang nguồn hãng, cập nhật chỉ mục và nhật ký, rồi xác minh liên kết Wiki. Còn 4 model chưa nghiên cứu; tài liệu bảo trì chuyên sâu chưa được đối chiếu.",
       "error": "",
       "agent": "luna-vu",
-      "last_slot": 1795885200.0
+      "last_slot": 1795971600.0
     },
     {
       "id": "r_81e3e079d6",
       "text": "chạy script doi-soat-testbot.py",
       "mode": "script",
-      "due_at": 1795967100.0,
+      "due_at": 1795988760.0,
       "chat_id": "",
       "repeat_min": 0,
       "cron": "* * * * *",
@@ -284,14 +284,14 @@
       "call": false,
       "created_by": "javis_schedule",
       "created_at": 1795522654.1671498,
-      "fired_at": 1795967053.9139738,
+      "fired_at": 1795988707.4991856,
       "result": "",
       "error": "",
-      "last_slot": 1795967040.0,
+      "last_slot": 1795988700.0,
       "missed_last": 1,
       "missed_total": 1,
       "missed_at": 1795620305.1193843
     }
   ],
-  "updated": 1795967053.9147174
+  "updated": 1795988707.5001543
 }

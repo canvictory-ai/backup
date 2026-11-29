@@ -899,3 +899,38 @@ Catalogue of the wiki's content (updated on every INGEST). Read this file before
 **TS3300:** [[Canon TS3310 - tra cứu lỗi cơ bản]], [[Canon TS3320 - tra cứu lỗi cơ bản]], [[Canon TS3340 - tra cứu lỗi cơ bản]], [[Canon TS3350 - tra cứu lỗi cơ bản]], [[Canon TS3351 - tra cứu lỗi cơ bản]], [[Canon TS3352 - tra cứu lỗi cơ bản]], [[Canon TS3355 - tra cứu lỗi cơ bản]], [[Canon TS3360 - tra cứu lỗi cơ bản]], [[Canon TS3365 - tra cứu lỗi cơ bản]], [[Canon TS3370 - tra cứu lỗi cơ bản]], [[Canon TS3370S - tra cứu lỗi cơ bản]], [[Canon TS3380 - tra cứu lỗi cơ bản]], [[Canon TS3390 - tra cứu lỗi cơ bản]], [[Canon TS3391 - tra cứu lỗi cơ bản]], [[Canon TS3392 - tra cứu lỗi cơ bản]].
 
 **TS5300:** [[Canon TS5320 - tra cứu lỗi cơ bản]], [[Canon TS5340 - tra cứu lỗi cơ bản]], [[Canon TS5350 - tra cứu lỗi cơ bản]], [[Canon TS5351 - tra cứu lỗi cơ bản]], [[Canon TS5352 - tra cứu lỗi cơ bản]], [[Canon TS5353 - tra cứu lỗi cơ bản]].
+
+
+## Brother màu - đào sâu User Guide 29/11/2026
+- [[Lô Brother màu ngày 29-11-2026 - tiến độ đào sâu]] - 26/30 model có hướng dẫn theo User Guide; 4 model chưa đối chiếu.
+- [[Nguồn Brother HL-L3210CW - User Guide lỗi và giấy kẹt]] - URL, mục đối chiếu, ngày truy cập và roster model.
+- [[Nguồn Brother DCP-L3510CDW - User Guide lỗi và kẹt giấy]] - URL, mục đối chiếu, ngày truy cập và roster model.
+- [[Nguồn Brother DCP-L3520CDW - User Guide lỗi và kẹt giấy]] - URL, mục đối chiếu, ngày truy cập và roster model.
+- [[Nguồn Brother DCP-L3515CDW - User Guide lỗi và kẹt giấy]] - URL, mục đối chiếu, ngày truy cập và roster model.
+- [[Nguồn Brother HL-L3300CDW - User Guide lỗi và kẹt giấy]] - URL, mục đối chiếu, ngày truy cập và roster model.
+- [[Brother HL-L3210CW - tra cứu lỗi theo model]] - Năm tình huống lỗi, bước kiểm tra an toàn và điểm chuyển kỹ thuật theo đúng roster hãng.
+- [[Brother HL-L3230CDW - tra cứu lỗi theo model]] - Năm tình huống lỗi, bước kiểm tra an toàn và điểm chuyển kỹ thuật theo đúng roster hãng.
+- [[Brother HL-L3270CDW - tra cứu lỗi theo model]] - Năm tình huống lỗi, bước kiểm tra an toàn và điểm chuyển kỹ thuật theo đúng roster hãng.
+- [[Brother DCP-L3510CDW - tra cứu lỗi theo model]] - Năm tình huống lỗi, bước kiểm tra an toàn và điểm chuyển kỹ thuật theo đúng roster hãng.
+- [[Brother DCP-L3517CDW - tra cứu lỗi theo model]] - Năm tình huống lỗi, bước kiểm tra an toàn và điểm chuyển kỹ thuật theo đúng roster hãng.
+- [[Brother DCP-L3550CDW - tra cứu lỗi theo model]] - Năm tình huống lỗi, bước kiểm tra an toàn và điểm chuyển kỹ thuật theo đúng roster hãng.
+- [[Brother MFC-L3710CW - tra cứu lỗi theo model]] - Năm tình huống lỗi, bước kiểm tra an toàn và điểm chuyển kỹ thuật theo đúng roster hãng.
+- [[Brother MFC-L3730CDN - tra cứu lỗi theo model]] - Năm tình huống lỗi, bước kiểm tra an toàn và điểm chuyển kỹ thuật theo đúng roster hãng.
+- [[Brother MFC-L3750CDW - tra cứu lỗi theo model]] - Năm tình huống lỗi, bước kiểm tra an toàn và điểm chuyển kỹ thuật theo đúng roster hãng.
+- [[Brother MFC-L3770CDW - tra cứu lỗi theo model]] - Năm tình huống lỗi, bước kiểm tra an toàn và điểm chuyển kỹ thuật theo đúng roster hãng.
+- [[Brother DCP-L3520CDW - tra cứu lỗi theo model]] - Năm tình huống lỗi, bước kiểm tra an toàn và điểm chuyển kỹ thuật theo đúng roster hãng.
+- [[Brother DCP-L3560CDW - tra cứu lỗi theo model]] - Năm tình huống lỗi, bước kiểm tra an toàn và điểm chuyển kỹ thuật theo đúng roster hãng.
+- [[Brother MFC-L3720CDW - tra cứu lỗi theo model]] - Năm tình huống lỗi, bước kiểm tra an toàn và điểm chuyển kỹ thuật theo đúng roster hãng.
+- [[Brother MFC-L3755CDW - tra cứu lỗi theo model]] - Năm tình huống lỗi, bước kiểm tra an toàn và điểm chuyển kỹ thuật theo đúng roster hãng.
+- [[Brother MFC-L3760CDW - tra cứu lỗi theo model]] - Năm tình huống lỗi, bước kiểm tra an toàn và điểm chuyển kỹ thuật theo đúng roster hãng.
+- [[Brother MFC-L3780CDW - tra cứu lỗi theo model]] - Năm tình huống lỗi, bước kiểm tra an toàn và điểm chuyển kỹ thuật theo đúng roster hãng.
+- [[Brother MFC-L8340CDW - tra cứu lỗi theo model]] - Năm tình huống lỗi, bước kiểm tra an toàn và điểm chuyển kỹ thuật theo đúng roster hãng.
+- [[Brother MFC-L8390CDW - tra cứu lỗi theo model]] - Năm tình huống lỗi, bước kiểm tra an toàn và điểm chuyển kỹ thuật theo đúng roster hãng.
+- [[Brother DCP-L3515CDW - tra cứu lỗi theo model]] - Năm tình huống lỗi, bước kiểm tra an toàn và điểm chuyển kỹ thuật theo đúng roster hãng.
+- [[Brother DCP-L3520CDWE - tra cứu lỗi theo model]] - Năm tình huống lỗi, bước kiểm tra an toàn và điểm chuyển kỹ thuật theo đúng roster hãng.
+- [[Brother DCP-L3527CDW - tra cứu lỗi theo model]] - Năm tình huống lỗi, bước kiểm tra an toàn và điểm chuyển kỹ thuật theo đúng roster hãng.
+- [[Brother DCP-L3555CDW - tra cứu lỗi theo model]] - Năm tình huống lỗi, bước kiểm tra an toàn và điểm chuyển kỹ thuật theo đúng roster hãng.
+- [[Brother MFC-L3740CDW - tra cứu lỗi theo model]] - Năm tình huống lỗi, bước kiểm tra an toàn và điểm chuyển kỹ thuật theo đúng roster hãng.
+- [[Brother MFC-L3740CDWE - tra cứu lỗi theo model]] - Năm tình huống lỗi, bước kiểm tra an toàn và điểm chuyển kỹ thuật theo đúng roster hãng.
+- [[Brother HL-L3300CDW - tra cứu lỗi theo model]] - Năm tình huống lỗi, bước kiểm tra an toàn và điểm chuyển kỹ thuật theo đúng roster hãng.
+- [[Brother MFC-L3765CDW - tra cứu lỗi theo model]] - Năm tình huống lỗi, bước kiểm tra an toàn và điểm chuyển kỹ thuật theo đúng roster hãng.

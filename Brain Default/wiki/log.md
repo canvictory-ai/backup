@@ -457,3 +457,10 @@ Bổ sung hướng dẫn xem video đính kèm khi khách hỏi lỗi và trả 
 - Đọc index và kiểm tra roster Canon TS3100 hiện có. Đối chiếu Online Manual Canon xác nhận đủ 16 model trong series, bao gồm chín model còn để giới hạn roster; mở User Guide Maintenance Procedure, nozzle check, print head cleaning/deep cleaning và Bottom Plate Cleaning.
 - Cập nhật chín trang TS3150, TS3151, TS3165, TS3160, TS3170, TS3190, TS3170S, TS3177S, TS3195; thêm nguồn có URL, mục và ngày truy cập, phân biệt hướng dẫn chung của series với biến thể. Cập nhật index và tiến độ.
 - Kết quả lượt mục tiêu 30 model: 9/30 hoàn thành, 21 model còn lại chưa nghiên cứu. Không có service manual/qui trình thay bộ hấp thụ mực trong nguồn đã mở; không suy diễn thao tác sửa sâu. [[Lô Canon ngày 25-11-2026 - tiến độ đào sâu]] [[Nguồn Canon TS3100 - roster và bảo trì]]
+
+
+## [2026-11-29] research | Đào sâu Brother màu theo User Guide hãng
+
+- Đọc schema và wiki/index; tránh tính lại các lô Epson, Canon, Pantum, Brother đã đào sâu. Chọn 30 làm mục tiêu, ưu tiên roster Brother màu chưa có đối chiếu User Guide mới; do thiếu thống kê tần suất Victory, chưa thể xếp độ phổ biến theo doanh số/sửa chữa.
+- Đối chiếu bảng lỗi và hướng dẫn kẹt giấy hãng theo năm roster: HL-L3210CW/HL-L3230CDW và bảng riêng HL-L3270CDW; DCP-L3510 family; hai nhóm model tách riêng trong guide DCP-L3520; HL-L3300CDW/MFC-L3765CDW. Ghi URL/heading/ngày truy cập, không áp dụng hậu tố ngoài phạm vi.
+- Cập nhật 26 trang model riêng, 5 tình huống mỗi trang; tạo 5 trang nguồn và trang tiến độ. Còn 4/30 mục tiêu chưa làm vì chưa xác minh roster nguồn riêng. Service manual/bảo trì sâu chưa đối chiếu. Cập nhật [[index]] và kiểm tra wikilink sau khi ghi. [[Lô Brother màu ngày 29-11-2026 - tiến độ đào sâu]]
