@@ -3,7 +3,7 @@ type: wiki
 status: active
 tags: [wiki, vận-hành, đánh-số, Victory]
 created: 2026-11-21
-updated: 2026-11-25
+updated: 2026-11-30
 source: [[memory/facts/chuan-hoa-lap-ho-so-victory]]
 ---
 
@@ -13,9 +13,9 @@ Sổ theo dõi số đã phát hành để tra số kế tiếp, tránh trùng. 
 
 | Loại văn bản | Quy tắc | Số gần nhất đã xác minh | Số tiếp theo | Ghi chú |
 |---|---|---:|---:|---|
-| Báo giá Victory năm 2026 | `VIC-NNN-2026` | 121 | 122 | Đối chiếu báo giá Đường Mía VIC-121-2026 trong `bao-gia/` ngày 27/11/2026; các số 119–120 là hai báo giá Nam Đông ngày 25/11/2026. |
+| Báo giá Victory năm 2026 | `VIC-NNN-2026` | 122 | 123 | Báo giá Novel Dyeing VIC-122-2026 lập ngày 30/11/2026 theo hóa đơn GTGT 1C26TMS số 00000015; cần đối chiếu chênh lệch VAT 10.000 đồng ghi trên hóa đơn trước khi chốt. |
 | Phiếu xuất kho Victory năm 2026 | `PXK-VIC-2026-NNN` | 013 | 014 | Cấp cho Artiverse Knit theo báo giá VIC-117-2026 ngày 24/11/2026. |
-| Biên bản bàn giao hàng hóa | `BBBGNT/YYYY-NN/VIC-ABC` | `BBBGNT/2026-07/VIC-MAP` | `BBBGNT/2026-08/VIC-ABC` | Số 07 cho Công ty TNHH Maple, 23 dòng hàng từ đủ 6 ảnh người dùng cung cấp. |
+| Biên bản bàn giao hàng hóa | `BBBGNT/YYYY-NN/VIC-ABC` | `BBBGNT/2026-09/VIC-HAV` | `BBBGNT/2026-10/VIC-ABC` | Số 08 cho Novel Dyeing, số 09 cho Công ty TNHH Hải Vinh VN, theo phiếu bán hàng ảnh người dùng cung cấp; ngày bàn giao để `...`. |
 | Hợp đồng mua bán | `HĐKT/YYYY-NN/VIC-ABC` | `HĐKT/2026-01/VIC-ARK` | `HĐKT/2026-02/VIC-ABC` | Cấp cho Công ty TNHH Artiverse Knit theo báo giá VIC-117-2026. |
 | Hợp đồng nguyên tắc | `HĐNT/YYYY-NN/VIC-ABC` | Chưa phát hành theo quy tắc mới | `HĐNT/2026-01/VIC-ABC` | Dãy riêng theo năm; `ABC` là mã viết tắt đối tác. |
 | Phiếu nhập kho | `PNK-VIC-YYYY-NNN` | Chưa phát hành theo quy tắc mới | `PNK-VIC-2026-001` | Dãy riêng theo năm, tăng từ 001. |

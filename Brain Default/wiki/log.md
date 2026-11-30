@@ -481,3 +481,11 @@ Bổ sung hướng dẫn xem video đính kèm khi khách hỏi lỗi và trả 
 
 - Theo xác nhận của người dùng, biên bản `BBBGNT/2026-07/VIC-MAP` là giao dịch hoàn toàn khác và phải gồm toàn bộ hàng trong cả sáu ảnh, kể cả Samsung Galaxy A07s A077F màu tím nhạt, số lượng 2.
 - Đã cập nhật tệp Word hiện có từ 22 lên 23 dòng; giữ nguyên số biên bản 07 và sửa ghi chú trong sổ để phản ánh đủ sáu ảnh. [[Sổ Theo Dõi Số Văn Bản Victory]]
+
+## [2026-11-30] update | Hồ sơ Novel Dyeing theo hóa đơn 00000015
+
+- Tạo báo giá `VIC-122-2026` và biên bản bàn giao `BBBGNT/2026-08/VIC-NOV` cho Công ty TNHH Novel Dyeing & Printing VN, đủ 15 dòng hàng hóa/dịch vụ theo hóa đơn GTGT ký hiệu 1C26TMS số 00000015 ngày 30/11/2026. Báo giá giữ số tiền ghi trên hóa đơn và nêu rõ chênh lệch 10.000 đồng giữa VAT ghi trên hóa đơn với phép tính 8% của tiền hàng; cần đối chiếu trước khi chốt. [[Sổ Theo Dõi Số Văn Bản Victory]]
+
+## [2026-11-30] update | Biên bản bàn giao Hải Vinh
+
+- Tạo biên bản `BBBGNT/2026-09/VIC-HAV` cho Công ty TNHH Hải Vinh VN, gồm Smart Tivi LG AI 4K 75 inch 75NU855BPSA, số lượng 2 cái. Tên, MST và địa chỉ bên nhận theo danh sách khách hàng; ngày bàn giao để `...`. [[Sổ Theo Dõi Số Văn Bản Victory]]

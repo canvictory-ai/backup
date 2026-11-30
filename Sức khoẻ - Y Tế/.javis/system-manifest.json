@@ -41,7 +41,7 @@
       "status": "managed"
     },
     "skills/javis-builder": {
-      "hash": "683cf672761acbc4c82a8522f22f0acf6d7c95cd3f67fae6e2a16124b63fe702",
+      "hash": "2807c9a1ca0af4889add78c870c80fa7ca148900ca81e6a6b6093c36c9a244ed",
       "status": "managed"
     },
     "skills/lint-wiki": {
@@ -141,6 +141,6 @@
       "status": "managed"
     }
   },
-  "app_version": "0.527.2",
-  "synced_at": "2026-11-10T14:04:40+07:00"
+  "app_version": "0.671.1",
+  "synced_at": "2026-11-30T12:27:27+07:00"
 }
