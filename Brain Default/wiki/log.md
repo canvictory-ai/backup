@@ -464,3 +464,20 @@ Bổ sung hướng dẫn xem video đính kèm khi khách hỏi lỗi và trả 
 - Đọc schema và wiki/index; tránh tính lại các lô Epson, Canon, Pantum, Brother đã đào sâu. Chọn 30 làm mục tiêu, ưu tiên roster Brother màu chưa có đối chiếu User Guide mới; do thiếu thống kê tần suất Victory, chưa thể xếp độ phổ biến theo doanh số/sửa chữa.
 - Đối chiếu bảng lỗi và hướng dẫn kẹt giấy hãng theo năm roster: HL-L3210CW/HL-L3230CDW và bảng riêng HL-L3270CDW; DCP-L3510 family; hai nhóm model tách riêng trong guide DCP-L3520; HL-L3300CDW/MFC-L3765CDW. Ghi URL/heading/ngày truy cập, không áp dụng hậu tố ngoài phạm vi.
 - Cập nhật 26 trang model riêng, 5 tình huống mỗi trang; tạo 5 trang nguồn và trang tiến độ. Còn 4/30 mục tiêu chưa làm vì chưa xác minh roster nguồn riêng. Service manual/bảo trì sâu chưa đối chiếu. Cập nhật [[index]] và kiểm tra wikilink sau khi ghi. [[Lô Brother màu ngày 29-11-2026 - tiến độ đào sâu]]
+
+## [2026-11-30] create | Biên bản bàn giao Maple - Samsung Galaxy A07s
+
+- Tạo biên bản Word `BBBGNT/2026-06/VIC-MAP` cho Công ty TNHH Maple, MST 0201658007; địa chỉ lấy từ danh sách khách hàng.
+- Hàng hóa theo ảnh: Samsung Galaxy A07s A077F (4G+64GB) Tím Nhạt, đơn vị cái, số lượng 2.
+- Ngày lập và thông tin người đại diện bên mua chưa được cung cấp, để `...`. Số tiếp theo là `BBBGNT/2026-07/VIC-ABC`. [[Sổ Theo Dõi Số Văn Bản Victory]] [[Mẫu Biên Bản Bàn Giao Nghiệm Thu Hàng Hóa Victory]]
+
+## [2026-11-30] create | Biên bản bàn giao Maple - danh sách 22 dòng hàng
+
+- Tạo biên bản Word `BBBGNT/2026-07/VIC-MAP` cho Công ty TNHH Maple, MST 0201658007, theo địa chỉ trong danh sách khách hàng.
+- Nhập 22 dòng hàng từ năm ảnh mới: điện thoại Samsung, thiết bị/phần mềm Lenovo, Microsoft và Adobe, máy tính HP, vật tư mực in, cùng thiết bị mạng và cáp. Các dòng hàng lặp trong ảnh được giữ riêng theo nguồn.
+- Ảnh đầu tiên chứa 2 Samsung Galaxy A07s, trùng đúng mặt hàng đã lập biên bản `BBBGNT/2026-06/VIC-MAP`; không đưa lại vào biên bản này để tránh lập trùng. Ngày lập và đại diện bên mua để `...`. Số tiếp theo `BBBGNT/2026-08/VIC-ABC`. [[Sổ Theo Dõi Số Văn Bản Victory]] [[Mẫu Biên Bản Bàn Giao Nghiệm Thu Hàng Hóa Victory]]
+
+## [2026-11-30] update | Bổ sung đủ sáu ảnh vào biên bản bàn giao Maple số 07
+
+- Theo xác nhận của người dùng, biên bản `BBBGNT/2026-07/VIC-MAP` là giao dịch hoàn toàn khác và phải gồm toàn bộ hàng trong cả sáu ảnh, kể cả Samsung Galaxy A07s A077F màu tím nhạt, số lượng 2.
+- Đã cập nhật tệp Word hiện có từ 22 lên 23 dòng; giữ nguyên số biên bản 07 và sửa ghi chú trong sổ để phản ánh đủ sáu ảnh. [[Sổ Theo Dõi Số Văn Bản Victory]]
