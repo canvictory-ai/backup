@@ -133,7 +133,7 @@
       "id": "r_32c41eb84d",
       "text": "Mỗi ngày lúc 18:00, tổng hợp các tin nhắn mới trong các nhóm Zalo Victory có thể truy cập, nhóm xuất hàng, nhật ký quy trình, Kanban và lịch liên quan trong ngày. Báo cáo cho chủ trong chat này gồm: đơn đã chốt, yêu cầu xuất, giao hàng/thanh toán chỉ khi có xác nhận, phản ánh, việc đang vướng, lỗi quy trình và ưu tiên cần chủ xử lý. Ghi nhóm, người gửi, thời điểm và nguồn. Gộp nội dung trùng; phân biệt yêu cầu với hoàn tất; không suy đoán. Nêu rõ khoảng đồng bộ thiếu hoặc nguồn không truy cập được. Luna Vũ vẫn là người phản hồi khách; chỉ đọc và báo cáo, không trả lời khách hoặc tạo việc mới. Riêng mỗi thứ Sáu, thêm mục rà soát lỗi lặp lại trong tuần: nêu ví dụ, tần suất nếu kiểm chứng được, ảnh hưởng và đề xuất khắc phục; không tự sửa cấu hình hay tạo việc.",
       "mode": "task",
-      "due_at": 1796036400.0,
+      "due_at": 1796122800.0,
       "chat_id": "web:97609117d6dd46aca8262c91b2df92de",
       "repeat_min": 0,
       "cron": "0 18 * * *",
@@ -146,11 +146,11 @@
       "call": false,
       "created_by": "javis_schedule",
       "created_at": 1794206486.384005,
-      "fired_at": 1795950084.8120377,
-      "result": "**Báo cáo ngày 29/11/2026**\n\n- **Đơn đã chốt / giao hàng / thanh toán:** Chưa thấy xác nhận trong dữ liệu Zalo đã đọc. Không tính lời hỏi giá hay yêu cầu xuất là hoàn tất.\n- **Yêu cầu xuất:** Nhóm **XUẤT HÀNG VICTORY**, Huy Hoàng, khoảng **10:47 UTC**: ghi “1 sửa 6030 150k” và “1 sửa HP 401d 450k”. Đây là nội dung yêu cầu/ghi nhận, chưa có xác nhận giao hàng hoặc thanh toán. Nhóm **VICTORY - PDC**, Thanhbinhpdc, khoảng **15:11 UTC** xin phiếu xuất kèm các máy in đổi main; Victor Vu trả lời “ok” rồi gửi `PDC.pdf` và “e gửi a nhé”; phía Thanhbinhpdc xác nhận “OK em” khoảng **15:30 UTC**.\n- **Việc đang vướng:** Nhóm **Victory - CP9**, Cuong Nguyen báo máy trạm lỗi VGA khoảng **10:48 UTC**; sau đó báo “vga đã sửa rồi” khoảng **15:07 UTC**. Huy Hoàng hỏi chi phí khoảng **16:26 UTC**, chưa thấy câu trả lời trong phần tin đã đọc.\n- **Khác:** Nhóm **Victory - USS**, Trinh Kd Uss nêu nguồn rời 2.5A đã hết và hỏi chọn nguồn 1A giá 40k hoặc nguồn tổng 20A giá 175k, khoảng **16:17 UTC**. Chưa thấy quyết định. Nhóm **HPT - Victory**, Hpt nhắc xem lại công nợ khoảng **15:53 UTC**; chưa có xác nhận thanh toán.\n- **Lỗi quy trình / ưu tiên:** Không thấy lỗi quy trình được xác nhận trong dữ liệu này. Cần xem câu hỏi chi phí máy CP9 và lựa chọn nguồn USS nếu còn cần quyết định.\n- **Giới hạn nguồn:** Zalo báo kết nối đang hoạt động, đồng bộ hoàn tất và không có khoảng trống được ghi nhận; kết quả truy vấn có thêm tin nhắn chưa tải hết. Lịch Google Calendar chưa kết nối. Danh sách Kanban không truy cập được do quyền chỉ đọc của lượt chạy. Lịch sử workflow chỉ hiện các lần ngày 08/11, không có bản ghi hôm nay; các bản ghi đó báo chưa đăng nhập. Báo cáo chỉ dựa trên phần dữ liệu truy cập được.",
+      "fired_at": 1796036531.5735526,
+      "result": "**Tổng hợp ngày 30/11, dữ liệu Zalo đồng bộ đến 10:52 UTC**\n\n- **Đơn và yêu cầu xuất:** nhóm *VICTORY - PHÚC THÀNH HẢI HẬU*, Thanh Thanh hỏi 5 hộp mực, xác nhận cần loại có chip; Victor xác nhận có chip, giá 165k (02:21–02:30). Nhóm *BÌNH MINH-VICTORY*, khách yêu cầu 1 hộp Canon 3300 và 2 hộp 2900, ghép sang Phi Dũng (03:07); nhóm *XUẤT HÀNG VICTORY* ghi 1 hộp 49 và 2 hộp 12A Star (03:09), mã hàng chưa khớp rõ với yêu cầu ban đầu. ATP yêu cầu xuất hóa đơn khoảng 100 hộp mực và 20 cartridge (02:53); đã gửi thông tin xuất hóa đơn, chưa thấy xác nhận phát hành.\n- **Giao hàng và thanh toán:** chưa thấy xác nhận giao hàng hoặc đã nhận tiền. Riêng Phúc Thành nói chưa kịp xem, sẽ nhắn sếp chuyển khoản công ty vào ngày mai (04:45, Phương Nguyễn, nhóm *VICTORY - PHÚC THÀNH HẢI HẬU*).\n- **Việc vướng/ưu tiên:** nhóm *Victory - CP9*, Victor ghi “ngắt dùng tạm” và đề nghị lấy sớm vì khách hỏi nhiều (08:39); Huy Hoàng nói sẽ lấy máy tạm cho khách dùng và chờ báo để chuyển máy ra (09:14–09:15). Cần chủ xem xét tình trạng máy/giải pháp tạm. Nhóm *Tech365-VICTORY*, Baodat nhờ sửa máy 402 và Huy Hoàng nhờ báo khách (03:48), chưa thấy kết quả xử lý trong dữ liệu đã rà.\n- **Nguồn và giới hạn:** Zalo trả 160 tin, `sync.complete: true`, không báo khoảng mất đồng bộ; đã rà các nhóm Victory đang có trong nguồn. Lịch sử quy trình chỉ trả các lượt ngày 08/11 với lỗi “Not logged in”, không có bản ghi hôm nay. Kanban bị chặn bởi quyền kết nối; Google Calendar không có kết nối đang hoạt động. Hôm nay là thứ Hai nên không có mục rà lỗi lặp lại thứ Sáu.",
       "error": "",
       "agent": "phuong-sai-vat",
-      "last_slot": 1795950000.0
+      "last_slot": 1796036400.0
     },
     {
       "id": "r_2490085073",
@@ -271,7 +271,7 @@
       "id": "r_81e3e079d6",
       "text": "chạy script doi-soat-testbot.py",
       "mode": "script",
-      "due_at": 1796031960.0,
+      "due_at": 1796053620.0,
       "chat_id": "",
       "repeat_min": 0,
       "cron": "* * * * *",
@@ -284,14 +284,14 @@
       "call": false,
       "created_by": "javis_schedule",
       "created_at": 1795522654.1671498,
-      "fired_at": 1796031929.9266396,
+      "fired_at": 1796053587.506359,
       "result": "",
       "error": "",
-      "last_slot": 1796031900.0,
+      "last_slot": 1796053560.0,
       "missed_last": 1,
       "missed_total": 1,
       "missed_at": 1795620305.1193843
     }
   ],
-  "updated": 1796031929.9272118
+  "updated": 1796053587.5071275
 }
