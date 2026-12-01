@@ -131,7 +131,7 @@
     },
     {
       "id": "r_32c41eb84d",
-      "text": "Mỗi ngày lúc 18:00, tổng hợp các tin nhắn mới trong các nhóm Zalo Victory có thể truy cập, nhóm xuất hàng, nhật ký quy trình, Kanban và lịch liên quan trong ngày. Báo cáo cho chủ trong chat này gồm: đơn đã chốt, yêu cầu xuất, giao hàng/thanh toán chỉ khi có xác nhận, phản ánh, việc đang vướng, lỗi quy trình và ưu tiên cần chủ xử lý. Ghi nhóm, người gửi, thời điểm và nguồn. Gộp nội dung trùng; phân biệt yêu cầu với hoàn tất; không suy đoán. Nêu rõ khoảng đồng bộ thiếu hoặc nguồn không truy cập được. Luna Vũ vẫn là người phản hồi khách; chỉ đọc và báo cáo, không trả lời khách hoặc tạo việc mới. Riêng mỗi thứ Sáu, thêm mục rà soát lỗi lặp lại trong tuần: nêu ví dụ, tần suất nếu kiểm chứng được, ảnh hưởng và đề xuất khắc phục; không tự sửa cấu hình hay tạo việc.",
+      "text": "Mỗi ngày lúc 18:00, tổng hợp các tin nhắn mới trong các nhóm Zalo Victory có thể truy cập, nhóm xuất hàng, nhật ký quy trình, Kanban và lịch liên quan trong ngày. Báo cáo cho chủ trong chat này gồm: đơn đã chốt, yêu cầu xuất, giao hàng/thanh toán chỉ khi có xác nhận, phản ánh, việc đang vướng, lỗi quy trình và ưu tiên cần chủ xử lý. Ghi nhóm, người gửi, thời điểm và nguồn. Gộp nội dung trùng; phân biệt yêu cầu với hoàn tất; không suy đoán. Nêu rõ khoảng đồng bộ thiếu hoặc nguồn không truy cập được. Google Drive không phải nguồn đưa vào báo cáo định kỳ; chỉ tra cứu toàn bộ tài khoản Drive đang kết nối khi chủ đặt câu hỏi cụ thể. Luna Vũ vẫn là người phản hồi khách; chỉ đọc và báo cáo, không trả lời khách hoặc tạo việc mới. Riêng mỗi thứ Sáu, thêm mục rà soát lỗi lặp lại trong tuần: nêu ví dụ, tần suất nếu kiểm chứng được, ảnh hưởng và đề xuất khắc phục; không tự sửa cấu hình hay tạo việc.",
       "mode": "task",
       "due_at": 1796122800.0,
       "chat_id": "web:97609117d6dd46aca8262c91b2df92de",
@@ -156,7 +156,7 @@
       "id": "r_2490085073",
       "text": "Rà soát hằng ngày các văn bản pháp luật Việt Nam mới được ban hành/công bố và văn bản bắt đầu có hiệu lực trong ngày, hoặc sắp có hiệu lực. Ưu tiên nguồn chính thức: Cơ sở dữ liệu quốc gia về văn bản pháp luật, Công báo, Cổng thông tin Chính phủ, Quốc hội, Bộ Tư pháp và cơ quan ban hành. Phạm vi ưu tiên: quy định ảnh hưởng đến doanh nghiệp Victory và các vấn đề chủ đã hỏi, gồm doanh nghiệp/thương mại/hợp đồng, thuế-hóa đơn-kế toán, lao động-BHXH, đất đai/thủ tục hành chính; mở rộng khi có văn bản có tác động đáng kể. Dựa vào kết quả các lần chạy trước để chỉ báo nội dung mới hoặc trạng thái hiệu lực mới. Đặc biệt kiểm tra danh sách văn bản đã được phát hiện trước đây và báo lại đúng ngày chúng có hiệu lực; không đợi báo cáo tuần. Với từng văn bản, xác minh số hiệu, cơ quan ban hành, ngày ban hành, ngày hiệu lực, tình trạng sửa đổi/thay thế và phạm vi; đọc nội dung văn bản chính thức trước khi kết luận. Báo rõ văn bản mới ban hành hay đã có hiệu lực/sắp có hiệu lực, điểm thay đổi thực tế và nhóm đối tượng chịu ảnh hưởng. Nếu có nội dung đáng lưu, cập nhật wiki tiếng Việt: đọc wiki/index.md trước; tạo/cập nhật trang tri thức có frontmatter chuẩn, trích dẫn [[Nguồn]] gắn trực tiếp nhận định và URL chính thức/ngày truy cập; cập nhật wiki/index.md và append wiki/log.md. Không ghi văn bản web vào sources/. Giữ nguyên nội dung cũ nếu phát hiện mâu thuẫn; ghi cả hai quan điểm và append wiki/_open-questions.md. Không suy diễn hiệu lực hoặc áp dụng khi nguồn không xác minh được. Múi giờ lịch: Asia/Ho_Chi_Minh.",
       "mode": "task",
-      "due_at": 1796086800.0,
+      "due_at": 1796173200.0,
       "chat_id": "web:902725dd81654fae8e2410107648cc9f",
       "repeat_min": 0,
       "cron": "0 8 * * *",
@@ -169,11 +169,11 @@
       "call": false,
       "created_by": "javis_schedule",
       "created_at": 1795099731.0630157,
-      "fired_at": 1796000480.3307781,
-      "result": "Mình sẽ kiểm tra các nguồn pháp luật chính thức cho ngày 30/11 theo giờ Việt Nam, đồng thời đối chiếu các văn bản đã theo dõi để chỉ báo nội dung mới hoặc mốc hiệu lực vừa đổi.\nRà soát ngày **30/11/2026**:\n\n- **Mới có hiệu lực hôm nay:** Nghị định **389/2026/NĐ-CP**, do Chính phủ ban hành ngày 14/10/2026, quy định xử phạt vi phạm hành chính trong lĩnh vực kinh doanh xổ số. Đối tượng chịu tác động trực tiếp là tổ chức, cá nhân kinh doanh xổ số; chưa thấy liên quan trực tiếp đến Victory. [Văn bản trên Cổng TTĐT Chính phủ](https://vanban.chinhphu.vn/?docid=220004&pageid=27160&typegroupid=4)\n- **Bắt đầu có hiệu lực ngày mai, 01/12:** Luật **23/2026/QH16** về ngân hàng, phòng chống rửa tiền và các tổ chức tín dụng; Nghị định **356/2026/NĐ-CP** bãi bỏ một số nghị định; Nghị định **386/2026/NĐ-CP** về sáng tạo, khai thác dữ liệu quốc gia. Ngày hiệu lực được xác nhận trên các trang văn bản chính thức. [Luật 23/2026/QH16](https://vanban.chinhphu.vn/?docid=219491&pageid=27160) · [Nghị định 356/2026/NĐ-CP](https://vanban.chinhphu.vn/?docid=219465&pageid=27160) · [Nghị định 386/2026/NĐ-CP](https://vanban.chinhphu.vn/?classid=1&docid=219964&orggroupid=2&pageid=27160)\n- **Mốc sắp tới đã theo dõi:** Nghị định **393/2026/NĐ-CP** về lao động nước ngoài vẫn dự kiến có hiệu lực ngày 05/12. Nghị định **421/2026/NĐ-CP** về Phụ lục II thuế GTGT đã có hiệu lực từ 26/11; không có thay đổi trạng thái mới được ghi nhận hôm nay. [Nghị định 421/2026/NĐ-CP](https://vanban.chinhphu.vn/?classid=1&docid=220382&pageid=27160&typegroupid=4)\n\nChưa xác minh nội dung chi tiết của các nghị định 356 và 386 từ tệp đính kèm, nên phần trên chỉ nêu phạm vi theo tên văn bản và trạng thái hiệu lực trên Cổng Chính phủ. Không cập nhật Wiki vì chưa có nội dung đã đọc đủ để chưng cất thành trang tri thức. Tra cứu ngày **30/11/2026**.",
+      "fired_at": 1796086882.4877691,
+      "result": "Mình sẽ rà các nguồn chính thức theo ngày 1/12 giờ Việt Nam, kiểm tra lại các mốc đã theo dõi và chỉ báo mục mới hoặc trạng thái vừa thay đổi.\nRà soát ngày **01/12/2026** theo giờ Việt Nam trên Cổng văn bản Chính phủ và Công báo:\n\n- **Bắt đầu có hiệu lực hôm nay:** Luật **23/2026/QH16**, sửa đổi các luật về Ngân hàng Nhà nước, phòng chống rửa tiền và các tổ chức tín dụng. Đối tượng chịu tác động trực tiếp gồm ngân hàng và tổ chức thuộc phạm vi các luật này. [Văn bản chính thức](https://vanban.chinhphu.vn/?classid=1&docid=219491&orggroupid=1&pageid=27160)\n- **Bắt đầu có hiệu lực hôm nay:** Nghị định **356/2026/NĐ-CP** bãi bỏ toàn bộ 18 nghị định và một phần 6 nghị định. Có nội dung liên quan đến quy hoạch đô thị, tài nguyên môi trường, xây dựng, sở hữu trí tuệ và phân quyền hành chính; doanh nghiệp nên rà các quy định cũ đang viện dẫn trong hồ sơ, quy trình của mình. [Công báo Chính phủ](https://congbao.chinhphu.vn/van-ban-dang-cong-bao/chinh-phu-c1/trang-8.htm)\n- **Bắt đầu có hiệu lực hôm nay:** Nghị định **386/2026/NĐ-CP** về cơ chế sáng tạo, khai thác dữ liệu quốc gia; Thông tư **50/2026/TT-NHNN** về giới hạn, tỷ lệ an toàn ngân hàng; Thông tư **57/2026/TT-NHNN** về giám sát phòng chống rửa tiền trong lĩnh vực ngân hàng. Tác động trực tiếp chủ yếu đến cơ quan, tổ chức hoạt động trong các lĩnh vực này. [Nghị định 386](https://vanban.chinhphu.vn/?classid=1&docid=219964&pageid=27160) · [Thông tư 50](https://vanban.chinhphu.vn/?docid=219710&pageid=27160) · [Thông tư 57](https://vanban.chinhphu.vn/?docid=220226&pageid=27160)\n- Cổng Chính phủ cũng ghi nhận hôm nay có hiệu lực các thông tư **60/2026/TT-BKHCN** về hệ thống thông tin giải quyết thủ tục hành chính, **03/2026/TT-VPCP** về Văn phòng UBND cấp tỉnh, **148/2026/TT-BTC** về chỉ tiêu thống kê cấp tỉnh, cấp xã và một số thông tư giáo dục, tài chính vi mô. Các văn bản này chủ yếu điều chỉnh cơ quan nhà nước, giáo dục hoặc nhóm hoạt động chuyên biệt. [Danh sách văn bản có hiệu lực 01/12](https://vanban.chinhphu.vn/)\n\n**Mốc sắp tới đã theo dõi:** Nghị định **393/2026/NĐ-CP** về lao động nước ngoài vẫn được Cổng Chính phủ ghi nhận có hiệu lực ngày **05/12/2026**; chưa ghi nhận thay đổi trạng thái. [Văn bản chính thức](https://vanban.chinhphu.vn/?docid=220059&pageid=27160)\n\nNghị định **421/2026/NĐ-CP** về Phụ lục II thuế GTGT đã có hiệu lực từ **26/11/2026**, nên không phải mốc mới hôm nay. [Văn bản chính thức](https://vanban.chinhphu.vn/?docid=220382&pageid=27160)\n\nHôm nay chưa xác minh được nội dung toàn văn của tất cả văn bản mới có hiệu lực; các ảnh hưởng trên được giới hạn theo trích yếu và thông tin hiệu lực trên nguồn chính thức. Chưa cập nhật Wiki vì chưa có nội dung được đọc đủ để chưng cất.",
       "error": "",
       "agent": "tro-ly-phap-ly-viet-nam",
-      "last_slot": 1796000400.0
+      "last_slot": 1796086800.0
     },
     {
       "id": "r_6849845632",
@@ -271,7 +271,7 @@
       "id": "r_81e3e079d6",
       "text": "chạy script doi-soat-testbot.py",
       "mode": "script",
-      "due_at": 1796075220.0,
+      "due_at": 1796096880.0,
       "chat_id": "",
       "repeat_min": 0,
       "cron": "* * * * *",
@@ -284,14 +284,14 @@
       "call": false,
       "created_by": "javis_schedule",
       "created_at": 1795522654.1671498,
-      "fired_at": 1796075177.1674016,
+      "fired_at": 1796096838.2469196,
       "result": "",
       "error": "",
-      "last_slot": 1796075160.0,
+      "last_slot": 1796096820.0,
       "missed_last": 1,
       "missed_total": 1,
       "missed_at": 1795620305.1193843
     }
   ],
-  "updated": 1796075177.1679554
+  "updated": 1796096838.2477086
 }

@@ -494,3 +494,19 @@ Bổ sung hướng dẫn xem video đính kèm khi khách hỏi lỗi và trả 
 ## [2026-11-30] ingest | Đào sâu máy in Canon G2010
 
 - Tạo [[Canon G2010 - tra cứu lỗi theo model]] và [[Canon G2010 series - tài liệu lỗi và thao tác]]. Đối chiếu bảng Canon Online Manual cho E/P code, bước xử lý USB communication và điểm chuyển service. Một model đạt trong mục tiêu 30; chưa xác minh service manual, bảo trì sâu hoặc hậu tố khu vực.
+
+## [2026-12-01] update | Biên bản bàn giao May Artiverse
+
+- Tạo biên bản `BBBGNT/2026-10/VIC-MAY` cho Công ty TNHH May Artiverse, gồm 3 dòng hàng hóa, tổng số lượng 11 đơn vị theo ảnh người dùng cung cấp. Tên, MST và địa chỉ bên nhận theo danh sách khách hàng; ngày bàn giao để `...`. [[Sổ Theo Dõi Số Văn Bản Victory]]
+
+## [2026-12-01] update | Biên bản bàn giao Maxport
+
+- Tạo biên bản `BBBGNT/2026-11/VIC-MAX` cho Công ty TNHH MAXPORT LIMITED (VIET NAM), gồm ổ cứng SSD Kingmax 480GB, số lượng 1 cái. Tên, MST và địa chỉ bên nhận theo danh sách khách hàng; ngày bàn giao để `...`. [[Sổ Theo Dõi Số Văn Bản Victory]]
+
+## [2026-12-01] update | Biên bản bàn giao IN Artiverse
+
+- Tạo biên bản `BBBGNT/2026-12/VIC-INA` cho Công ty TNHH IN ARTIVERSE, gồm 1 thanh RAM Kingmax 8GB theo tên chuẩn trong danh mục hàng hóa. Tên, MST và địa chỉ bên nhận theo danh sách khách hàng; ngày bàn giao để `...`. [[Sổ Theo Dõi Số Văn Bản Victory]] [[Danh Mục Hàng Hóa Dịch Vụ]]
+
+## [2026-12-01] update | Biên bản bàn giao Artiverse Knit
+
+- Tạo biên bản `BBBGNT/2026-13/VIC-ARK` cho Công ty TNHH Artiverse Knit, gồm Thiết bị Wifi Access Point Grandstream GWN7660 và Nguồn POE 48V, mỗi loại 3 cái. Tên, MST, địa chỉ theo hồ sơ khách hàng; ngày bàn giao để `...`. [[Sổ Theo Dõi Số Văn Bản Victory]]

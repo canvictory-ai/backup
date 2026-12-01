@@ -242,3 +242,5 @@
 - [Các tờ khai đối ứng cho giao dịch xuất khẩu tại chỗ đã hoàn tất](facts/victory-da-hoan-tat-to-khai-doi-ung.md) - Người dùng xác nhận tất cả tờ khai đối ứng đã hoàn tất.
 - [Lộ trình học kỹ thuật ưu tiên mạng và kết nối](facts/lo-trinh-hoc-ky-thuat-uu-tien-mang-ket-noi.md) - Khi Javis học thêm kiến thức kỹ thuật để hỗ trợ khách, ưu tiên mạng và kết nối trước.
 - [Báo giá Novel không cần ảnh](facts/novel-bao-gia-khong-can-anh.md) - Khi lập báo giá cho Công ty TNHH Novel Dyeing & Printing VN, không cần chèn ảnh sản phẩm.
+- [Google Drive là nguồn tra cứu khi được hỏi](facts/google-drive-la-nguon-tra-cuu-khi-duoc-hoi.md) - Dùng tài liệu Google Drive làm nguồn để lọc thông tin khi người dùng hỏi; không đưa Drive vào báo cáo 18:00.
+- [Dư nợ Agribank của Victory theo báo cáo ngày 11/11/2026](facts/du-no-agribank-victory-2026-11-11.md) - Báo cáo Agribank ngày 11/11/2026 ghi dư nợ gốc còn lại 1.632.755.169 đồng.

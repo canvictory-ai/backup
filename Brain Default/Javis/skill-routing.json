@@ -1,0 +1,30 @@
+{
+ "version": 1,
+ "skills": {
+  "javis-builder": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "security-audit": {
+   "learned": [],
+   "shown": 5,
+   "used": 0
+  },
+  "lap-bao-gia-victory": {
+   "learned": [],
+   "shown": 2,
+   "used": 0
+  },
+  "query-wiki": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "notes": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  }
+ }
+}
