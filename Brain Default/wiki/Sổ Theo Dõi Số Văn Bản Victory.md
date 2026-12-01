@@ -13,9 +13,9 @@ Sổ theo dõi số đã phát hành để tra số kế tiếp, tránh trùng. 
 
 | Loại văn bản | Quy tắc | Số gần nhất đã xác minh | Số tiếp theo | Ghi chú |
 |---|---|---:|---:|---|
-| Báo giá Victory năm 2026 | `VIC-NNN-2026` | 122 | 123 | Báo giá Novel Dyeing VIC-122-2026 lập ngày 30/11/2026 theo hóa đơn GTGT 1C26TMS số 00000015; cần đối chiếu chênh lệch VAT 10.000 đồng ghi trên hóa đơn trước khi chốt. |
+| Báo giá Victory năm 2026 | `VIC-NNN-2026` | 124 | 125 | Lập VIC-124-2026 cho Công an phường Trường Thi ngày 01/12/2026 theo danh sách hàng trong ảnh. |
 | Phiếu xuất kho Victory năm 2026 | `PXK-VIC-2026-NNN` | 013 | 014 | Cấp cho Artiverse Knit theo báo giá VIC-117-2026 ngày 24/11/2026. |
-| Biên bản bàn giao hàng hóa | `BBBGNT/YYYY-NN/VIC-ABC` | `BBBGNT/2026-13/VIC-ARK` | `BBBGNT/2026-14/VIC-ABC` | Số 08 Novel Dyeing, 09 Hải Vinh, 10 May Artiverse, 11 Maxport, 12 IN Artiverse, 13 Artiverse Knit; ngày bàn giao để `...`. |
+| Biên bản bàn giao hàng hóa | `BBBGNT/YYYY-NN/VIC-ABC` | `BBBGNT/2026-15/VIC-AAP` | `BBBGNT/2026-16/VIC-ABC` | Số 08 Novel Dyeing, 09 Hải Vinh, 10 May Artiverse, 11 Maxport, 12 IN Artiverse, 13 Artiverse Knit, 14 Artiverse Apparel - Chi nhánh Yên Lư, 15 Artiverse Apparel; ngày bàn giao để `...`. |
 | Hợp đồng mua bán | `HĐKT/YYYY-NN/VIC-ABC` | `HĐKT/2026-01/VIC-ARK` | `HĐKT/2026-02/VIC-ABC` | Cấp cho Công ty TNHH Artiverse Knit theo báo giá VIC-117-2026. |
 | Hợp đồng nguyên tắc | `HĐNT/YYYY-NN/VIC-ABC` | Chưa phát hành theo quy tắc mới | `HĐNT/2026-01/VIC-ABC` | Dãy riêng theo năm; `ABC` là mã viết tắt đối tác. |
 | Phiếu nhập kho | `PNK-VIC-YYYY-NNN` | Chưa phát hành theo quy tắc mới | `PNK-VIC-2026-001` | Dãy riêng theo năm, tăng từ 001. |

@@ -416,6 +416,14 @@ Bổ sung trình tự hỗ trợ từ xa cho Wi-Fi, IP/DHCP, DNS, máy in mạng
 
 - Cập nhật mục 6 theo giá 16.200.000 đồng đã gồm VAT 10%; quy đổi đơn giá trước VAT thành 14.727.273 đồng, VAT 10% là 1.472.727 đồng. Năm mục còn lại giữ VAT 8%; tổng thanh toán giữ 462.412.800 đồng. [[Sổ Theo Dõi Số Văn Bản Victory]]
 
+## [2026-12-01] create | Báo giá theo đợt bán mới nhất cho Công an phường Trường Thi
+
+- Tạo VIC-123-2026 từ đợt bán ngày 21/04/2026; dùng đơn giá trong bảng trước thuế, áp VAT 8%, giữ 6 mặt hàng riêng vì không có dòng trùng trong đợt này. [[Sổ Theo Dõi Số Văn Bản Victory]]
+
+## [2026-12-01] create | Báo giá theo danh sách ảnh cho Công an phường Trường Thi
+
+- Tạo VIC-124-2026 từ 12 dòng hàng trong ảnh; dùng giá ảnh trước thuế, áp VAT 8%, không chèn ảnh sản phẩm. Đã đối chiếu lại từng dòng và tổng tiền. [[Sổ Theo Dõi Số Văn Bản Victory]]
+
 ## [2026-11-27] update | Luna xử lý video kỹ thuật trong Zalo
 
 Bổ sung hướng dẫn xem video đính kèm khi khách hỏi lỗi và trả lời vào đúng tin. Nhật ký TESTBOT xác nhận bot đã chạy nhưng bộ phán xử chọn im lặng ở tin hỏi video. [[Phạm vi công việc của bot Luna trên Zalo]]
@@ -510,3 +518,27 @@ Bổ sung hướng dẫn xem video đính kèm khi khách hỏi lỗi và trả 
 ## [2026-12-01] update | Biên bản bàn giao Artiverse Knit
 
 - Tạo biên bản `BBBGNT/2026-13/VIC-ARK` cho Công ty TNHH Artiverse Knit, gồm Thiết bị Wifi Access Point Grandstream GWN7660 và Nguồn POE 48V, mỗi loại 3 cái. Tên, MST, địa chỉ theo hồ sơ khách hàng; ngày bàn giao để `...`. [[Sổ Theo Dõi Số Văn Bản Victory]]
+
+## [2026-12-01] update | Biên bản bàn giao Artiverse Apparel - Yên Lư
+
+- Tạo biên bản `BBBGNT/2026-14/VIC-AYL` cho Công ty TNHH Artiverse Apparel - Chi nhánh Yên Lư, gồm 1 chuột máy tính Fuhlen L102. Tên hàng theo danh mục; MST và địa chỉ theo hồ sơ khách hàng; ngày bàn giao để `...`. [[Sổ Theo Dõi Số Văn Bản Victory]] [[Danh Mục Hàng Hóa Dịch Vụ]]
+
+## [2026-12-01] update | Biên bản bàn giao Artiverse Apparel PO 66220705
+
+- Tạo biên bản `BBBGNT/2026-15/VIC-AAP` cho Công ty TNHH Artiverse Apparel, gồm 1 chuột vi tính Fuhlen M08S theo danh mục hàng hóa. Tên, MST và địa chỉ bên nhận theo danh sách khách hàng; ngày bàn giao để `...`. [[Sổ Theo Dõi Số Văn Bản Victory]] [[Danh Mục Hàng Hóa Dịch Vụ]]
+
+## [2026-12-01] update | Chỉnh giá và số lượng báo giá VIC-124-2026
+
+- Cập nhật các đơn giá mục 1, 2, 3, 8, 9, 11, 12 và tăng mục 4 lên 980 mét theo yêu cầu; kiểm tra lại VAT 8% và tổng thanh toán. [[Sổ Theo Dõi Số Văn Bản Victory]]
+
+## [2026-12-01] update | Cập nhật thêm đơn giá VIC-124-2026
+
+- Sửa giá các mục 1, 4, 5, 8, 10 theo yêu cầu; số lượng và các mục còn lại giữ nguyên. Đã tính lại tiền hàng, VAT 8% và tổng thanh toán. [[Sổ Theo Dõi Số Văn Bản Victory]]
+
+## [2026-12-01] update | Cập nhật giá và số lượng VIC-124-2026 lần tiếp theo
+
+- Điều chỉnh đơn giá và số lượng các mục 1–12 theo yêu cầu; tính lại tiền hàng 220.970.000 đồng, VAT 8% 17.677.600 đồng và tổng 238.647.600 đồng. [[Sổ Theo Dõi Số Văn Bản Victory]]
+
+## [2026-12-01] update | Sửa số lượng cáp và giá nhân công VIC-124-2026
+
+- Cập nhật mục 4 thành 2.550 mét và mục 10 thành 550.000 đồng/công; kiểm tra lại tiền hàng, VAT 8% và tổng thanh toán. [[Sổ Theo Dõi Số Văn Bản Victory]]
