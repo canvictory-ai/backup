@@ -542,3 +542,6 @@ Bổ sung hướng dẫn xem video đính kèm khi khách hỏi lỗi và trả 
 ## [2026-12-01] update | Sửa số lượng cáp và giá nhân công VIC-124-2026
 
 - Cập nhật mục 4 thành 2.550 mét và mục 10 thành 550.000 đồng/công; kiểm tra lại tiền hàng, VAT 8% và tổng thanh toán. [[Sổ Theo Dõi Số Văn Bản Victory]]
+## [2026-12-01] ingest | Đào sâu 3 model Xprinter theo manual
+
+- Cập nhật trang XP-350B và XP-365B bằng User Manual phiên bản 1.0 ghi rõ phạm vi XP-350B/360B/365B; thêm tra cứu XP-420B theo manual đúng model. Tạo 2 trang nguồn kèm URL, mục/trang và ngày truy cập. Ghi trạng thái đèn, kiểm tra an toàn, nhánh xử lý và điều kiện chuyển kỹ thuật; phân biệt khác biệt cuộn XP-350B và XP-365B mà không suy diễn lỗi từ thông số. Cập nhật [[index]], [[Danh mục model máy in đã tra cứu]] và [[Lô Xprinter ngày 24-11-2026 - tiến độ đào sâu]]. Đạt 3/30 mục tiêu lượt này; trong roster Xprinter 17/20 model vẫn thiếu tài liệu lỗi phù hợp, tổng mục tiêu lượt còn thiếu 27 model. Đã đọc lại các trang và xác minh wikilink nội bộ. [[Nguồn Xprinter XP-350B XP-360B XP-365B User Manual]] [[Nguồn Xprinter XP-420B User Manual]]

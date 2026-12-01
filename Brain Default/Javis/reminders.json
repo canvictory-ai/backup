@@ -248,7 +248,7 @@
       "id": "r_b556ab05b4",
       "text": "Mỗi lượt đặt mục tiêu học kỹ thuật cho 30 model máy in, ưu tiên model Victory hay gặp. Đọc AGENTS.md và wiki/index.md, kiểm tra nội dung đã có. Nghiên cứu riêng từng model và hậu tố, ưu tiên tài liệu hãng đúng phiên bản, gồm hướng dẫn sử dụng, bảng mã lỗi và tài liệu bảo trì nếu có. Với từng model, ghi 3–5 lỗi có nguồn khi đủ tài liệu: mã hoặc triệu chứng, nguyên nhân khả dĩ, bước kiểm tra an toàn, bước tiếp theo theo từng kết quả, khi nào cần kỹ thuật kiểm tra trực tiếp. Làm rõ khác biệt theo biến thể và chỉ dẫn dùng chung có xác nhận từ hãng. Mỗi model cần mục tra cứu riêng, dùng liên kết tới phần dùng chung để tránh lặp. Với model đã có Wiki, đào sâu điểm còn thiếu. Lưu từng model đã đối chiếu vào Wiki Brain Default, kèm trang nguồn có URL, mục hoặc số trang nếu có và ngày truy cập. Cập nhật wiki/index.md, append wiki/log.md, đọc lại và xác minh liên kết. Nếu chưa đủ nguồn hoặc chưa đủ thời gian thì ghi rõ phần thiếu, báo số model hoàn thành thực tế và tiếp tục những model còn dang dở ở lượt sau. Báo kết quả tại khung chat của chủ.",
       "mode": "task",
-      "due_at": 1796144400.0,
+      "due_at": 1796230800.0,
       "chat_id": "web:cab401edd33448ddb7ebdfb6d29d11d3",
       "repeat_min": 0,
       "cron": "0 0 * * *",
@@ -261,17 +261,17 @@
       "call": false,
       "created_by": "javis_schedule",
       "created_at": 1795507033.4365563,
-      "fired_at": 1796058137.593728,
-      "result": "Đã hoàn thành **1/30 model**: tạo trang [[Canon G2010 - tra cứu lỗi theo model]] và trang nguồn [[Canon G2010 series - tài liệu lỗi và thao tác]], đối chiếu mã lỗi và hướng xử lý theo Canon Online Manual. Chưa xác minh service manual, bảo trì sâu và khác biệt hậu tố theo thị trường.\n\n**Còn thiếu:** chỉ mục `wiki/index.md` hiện chỉ có mục G2010; công cụ đọc danh sách thư mục không trả dữ liệu để khôi phục catalog cũ. Nhật ký đã ghi kết quả lượt này.### Sources:\n\n- [Canon G2010 series: An Error Occurs](https://ij.manual.canon/ij/webmanual/Manual/All/G2010%20series/EN/NTR/ntr_t_07_01_c.html)\n- [Canon G2010 series: Message (Support Code) Appears](https://ij.manual.canon/ij/webmanual/Manual/All/G2010%20series/EN/NTR/ntr_t_07_02.html)",
+      "fired_at": 1796144617.139294,
+      "result": "Danh mục trước đó có 20 model Xprinter chưa đạt vì thiếu tài liệu lỗi model-specific; lượt này tìm được hướng dẫn dùng cho XP-420B và tài liệu chung có nêu rõ nhóm XP-350B/360B/365B. Mình chỉ ghi các model có thể gắn đúng bằng chứng; chưa suy rộng hướng dẫn đó sang các model Xprinter còn lại.\nĐã đào sâu và lưu **3/30 model**: XP-350B, XP-365B và XP-420B, kèm hướng dẫn kiểm tra an toàn và điều kiện chuyển kỹ thuật. Đã cập nhật [[wiki/index]], [[Danh mục model máy in đã tra cứu]] và nhật ký. Còn 27 model trong mục tiêu lượt này; trong roster Xprinter, 17/20 model vẫn thiếu tài liệu lỗi phù hợp. Tiến độ ở [[Lô Xprinter ngày 24-11-2026 - tiến độ đào sâu]].",
       "error": "",
       "agent": "luna-vu",
-      "last_slot": 1796058000.0
+      "last_slot": 1796144400.0
     },
     {
       "id": "r_81e3e079d6",
       "text": "chạy script doi-soat-testbot.py",
       "mode": "script",
-      "due_at": 1796140080.0,
+      "due_at": 1796161740.0,
       "chat_id": "",
       "repeat_min": 0,
       "cron": "* * * * *",
@@ -284,14 +284,14 @@
       "call": false,
       "created_by": "javis_schedule",
       "created_at": 1795522654.1671498,
-      "fired_at": 1796140041.8364983,
+      "fired_at": 1796161688.8155015,
       "result": "",
       "error": "",
-      "last_slot": 1796140020.0,
+      "last_slot": 1796161680.0,
       "missed_last": 1,
       "missed_total": 1,
       "missed_at": 1795620305.1193843
     }
   ],
-  "updated": 1796140041.8371692
+  "updated": 1796161688.816161
 }

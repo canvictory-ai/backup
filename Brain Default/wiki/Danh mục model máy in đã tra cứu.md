@@ -393,3 +393,11 @@ Thực tế tính đến 24/11/2026: 30 trang Brother được đào sâu riêng
 - [[Brother DCP-T825DW - tra cứu lỗi theo model]]
 - [[Brother MFC-T920DW - tra cứu lỗi theo model]]
 - [[Brother MFC-T925DW - tra cứu lỗi theo model]]
+
+### Đào sâu bổ sung Xprinter - 01/12/2026
+
+Hoàn thành 3 model trong mục tiêu lượt 30: XP-350B, XP-365B và XP-420B. XP-350B/360B/365B dùng manual chung ghi rõ cả ba model; XP-420B dùng manual riêng đúng model. 17 model Xprinter còn lại trong roster chưa có tài liệu model-specific đủ để hoàn tất. [[Nguồn Xprinter XP-350B XP-360B XP-365B User Manual]] [[Nguồn Xprinter XP-420B User Manual]]
+
+- [[Xprinter XP-350B - tra cứu lỗi theo model]] - trạng thái đèn, kiểm tra, bảo trì theo manual nhóm.
+- [[Xprinter XP-365B - tra cứu lỗi theo model]] - trạng thái đèn, kiểm tra, bảo trì theo manual nhóm.
+- [[Xprinter XP-420B - tra cứu lỗi theo model]] - 5 tình huống lỗi theo manual model-specific.

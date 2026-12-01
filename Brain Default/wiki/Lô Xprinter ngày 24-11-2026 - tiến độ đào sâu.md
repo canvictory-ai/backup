@@ -3,7 +3,7 @@ type: wiki
 status: active
 tags: [wiki, may-in, xprinter]
 created: 2026-11-25
-updated: 2026-11-25
+updated: 2026-12-01
 source: "[[Nguồn hãng Xprinter tem nhãn - tài liệu tra lỗi]]"
 ---
 
@@ -11,7 +11,11 @@ source: "[[Nguồn hãng Xprinter tem nhãn - tài liệu tra lỗi]]"
 
 Lô có 20 model duy nhất, lấy từ danh mục Label của Xprinter được ghi trong [[Xprinter tem nhãn - nhận diện lỗi cơ bản]]: XP-420B, XP-470B, XP-410B, XP-D465B, XP-D463E, XP-D463B, XP-D462B, XP-D362B, XP-4601B, XP-460B, XP-235B, XP-Q302F, XP-370B, XP-350B, XP-365B, XP-D367B, XP-300B, XP-220B, XP-200B, XP-245B. Danh mục tải chính hãng liệt kê đúng các model này, nhưng trang tải không phải tài liệu lỗi theo model. [[Nguồn hãng Xprinter tem nhãn - tài liệu tra lỗi]]
 
-## Kết quả rà soát sau nghiệm thu chưa đạt
+## Cập nhật 2026-12-01
+
+Đã đào sâu đủ căn cứ 3/20 model roster: XP-350B và XP-365B theo manual nhóm XP-350B/360B/365B phiên bản 1.0; XP-420B theo manual dành riêng XP-420B. Tài liệu mô tả các trạng thái đèn cụ thể cho hai phạm vi này, gồm báo thiếu giấy/hiệu chuẩn, nắp mở, quá nhiệt, pause và nhãn chưa bóc; XP-420B có bảng “Head open”, “Paper end”, “Paper Jam”, mất nguồn và không in. Có mô tả bước kiểm tra và điều kiện chuyển kỹ thuật tại từng trang model. Còn 17 model trong roster chưa có tài liệu lỗi model-specific xác minh; mục tiêu lớn của lượt 30 model còn thiếu 27 model. [[Nguồn Xprinter XP-350B XP-360B XP-365B User Manual]] [[Nguồn Xprinter XP-420B User Manual]]
+
+## Kết quả rà soát trước đó
 
 Thực tế tính đến 2026-11-25: **0/20 model đủ điều kiện đào sâu lỗi theo model** vì chưa tìm thấy nguồn chính hãng vừa xác nhận đúng model/phạm vi, vừa cung cấp mã/biểu hiện lỗi và bước xử lý tiếp theo. Có 4/20 trang được bổ sung/đối chiếu đặc tính cấu tạo, nhưng không tính chúng là đã đào sâu lỗi: XP-410B, XP-365B, XP-D463B và XP-D463E. [[Nguồn hãng Xprinter tem nhãn - tài liệu tra lỗi]]
 
@@ -23,8 +27,8 @@ Hãng có hai bài hỗ trợ chung: một bài khuyên kiểm cổng/driver khi
 
 ## Chưa đào sâu
 
-20 model chưa đào sâu lỗi theo model: XP-420B, XP-470B, XP-410B, XP-D465B, XP-D463E, XP-D463B, XP-D462B, XP-D362B, XP-4601B, XP-460B, XP-235B, XP-Q302F, XP-370B, XP-350B, XP-365B, XP-D367B, XP-300B, XP-220B, XP-200B, XP-245B. Với bốn trang đã bổ sung đặc tính, chỉ có nội dung nhận diện phần cứng và sàng lọc an toàn chung; không tính là hoàn thành yêu cầu xử lý lỗi.
+17 model chưa đào sâu lỗi theo model: XP-470B, XP-410B, XP-D465B, XP-D463E, XP-D463B, XP-D462B, XP-D362B, XP-4601B, XP-460B, XP-235B, XP-Q302F, XP-370B, XP-D367B, XP-300B, XP-220B, XP-200B, XP-245B. Với các model còn lại, chỉ có đặc tính/nguồn chung và chưa đủ căn cứ gắn quy trình xử lý lỗi model-specific.
 
 ## Giới hạn áp dụng
 
-Giới hạn: 0/20 có bằng chứng chính hãng model-specific về mã báo lỗi/quy trình tiếp theo. Bài chung chỉ có thể dùng làm gợi ý sàng lọc, với điều kiện ghi rõ hãng không xác nhận phạm vi model. Ghi nguyên văn thông báo, quan sát đèn mà không diễn giải mã, kiểm tra giấy/nắp dễ tiếp cận; khi không phản hồi có thể ghi nhận driver/cổng để kỹ thuật đối chiếu. Nếu cơ cấu chạy nhưng giấy không tiến, phát tiếng bất thường, có hư hỏng hoặc lỗi vẫn còn sau kiểm tra ngoài, dừng và chuyển kỹ thuật/nhà cung cấp. Không suy nhịp đèn, mã service, ribbon hoặc tổ hợp hiệu chuẩn từ model khác. [[Nguồn hãng Xprinter tem nhãn - tài liệu tra lỗi]]
+Giới hạn hiện tại: 3/20 có bằng chứng model-specific; 17 model còn lại chưa có manual xác nhận mã/triệu chứng và bước tiếp theo theo đúng model. Bài lỗi chung chỉ dùng như gợi ý sàng lọc khi ghi rõ chưa được hãng xác nhận phạm vi. Không suy nhịp đèn, mã service, ribbon hoặc tổ hợp hiệu chuẩn từ model khác. [[Nguồn hãng Xprinter tem nhãn - tài liệu tra lỗi]]
