@@ -545,3 +545,10 @@ Bổ sung hướng dẫn xem video đính kèm khi khách hỏi lỗi và trả 
 ## [2026-12-01] ingest | Đào sâu 3 model Xprinter theo manual
 
 - Cập nhật trang XP-350B và XP-365B bằng User Manual phiên bản 1.0 ghi rõ phạm vi XP-350B/360B/365B; thêm tra cứu XP-420B theo manual đúng model. Tạo 2 trang nguồn kèm URL, mục/trang và ngày truy cập. Ghi trạng thái đèn, kiểm tra an toàn, nhánh xử lý và điều kiện chuyển kỹ thuật; phân biệt khác biệt cuộn XP-350B và XP-365B mà không suy diễn lỗi từ thông số. Cập nhật [[index]], [[Danh mục model máy in đã tra cứu]] và [[Lô Xprinter ngày 24-11-2026 - tiến độ đào sâu]]. Đạt 3/30 mục tiêu lượt này; trong roster Xprinter 17/20 model vẫn thiếu tài liệu lỗi phù hợp, tổng mục tiêu lượt còn thiếu 27 model. Đã đọc lại các trang và xác minh wikilink nội bộ. [[Nguồn Xprinter XP-350B XP-360B XP-365B User Manual]] [[Nguồn Xprinter XP-420B User Manual]]
+
+
+## [2026-12-02] create | Báo giá Lộc Phát và Đường Mía
+
+- Tạo VIC-125-2026 cho Ngân hàng TMCP Lộc Phát Việt Nam - Chi nhánh Hải Hậu theo hồ sơ pháp nhân, đơn giá người dùng cung cấp, VAT 8%, không ảnh sản phẩm; địa chỉ giao hàng riêng của chi nhánh chưa có trong hồ sơ nên để trống.
+- Tạo VIC-126-2026 cho Công ty TNHH Đường Mía Việt Nam - Đài Loan; cộng 10% vào từng đơn giá người dùng cung cấp, áp VAT 8%, không ảnh sản phẩm; tên sản phẩm theo danh mục khi khớp.
+- Đã kiểm tra phép tính và tệp báo giá cuối. [[Sổ Theo Dõi Số Văn Bản Victory]]

@@ -3,7 +3,7 @@ type: wiki
 status: active
 tags: [wiki, vận-hành, đánh-số, Victory]
 created: 2026-11-21
-updated: 2026-12-01
+updated: 2026-12-02
 source: [[memory/facts/chuan-hoa-lap-ho-so-victory]]
 ---
 
@@ -13,7 +13,7 @@ Sổ theo dõi số đã phát hành để tra số kế tiếp, tránh trùng. 
 
 | Loại văn bản | Quy tắc | Số gần nhất đã xác minh | Số tiếp theo | Ghi chú |
 |---|---|---:|---:|---|
-| Báo giá Victory năm 2026 | `VIC-NNN-2026` | 124 | 125 | Lập VIC-124-2026 cho Công an phường Trường Thi ngày 01/12/2026 theo danh sách hàng trong ảnh. |
+| Báo giá Victory năm 2026 | `VIC-NNN-2026` | 126 | 127 | Lập VIC-125-2026 cho Ngân hàng TMCP Lộc Phát Việt Nam - Chi nhánh Hải Hậu và VIC-126-2026 cho Công ty TNHH Đường Mía Việt Nam - Đài Loan ngày 02/12/2026. |
 | Phiếu xuất kho Victory năm 2026 | `PXK-VIC-2026-NNN` | 013 | 014 | Cấp cho Artiverse Knit theo báo giá VIC-117-2026 ngày 24/11/2026. |
 | Biên bản bàn giao hàng hóa | `BBBGNT/YYYY-NN/VIC-ABC` | `BBBGNT/2026-15/VIC-AAP` | `BBBGNT/2026-16/VIC-ABC` | Số 08 Novel Dyeing, 09 Hải Vinh, 10 May Artiverse, 11 Maxport, 12 IN Artiverse, 13 Artiverse Knit, 14 Artiverse Apparel - Chi nhánh Yên Lư, 15 Artiverse Apparel; ngày bàn giao để `...`. |
 | Hợp đồng mua bán | `HĐKT/YYYY-NN/VIC-ABC` | `HĐKT/2026-01/VIC-ARK` | `HĐKT/2026-02/VIC-ABC` | Cấp cho Công ty TNHH Artiverse Knit theo báo giá VIC-117-2026. |

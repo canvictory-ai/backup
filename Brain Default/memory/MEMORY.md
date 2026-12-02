@@ -244,3 +244,4 @@
 - [Báo giá Novel không cần ảnh](facts/novel-bao-gia-khong-can-anh.md) - Khi lập báo giá cho Công ty TNHH Novel Dyeing & Printing VN, không cần chèn ảnh sản phẩm.
 - [Google Drive là nguồn tra cứu khi được hỏi](facts/google-drive-la-nguon-tra-cuu-khi-duoc-hoi.md) - Dùng tài liệu Google Drive làm nguồn để lọc thông tin khi người dùng hỏi; không đưa Drive vào báo cáo 18:00.
 - [Dư nợ Agribank của Victory theo báo cáo ngày 11/11/2026](facts/du-no-agribank-victory-2026-11-11.md) - Báo cáo Agribank ngày 11/11/2026 ghi dư nợ gốc còn lại 1.632.755.169 đồng.
+- [Thông tin người dùng nêu về hai đợt kiểm tra công ty anh Tuấn](facts/cong-ty-anh-tuan-hai-dot-kiem-tra-quan-ly-thi-truong-2026-12.md) - Người dùng nêu công ty anh Tuấn có hai đoàn Quản lý thị trường khác nhau đến kiểm tra trong hai tháng liên tiếp.
