@@ -133,7 +133,7 @@
       "id": "r_32c41eb84d",
       "text": "Mỗi ngày lúc 18:00, tổng hợp các tin nhắn mới trong các nhóm Zalo Victory có thể truy cập, nhóm xuất hàng, nhật ký quy trình, Kanban và lịch liên quan trong ngày. Báo cáo cho chủ trong chat này gồm: đơn đã chốt, yêu cầu xuất, giao hàng/thanh toán chỉ khi có xác nhận, phản ánh, việc đang vướng, lỗi quy trình và ưu tiên cần chủ xử lý. Ghi nhóm, người gửi, thời điểm và nguồn. Gộp nội dung trùng; phân biệt yêu cầu với hoàn tất; không suy đoán. Nêu rõ khoảng đồng bộ thiếu hoặc nguồn không truy cập được. Google Drive không phải nguồn đưa vào báo cáo định kỳ; chỉ tra cứu toàn bộ tài khoản Drive đang kết nối khi chủ đặt câu hỏi cụ thể. Luna Vũ vẫn là người phản hồi khách; chỉ đọc và báo cáo, không trả lời khách hoặc tạo việc mới. Riêng mỗi thứ Sáu, thêm mục rà soát lỗi lặp lại trong tuần: nêu ví dụ, tần suất nếu kiểm chứng được, ảnh hưởng và đề xuất khắc phục; không tự sửa cấu hình hay tạo việc.",
       "mode": "task",
-      "due_at": 1796209200.0,
+      "due_at": 1796295600.0,
       "chat_id": "web:97609117d6dd46aca8262c91b2df92de",
       "repeat_min": 0,
       "cron": "0 18 * * *",
@@ -146,11 +146,11 @@
       "call": false,
       "created_by": "javis_schedule",
       "created_at": 1794206486.384005,
-      "fired_at": 1796122892.2552986,
-      "result": "**Báo cáo ngày 01/12/2026**\n\n- **Đơn đã chốt / yêu cầu xuất:** Khuyên Trần yêu cầu xuất 2 hộp 76A không chip, 2 hộp 070 không chip, 2 hộp 85A, 1 hộp 78A và 5 đôi bạc ép lô 2900. Nhóm **VICTORY - PDC**, khoảng 07:43 UTC. Đây là yêu cầu xuất, chưa thấy xác nhận đã giao.\n- **Yêu cầu khác:** Thanh Thanh xin 1 bộ cụm trống + cụm mực và 2 hộp mực có chip; Phương Phương trả lời “Ok c”, chưa có xác nhận giao hàng hay thanh toán. Nhóm **VICTORY - PHÚC THÀNH HẢI HẬU**, khoảng 09:36 UTC.\n- **Giao hàng / thanh toán xác nhận:** Chưa thấy xác nhận rõ trong tin nhắn đã đọc. Phương Phương gửi file hóa đơn PDF cho Thanh Thanh, khoảng 08:58 UTC; đây là xác nhận gửi hóa đơn, không phải xác nhận đã thanh toán.\n- **Phản ánh / việc đang vướng:** Ngọc Ánh hỏi mực cho máy Kyocera; Victor Vu báo chưa có sẵn và sẽ kiểm tra. Nhóm **VICTORY - TOÀN PHÁT**, khoảng 09:19 UTC. Chưa thấy kết quả kiểm tra trong dữ liệu lấy được.\n- **Khác:** Nhóm **MINH AN - VICTORRY**, Hương Kd Minh An nhờ đối chiếu để thanh toán, chưa thấy xác nhận hoàn tất. Nhóm **Tech365-VICTORY**, Huy Hoàng báo máy in đã xong và có thể qua lấy.\n- **Ưu tiên chủ xử lý:** Kiểm tra kết quả tìm mực Kyocera cho Toàn Phát; xác nhận tiến độ yêu cầu xuất PDC và các việc đối chiếu/thanh toán còn mở.\n- **Nguồn và giới hạn:** Đã đọc 8 nhóm Zalo đang được theo dõi; đồng bộ Zalo báo đầy đủ trong khoảng dữ liệu trả về. Kanban bị chặn ở quyền chỉ đọc; Google Calendar chưa có kết nối hoạt động. Lịch sử quy trình gần nhất trả lỗi “Not logged in”, nên không xác minh được quy trình hôm nay. Việc cá nhân hôm nay không có mục nào. Không đưa Google Drive vào báo cáo.",
+      "fired_at": 1796209291.4180682,
+      "result": "**Báo cáo 02/12, lúc 18:00**\n\n- **Đơn đã chốt / giao hàng / thanh toán:** Không thấy xác nhận đủ căn cứ trong các tin đã đọc.\n- **Yêu cầu xuất, cung ứng:**  \n  - Nhóm **VICTORY - TOÀN PHÁT**, Ngọc Ánh: hỏi chip mực, sau đó yêu cầu 2 hộp mực 85A; anh Vũ nói sẽ gửi qua Minh Dũng nhưng chưa có xác nhận đã gửi.  \n  - Nhóm **MINH AN - VICTORRY**, Huy Hoàng: yêu cầu xuất 1 chip hộp mực 070; KD Minh An báo giá 35.000đ. Chưa thấy xác nhận hoàn tất.  \n  - Nhóm **Phạm Tấn - Victory**, Tấn Phạm: hỏi cartridge cho máy HP M440NDA và yêu cầu thêm dây nối dài USB; nội dung trao đổi chưa xác nhận đơn hoàn tất.\n- **Phản ánh / việc cần lưu ý:** Nhóm **Thái Thịnh - Victory**, anh Vũ nhắn báo máy scan vào nhóm để xử lý, chưa thấy kết quả xử lý trong tin đã đọc. Nhóm **MINH AN - VICTORRY**, có hỏi cụm mực cho Pantum 5100DW nhưng phản hồi nói đang hết.\n- **Việc và nguồn:** Lịch công việc cá nhân hôm nay không có mục; đọc Kanban bị chặn do mức quyền hiện tại. Lịch sử workflow gần nhất trả lỗi “Not logged in”, nên không xác nhận được tiến trình hôm nay.\n- **Giới hạn đồng bộ:** Có thể đọc danh sách 16 nhóm Zalo; lượt lấy lịch sử tiếp theo bị giới hạn tần suất nên chưa rà đủ nội dung ở mọi nhóm. Tin đã trả về báo đồng bộ hoàn tất, nhưng không thể kết luận ngoài phần lịch sử truy vấn thành công. Không thấy xác nhận giao hàng hoặc thanh toán. Drive không được dùng cho báo cáo này.",
       "error": "",
       "agent": "phuong-sai-vat",
-      "last_slot": 1796122800.0
+      "last_slot": 1796209200.0
     },
     {
       "id": "r_2490085073",
@@ -271,7 +271,7 @@
       "id": "r_81e3e079d6",
       "text": "chạy script doi-soat-testbot.py",
       "mode": "script",
-      "due_at": 1796204940.0,
+      "due_at": 1796226600.0,
       "chat_id": "",
       "repeat_min": 0,
       "cron": "* * * * *",
@@ -284,14 +284,14 @@
       "call": false,
       "created_by": "javis_schedule",
       "created_at": 1795522654.1671498,
-      "fired_at": 1796204907.309147,
+      "fired_at": 1796226541.0413826,
       "result": "",
       "error": "",
-      "last_slot": 1796204880.0,
+      "last_slot": 1796226540.0,
       "missed_last": 1,
       "missed_total": 1,
       "missed_at": 1795620305.1193843
     }
   ],
-  "updated": 1796204907.3097625
+  "updated": 1796226541.042245
 }
