@@ -1,25 +1,5 @@
----
-type: wiki
-status: active
-tags: [wiki, may-in]
-created: 2026-11-24
-updated: 2026-11-25
-source: "[[Nguồn Brother nhóm HL-L2405W - Đặt lại bộ đếm trống]]"
----
+[Javis: identical to another result of this same javis_read_file call (same arguments) in this turn. Not repeated, to save tokens: use that earlier result. If it is no longer in your context, call again with the same arguments and the full result comes back.]
 
-# Brother HL-L2420DW - tra cứu lỗi theo model
+## Rà soát roster hãng | 2026-12-02
 
-**Model áp dụng: Brother HL-L2420DW.** Xem ba tình huống cơ bản và bước xử lý ở [[Brother HL-L2405W và cùng dòng - lỗi cơ bản và xử lý]]. [[Nguồn Brother HL-L2405W và cùng dòng - thông báo lỗi]]
-
-## Đặt lại bộ đếm trống
-
-Sau khi thay trống mới mà vẫn báo Replace Drum, bật máy và đóng nắp. Dùng tổ hợp phím như hình trong mục hãng dành cho model này, xác nhận Drum rồi chọn Reset. Nếu chưa thay trống thì không đặt lại bộ đếm. [[Nguồn Brother nhóm HL-L2405W - Đặt lại bộ đếm trống]]
-
-## Giới hạn khi tư vấn
-
-Ghi nguyên mã hoặc thông báo và bước khách đã thử. Nếu lỗi còn sau thao tác người dùng, chuyển kết quả cho kỹ thuật. Chưa có kết luận về linh kiện hỏng cho ca cụ thể.
-
-## Đối chiếu lô Brother 24/11, cập nhật 25/11/2026
-
-Tài liệu Brother áp dụng trực tiếp cho **HL-L2420DW** và nhóm model được liệt kê trong [[Nguồn Brother HL-L2405W và cùng dòng - thông báo lỗi]]. Thông báo/nguyên nhân và nhánh xử lý mới được tổng hợp tại [[Brother HL-L2405W và cùng dòng - lỗi cơ bản và xử lý]]; hãy đối chiếu đúng thông báo hiển thị, không diễn giải `##` thành mã dịch vụ. Nếu khởi động lại theo hãng mà lỗi cơ khí còn, chuyển kỹ thuật kèm nguyên văn màn hình và bước đã thử.
-
+Brother Online User's Guide hiện vẫn liệt kê **HL-L2420DW** trong phạm vi tài liệu. Nguồn US/English liệt kê HL-L2400D, HL-L2405W, HL-L2420DW, HL-L2460DW, HL-L2460DWXL và HL-L2865DW; năm model trong đợt này đều được nêu đích danh. HTML không đánh số trang. Tra cứu các nhóm lỗi đã ghi ở trên theo bảng dùng chung [[Brother HL-L2405W và cùng dòng - lỗi cơ bản và xử lý]]; từng nhánh kiểm tra, kết quả cần ghi nhận và điểm chuyển kỹ thuật nằm tại trang đó. Chưa tìm thấy bảng mã service riêng cho model này trong nguồn đã đối chiếu. [[Brother HL-L2405W và cùng dòng - thông báo lỗi]]

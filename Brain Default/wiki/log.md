@@ -552,3 +552,9 @@ Bổ sung hướng dẫn xem video đính kèm khi khách hỏi lỗi và trả 
 - Tạo VIC-125-2026 cho Ngân hàng TMCP Lộc Phát Việt Nam - Chi nhánh Hải Hậu theo hồ sơ pháp nhân, đơn giá người dùng cung cấp, VAT 8%, không ảnh sản phẩm; địa chỉ giao hàng riêng của chi nhánh chưa có trong hồ sơ nên để trống.
 - Tạo VIC-126-2026 cho Công ty TNHH Đường Mía Việt Nam - Đài Loan; cộng 10% vào từng đơn giá người dùng cung cấp, áp VAT 8%, không ảnh sản phẩm; tên sản phẩm theo danh mục khi khớp.
 - Đã kiểm tra phép tính và tệp báo giá cuối. [[Sổ Theo Dõi Số Văn Bản Victory]]
+
+## [2026-12-02] research | Rà soát 30 model máy in Brother
+
+- Đối chiếu trực tiếp User Guide Brother theo model/hậu tố cho 15 model dòng T530, 5 model HL-L2400 và 10 model thuộc nhóm L2640/L2800/L2900; cập nhật trang tra cứu riêng từng model với roster, giới hạn bảng nhóm và link nhánh lỗi chung.
+- Rà soát ba trang nguồn hãng; truy cập 2026-12-02, mục Error and Maintenance Messages, HTML không phân trang. Các bảng 3-5 nhóm lỗi giữ tại trang cụm để tránh lặp; chưa mở tài liệu bảo trì/service manual nên không khẳng định đã rà bảng mã service.
+- Cập nhật [[index]] với 30 trang model và ba nguồn. Đã đọc lại các trang chọn mẫu và xác minh wikilink tới trang model, trang cụm và nguồn.

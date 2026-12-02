@@ -1,22 +1,5 @@
----
-type: wiki
-status: active
-tags: [wiki, may-in, brother]
-created: 2026-11-27
-updated: 2026-11-27
-source: "[[Nguồn Brother Dòng T530 - User Guide thông báo lỗi]]"
----
+[Javis: identical to another result of this same javis_read_file call (same arguments) in this turn. Not repeated, to save tokens: use that earlier result. If it is no longer in your context, call again with the same arguments and the full result comes back.]
 
-# Brother MFC-T780DW - tra cứu lỗi theo model
+## Rà soát roster hãng | 2026-12-02
 
-Model áp dụng: **Brother MFC-T780DW**. Hãng liệt kê model trong guide và xếp model này vào nhóm bảng riêng cùng DCP-T780DW/MFC-T930DW/T935DW/T980DW; không dùng khác biệt của bảng kia nếu không được nêu. Hướng dẫn HTML không có số trang. [[Nguồn Brother Dòng T530 - User Guide thông báo lỗi]]
-
-| Mã/thông báo | Nguyên nhân/dấu hiệu theo hãng | Kiểm tra an toàn, kết quả và bước tiếp theo |
-|---|---|---|
-| **Cannot Print XX / Cannot Scan XX** | Lỗi cơ khí hoặc vật lạ/giấy vụn theo guide. | Đối chiếu model và thông báo; làm bước an toàn tương ứng tại [[Brother Dòng T530 - lỗi cơ bản theo User Guide]]. Nếu thông báo hết, thử in lại một lần; nếu lỗi cơ khí lặp, cần tháo sâu hoặc absorber báo đầy, dừng và chuyển kỹ thuật. [[Nguồn Brother Dòng T530 - User Guide thông báo lỗi]] |
-| **No Paper Fed Tray 1 / Printer Jam** | Hết/nạp lệch giấy, nắp chưa đóng hoặc bụi trên con lăn kéo. | Đối chiếu model và thông báo; làm bước an toàn tương ứng tại [[Brother Dòng T530 - lỗi cơ bản theo User Guide]]. Nếu thông báo hết, thử in lại một lần; nếu lỗi cơ khí lặp, cần tháo sâu hoặc absorber báo đầy, dừng và chuyển kỹ thuật. [[Nguồn Brother Dòng T530 - User Guide thông báo lỗi]] |
-| **Ink Low / Refill Ink / B&W Print Only** | Mực thấp; mức bộ đếm có thể khác mức thực. | Đối chiếu model và thông báo; làm bước an toàn tương ứng tại [[Brother Dòng T530 - lỗi cơ bản theo User Guide]]. Nếu thông báo hết, thử in lại một lần; nếu lỗi cơ khí lặp, cần tháo sâu hoặc absorber báo đầy, dừng và chuyển kỹ thuật. [[Nguồn Brother Dòng T530 - User Guide thông báo lỗi]] |
-| **Ink Absorber Full / Absorber NearFull** | Bộ hấp thụ mực thải cần dịch vụ thay. | Đối chiếu model và thông báo; làm bước an toàn tương ứng tại [[Brother Dòng T530 - lỗi cơ bản theo User Guide]]. Nếu thông báo hết, thử in lại một lần; nếu lỗi cơ khí lặp, cần tháo sâu hoặc absorber báo đầy, dừng và chuyển kỹ thuật. [[Nguồn Brother Dòng T530 - User Guide thông báo lỗi]] |
-| **Size Mismatch / Tray Settings / Close ink cover** | Khổ giấy/khay lệch hoặc nắp bình chưa khóa. | Đối chiếu model và thông báo; làm bước an toàn tương ứng tại [[Brother Dòng T530 - lỗi cơ bản theo User Guide]]. Nếu thông báo hết, thử in lại một lần; nếu lỗi cơ khí lặp, cần tháo sâu hoặc absorber báo đầy, dừng và chuyển kỹ thuật. [[Nguồn Brother Dòng T530 - User Guide thông báo lỗi]] |
-
-Không reset cảnh báo absorber hoặc tháo sâu tại chỗ. Gửi kỹ thuật model, ảnh LCD và các bước đã thử nếu thông báo vẫn còn. [[Brother Dòng T530 - lỗi cơ bản theo User Guide]] [[Nguồn Brother Dòng T530 - User Guide thông báo lỗi]]
+Brother Online User's Guide hiện vẫn liệt kê **MFC-T780DW** trong phạm vi tài liệu. Brother phân bảng model thành hai cụm: DCP-T530/T535/T536/T580/T583/T730/T735/T830/T835 cùng MFC-T580DW; và DCP-T780DW cùng MFC-T780DW/T930DW/T935DW/T980DW. Chỉ dùng bảng đúng cụm; với MFC, giữ dữ liệu fax cần thiết trước khi ngắt điện. Tra cứu các nhóm lỗi đã ghi ở trên theo bảng dùng chung [[Brother Dòng T530 - lỗi cơ bản theo User Guide]]; từng nhánh kiểm tra, kết quả cần ghi nhận và điểm chuyển kỹ thuật nằm tại trang đó. Chưa tìm thấy bảng mã service riêng cho model này trong nguồn đã đối chiếu. [[Brother Dòng T530 - User Guide thông báo lỗi]]

@@ -13,3 +13,40 @@ Catalogue of Wiki files (reconstructed from the current directory listing). Desc
 - [[Xprinter XP-420B - tra cứu lỗi theo model]] - Thông báo lỗi và nhánh khắc phục từ manual đúng model. [[Nguồn Xprinter XP-420B User Manual]]
 - [[Nguồn Xprinter XP-350B XP-360B XP-365B User Manual]] - PDF manual, mục đèn/nút và bảo trì.
 - [[Nguồn Xprinter XP-420B User Manual]] - PDF manual, mục VI.6.1 Common problems.
+
+## Brother | rà soát hãng 2026-12-02
+
+- [[Brother DCP-T530DW - tra cứu lỗi theo model]] - DCP-T530DW; mục model riêng, lỗi và phân biệt biến thể theo guide Brother. [[Brother Dòng T530 - lỗi cơ bản và xử lý]]
+- [[Brother DCP-T535DW - tra cứu lỗi theo model]] - DCP-T535DW; mục model riêng, lỗi và phân biệt biến thể theo guide Brother. [[Brother Dòng T530 - lỗi cơ bản và xử lý]]
+- [[Brother DCP-T536DW - tra cứu lỗi theo model]] - DCP-T536DW; mục model riêng, lỗi và phân biệt biến thể theo guide Brother. [[Brother Dòng T530 - lỗi cơ bản và xử lý]]
+- [[Brother DCP-T580DW - tra cứu lỗi theo model]] - DCP-T580DW; mục model riêng, lỗi và phân biệt biến thể theo guide Brother. [[Brother Dòng T530 - lỗi cơ bản và xử lý]]
+- [[Brother DCP-T583DW - tra cứu lỗi theo model]] - DCP-T583DW; mục model riêng, lỗi và phân biệt biến thể theo guide Brother. [[Brother Dòng T530 - lỗi cơ bản và xử lý]]
+- [[Brother DCP-T730DW - tra cứu lỗi theo model]] - DCP-T730DW; mục model riêng, lỗi và phân biệt biến thể theo guide Brother. [[Brother Dòng T530 - lỗi cơ bản và xử lý]]
+- [[Brother DCP-T735DW - tra cứu lỗi theo model]] - DCP-T735DW; mục model riêng, lỗi và phân biệt biến thể theo guide Brother. [[Brother Dòng T530 - lỗi cơ bản và xử lý]]
+- [[Brother DCP-T780DW - tra cứu lỗi theo model]] - DCP-T780DW; mục model riêng, lỗi và phân biệt biến thể theo guide Brother. [[Brother Dòng T530 - lỗi cơ bản và xử lý]]
+- [[Brother DCP-T830DW - tra cứu lỗi theo model]] - DCP-T830DW; mục model riêng, lỗi và phân biệt biến thể theo guide Brother. [[Brother Dòng T530 - lỗi cơ bản và xử lý]]
+- [[Brother DCP-T835DW - tra cứu lỗi theo model]] - DCP-T835DW; mục model riêng, lỗi và phân biệt biến thể theo guide Brother. [[Brother Dòng T530 - lỗi cơ bản và xử lý]]
+- [[Brother MFC-T580DW - tra cứu lỗi theo model]] - MFC-T580DW; mục model riêng, lỗi và phân biệt biến thể theo guide Brother. [[Brother Dòng T530 - lỗi cơ bản và xử lý]]
+- [[Brother MFC-T780DW - tra cứu lỗi theo model]] - MFC-T780DW; mục model riêng, lỗi và phân biệt biến thể theo guide Brother. [[Brother Dòng T530 - lỗi cơ bản và xử lý]]
+- [[Brother MFC-T930DW - tra cứu lỗi theo model]] - MFC-T930DW; mục model riêng, lỗi và phân biệt biến thể theo guide Brother. [[Brother Dòng T530 - lỗi cơ bản và xử lý]]
+- [[Brother MFC-T935DW - tra cứu lỗi theo model]] - MFC-T935DW; mục model riêng, lỗi và phân biệt biến thể theo guide Brother. [[Brother Dòng T530 - lỗi cơ bản và xử lý]]
+- [[Brother MFC-T980DW - tra cứu lỗi theo model]] - MFC-T980DW; mục model riêng, lỗi và phân biệt biến thể theo guide Brother. [[Brother Dòng T530 - lỗi cơ bản và xử lý]]
+- [[Brother HL-L2405W - tra cứu lỗi theo model]] - HL-L2405W; mục model riêng, lỗi và phân biệt biến thể theo guide Brother. [[Brother HL-L2405W và cùng dòng - lỗi cơ bản và xử lý]]
+- [[Brother HL-L2420DW - tra cứu lỗi theo model]] - HL-L2420DW; mục model riêng, lỗi và phân biệt biến thể theo guide Brother. [[Brother HL-L2405W và cùng dòng - lỗi cơ bản và xử lý]]
+- [[Brother HL-L2460DW - tra cứu lỗi theo model]] - HL-L2460DW; mục model riêng, lỗi và phân biệt biến thể theo guide Brother. [[Brother HL-L2405W và cùng dòng - lỗi cơ bản và xử lý]]
+- [[Brother HL-L2460DWXL - tra cứu lỗi theo model]] - HL-L2460DWXL; mục model riêng, lỗi và phân biệt biến thể theo guide Brother. [[Brother HL-L2405W và cùng dòng - lỗi cơ bản và xử lý]]
+- [[Brother HL-L2865DW - tra cứu lỗi theo model]] - HL-L2865DW; mục model riêng, lỗi và phân biệt biến thể theo guide Brother. [[Brother HL-L2405W và cùng dòng - lỗi cơ bản và xử lý]]
+- [[Brother HL-L2465DW - tra cứu lỗi theo model]] - HL-L2465DW; mục model riêng, lỗi và phân biệt biến thể theo guide Brother. [[Brother DCP-L2640DW và cùng dòng - lỗi cơ bản và xử lý]]
+- [[Brother DCP-L2640DW - tra cứu lỗi theo model]] - DCP-L2640DW; mục model riêng, lỗi và phân biệt biến thể theo guide Brother. [[Brother DCP-L2640DW và cùng dòng - lỗi cơ bản và xử lý]]
+- [[Brother DCP-L2647DW - tra cứu lỗi theo model]] - DCP-L2647DW; mục model riêng, lỗi và phân biệt biến thể theo guide Brother. [[Brother DCP-L2640DW và cùng dòng - lỗi cơ bản và xử lý]]
+- [[Brother MFC-L2760DW - tra cứu lỗi theo model]] - MFC-L2760DW; mục model riêng, lỗi và phân biệt biến thể theo guide Brother. [[Brother DCP-L2640DW và cùng dòng - lỗi cơ bản và xử lý]]
+- [[Brother HL-L2480DW - tra cứu lỗi theo model]] - HL-L2480DW; mục model riêng, lỗi và phân biệt biến thể theo guide Brother. [[Brother DCP-L2640DW và cùng dòng - lỗi cơ bản và xử lý]]
+- [[Brother MFC-L2807DW - tra cứu lỗi theo model]] - MFC-L2807DW; mục model riêng, lỗi và phân biệt biến thể theo guide Brother. [[Brother DCP-L2640DW và cùng dòng - lỗi cơ bản và xử lý]]
+- [[Brother MFC-L2820DW - tra cứu lỗi theo model]] - MFC-L2820DW; mục model riêng, lỗi và phân biệt biến thể theo guide Brother. [[Brother DCP-L2640DW và cùng dòng - lỗi cơ bản và xử lý]]
+- [[Brother MFC-L2820DWXL - tra cứu lỗi theo model]] - MFC-L2820DWXL; mục model riêng, lỗi và phân biệt biến thể theo guide Brother. [[Brother DCP-L2640DW và cùng dòng - lỗi cơ bản và xử lý]]
+- [[Brother MFC-L2900DW - tra cứu lỗi theo model]] - MFC-L2900DW; mục model riêng, lỗi và phân biệt biến thể theo guide Brother. [[Brother DCP-L2640DW và cùng dòng - lỗi cơ bản và xử lý]]
+- [[Brother MFC-L2900DWXL - tra cứu lỗi theo model]] - MFC-L2900DWXL; mục model riêng, lỗi và phân biệt biến thể theo guide Brother. [[Brother DCP-L2640DW và cùng dòng - lỗi cơ bản và xử lý]]
+- [[Nguồn Brother Dòng T530 - User Guide thông báo lỗi]] - Online User's Guide, mục Error and Maintenance Messages; truy cập 2026-12-02.
+- [[Nguồn Brother HL-L2405W và cùng dòng - thông báo lỗi]] - Online User's Guide, mục Error and Maintenance Messages; truy cập 2026-12-02.
+- [[Nguồn Brother DCP-L2640DW và cùng dòng - thông báo lỗi]] - Online User's Guide, mục Error and Maintenance Messages; truy cập 2026-12-02.
+
