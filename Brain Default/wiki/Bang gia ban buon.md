@@ -4,12 +4,12 @@ status: active
 tags: [wiki, vận hành, giá-bán]
 created: 2026-11-08
 updated: 2026-11-08
-source: [[Bang_gia_Luna.xlsx]]
+source: [[Bang_gia_ban_buon.xlsx]]
 ---
 
-# Bảng giá Luna - bản tra cứu chatbot
+# Bảng giá bán buôn
 
-> Bản văn bản đồng bộ từ `Bang_gia_Luna.xlsx` để chatbot có thể tra cứu. **Excel là nguồn chuẩn**; khi giá thay đổi, phải tạo lại toàn bộ bảng này từ Excel, không sửa giá riêng tại đây. Giá và biến thể phải giữ nguyên như bảng nguồn.
+> Bản tra cứu giá bán buôn được đồng bộ từ `Bang_gia_ban_buon.xlsx` để chatbot có thể tra cứu. **Excel là nguồn chuẩn**; khi giá thay đổi, phải tạo lại toàn bộ bảng này từ Excel, không sửa giá riêng tại đây. Giá và biến thể phải giữ nguyên như bảng nguồn.
 
 - Sheet: `Danh muc gia`; dòng dữ liệu: 113.
 - Sheet `Ghi chu` trong Excel là ghi chú sử dụng, không phải các dòng giá.
@@ -136,4 +136,4 @@ source: [[Bang_gia_Luna.xlsx]]
 - Khi khách nêu rõ mã, tra đúng dòng của chính mã đó; tuyệt đối không thay bằng mã khác hoặc lấy giá của mã khác. Theo bảng hiện tại, 719 là 130.000đ/hộp, 719H là 130.000đ/hộp, HP 12A là 100.000đ/hộp và Canon 337 là 100.000đ/hộp. Canon 151A là tên hàng của Canon, không phải HP 151A.
 - Cột VAT ghi `Chưa nêu` thì không tự suy diễn.
 - Nếu có nhiều dòng cùng mã, kiểm tra biến thể/tình trạng/đơn vị trước khi trả lời.
-- Nguồn chuẩn: [Bang_gia_Luna.xlsx](../Bang_gia_Luna.xlsx).
+- Nguồn chuẩn: [Bang_gia_ban_buon.xlsx](../Bang_gia_ban_buon.xlsx).

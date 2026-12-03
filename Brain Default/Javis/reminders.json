@@ -109,7 +109,7 @@
     },
     {
       "id": "r_a0c38a5c00",
-      "text": "Đọc tin mới trong nhóm Zalo Báo giá Luna, thread ID 3345965267368578027, kể cả ảnh. Chỉ ghi giá khi xác định rõ tên/mã hàng và mức giá. Cập nhật vào Bang_gia_Luna.xlsx với loại giá Bán buôn; giữ nguyên biến thể, đơn vị, VAT và điều kiện được nêu. Lưu ngày và ID tin nguồn, không nhập trùng tin đã xử lý. Nếu ảnh mờ hoặc thiếu giá thì bỏ qua, không đoán. Không trả lời hoặc gửi tin vào nhóm Báo giá Luna",
+      "text": "Đọc tin mới trong nhóm Zalo Báo giá Luna, thread ID 3345965267368578027, kể cả ảnh. Chỉ ghi giá khi xác định rõ tên/mã hàng và mức giá. Cập nhật vào Bang_gia_ban_buon.xlsx với loại giá Bán buôn; giữ nguyên biến thể, đơn vị, VAT và điều kiện được nêu. Lưu ngày và ID tin nguồn, không nhập trùng tin đã xử lý. Nếu ảnh mờ hoặc thiếu giá thì bỏ qua, không đoán. Không trả lời hoặc gửi tin vào nhóm Báo giá Luna",
       "mode": "task",
       "due_at": 1794042000.0,
       "chat_id": "",
@@ -125,7 +125,7 @@
       "created_by": "dashboard",
       "created_at": 1794041482.3062823,
       "fired_at": 1794041672.6733105,
-      "result": "Đã đọc tin mới và ảnh trong nhóm. Các mức giá đủ căn cứ đều đã có trong `Bang_gia_Luna.xlsx`, gồm cả hai mặt hàng trong ảnh; ID tin nguồn đã được ghi nên không nhập trùng. Tin hỏi giá máy in Canon 122dw chưa có mức giá cụ thể nên được bỏ qua. Không gửi tin vào nhóm.",
+      "result": "Đã đọc tin mới và ảnh trong nhóm. Các mức giá đủ căn cứ đều đã có trong `Bang_gia_ban_buon.xlsx`, gồm cả hai mặt hàng trong ảnh; ID tin nguồn đã được ghi nên không nhập trùng. Tin hỏi giá máy in Canon 122dw chưa có mức giá cụ thể nên được bỏ qua. Không gửi tin vào nhóm.",
       "error": "",
       "last_slot": 1794041631.1757283
     },

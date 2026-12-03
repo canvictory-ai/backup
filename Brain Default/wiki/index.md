@@ -50,3 +50,8 @@ Catalogue of Wiki files (reconstructed from the current directory listing). Desc
 - [[Nguồn Brother HL-L2405W và cùng dòng - thông báo lỗi]] - Online User's Guide, mục Error and Maintenance Messages; truy cập 2026-12-02.
 - [[Nguồn Brother DCP-L2640DW và cùng dòng - thông báo lỗi]] - Online User's Guide, mục Error and Maintenance Messages; truy cập 2026-12-02.
 
+
+## Bảng giá
+
+- [[Bang gia ban buon]] - Bảng giá bán buôn dùng chung, đồng bộ từ Excel nguồn.
+- [[Bang Gia San Pham YSS]] - Bảng giá riêng dành cho YSS.

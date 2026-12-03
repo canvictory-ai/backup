@@ -150,7 +150,7 @@ Lưu ý: bộ đếm đồng bộ gọi chung các mục bị loại là media, 
 - `/brains/Brain Default/attachments/zalo/7863146612195287758/8433405061846.jpg` - 142,707 byte
 - `/brains/Brain Default/attachments/zalo/7863146612195287758/8438804995414.jpg` - 162,303 byte
 - `/brains/Brain Default/attachments/zalo/8283704417201016177/20261118-080242_8502530737564.jpg` - 188,154 byte
-- `/brains/Brain Default/Bang_gia_Luna.xlsx` - 8,207 byte
+- `/brains/Brain Default/Bang_gia_ban_buon.xlsx` - 8,207 byte
 - `/brains/Brain Default/bao-gia/anh-cay-may-tinh-van-phong.png` - 1,452,951 byte
 - `/brains/Brain Default/bao-gia/bao-gia-CONG-TY-TNHH-ARTIVERSE-APPAREL-VIC-31-2026-dieu-chinh-gia-17-phan-tram.pdf` - 355,231 byte
 - `/brains/Brain Default/bao-gia/bao-gia-CONG-TY-TNHH-MAY-ARTIVERSE.xlsx` - 4,078 byte

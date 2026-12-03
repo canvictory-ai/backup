@@ -176,8 +176,8 @@
 - [Giá báo máy tính HPCOM V10-125 và màn hình Hikvision DS-D5024F2-AV2](facts/gia-ken-hpcop-v10-va-man-hikvision-ds-d5024f2.md) - Giá người dùng đã cung cấp trong báo giá VIC-82-2026.
 - [Giá màn hình Samsung LS24D300 cho Artiverse Apparel](facts/gia-man-samsung-ls24d300-artiverse-apparel.md) - Giá người dùng cung cấp khi lập báo giá VIC-83-2026.
 - [Giá Epson LQ310 trong báo giá VIC-84-2026](facts/gia-epson-lq310-vic-84-2026.md) - Giá người dùng chốt cho máy in Epson LQ310 trong báo giá VIC-84-2026.
-- [Gộp bảng giá Luna, giữ riêng bảng YSS](facts/gop-bang-gia-luna-va-de-rieng-yss.md) - Khi tổ chức dữ liệu giá, gộp các bảng giá Luna thành một bảng chung và để bảng giá YSS riêng.
-- [Giá linh kiện Canon 2900 trong bảng Luna](facts/gia-linh-kien-canon-2900-bang-luna-2026-11-05.md) - Tra cứu các mức giá người dùng cung cấp cho linh kiện Canon 2900 trong bảng giá Luna.
+- [Gộp bảng giá bán buôn, giữ riêng bảng YSS](facts/gop-bang-gia-ban-buon-va-de-rieng-yss.md) - Khi tổ chức dữ liệu giá, gộp các bảng giá bán buôn thành một bảng chung và để bảng giá YSS riêng.
+- [Giá linh kiện Canon 2900 trong bảng giá bán buôn](facts/gia-linh-kien-canon-2900-bang-gia-ban-buon-2026-11-05.md) - Tra cứu các mức giá người dùng cung cấp cho linh kiện Canon 2900 trong bảng giá bán buôn.
 - [Giá main nguồn máy in HP 402D từ Báo giá Luna](facts/gia-main-nguon-may-in-hp-402d-bao-gia-luna-2026-11-07.md) - Nhóm Báo giá Luna ghi giá bán buôn main nguồn máy in HP 402D là 600K; đơn vị chưa nêu.
 - [Giá mic không dây Newosund HS 58 Pro từ Báo giá Luna](facts/gia-mic-khong-day-newosund-hs-58-pro-bao-gia-luna-2026-11-07.md) - Nhóm Báo giá Luna ghi giá bán buôn mic không dây Newosund HS 58 Pro là 700K; đơn vị chưa nêu.
 - [Giá mic không dây Shengfu W15 từ Báo giá Luna](facts/gia-mic-khong-day-shengfu-w15-bao-gia-luna-2026-11-07.md) - Nhóm Báo giá Luna ghi giá bán buôn mic không dây Shengfu W15 là 930K; đơn vị chưa nêu.
@@ -251,3 +251,4 @@
 - [Đại diện hộ kinh doanh Trần Vĩnh Hải](facts/dai-dien-ho-kinh-doanh-tran-vinh-hai.md) - Ông Trần Vĩnh Hải là chủ hộ kinh doanh và đại diện bên này trong hồ sơ được yêu cầu lập.
 - [Báo giá Viet Glory sửa đầu in LQ2190](facts/bao-gia-viet-glory-sua-dau-in-lq2190.md) - Báo giá VIC-128-2026 được yêu cầu cập nhật giá 2.000.000 đồng và bảo hành 6 tháng.
 - [Hợp đồng Khánh Vy HĐKT/2026-02/VIC-KHV](facts/hop-dong-khanh-vy-hdkt-2026-02.md) - Hợp đồng kinh tế Khánh Vy lập theo hóa đơn thay thế số 00000033.
+- [Tra thông tin công ty có sẵn khi chăm sóc khách](facts/tra-thong-tin-cong-ty-co-san-khi-cham-soc-khach.md) - Khi hỗ trợ khách, dùng thông tin công ty đã lưu trong vault; người dùng xác nhận thông tin cơ bản hiện có là đủ.
