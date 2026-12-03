@@ -15,9 +15,9 @@ Sổ theo dõi số đã phát hành để tra số kế tiếp, tránh trùng. 
 |---|---|---:|---:|---|
 | Báo giá Victory năm 2026 | `VIC-NNN-2026` | 129 | 130 | Lập VIC-129-2026 cho Công ty TNHH Genesis Sports Technology ngày 03/12/2026. |
 | Phiếu xuất kho Victory năm 2026 | `PXK-VIC-2026-NNN` | 013 | 014 | Cấp cho Artiverse Knit theo báo giá VIC-117-2026 ngày 24/11/2026. |
-| Biên bản bàn giao hàng hóa | `BBBGNT/YYYY-NN/VIC-ABC` | `BBBGNT/2026-16/VIC-CHD` | `BBBGNT/2026-17/VIC-ABC` | Số 08 Novel Dyeing, 09 Hải Vinh, 10 May Artiverse, 11 Maxport, 12 IN Artiverse, 13 Artiverse Knit, 14 Artiverse Apparel - Chi nhánh Yên Lư, 15 Artiverse Apparel, 16 Capital Holding Development; ngày bàn giao để `...`. |
+| Biên bản bàn giao hàng hóa | `BBBGNT/YYYY-NN/VIC-ABC` | `BBBGNT/2026-30/VIC-TVH` | `BBBGNT/2026-31/VIC-ABC` | Số 20–30 cho Hộ kinh doanh Trần Vĩnh Hải 61, mỗi số ứng với một hóa đơn trong lô 11 hóa đơn người dùng cung cấp; ngày bàn giao để `...`. |
 | Hợp đồng mua bán | `HĐKT/YYYY-NN/VIC-ABC` | `HĐKT/2026-01/VIC-ARK` | `HĐKT/2026-02/VIC-ABC` | Cấp cho Công ty TNHH Artiverse Knit theo báo giá VIC-117-2026. |
-| Hợp đồng nguyên tắc | `HĐNT/YYYY-NN/VIC-ABC` | Chưa phát hành theo quy tắc mới | `HĐNT/2026-01/VIC-ABC` | Dãy riêng theo năm; `ABC` là mã viết tắt đối tác. |
+| Hợp đồng nguyên tắc | `HĐNT/YYYY-NN/VIC-ABC` | `HĐNT/2026-01/VIC-TVH` | `HĐNT/2026-02/VIC-ABC` | Hộ kinh doanh Trần Vĩnh Hải 61; hạn mức tín dụng 200.000.000 đồng theo mẫu hiện hành. |
 | Phiếu nhập kho | `PNK-VIC-YYYY-NNN` | Chưa phát hành theo quy tắc mới | `PNK-VIC-2026-001` | Dãy riêng theo năm, tăng từ 001. |
 | Biên bản nghiệm thu dịch vụ | `BBNTDV/YYYY-NN/VIC-ABC` | Chưa phát hành theo quy tắc mới | `BBNTDV/2026-01/VIC-ABC` | Dãy riêng theo năm và loại; `ABC` là mã đối tác. |
 | Biên bản tiếp nhận bảo hành/sửa chữa/đổi trả | `BBTN/YYYY-NN/VIC-ABC` | Chưa phát hành theo quy tắc mới | `BBTN/2026-01/VIC-ABC` | Dãy riêng theo năm và loại; `ABC` là mã đối tác. |

@@ -271,7 +271,7 @@
       "id": "r_81e3e079d6",
       "text": "chạy script doi-soat-testbot.py",
       "mode": "script",
-      "due_at": 1796269860.0,
+      "due_at": 1796291460.0,
       "chat_id": "",
       "repeat_min": 0,
       "cron": "* * * * *",
@@ -284,14 +284,14 @@
       "call": false,
       "created_by": "javis_schedule",
       "created_at": 1795522654.1671498,
-      "fired_at": 1796269811.839816,
+      "fired_at": 1796291404.9032102,
       "result": "",
       "error": "",
-      "last_slot": 1796269800.0,
+      "last_slot": 1796291400.0,
       "missed_last": 1,
       "missed_total": 1,
       "missed_at": 1795620305.1193843
     }
   ],
-  "updated": 1796269811.8403132
+  "updated": 1796291404.90435
 }

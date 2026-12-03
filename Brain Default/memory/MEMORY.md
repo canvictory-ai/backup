@@ -248,3 +248,5 @@
 - [Muốn quyền chỉ đọc riêng cho Google Drive](facts/muon-quyen-doc-rieng-cho-google-drive.md) - Người dùng muốn tra cứu tài liệu Google Drive mà chỉ cấp quyền đọc.
 - [Giá mặt hàng trong báo giá Genesis ngày 03/12/2026](facts/gia-mat-hang-bao-gia-genesis-2026-12-03.md) - Giá người dùng cung cấp cho 7 mặt hàng trong báo giá Genesis; đây là giá của lần báo giá này.
 - [Giá sửa máy in kim cho Glory ngày 03/12/2026](facts/gia-sua-dau-in-epson-lq2190-glory-2026-12-03.md) - Giá người dùng cung cấp cho hạng mục thay đầu in Epson LQ2190 trong báo giá Glory.
+- [Đại diện hộ kinh doanh Trần Vĩnh Hải](facts/dai-dien-ho-kinh-doanh-tran-vinh-hai.md) - Ông Trần Vĩnh Hải là chủ hộ kinh doanh và đại diện bên này trong hồ sơ được yêu cầu lập.
+- [Báo giá Viet Glory sửa đầu in LQ2190](facts/bao-gia-viet-glory-sua-dau-in-lq2190.md) - Báo giá VIC-128-2026 được yêu cầu cập nhật giá 2.000.000 đồng và bảo hành 6 tháng.

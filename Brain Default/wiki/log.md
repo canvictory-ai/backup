@@ -582,3 +582,16 @@ Bổ sung hướng dẫn xem video đính kèm khi khách hỏi lỗi và trả 
 ## [2026-12-03] update | Sửa báo giá VIC-128-2026
 
 - Cập nhật giá dịch vụ sửa chữa đầu in Epson LQ2190 thành 2.000.000 đồng và ghi bảo hành 6 tháng ngay dưới dòng hàng; VAT 8% là 160.000 đồng, tổng cộng 2.160.000 đồng. [[Sổ Theo Dõi Số Văn Bản Victory]]
+
+## [2026-12-03] update | Ba biên bản bàn giao Smart Shirts và Hải Yến
+
+- Tạo biên bản `BBBGNT/2026-17/VIC-SSH` cho Smart Shirts Hải Hậu và `BBBGNT/2026-18/VIC-HYG` cho Hải Yến Garments, mỗi biên bản ghi 1 gói dịch vụ kết nối dữ liệu máy chấm công với phần mềm nội bộ theo ảnh người dùng cung cấp.
+- Tạo biên bản `BBBGNT/2026-19/VIC-SSH` cho Smart Shirts Hải Hậu theo hóa đơn GTGT số 00001110, gồm đủ 27 dòng hàng hóa. Tên, MST, địa chỉ các bên nhận dùng hồ sơ khách hàng và danh mục hiện có; ngày bàn giao để `...`. [[Sổ Theo Dõi Số Văn Bản Victory]] [[Danh Mục Hàng Hóa Dịch Vụ]]
+
+## [2026-12-03] update | Hợp đồng nguyên tắc Hộ kinh doanh Trần Vĩnh Hải 61
+
+- Tạo hợp đồng nguyên tắc mua bán Word `HĐNT/2026-01/VIC-TVH`, điền đại diện Trần Vĩnh Hải, Chủ hộ kinh doanh; MST và địa chỉ theo danh sách khách hàng. Các trường điện thoại, email và ngày ký để `...`. [[Sổ Theo Dõi Số Văn Bản Victory]]
+
+## [2026-12-03] update | 11 biên bản bàn giao Hộ kinh doanh Trần Vĩnh Hải 61
+
+- Tạo 11 biên bản Word theo hóa đơn 1C26TAA số 00000929, 00001038, 00001116, 00000504, 00000580, 00000583, 00000592, 00000622, 00000633, 00000714 và 00000744; dùng số biên bản 20–30. Mỗi biên bản ghi đủ hàng hóa, dịch vụ và số lượng; thông tin khách hàng theo danh sách; ngày bàn giao để `...`. [[Sổ Theo Dõi Số Văn Bản Victory]]
