@@ -558,3 +558,27 @@ Bổ sung hướng dẫn xem video đính kèm khi khách hỏi lỗi và trả 
 - Đối chiếu trực tiếp User Guide Brother theo model/hậu tố cho 15 model dòng T530, 5 model HL-L2400 và 10 model thuộc nhóm L2640/L2800/L2900; cập nhật trang tra cứu riêng từng model với roster, giới hạn bảng nhóm và link nhánh lỗi chung.
 - Rà soát ba trang nguồn hãng; truy cập 2026-12-02, mục Error and Maintenance Messages, HTML không phân trang. Các bảng 3-5 nhóm lỗi giữ tại trang cụm để tránh lặp; chưa mở tài liệu bảo trì/service manual nên không khẳng định đã rà bảng mã service.
 - Cập nhật [[index]] với 30 trang model và ba nguồn. Đã đọc lại các trang chọn mẫu và xác minh wikilink tới trang model, trang cụm và nguồn.
+
+
+## [2026-12-03] create | Báo giá Quý khách hàng - màn hình LED
+
+- Tạo VIC-127-2026 theo 6 dòng hàng trong ảnh người dùng cung cấp; giữ nguyên mô tả, số lượng và đơn giá nguồn, áp VAT 8%, không chèn ảnh sản phẩm; ngày báo giá và hiệu lực để trống. Tổng trước thuế 428.160.000 đồng, VAT 34.252.800 đồng, tổng thanh toán 462.412.800 đồng. [[Sổ Theo Dõi Số Văn Bản Victory]]
+
+
+## [2026-12-03] create | Báo giá sửa chữa máy in Viet Glory
+
+- Tạo VIC-128-2026 cho Công ty TNHH Viet Glory: sửa chữa đầu in máy in LQ2190, thay đầu in Epson LQ2190, giá người dùng cung cấp 1.450.000 đồng, VAT 8%, không ảnh sản phẩm. Tên hạng mục lấy theo danh mục hàng hóa; kiểm tra tổng 1.566.000 đồng. [[Sổ Theo Dõi Số Văn Bản Victory]] [[Danh Mục Hàng Hóa Dịch Vụ]]
+
+
+## [2026-12-03] create | Báo giá vật tư in Genesis
+
+- Tạo VIC-129-2026 cho Công ty TNHH Genesis Sports Technology, gồm 7 mặt hàng; mặc định mỗi mặt hàng 1 đơn vị, đơn giá theo người dùng cung cấp, VAT 8%, không chèn ảnh sản phẩm. Tiền hàng 608.000 đồng, VAT 48.640 đồng, tổng 656.640 đồng. Tên các mặt hàng khớp được lấy từ danh mục hàng hóa. [[Sổ Theo Dõi Số Văn Bản Victory]] [[Danh Mục Hàng Hóa Dịch Vụ]]
+
+## [2026-12-03] update | Biên bản bàn giao Capital Holding Development
+
+- Tạo biên bản `BBBGNT/2026-16/VIC-CHD` cho Công ty TNHH Capital Holding Development, gồm 3 dòng hàng hóa theo ảnh. Tên hàng theo danh mục; MST và địa chỉ bên nhận theo hồ sơ khách hàng; ngày bàn giao để `...`. [[Sổ Theo Dõi Số Văn Bản Victory]] [[Danh Mục Hàng Hóa Dịch Vụ]]
+
+
+## [2026-12-03] update | Sửa báo giá VIC-128-2026
+
+- Cập nhật giá dịch vụ sửa chữa đầu in Epson LQ2190 thành 2.000.000 đồng và ghi bảo hành 6 tháng ngay dưới dòng hàng; VAT 8% là 160.000 đồng, tổng cộng 2.160.000 đồng. [[Sổ Theo Dõi Số Văn Bản Victory]]

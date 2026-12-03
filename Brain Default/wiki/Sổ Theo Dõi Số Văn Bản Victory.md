@@ -3,7 +3,7 @@ type: wiki
 status: active
 tags: [wiki, vận-hành, đánh-số, Victory]
 created: 2026-11-21
-updated: 2026-12-02
+updated: 2026-12-03
 source: [[memory/facts/chuan-hoa-lap-ho-so-victory]]
 ---
 
@@ -13,9 +13,9 @@ Sổ theo dõi số đã phát hành để tra số kế tiếp, tránh trùng. 
 
 | Loại văn bản | Quy tắc | Số gần nhất đã xác minh | Số tiếp theo | Ghi chú |
 |---|---|---:|---:|---|
-| Báo giá Victory năm 2026 | `VIC-NNN-2026` | 126 | 127 | Lập VIC-125-2026 cho Ngân hàng TMCP Lộc Phát Việt Nam - Chi nhánh Hải Hậu và VIC-126-2026 cho Công ty TNHH Đường Mía Việt Nam - Đài Loan ngày 02/12/2026. |
+| Báo giá Victory năm 2026 | `VIC-NNN-2026` | 129 | 130 | Lập VIC-129-2026 cho Công ty TNHH Genesis Sports Technology ngày 03/12/2026. |
 | Phiếu xuất kho Victory năm 2026 | `PXK-VIC-2026-NNN` | 013 | 014 | Cấp cho Artiverse Knit theo báo giá VIC-117-2026 ngày 24/11/2026. |
-| Biên bản bàn giao hàng hóa | `BBBGNT/YYYY-NN/VIC-ABC` | `BBBGNT/2026-15/VIC-AAP` | `BBBGNT/2026-16/VIC-ABC` | Số 08 Novel Dyeing, 09 Hải Vinh, 10 May Artiverse, 11 Maxport, 12 IN Artiverse, 13 Artiverse Knit, 14 Artiverse Apparel - Chi nhánh Yên Lư, 15 Artiverse Apparel; ngày bàn giao để `...`. |
+| Biên bản bàn giao hàng hóa | `BBBGNT/YYYY-NN/VIC-ABC` | `BBBGNT/2026-16/VIC-CHD` | `BBBGNT/2026-17/VIC-ABC` | Số 08 Novel Dyeing, 09 Hải Vinh, 10 May Artiverse, 11 Maxport, 12 IN Artiverse, 13 Artiverse Knit, 14 Artiverse Apparel - Chi nhánh Yên Lư, 15 Artiverse Apparel, 16 Capital Holding Development; ngày bàn giao để `...`. |
 | Hợp đồng mua bán | `HĐKT/YYYY-NN/VIC-ABC` | `HĐKT/2026-01/VIC-ARK` | `HĐKT/2026-02/VIC-ABC` | Cấp cho Công ty TNHH Artiverse Knit theo báo giá VIC-117-2026. |
 | Hợp đồng nguyên tắc | `HĐNT/YYYY-NN/VIC-ABC` | Chưa phát hành theo quy tắc mới | `HĐNT/2026-01/VIC-ABC` | Dãy riêng theo năm; `ABC` là mã viết tắt đối tác. |
 | Phiếu nhập kho | `PNK-VIC-YYYY-NNN` | Chưa phát hành theo quy tắc mới | `PNK-VIC-2026-001` | Dãy riêng theo năm, tăng từ 001. |

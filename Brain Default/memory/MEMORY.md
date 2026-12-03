@@ -245,3 +245,6 @@
 - [Google Drive là nguồn tra cứu khi được hỏi](facts/google-drive-la-nguon-tra-cuu-khi-duoc-hoi.md) - Dùng tài liệu Google Drive làm nguồn để lọc thông tin khi người dùng hỏi; không đưa Drive vào báo cáo 18:00.
 - [Dư nợ Agribank của Victory theo báo cáo ngày 11/11/2026](facts/du-no-agribank-victory-2026-11-11.md) - Báo cáo Agribank ngày 11/11/2026 ghi dư nợ gốc còn lại 1.632.755.169 đồng.
 - [Thông tin người dùng nêu về hai đợt kiểm tra công ty anh Tuấn](facts/cong-ty-anh-tuan-hai-dot-kiem-tra-quan-ly-thi-truong-2026-12.md) - Người dùng nêu công ty anh Tuấn có hai đoàn Quản lý thị trường khác nhau đến kiểm tra trong hai tháng liên tiếp.
+- [Muốn quyền chỉ đọc riêng cho Google Drive](facts/muon-quyen-doc-rieng-cho-google-drive.md) - Người dùng muốn tra cứu tài liệu Google Drive mà chỉ cấp quyền đọc.
+- [Giá mặt hàng trong báo giá Genesis ngày 03/12/2026](facts/gia-mat-hang-bao-gia-genesis-2026-12-03.md) - Giá người dùng cung cấp cho 7 mặt hàng trong báo giá Genesis; đây là giá của lần báo giá này.
+- [Giá sửa máy in kim cho Glory ngày 03/12/2026](facts/gia-sua-dau-in-epson-lq2190-glory-2026-12-03.md) - Giá người dùng cung cấp cho hạng mục thay đầu in Epson LQ2190 trong báo giá Glory.
