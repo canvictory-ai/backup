@@ -2,10 +2,10 @@
 
 > Tự sinh từ file - ĐỪNG sửa tay. Chỉ mục mọi năng lực của Javis trong brain này để bất kỳ AI/engine đọc 1 chỗ là hiểu Javis làm được gì. Song song `wiki/index.md` (tri thức).
 
-**Tổng quan:** 7 agents · 9 skills · 0 workflows (0 bật) · 1 loops (0 bật) · 36 plugins (35 chạy)
+**Tổng quan:** 7 agents · 9 skills · 0 workflows (0 bật) · 0 loops (0 bật) · 36 plugins (35 chạy)
 
 ## Agents
-- **Dịch vụ và Theo dõi công việc** (`dich-vu-theo-doi-cong-viec`) - Tiếp nhận và theo dõi ca sửa chữa, bảo hành và công việc phát sinh đến khi có kết quả rõ ràng. · tags: Vận hành
+- **CSKH** (`dich-vu-theo-doi-cong-viec`) - Chăm sóc khách hàng! · tags: Vận hành
 - **Javis Core** (`javis-core`) - Trợ lý hệ thống nhận báo cáo và hỗ trợ công việc trong brain này.
 - **Luna Vũ - Hỗ trợ kỹ thuật Zalo** (`luna-vu`) - Hỗ trợ kỹ thuật và cung cấp thông tin Victory khi khách hỏi trong nhóm Zalo được phép. · model gpt-6-luna · tags: Vận hành, Kỹ thuật
 - **Lập Báo Giá** (`nhan-vien-sales-bao-gia`) - Lập, chỉnh sửa, kiểm tra và gửi báo giá Victory theo hồ sơ, bảng giá YSS và mẫu chuẩn đã lưu. · model gpt-6-luna · skills: lap-bao-gia-victory · tags: Bán hàng
@@ -33,7 +33,7 @@
 _(chưa có)_
 
 ## Loops
-- **Theo dõi nhóm Nội bộ Sửa chữa - Bảo hành** (`theo-doi-nhom-noi-bo-sua-chua-bao-hanh`) - tắt · custom/auto · mỗi 5 phút
+_(chưa có)_
 
 ## Plugins (tool/hook native cho mọi engine)
 - **Thời gian & ngày** (`datetime-vn`) - bundled/chạy · tools: javis_now, javis_date_add · Xem ngày giờ hiện tại theo múi giờ chọn ở Cài đặt và tính ngày tương đối (mai, mốt, N ngày nữa, tuần trước). Thuần stdlib, chỉ đọc, không cần mạng.

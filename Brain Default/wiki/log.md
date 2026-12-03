@@ -595,3 +595,8 @@ Bổ sung hướng dẫn xem video đính kèm khi khách hỏi lỗi và trả 
 ## [2026-12-03] update | 11 biên bản bàn giao Hộ kinh doanh Trần Vĩnh Hải 61
 
 - Tạo 11 biên bản Word theo hóa đơn 1C26TAA số 00000929, 00001038, 00001116, 00000504, 00000580, 00000583, 00000592, 00000622, 00000633, 00000714 và 00000744; dùng số biên bản 20–30. Mỗi biên bản ghi đủ hàng hóa, dịch vụ và số lượng; thông tin khách hàng theo danh sách; ngày bàn giao để `...`. [[Sổ Theo Dõi Số Văn Bản Victory]]
+
+
+## [2026-12-03] create | Hợp đồng kinh tế mua bán Khánh Vy
+
+- Tạo hợp đồng Word `HĐKT/2026-02/VIC-KHV` cho Công ty Cổ phần Phát triển Dịch vụ Thương mại Khánh Vy theo hóa đơn thay thế 1C26TMS số 00000033, thay hóa đơn số 00000032. Giá trị tiền hàng 13.982.278 đồng, VAT 1.118.582 đồng, tổng thanh toán 15.100.860 đồng; ngày ký và thời gian giao hàng để `...`. Cập nhật sổ số văn bản và sổ theo dõi hợp đồng. [[Sổ Theo Dõi Số Văn Bản Victory]] [[So theo doi hop dong Victory]]

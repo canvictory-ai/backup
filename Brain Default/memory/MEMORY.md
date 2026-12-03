@@ -250,3 +250,4 @@
 - [Giá sửa máy in kim cho Glory ngày 03/12/2026](facts/gia-sua-dau-in-epson-lq2190-glory-2026-12-03.md) - Giá người dùng cung cấp cho hạng mục thay đầu in Epson LQ2190 trong báo giá Glory.
 - [Đại diện hộ kinh doanh Trần Vĩnh Hải](facts/dai-dien-ho-kinh-doanh-tran-vinh-hai.md) - Ông Trần Vĩnh Hải là chủ hộ kinh doanh và đại diện bên này trong hồ sơ được yêu cầu lập.
 - [Báo giá Viet Glory sửa đầu in LQ2190](facts/bao-gia-viet-glory-sua-dau-in-lq2190.md) - Báo giá VIC-128-2026 được yêu cầu cập nhật giá 2.000.000 đồng và bảo hành 6 tháng.
+- [Hợp đồng Khánh Vy HĐKT/2026-02/VIC-KHV](facts/hop-dong-khanh-vy-hdkt-2026-02.md) - Hợp đồng kinh tế Khánh Vy lập theo hóa đơn thay thế số 00000033.
