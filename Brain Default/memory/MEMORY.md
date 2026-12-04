@@ -260,3 +260,5 @@
 - [Học dần cách CSKH từ nhóm Zalo](facts/hoc-dan-quy-tac-cskh-tu-nhom-zalo.md) - Muốn Javis học và cập nhật linh hoạt cách hỗ trợ khách hàng từ các nhóm Zalo được thêm vào.
 - [Thông tin khách hàng Avanta](facts/khach-hang-avanta.md) - Thông tin giao dịch do người dùng cung cấp cho hồ sơ Avanta.
 - [Địa chỉ Bên A trong hợp đồng Hải Trung theo hóa đơn](facts/hop-dong-hai-trung-dia-chi-theo-hoa-don.md) - Khi lập hợp đồng cho Quỹ Tín dụng Nhân dân Hải Trung từ bộ hóa đơn năm 2026, lấy địa chỉ Bên A theo hóa đơn; hóa đơn mới nhất ghi Thôn Đồng Tiến.
+- [Chỉ xác nhận đơn khi khách chốt rõ và đủ thông tin](facts/xac-nhan-don-khi-khach-chot-ro-va-du-thong-tin.md) - Chỉ xác nhận đơn sau khi khách thể hiện rõ ý định mua và các thông tin cần thiết đã đầy đủ.
+- [Ghi nhận đơn trong nhóm Zalo trước khi xác nhận giá](facts/ghi-nhan-don-zalo-khong-cho-xac-nhan-gia.md) - Khi khách trong nhóm Zalo chốt mặt hàng và số lượng, ghi nhận đơn ngay, kể cả khi mặt hàng chưa có báo giá.

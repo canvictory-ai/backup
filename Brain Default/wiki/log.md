@@ -691,3 +691,17 @@ Mở rộng hướng dẫn vận hành và fact chuẩn để Luna tra cứu cá
 
 - Lập hợp đồng Word `HĐKT/2026-04/VIC-HTR` theo mẫu bán ra, tổng hợp 61 dòng hàng từ 11 hóa đơn GTGT ký hiệu 1C26TAA số 00000088–00001114. Tiền hàng 30.911.900 đồng, VAT 2.472.952 đồng, tổng thanh toán 33.384.852 đồng.
 - Bên mua: Quỹ Tín dụng Nhân dân Hải Trung, MST 0600375515, đại diện Ông Vũ Văn Tuyên, Giám đốc. Địa chỉ lấy theo hóa đơn mới nhất số 00001114: Thôn Đồng Tiến, Xã Hải Hậu, Tỉnh Ninh Bình. Điện thoại và tài khoản bên mua chưa có, để `...`. Cập nhật [[Sổ Theo Dõi Số Văn Bản Victory]] và [[So theo doi hop dong Victory]].
+
+## [2026-12-04] ingest | tự học từ chat
+
+Đã tạo:
+- [[Xác nhận đơn khách hàng]]
+
+## [2026-12-04] ingest | tự học từ chat
+
+Đã tạo:
+- [[Ghi nhận đơn từ nhóm Zalo]]
+
+## [2026-12-04] ingest | Mapping hộp mực thay thế cho 100 model laser
+
+Tạo [[Mã hộp mực thay thế cho 100 model máy in laser]] với 100 model duy nhất; ghi phương pháp chọn roster, mã G&G, OEM cầu nối, vùng/chip/yield và quy tắc CSKH. Tạo [[Nguồn xác minh hộp mực G&G và mã OEM cho roster laser]] lưu URL G&G, tài liệu hãng máy và nguồn phân phối Việt Nam. Không sửa Excel bảng giá hoặc nội dung YSS.

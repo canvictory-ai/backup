@@ -89,3 +89,12 @@ Catalogue of Wiki files (reconstructed from the current directory listing). Desc
 - [[Tài liệu hãng - kiểm soát ra vào UniFi Access]] - Tài liệu chính thức đã rà soát ngày 2026-12-04.
 - [[Tài liệu hãng - Google Home và Matter]] - Tài liệu chính thức đã rà soát ngày 2026-12-04.
 - [[Tài liệu hãng - Windows và Microsoft 365]] - Tài liệu chính thức đã rà soát ngày 2026-12-04.
+
+## Tự học
+- [[Xác nhận đơn khách hàng]] - Chỉ xác nhận đơn khi khách thể hiện rõ ý định mua và thông tin cần thiết đã đầy
+- [[Ghi nhận đơn từ nhóm Zalo]] - Khi khách chốt mặt hàng và số lượng trong nhóm Zalo, ghi nhận đơn ngay, kể cả kh
+## Tương thích hộp mực laser - roster 100 model
+
+- [[Mã hộp mực thay thế cho 100 model máy in laser]] - Danh sách đúng 100 model laser, mã thay thế G&G, mã OEM cầu nối và quy tắc vùng/chip/CSKH. [[Nguồn xác minh hộp mực G&G và mã OEM cho roster laser]]
+- [[Nguồn xác minh hộp mực G&G và mã OEM cho roster laser]] - URL G&G, tài liệu hãng máy và nhà phân phối Việt Nam, truy cập 2026-12-04.
+

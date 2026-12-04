@@ -59,9 +59,86 @@
    "source": "owner",
    "status": "active",
    "text": "Khi trả lời khách hàng trong nhóm Zalo: trả lời thẳng câu khách hỏi, tự nhiên và ngắn gọn; xưng mình là Em, gọi khách là Anh/Chị; không gửi đoạn suy nghĩ/tư duy và không đính kèm link nguồn tra cứu."
+  },
+  {
+   "created_at": 1796385871.2930322,
+   "kind": "method",
+   "revoke_reason": "owner_chat",
+   "revoked_at": 1796387594.9723778,
+   "revoked_by": "owner",
+   "scope": "*",
+   "source": "owner",
+   "status": "revoked",
+   "text": "Chỉ xác nhận đơn khi khách chốt rõ và đã cung cấp đủ thông tin cần thiết; nếu còn thiếu thì hỏi bổ sung, chưa xác nhận đơn."
+  },
+  {
+   "created_at": 1796387238.1269984,
+   "kind": "method",
+   "revoke_reason": "owner_chat",
+   "revoked_at": 1796387595.0033958,
+   "revoked_by": "owner",
+   "scope": "*",
+   "source": "owner",
+   "status": "revoked",
+   "text": "Ưu tiên chốt đơn: nếu khách muốn mua mặt hàng chưa có trong báo giá hoặc chưa được báo giá, vẫn tiếp tục thu thập thông tin và xử lý để chốt; không tự đặt giá hay điều kiện chưa được xác nhận, và chỉ xác nhận cuối cùng khi đủ thông tin."
+  },
+  {
+   "created_at": 1796387595.0576253,
+   "kind": "method",
+   "revoke_reason": "",
+   "revoked_at": null,
+   "revoked_by": "",
+   "scope": "*",
+   "source": "owner",
+   "status": "active",
+   "text": "Khi khách chốt rõ mặt hàng và số lượng, ghi nhận đơn ngay, không chờ xác nhận giá; nếu giá hoặc điều kiện chưa rõ thì đánh dấu chờ xác nhận và xử lý tiếp, tuyệt đối không tự đoán hay báo giá chưa được xác minh."
+  },
+  {
+   "created_at": 1796387735.9399912,
+   "kind": "method",
+   "revoke_reason": "",
+   "revoked_at": null,
+   "revoked_by": "",
+   "scope": "*",
+   "source": "owner",
+   "status": "active",
+   "text": "Khi ghi nhận đơn trong nhóm Zalo, không cần hỏi địa điểm, thời gian hay thông tin riêng của khách; xem mỗi nhóm là một đơn vị khách quen và ghi nhận theo nội dung đơn trong nhóm."
+  },
+  {
+   "created_at": 1796395152.6993458,
+   "kind": "method",
+   "revoke_reason": "",
+   "revoked_at": null,
+   "revoked_by": "",
+   "scope": "*",
+   "source": "owner",
+   "status": "active",
+   "text": "Khi khách hỏi giá theo model máy hoặc cách gọi khác thay vì đúng tên hàng trong bảng giá, chủ động suy luận kỹ thuật và đối chiếu mặt hàng tương thích trong Bảng giá bán buôn; ví dụ hộp mực cho Canon 2900 đối chiếu mã HP 12A. Chỉ báo giá khi mối liên hệ đủ chắc, không đoán khi còn nghi vấn."
+  },
+  {
+   "created_at": 1796395402.4709494,
+   "kind": "method",
+   "revoke_reason": "owner_chat",
+   "revoked_at": 1796395476.7812274,
+   "revoked_by": "owner",
+   "scope": "*",
+   "source": "owner",
+   "status": "revoked",
+   "text": "Khi khách ở Việt Nam hỏi hộp mực theo model máy, ưu tiên suy luận và trả lời bằng mã thay thế thông dụng trong nước, rồi tra giá theo mã đó trong Bảng giá bán buôn; mã OEM/theo máy chỉ nêu thêm khi cần hoặc khách hỏi. Ví dụ Canon 251dw: mã thay thế HP 05A, 130.000 đồng theo bảng; 719/719H là mã cart"
+  },
+  {
+   "created_at": 1796395476.8157175,
+   "kind": "method",
+   "revoke_reason": "",
+   "revoked_at": null,
+   "revoked_by": "",
+   "scope": "*",
+   "source": "owner",
+   "status": "active",
+   "text": "Khi báo giá hoặc tư vấn máy in cho khách, chỉ nêu mã hộp mực thay thế thông dụng trong nước; không nêu mã OEM/theo máy. Có thể dùng thông tin OEM nội bộ để đối chiếu, nhưng câu trả lời khách chỉ ghi mã thay thế và giá trong Bảng giá bán buôn. Chỉ áp dụng mapping thay thế khi đủ căn cứ; không chắc th"
   }
  ],
  "presentation": [],
- "updated": "2026-12-04T06:24:57Z",
+ "updated": "2026-12-04T14:45:00Z",
  "version": 1
 }

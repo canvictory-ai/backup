@@ -2297,7 +2297,154 @@
           "msg": "done"
         }
       ]
+    },
+    {
+      "id": "t_9ba74d1a38f0",
+      "brain_root": "/brains/Brain Default",
+      "title": "Tra cứu mã hộp mực thay thế cho 100 model máy in phổ biến tại Việt Nam",
+      "intent": "Người dùng giao nhiệm vụ học và lưu toàn bộ mã hộp mực thay thế tương thích của 100 model máy in phổ biến đang lưu hành tại Việt Nam. Tiếp tục dùng wiki/index.md và các trang tương thích hiện có để tránh trùng. Chọn roster tập trung máy in laser dùng cartridge (vì phạm vi là hộp mực thay thế), ưu tiên model có mặt trong Bảng giá bán buôn và các dòng phổ biến/đang được bán hoặc gặp nhiều ở Việt Nam trên nhiều hãng. Ghi phương pháp chọn roster, tránh tuyên bố xếp hạng doanh số nếu không có dữ liệu. Với mỗi model, tra mã cartridge OEM chỉ để làm cầu nối nội bộ và ít nhất một mã thay thế thực tế dùng tại Việt Nam; chỉ xác nhận mapping khi có tài liệu hãng máy và nguồn chính hãng từ nhà sản xuất cartridge thay thế/catalog kỹ thuật đáng tin cậy. Ghi rõ khác biệt khu vực, chip, hậu tố, high-yield và các trường hợp model cùng tên khác cartridge; nếu không đủ căn cứ, thay model đó bằng model phổ biến khác có nguồn xác minh thay vì đoán. Tạo trang Wiki có bảng đúng 100 model + trang nguồn URL/ngày truy cập, cập nhật wiki/index.md và append wiki/log.md. Quy tắc khách hàng: trong câu trả lời báo giá/tư vấn chỉ nêu mã thay thế, không nêu OEM; báo giá chỉ từ Bảng giá bán buôn và nếu mã/giá chưa chắc thì không đoán. Không thay đổi Excel bảng giá hoặc làm việc với bảng giá YSS. Đọc lại file và kiểm tra link.",
+      "route": "auto",
+      "capability": "research",
+      "execution_mode": "full",
+      "priority": 2,
+      "status": "done",
+      "needs_approval": false,
+      "block_kind": "",
+      "block_reason": "",
+      "created_by": "chat",
+      "chat_id": "web:8914475cbb74426ebc11210134e782e7",
+      "idempotency_key": "",
+      "attempts": 1,
+      "max_attempts": 3,
+      "claimed_by": "",
+      "claim_expires_at": 0.0,
+      "not_before": 0.0,
+      "last_heartbeat_at": 1796397506.0809348,
+      "current_run_id": "",
+      "result": "Đã thấy trong Wiki có sẵn mapping và cảnh báo quan trọng về mã theo vùng, hậu tố, chip và model rút gọn. G&G có catalog tra từng SKU, trong đó mỗi trang nêu mã thay thế, mã OEM làm cầu nối, danh sách model, vùng/chip; mình đang lấy danh sách này để chọn 100 model có thể kiểm chứng thay vì lấp danh sách bằng suy đoán.\nDanh sách catalog đủ rộng để lập roster 100 model mà không cần nhân bản tên. Mình đang khóa bảng theo model riêng lẻ, ghi riêng mã thay thế G&G và mã OEM cầu nối, đồng thời gắn cảnh báo ở các nhóm có mã theo vùng hoặc thông tin chip để không biến catalog toàn cầu thành cam kết lắp vừa mọi máy nhập khẩu.\nĐã tạo roster **đúng 100 model duy nhất** và lưu các mapping G&G, mã OEM cầu nối, vùng, chip và yield trong [[Mã hộp mực thay thế cho 100 model máy in laser]]. Đã tạo trang URL và ngày truy cập [[Nguồn xác minh hộp mực G&G và mã OEM cho roster laser]], cập nhật `wiki/index.md` và ghi nhật ký trong `wiki/log.md`.\n\nĐã đọc lại các trang, đếm 100 dòng liên tiếp và kiểm tra wikilink trong hai trang mới. Không sửa Excel bảng giá hoặc nội dung YSS. Với máy nhập khẩu hoặc mã OEM theo vùng, trang yêu cầu đối chiếu tem máy và chip trước khi tư vấn; giá chỉ tra từ [[Bang gia ban buon]]. Hai nguồn bị chặn khi kiểm tra trực tiếp bằng HTTP (403/429), nhưng đã được tra cứu và ghi lại URL trong trang nguồn.",
+      "created_at": 1796395803.1019533,
+      "updated_at": 1796397506.0809348,
+      "lane": "",
+      "team_id": "",
+      "team_seq": 0,
+      "team_prio": null,
+      "team_rev": 0,
+      "assignee_key": "",
+      "coordinator_key": "",
+      "source_ref": "",
+      "acceptance_ready": 0,
+      "acceptance_revision": 0,
+      "acceptance_contract_version": 0,
+      "metadata": {
+        "acceptance_fixed": [
+          "Trang Wiki có danh sách đúng 100 model máy in laser dùng hộp mực, không trùng và có cách chọn/giới hạn về mức độ phổ biến.",
+          "Mỗi model có ít nhất một mã hộp mực thay thế tương thích được xác minh bằng nguồn và ghi rõ khu vực/biến thể; nếu không xác minh được thì thay model bằng model khác có nguồn, không để mapping đoán.",
+          "Trang có hướng dẫn dùng cho CSKH: khách chỉ thấy mã thay thế, còn giá tra từ Bảng giá bán buôn; trường hợp không chắc đánh dấu nội bộ, không đoán giá.",
+          "Đã cập nhật và đọc lại wiki/index.md, wiki/log.md, trang tổng hợp và trang nguồn; không sửa Bảng giá YSS hay Excel bảng giá."
+        ],
+        "acceptance": [
+          "Trang Wiki có danh sách đúng 100 model máy in laser dùng hộp mực, không trùng và có cách chọn/giới hạn về mức độ phổ biến.",
+          "Mỗi model có ít nhất một mã hộp mực thay thế tương thích được xác minh bằng nguồn và ghi rõ khu vực/biến thể; nếu không xác minh được thì thay model bằng model khác có nguồn, không để mapping đoán.",
+          "Trang có hướng dẫn dùng cho CSKH: khách chỉ thấy mã thay thế, còn giá tra từ Bảng giá bán buôn; trường hợp không chắc đánh dấu nội bộ, không đoán giá.",
+          "Đã cập nhật và đọc lại wiki/index.md, wiki/log.md, trang tổng hợp và trang nguồn; không sửa Bảng giá YSS hay Excel bảng giá."
+        ],
+        "specifier": "ai",
+        "qa": [
+          {
+            "q": "Bạn có chấp nhận dùng catalog tương thích toàn cầu của G&G kết hợp nguồn nhà phân phối Việt Nam xác nhận mã G&G đang lưu hành, hay cần nguồn bán tại Việt Nam cho từng mã thay thế trong danh sách 100 model?",
+            "asked_at": 1796396325.5991232,
+            "progress": "Tôi sẽ rà `wiki/index.md` và các trang tương thích hiện có trước, rồi lập roster 100 model laser theo tài liệu hãng máy và catalog chính hãng của nhà sản xuất hộp mực thay thế. Sau đó tôi sẽ tạo trang tổng hợp, trang nguồn, cập nhật chỉ mục và nhật ký, rồi đọc lại để kiểm đếm và kiểm tra wikilink.\n[[NEEDS_INPUT]] Bạn có chấp nhận dùng catalog tương thích toàn cầu của G&G kết hợp nguồn nhà phân phối Việt Nam xác nhận mã G&G đang lưu hành, hay cần nguồn bán tại Việt Nam cho từng mã thay thế trong danh sách 100 model?",
+            "a": "chấp nhận",
+            "answered_at": 1796396360.7553422,
+            "by": "owner"
+          }
+        ],
+        "execution_mode": "full",
+        "tool_calls": [
+          "command_execution",
+          "command_execution",
+          "command_execution",
+          "command_execution",
+          "command_execution",
+          "command_execution",
+          "command_execution",
+          "command_execution",
+          "command_execution",
+          "command_execution",
+          "command_execution",
+          "command_execution",
+          "command_execution",
+          "command_execution",
+          "command_execution",
+          "command_execution",
+          "command_execution",
+          "command_execution",
+          "command_execution",
+          "command_execution",
+          "command_execution",
+          "command_execution"
+        ],
+        "provider": "openai-oauth",
+        "model": "gpt-6-luna",
+        "route": "auto",
+        "capability": "research",
+        "acceptance_check": "ai",
+        "run_seconds": 914
+      },
+      "artifacts": [
+        {
+          "type": "file",
+          "path": "wiki/index.md"
+        },
+        {
+          "type": "file",
+          "path": "wiki/log.md"
+        }
+      ],
+      "deps": [],
+      "log": [
+        {
+          "ts": "2026-12-04 14:50",
+          "msg": "created by chat"
+        },
+        {
+          "ts": "2026-12-04 14:50",
+          "msg": "claimed by worker:7:6a5a52d7"
+        },
+        {
+          "ts": "2026-12-04 14:50",
+          "msg": "capability=research"
+        },
+        {
+          "ts": "2026-12-04 14:50",
+          "msg": "claimed by worker:7:b9ed76b6"
+        },
+        {
+          "ts": "2026-12-04 14:58",
+          "msg": "Bạn có chấp nhận dùng catalog tương thích toàn cầu của G&G kết hợp nguồn nhà phân phối Việt Nam xác nhận mã G&G đang lưu hành, hay cần nguồn bán tại Việt Nam cho từng mã thay thế trong danh sách 100 model?"
+        },
+        {
+          "ts": "2026-12-04 14:59",
+          "msg": "chấp nhận"
+        },
+        {
+          "ts": "2026-12-04 14:59",
+          "msg": "claimed by worker:7:3d45e7f5"
+        },
+        {
+          "ts": "2026-12-04 15:03",
+          "msg": "Máy chủ khởi động lại giữa chừng, việc sẽ tự chạy lại."
+        },
+        {
+          "ts": "2026-12-04 15:03",
+          "msg": "claimed by worker:7:3efcab58"
+        },
+        {
+          "ts": "2026-12-04 15:18",
+          "msg": "done"
+        }
+      ]
     }
   ],
-  "updated": 1796362344.275491
+  "updated": 1796397506.1405103
 }
