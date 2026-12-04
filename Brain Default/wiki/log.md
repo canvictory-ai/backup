@@ -600,3 +600,36 @@ Bổ sung hướng dẫn xem video đính kèm khi khách hỏi lỗi và trả 
 ## [2026-12-03] create | Hợp đồng kinh tế mua bán Khánh Vy
 
 - Tạo hợp đồng Word `HĐKT/2026-02/VIC-KHV` cho Công ty Cổ phần Phát triển Dịch vụ Thương mại Khánh Vy theo hóa đơn thay thế 1C26TMS số 00000033, thay hóa đơn số 00000032. Giá trị tiền hàng 13.982.278 đồng, VAT 1.118.582 đồng, tổng thanh toán 15.100.860 đồng; ngày ký và thời gian giao hàng để `...`. Cập nhật sổ số văn bản và sổ theo dõi hợp đồng. [[Sổ Theo Dõi Số Văn Bản Victory]] [[So theo doi hop dong Victory]]
+
+## [2026-12-03] update | Gộp mức giá trong bảng giá bán buôn
+
+- Xóa cột phân loại giá khỏi [[Bang gia ban buon]] và bảng Excel nguồn. Các mức giá hiện nằm trong một danh mục chung; bảng giá YSS vẫn tách riêng.
+
+## [2026-12-03] update | Mã hộp mực và linh kiện Canon LBP2900
+
+- Bổ sung Canon Cartridge 303/703 theo thị trường từ các trang chính thức Canon; ghi các mã hàng linh kiện Victory có mô tả liên quan LBP2900 và nêu rõ giới hạn của bảng giá về mã OEM. [[Tương thích hộp mực HP và Canon đã tra cứu]] [[Nguồn Canon LBP2900 - mã hộp mực 303 và 703]]
+
+
+## [2026-12-04] create | Báo giá ổ cứng và RAM Artiverse Apparel
+
+- Lập VIC-130-2026 cho Công ty TNHH Artiverse Apparel, mỗi mặt hàng số lượng 1, VAT 8%, có ảnh ba sản phẩm đã thu nhỏ; tên Kingston A400 và RAM Kingmax theo danh mục. Samsung 870 500GB được xác định là 870 EVO 500GB theo trang sản phẩm Samsung. Tiền hàng 11.000.000 đồng, VAT 880.000 đồng, tổng 11.880.000 đồng. [[Sổ Theo Dõi Số Văn Bản Victory]] [[Danh Mục Hàng Hóa Dịch Vụ]]
+
+
+## [2026-12-04] create | Biên bản bàn giao Artiverse Apparel Yên Lư
+
+- Lập biên bản Word `BBBGNT/2026-31/VIC-AYL` theo phiếu xuất kho trong ảnh, cho Công ty TNHH Artiverse Apparel - Chi nhánh Yên Lư; gồm Công tắc Datic Basic, Bộ điều khiển trung tâm WR-730 Music và máy chấm công ZKTeco Senseface 2A, mỗi loại 1 cái. MST và địa chỉ theo danh sách khách hàng; ngày bàn giao để trống. [[Sổ Theo Dõi Số Văn Bản Victory]] [[bien-ban/Bien ban ban giao BBBGNT 2026-31 VIC-AYL Artiverse Apparel Yen Lu PO 66218806]]
+
+
+## [2026-12-04] create | Phiếu xuất kho Artiverse Apparel Yên Lư
+
+- Lập phiếu Word `PXK-VIC-2026-014` cho Công ty TNHH Artiverse Apparel - Chi nhánh Yên Lư, theo PO 66218806; gồm 3 mặt hàng, tổng thành tiền 8.650.000 đồng trước VAT. Ngày lập để trống theo yêu cầu; địa chỉ và MST lấy từ danh sách khách hàng. [[Sổ Theo Dõi Số Văn Bản Victory]] [[Mẫu Phiếu Xuất Kho Kiêm Bàn Giao Hàng Hóa Victory]] [[bien-ban/Phieu xuat kho PXK-VIC-2026-014 Artiverse Apparel Yen Lu PO 66218806]]
+
+
+## [2026-12-04] create | Báo giá máy in tem TSC Viet Glory
+
+- Tạo VIC-131-2026 cho Công ty TNHH Viet Glory, máy in tem nhãn mã vạch TSC MH361T, số lượng 1, đơn giá người dùng cung cấp 46.800.000 đồng, VAT 8%, có ảnh sản phẩm đã thu nhỏ. Tổng tiền hàng 46.800.000 đồng, VAT 3.744.000 đồng, tổng thanh toán 50.544.000 đồng. [[Sổ Theo Dõi Số Văn Bản Victory]]
+
+
+## [2026-12-04] update | Bổ sung bảo hành VIC-131-2026
+
+- Thêm dưới tên máy TSC MH361T: bảo hành máy 24 tháng; đầu in 12 tháng hoặc 1,2 triệu inches, tùy điều kiện nào đến trước; Adapter 12 tháng. Giá và các nội dung khác giữ nguyên. [[Sổ Theo Dõi Số Văn Bản Victory]]

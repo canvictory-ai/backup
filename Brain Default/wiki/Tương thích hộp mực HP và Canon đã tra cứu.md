@@ -3,7 +3,7 @@ type: wiki
 status: active
 tags: [wiki, may-in, hop-muc]
 created: 2026-10-23
-updated: 2026-10-23
+updated: 2026-12-03
 source: []
 ---
 
@@ -27,6 +27,16 @@ Danh sách dưới đây là các họ máy chính tương thích với mã hộ
 
 - **070:** Canon LBP240 series và MF460 series; giá đã lưu phân biệt có chip/không chip. [[Nguồn hãng về tương thích hộp mực]]
 - **337:** Canon LBP151dw và imageCLASS MF210/MF220/MF230/MF240 series. [[Nguồn hãng về tương thích hộp mực]]
+- **LBP2900/2900i:** Canon Hong Kong liệt kê Cartridge 303; Canon Đức và Ireland liệt kê Canon 703 cho i-SENSYS LBP2900. Tên mã thay đổi theo thị trường; đối chiếu tem máy/hộp mực trước khi đặt hàng. [[Nguồn Canon LBP2900 - mã hộp mực 303 và 703]]
+
+### Mã hàng linh kiện trong danh mục Victory có ghi liên quan Canon 2900
+
+- `VT00188`: trống in HP12A/303, mô tả tương thích HP 1010/Canon 2900.
+- `VT02882`: gạt mực H1010/2900, mô tả mã 12A/EP303.
+- `VT317`: trục từ HP12A/303/35A, mô tả các model HP1010/LBP2900/3000.
+- `VT612`: mực in 1010 loại 140g, mô tả dùng cho Canon 2900/223dw/226dw. Đây là mực nạp, không phải mã cartridge. [[Danh mục Hàng Hóa Dịch Vụ]]
+
+Bảng giá bán buôn hiện lưu tên một số linh kiện Canon 2900 nhưng không có mã linh kiện OEM cho chúng. Không suy ra mã OEM chỉ từ tên linh kiện.
 
 ## Mâu thuẫn
 

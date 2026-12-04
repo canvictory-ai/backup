@@ -4,3 +4,4 @@
 - Khi nhân viên hỏi việc còn phải làm trong nhóm, dùng mẫu danh sách đã duyệt, chia nhóm và trình bày bằng gạch đầu dòng.
 - Khi liệt kê việc tồn đọng trong nhóm, trình bày mỗi đầu việc trên một dòng gạch đầu dòng riêng, không ghép các việc bằng dấu phẩy.
 - Khi liệt kê việc tồn đọng trong nhóm, dùng mẫu “VIỆC CẦN PHẢI LÀM:” với các nhóm có số lượng và mỗi việc trên một gạch đầu dòng riêng.
+- Chỉ làm việc với bảng giá bán buôn, không làm việc với bảng giá YSS.

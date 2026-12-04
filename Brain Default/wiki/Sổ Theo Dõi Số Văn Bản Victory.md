@@ -3,7 +3,7 @@ type: wiki
 status: active
 tags: [wiki, vận-hành, đánh-số, Victory]
 created: 2026-11-21
-updated: 2026-12-03
+updated: 2026-12-04
 source: [[memory/facts/chuan-hoa-lap-ho-so-victory]]
 ---
 
@@ -13,9 +13,9 @@ Sổ theo dõi số đã phát hành để tra số kế tiếp, tránh trùng. 
 
 | Loại văn bản | Quy tắc | Số gần nhất đã xác minh | Số tiếp theo | Ghi chú |
 |---|---|---:|---:|---|
-| Báo giá Victory năm 2026 | `VIC-NNN-2026` | 129 | 130 | Lập VIC-129-2026 cho Công ty TNHH Genesis Sports Technology ngày 03/12/2026. |
-| Phiếu xuất kho Victory năm 2026 | `PXK-VIC-2026-NNN` | 013 | 014 | Cấp cho Artiverse Knit theo báo giá VIC-117-2026 ngày 24/11/2026. |
-| Biên bản bàn giao hàng hóa | `BBBGNT/YYYY-NN/VIC-ABC` | `BBBGNT/2026-30/VIC-TVH` | `BBBGNT/2026-31/VIC-ABC` | Số 20–30 cho Hộ kinh doanh Trần Vĩnh Hải 61, mỗi số ứng với một hóa đơn trong lô 11 hóa đơn người dùng cung cấp; ngày bàn giao để `...`. |
+| Báo giá Victory năm 2026 | `VIC-NNN-2026` | 131 | 132 | Lập VIC-131-2026 cho Công ty TNHH Viet Glory ngày 04/12/2026. |
+| Phiếu xuất kho Victory năm 2026 | `PXK-VIC-2026-NNN` | 014 | 015 | Cấp PXK-VIC-2026-014 cho Công ty TNHH Artiverse Apparel - Chi nhánh Yên Lư theo PO 66218806. |
+| Biên bản bàn giao hàng hóa | `BBBGNT/YYYY-NN/VIC-ABC` | `BBBGNT/2026-31/VIC-AYL` | `BBBGNT/2026-32/VIC-ABC` | Số 31 cho Công ty TNHH Artiverse Apparel - Chi nhánh Yên Lư, theo phiếu xuất kho PO 66218806; ngày bàn giao để trống theo mẫu. |
 | Hợp đồng mua bán | `HĐKT/YYYY-NN/VIC-ABC` | `HĐKT/2026-02/VIC-KHV` | `HĐKT/2026-03/VIC-ABC` | Cấp cho Công ty Cổ phần Phát triển Dịch vụ Thương mại Khánh Vy theo hóa đơn thay thế 1C26TMS số 00000033 ngày 03/12/2026. |
 | Hợp đồng nguyên tắc | `HĐNT/YYYY-NN/VIC-ABC` | `HĐNT/2026-01/VIC-TVH` | `HĐNT/2026-02/VIC-ABC` | Hộ kinh doanh Trần Vĩnh Hải 61; hạn mức tín dụng 200.000.000 đồng theo mẫu hiện hành. |
 | Phiếu nhập kho | `PNK-VIC-YYYY-NNN` | Chưa phát hành theo quy tắc mới | `PNK-VIC-2026-001` | Dãy riêng theo năm, tăng từ 001. |

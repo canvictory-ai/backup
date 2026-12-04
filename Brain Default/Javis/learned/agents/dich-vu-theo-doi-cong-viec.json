@@ -1,0 +1,34 @@
+{
+ "agent": {
+  "slug": "dich-vu-theo-doi-cong-viec"
+ },
+ "judge": {},
+ "kind": "agent",
+ "lessons": [
+  {
+   "created_at": 1796344283.864556,
+   "kind": "method",
+   "revoke_reason": "",
+   "revoked_at": null,
+   "revoked_by": "",
+   "scope": "*",
+   "source": "owner",
+   "status": "active",
+   "text": "Khi khách hỏi giá trong nhóm Zalo, tra và sử dụng Bảng giá bán buôn; không dùng bảng giá YSS."
+  },
+  {
+   "created_at": 1796353962.2654057,
+   "kind": "method",
+   "revoke_reason": "",
+   "revoked_at": null,
+   "revoked_by": "",
+   "scope": "*",
+   "source": "owner",
+   "status": "active",
+   "text": "Khi tư vấn giá trong nhóm Zalo, chỉ trả lời mức giá có căn cứ chắc chắn từ Bảng giá bán buôn; nếu không biết chắc thì im lặng, không đoán."
+  }
+ ],
+ "presentation": [],
+ "updated": "2026-12-04T03:14:56Z",
+ "version": 1
+}

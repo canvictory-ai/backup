@@ -8,6 +8,7 @@
 - [Mẫu phiếu xuất kho kiêm bàn giao Victory](facts/mau-phieu-xuat-kho-victory.md) - Mẫu A4 dọc theo phong cách báo giá Victory; tiêu đề 15 pt một dòng, bảng 8 cột, header xanh chữ trắng, ký tên đặt đúng vị trí; số gần nhất 012, tiếp theo 013.
 - [Mẫu phiếu nhập kho kiêm kiểm nhận Victory](facts/mau-phieu-nhap-kho-kiem-kiem-nhan-victory.md) - Mẫu chuẩn duy nhất, A4 dọc tông xanh; đầu trang hai phía, tiêu đề giữa; tách số lượng chứng từ/thực nhận, ghi tình trạng và chênh lệch.
 > Index of Javis's long-term memory. One line = one memory, pointing to a file in `facts/`.
+- [Chỉ làm việc với bảng giá bán buôn](facts/chi-chi-lam-bang-gia-ban-buon.md) - Không chỉnh sửa, gộp, xóa hoặc cập nhật bảng giá YSS.
 > This file is loaded at the start of every question so Javis remembers the context.
 
 - [Thông tin Công ty Victory Việt Nam](facts/thong-tin-cong-ty-victory-viet-nam.md) - Thông tin nhận diện, liên hệ và thanh toán do người dùng cung cấp.
@@ -252,3 +253,5 @@
 - [Báo giá Viet Glory sửa đầu in LQ2190](facts/bao-gia-viet-glory-sua-dau-in-lq2190.md) - Báo giá VIC-128-2026 được yêu cầu cập nhật giá 2.000.000 đồng và bảo hành 6 tháng.
 - [Hợp đồng Khánh Vy HĐKT/2026-02/VIC-KHV](facts/hop-dong-khanh-vy-hdkt-2026-02.md) - Hợp đồng kinh tế Khánh Vy lập theo hóa đơn thay thế số 00000033.
 - [Tra thông tin công ty có sẵn khi chăm sóc khách](facts/tra-thong-tin-cong-ty-co-san-khi-cham-soc-khach.md) - Khi hỗ trợ khách, dùng thông tin công ty đã lưu trong vault; người dùng xác nhận thông tin cơ bản hiện có là đủ.
+- [Tra giá bán buôn khi khách hỏi trong nhóm Zalo](facts/gia-khach-hoi-trong-nhom-zalo.md) - Khi khách hỏi giá trong nhóm Zalo, tra Bảng giá bán buôn.
+- [Chỉ trả lời giá trên Zalo khi chắc chắn](facts/gia-zalo-chi-tra-loi-khi-chac-chan.md) - Khi khách hỏi giá trong nhóm Zalo, nếu chưa chắc chắn thì im lặng.

@@ -55,3 +55,8 @@ Catalogue of Wiki files (reconstructed from the current directory listing). Desc
 
 - [[Bang gia ban buon]] - Bảng giá bán buôn dùng chung, đồng bộ từ Excel nguồn.
 - [[Bang Gia San Pham YSS]] - Bảng giá riêng dành cho YSS.
+
+## Tương thích hộp mực
+
+- [[Tương thích hộp mực HP và Canon đã tra cứu]] - Các mã cartridge và model tương thích, gồm Canon 303/703 cho LBP2900 theo thị trường.
+- [[Nguồn Canon LBP2900 - mã hộp mực 303 và 703]] - Trang chính thức Canon Hong Kong, Đức và Ireland về mã cartridge cho LBP2900.
