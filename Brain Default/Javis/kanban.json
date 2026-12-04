@@ -2203,7 +2203,101 @@
           "msg": "done -> archived: đã kết thúc quá 3 ngày"
         }
       ]
+    },
+    {
+      "id": "t_c1ea54c6821d",
+      "brain_root": "/brains/Brain Default",
+      "title": "Hoàn tất đối chiếu tương thích cho Bảng giá bán buôn",
+      "intent": "Tiếp tục nhiệm vụ người dùng đã giao: tra cứu và tổng hợp TOÀN BỘ quan hệ liên quan của các mặt hàng máy in, hộp mực, vật tư và linh kiện có giá trong Bảng giá bán buôn. Dùng file Excel Bang_gia_ban_buon.xlsx làm danh sách chuẩn, chỉ tập trung bảng giá bán buôn, tuyệt đối không đọc/sửa/làm việc với bảng giá YSS. Ưu tiên nguồn chính hãng (Canon, HP, Epson hoặc tài liệu OEM/service parts chính thức); với mã tương thích thay thế của hãng thứ ba, ghi rõ loại nguồn và không khẳng định như mã OEM. Rà từng model máy in được bán và từng dòng vật tư/linh kiện máy in có giá: cartridge theo máy và vùng thị trường, mã cartridge thay thế; trống, gạt mực, gạt từ, trục từ, trục cao su/PCR, cụm mực/trống, cụm sấy, main và linh kiện máy in có model/mã trong danh sách. Chỉ ghi mapping có nguồn; nếu không xác minh được, ghi cần xác minh và không đoán. Mở rộng trang wiki/Tương thích máy in và vật tư trong Bảng giá bán buôn.md, tạo/cập nhật trang nguồn có URL + ngày truy cập, cập nhật wiki/index.md và append wiki/log.md. Không sửa giá, nguồn Excel, hoặc các trang YSS. Đọc lại các file và xác minh mọi wikilink mới.",
+      "route": "auto",
+      "capability": "research",
+      "execution_mode": "full",
+      "priority": 2,
+      "status": "done",
+      "needs_approval": false,
+      "block_kind": "",
+      "block_reason": "",
+      "created_by": "chat",
+      "chat_id": "web:8914475cbb74426ebc11210134e782e7",
+      "idempotency_key": "",
+      "attempts": 1,
+      "max_attempts": 3,
+      "claimed_by": "",
+      "claim_expires_at": 0.0,
+      "not_before": 0.0,
+      "last_heartbeat_at": 1796362344.2183166,
+      "current_run_id": "",
+      "result": "Đã rà soát **106 dòng máy in, hộp mực, vật tư và linh kiện** trong 113 dòng giá; mỗi model hoặc dòng hàng hiện có mapping kèm nguồn, hoặc được ghi rõ là cần xác minh. Bảy dòng ngoài phạm vi máy in được loại khỏi phần đối chiếu.\n\n- Mở rộng [[Tương thích máy in và vật tư trong Bảng giá bán buôn]].\n- Tạo [[Nguồn hãng cartridge cho model máy bán buôn]] và [[Nguồn đối chiếu bên thứ ba cho cartridge máy in bán buôn]]. Các mã từ catalog bên thứ ba được phân biệt rõ với xác nhận OEM. Các nguồn có URL và ngày truy cập.\n- Cập nhật [[wiki/index.md]] và append-only [[wiki/log.md]].\n- Đọc lại các trang đã sửa và xác minh wikilink tới nguồn mới. Không sửa Excel, giá hay nội dung YSS.",
+      "created_at": 1796361880.1310475,
+      "updated_at": 1796362344.2183166,
+      "lane": "",
+      "team_id": "",
+      "team_seq": 0,
+      "team_prio": null,
+      "team_rev": 0,
+      "assignee_key": "",
+      "coordinator_key": "",
+      "source_ref": "",
+      "acceptance_ready": 0,
+      "acceptance_revision": 0,
+      "acceptance_contract_version": 0,
+      "metadata": {
+        "acceptance_fixed": [
+          "Có rà soát toàn bộ model máy in và các dòng hộp mực/vật tư/linh kiện liên quan trong Bang_gia_ban_buon.xlsx; mỗi dòng/model được gắn mapping có nguồn hoặc trạng thái cần xác minh.",
+          "Mọi mapping cụ thể đều có nguồn liên kết trong thân wiki; vùng/thế hệ/biến thể được phân biệt khi nguồn nêu.",
+          "Đã cập nhật và đọc lại trang wiki tổng hợp, wiki/index.md và append wiki/log.md; wikilink nội bộ tới các nguồn vừa thêm không bị gãy.",
+          "Không thay đổi giá, file Excel nguồn, hoặc bất kỳ nội dung nào của Bảng giá YSS."
+        ],
+        "acceptance": [
+          "Có rà soát toàn bộ model máy in và các dòng hộp mực/vật tư/linh kiện liên quan trong Bang_gia_ban_buon.xlsx; mỗi dòng/model được gắn mapping có nguồn hoặc trạng thái cần xác minh.",
+          "Mọi mapping cụ thể đều có nguồn liên kết trong thân wiki; vùng/thế hệ/biến thể được phân biệt khi nguồn nêu.",
+          "Đã cập nhật và đọc lại trang wiki tổng hợp, wiki/index.md và append wiki/log.md; wikilink nội bộ tới các nguồn vừa thêm không bị gãy.",
+          "Không thay đổi giá, file Excel nguồn, hoặc bất kỳ nội dung nào của Bảng giá YSS."
+        ],
+        "specifier": "ai",
+        "route": "auto",
+        "capability": "research",
+        "execution_mode": "full",
+        "tool_calls": [
+          "command_execution",
+          "command_execution",
+          "command_execution",
+          "command_execution",
+          "command_execution",
+          "command_execution",
+          "command_execution",
+          "command_execution"
+        ],
+        "provider": "openai-oauth",
+        "model": "gpt-6-luna",
+        "acceptance_check": "ai",
+        "run_seconds": 450
+      },
+      "artifacts": [],
+      "deps": [],
+      "log": [
+        {
+          "ts": "2026-12-04 05:24",
+          "msg": "created by chat"
+        },
+        {
+          "ts": "2026-12-04 05:24",
+          "msg": "claimed by worker:7:8fdb09bd"
+        },
+        {
+          "ts": "2026-12-04 05:24",
+          "msg": "capability=research"
+        },
+        {
+          "ts": "2026-12-04 05:24",
+          "msg": "claimed by worker:7:dff681b9"
+        },
+        {
+          "ts": "2026-12-04 05:32",
+          "msg": "done"
+        }
+      ]
     }
   ],
-  "updated": 1795844274.2495983
+  "updated": 1796362344.275491
 }

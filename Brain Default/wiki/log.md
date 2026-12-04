@@ -633,3 +633,61 @@ Bổ sung hướng dẫn xem video đính kèm khi khách hỏi lỗi và trả 
 ## [2026-12-04] update | Bổ sung bảo hành VIC-131-2026
 
 - Thêm dưới tên máy TSC MH361T: bảo hành máy 24 tháng; đầu in 12 tháng hoặc 1,2 triệu inches, tùy điều kiện nào đến trước; Adapter 12 tháng. Giá và các nội dung khác giữ nguyên. [[Sổ Theo Dõi Số Văn Bản Victory]]
+
+
+## [2026-12-04] ingest | Bộ mẫu hợp đồng sửa chữa YSS
+
+- Chuyển hai tệp Word người dùng gửi thành nguồn Markdown đã xử lý; tạo mẫu hợp đồng dịch vụ sửa chữa và mẫu biên bản nghiệm thu/bàn giao sau sửa chữa dạng Word. Giữ điều khoản thanh toán 100% trong 30 ngày sau khi hoàn tất và nghiệm thu; để thời hạn công việc, bảo hành và dữ liệu giao dịch theo từng thỏa thuận. Sửa dẫn chiếu thanh toán từ Điều 4 thành Điều 3 để khớp cấu trúc nguồn. [[Mẫu Hợp Đồng Dịch Vụ Sửa Chữa YSS]] [[Nguon HDDV Sua Chua 2311 VIC]] [[Nguon Bien Ban Nghiem Thu 2311 VIC]]
+
+
+## [2026-12-04] create | Hợp đồng và nghiệm thu bảo trì camera Artiverse Apparel
+
+- Tạo hợp đồng dịch vụ Word và biên bản nghiệm thu theo hóa đơn GTGT 1C26TAA số 00000991 ngày 30/10/2026 cho Công ty TNHH Artiverse Apparel. Dịch vụ bảo trì, bảo dưỡng Camera, tiền hàng 3.500.000 đồng, VAT 280.000 đồng, tổng thanh toán 3.780.000 đồng. Điền đại diện Nguyễn Thị Hằng, Giám đốc nhà máy, theo giấy ủy quyền người dùng cung cấp. Số/ngày hợp đồng và ngày/kết quả nghiệm thu thực tế để `...`; biên bản nghiệm thu mang số `BBNTDV/2026-01/VIC-AAP`. [[Sổ Theo Dõi Số Văn Bản Victory]] [[Mẫu Hợp Đồng Dịch Vụ Sửa Chữa YSS]] [[hop-dong/Hop dong dich vu bao tri bao duong Camera Artiverse Apparel HD 00000991]] [[bien-ban/Bien ban nghiem thu bao tri bao duong Camera Artiverse Apparel HD 00000991]]
+
+
+## [2026-12-04] delete | Bộ mẫu sửa chữa YSS
+
+- Theo yêu cầu người dùng, xóa hai mẫu Word sửa chữa YSS, trang Wiki hướng dẫn và hai bản nguồn Markdown được tạo từ hồ sơ tham chiếu; gỡ khỏi mục lục và danh sách câu hỏi mở. Các hồ sơ giao dịch riêng không thuộc bộ mẫu này. [[Sổ Theo Dõi Số Văn Bản Victory]]
+
+## [2026-12-04] research | Tương thích máy in và vật tư trong Bảng giá bán buôn
+
+- Đọc nguồn Excel chuẩn và Wiki index; tạo trang tổng hợp mapping đã có căn cứ và ghi rõ các khoảng trống cần tra tiếp.
+- Bổ sung nguồn hãng HP về khác biệt mã cartridge theo khu vực, gồm lưu ý HP Laser MFP 136a dùng 112A tại Việt Nam; tạo nguồn Canon 057/070 cho LBP223dw, LBP226dw, LBP243dw và LBP246dw.
+- Không sửa giá hay bảng YSS. Còn phải tra mapping cho các model và mã vật tư/linh kiện còn lại trong danh mục. [[Tương thích máy in và vật tư trong Bảng giá bán buôn]] [[Nguồn hãng về tương thích hộp mực]] [[Nguồn Canon 057 và 070 model máy]]
+
+## [2026-12-04] research | Rà soát toàn bộ tương thích bảng giá bán buôn
+
+- Rà đủ 113 dòng dữ liệu trong sheet `Danh muc gia`; 106 dòng thuộc máy in, hộp mực, vật tư, cụm mực/trống và linh kiện máy in. Ghi mapping có nguồn theo model/vùng hoặc đánh dấu cần xác minh cho từng model và nhóm dòng vật tư/linh kiện. Bảy dòng ngoài phạm vi máy in là cáp quang, âm thanh, camera, phụ kiện máy tính và phần mềm.
+- Bổ sung nguồn chính hãng HP/Canon; ghi riêng cartridge khác vùng cho P1102, M15a, LBP6000, LBP6018, LBP251dw và LBP2900. Mã CRG-912 cho LBP3018 và 708/708H cho LBP3300 chỉ được ghi là đối chiếu catalog bên thứ ba, chưa xác nhận OEM.
+- Đọc lại trang tổng hợp, hai trang nguồn mới và Wiki index; kiểm tra wikilink mới. Không sửa Excel, giá hoặc trang/nội dung YSS. [[Tương thích máy in và vật tư trong Bảng giá bán buôn]] [[Nguồn hãng cartridge cho model máy bán buôn]] [[Nguồn đối chiếu bên thứ ba cho cartridge máy in bán buôn]]
+
+## [2026-12-04] ingest | Hướng dẫn cài đặt các mảng công nghệ mở rộng
+
+Tạo mục lục và 8 hướng dẫn nền cho điện thoại/tablet, POS và mã vạch, UPS, NAS, trình chiếu/phòng họp, kiểm soát ra vào/chấm công, nhà thông minh/IoT, Windows/Microsoft 365. Tách trang tài liệu hãng và ghi rõ giới hạn cần đối chiếu model/phiên bản, an toàn điện/khóa và backup. [[Cài đặt thiết bị công nghệ - phạm vi mở rộng]]
+
+## [2026-12-04] update | Luna học thêm cài đặt thiết bị công nghệ
+
+Mở rộng hướng dẫn vận hành và fact chuẩn để Luna tra cứu các nhóm thiết bị mới; phạm vi phản hồi kỹ thuật theo chỉ định của chủ vẫn được kiểm soát ở hướng dẫn agent. [[agents/luna-vu]] [[Cài đặt thiết bị công nghệ - phạm vi mở rộng]]
+
+## [2026-12-04] cập nhật | Đào sâu 8 mảng cài đặt công nghệ
+- Mở rộng tám trang hướng dẫn với khoanh vùng lỗi triển khai, xử lý, bảo mật và checklist nghiệm thu; bổ sung liên kết tài liệu chính thức hãng đã rà soát ngày 2026-12-04.
+- Cập nhật [[Cài đặt thiết bị công nghệ - phạm vi mở rộng]] và [[index]].
+- Tài liệu áp dụng ở mức nền; thao tác menu, cấu hình điện/khóa và firmware phải đối chiếu model/phiên bản cụ thể.
+
+## [2026-12-04] create | Bộ hồ sơ mua bán Avanta
+
+- Tạo hợp đồng mua bán Word `HĐKT/2026-03/VIC-AVA`, biên bản bàn giao Word `BBBGNT/2026-32/VIC-AVA` và phiếu xuất kho Word số `015` theo các mẫu hiện hành. Bên mua: Công ty Cổ phần Đầu tư và Xây dựng Avanta, MST 0601304108.
+- Hàng hóa theo hóa đơn GTGT ký hiệu 1C26TMS ngày 04/12/2026 gồm 4 dòng, tổng tiền hàng 47.600.000 đồng, VAT 3.808.000 đồng, tổng thanh toán 51.408.000 đồng. Ngày bàn giao để trống theo quy tắc; phiếu xuất kho lập ngày 04/12/2026.
+- Cập nhật [[Sổ Theo Dõi Số Văn Bản Victory]] và [[So theo doi hop dong Victory]].
+
+## [2026-12-04] create | Bốn phiếu xuất kho Artiverse Apparel - Chi nhánh Yên Lư
+
+- Lập phiếu xuất kho Word theo mẫu hiện hành cho bốn mã chứng từ HD041181, HD041449, HD041450 và HD041601; số phiếu lần lượt `PXK-VIC-2026-016` đến `PXK-VIC-2026-019`.
+- Dữ liệu hàng hóa, số lượng, đơn giá và thành tiền lấy từ bảng công nợ chi tiết khách hàng ngày 04/12/2026; bổ sung mô tả nhìn thấy trong ảnh người dùng gửi. Mã số thuế và địa chỉ lấy từ danh sách khách hàng chuẩn.
+- Tổng thành tiền lần lượt: 18.350.000 đồng; 18.550.000 đồng; 1.950.000 đồng; 110.000 đồng. Ngày lập phiếu 04/12/2026; thông tin người nhận chưa có để `...`. Cập nhật [[Sổ Theo Dõi Số Văn Bản Victory]].
+
+
+## [2026-12-04] create | Hợp đồng kinh tế mua bán Quỹ Tín dụng Nhân dân Hải Trung
+
+- Lập hợp đồng Word `HĐKT/2026-04/VIC-HTR` theo mẫu bán ra, tổng hợp 61 dòng hàng từ 11 hóa đơn GTGT ký hiệu 1C26TAA số 00000088–00001114. Tiền hàng 30.911.900 đồng, VAT 2.472.952 đồng, tổng thanh toán 33.384.852 đồng.
+- Bên mua: Quỹ Tín dụng Nhân dân Hải Trung, MST 0600375515, đại diện Ông Vũ Văn Tuyên, Giám đốc. Địa chỉ lấy theo hóa đơn mới nhất số 00001114: Thôn Đồng Tiến, Xã Hải Hậu, Tỉnh Ninh Bình. Điện thoại và tài khoản bên mua chưa có, để `...`. Cập nhật [[Sổ Theo Dõi Số Văn Bản Victory]] và [[So theo doi hop dong Victory]].

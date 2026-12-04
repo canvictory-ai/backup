@@ -60,3 +60,32 @@ Catalogue of Wiki files (reconstructed from the current directory listing). Desc
 
 - [[Tương thích hộp mực HP và Canon đã tra cứu]] - Các mã cartridge và model tương thích, gồm Canon 303/703 cho LBP2900 theo thị trường.
 - [[Nguồn Canon LBP2900 - mã hộp mực 303 và 703]] - Trang chính thức Canon Hong Kong, Đức và Ireland về mã cartridge cho LBP2900.
+
+
+## Tương thích máy in và vật tư bán buôn
+
+- [[Tương thích máy in và vật tư trong Bảng giá bán buôn]] - Mapping model máy in với hộp mực/vật tư có giá; đánh dấu vùng thị trường và nội dung còn cần xác minh.
+- [[Nguồn hãng cartridge cho model máy bán buôn]] - Các trang HP/Canon chính hãng về cartridge, có ghi riêng vùng thị trường và biến thể máy.
+- [[Nguồn đối chiếu bên thứ ba cho cartridge máy in bán buôn]] - Catalog bên thứ ba về CRG-912/708, tách biệt với xác nhận OEM.
+- [[Nguồn Canon 057 và 070 model máy]] - Canon official sources for 057/070 toner compatibility.
+
+
+## Cài đặt thiết bị công nghệ - học mở rộng
+
+- [[Cài đặt thiết bị công nghệ - phạm vi mở rộng]] - Mục lục quy trình và cách khoanh vùng cài đặt các nhóm thiết bị.
+- [[Cài đặt điện thoại và máy tính bảng]] - Chuyển dữ liệu, xử lý lỗi đồng bộ và checklist bàn giao.
+- [[Cài đặt POS và thiết bị mã vạch]] - Self-test, phân lớp lỗi driver/POS/scanner và nghiệm thu quầy.
+- [[Cài đặt và cấu hình UPS]] - Tính tải, giám sát, cảnh báo quá tải/pin và nghiệm thu an toàn.
+- [[Cài đặt NAS và lưu trữ mạng]] - Storage pool, quyền, bảo mật, backup và thử khôi phục.
+- [[Cài đặt thiết bị trình chiếu và phòng họp]] - No Signal, AV, controller/mạng và checklist cuộc họp.
+- [[Cài đặt hệ thống kiểm soát ra vào và chấm công]] - Khoanh vùng offline, chính sách cửa và nghiệm thu an toàn.
+- [[Cài đặt nhà thông minh và thiết bị IoT]] - Ghép nối, lỗi mạng/dịch vụ, bảo mật và nghiệm thu automation.
+- [[Cài đặt Windows và Microsoft 365]] - Mã lỗi cài đặt, BitLocker, driver, license và nghiệm thu.
+- [[Tài liệu hãng - thiết lập điện thoại và máy tính bảng]] - Tài liệu chính thức đã rà soát ngày 2026-12-04.
+- [[Tài liệu hãng - cài đặt POS và thiết bị mã vạch]] - Tài liệu chính thức đã rà soát ngày 2026-12-04.
+- [[Tài liệu hãng - lắp đặt và vận hành UPS]] - Tài liệu chính thức đã rà soát ngày 2026-12-04.
+- [[Tài liệu hãng - cài đặt NAS và sao lưu]] - Tài liệu chính thức đã rà soát ngày 2026-12-04.
+- [[Tài liệu hãng - phòng họp và trình chiếu]] - Tài liệu chính thức đã rà soát ngày 2026-12-04.
+- [[Tài liệu hãng - kiểm soát ra vào UniFi Access]] - Tài liệu chính thức đã rà soát ngày 2026-12-04.
+- [[Tài liệu hãng - Google Home và Matter]] - Tài liệu chính thức đã rà soát ngày 2026-12-04.
+- [[Tài liệu hãng - Windows và Microsoft 365]] - Tài liệu chính thức đã rà soát ngày 2026-12-04.

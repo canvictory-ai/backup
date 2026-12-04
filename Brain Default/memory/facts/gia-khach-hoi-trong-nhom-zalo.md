@@ -5,6 +5,7 @@ provenance: user
 origin: javis-learned
 created: 2026-12-04
 updated: 2026-12-04
+source: chat 2026-12-04 (123b8f46)
 ---
 Khi khách hỏi giá trong các nhóm Zalo, dùng [[Bang gia ban buon]] để tra giá.
 

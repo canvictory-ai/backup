@@ -8,13 +8,13 @@ tags:
 skills: []
 model: ''
 model_provider: ''
-updated: '2026-12-03'
+updated: '2026-12-04'
 reasoning: medium
 avatar:
   shape: triangle
   palette: clay
   eye: den
-  image: 91dcf46669681906eb9d.png
+  image: 5f80d55acea3ab5413c4.webp
 group: Vận hành
 ---
 
