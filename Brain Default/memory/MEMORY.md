@@ -265,3 +265,7 @@
 - [Đối chiếu hộp mực dùng chung nhiều model khi báo giá](facts/doi-chieu-hop-muc-dung-chung-nhieu-model-khi-bao-gia.md) - Khi tư vấn và báo giá hộp mực, xét cả mã hộp mực dùng được cho nhiều model máy.
 - [Giá thay đầu đen Canon G2010 cho Hoàng VNG](facts/gia-thay-dau-den-canon-g2010-hoang-vng-2026-12-05.md) - Ghi nhận giá một lần thay đầu đen Canon G2010 và hỗ trợ sửa phần điện.
 - [Muốn Voice hai chiều trên trang Javis](facts/muon-voice-hai-chieu-tren-trang-javis.md) - Người dùng muốn trò chuyện bằng giọng nói hai chiều ngay trên trang Javis.
+- [Dùng nhận diện Victory cho ảnh công ty](facts/thiet-ke-anh-theo-nhan-dien-victory.md) - Khi làm ảnh cho công ty, dùng thông tin công ty và màu chủ đạo trên logo Victory.
+- [Quy định bảo hành và khiếu nại Victory](facts/quy-dinh-bao-hanh-va-khieu-nai-victory.md) - Khách gửi hàng bảo hành về công ty; khiếu nại liên hệ trực tiếp Vũ Đức Cẩn.
+- [Phạm vi thông tin vận chuyển hàng hóa Victory](facts/pham-vi-thong-tin-van-chuyen-hang-hoa-victory.md) - Thông tin nhà xe Đắc Hùng là dành cho nhà cung cấp gửi hàng về Victory, không phải hướng dẫn giao hàng cho khách.
+- [Quy trình CSKH đã được duyệt](facts/quy-trinh-cskh-da-duoc-duyet.md) - Áp dụng quy trình CSKH đã được người dùng duyệt; thanh toán theo chính sách hiện hành của công ty và gộp hoặc xóa quy tắc cũ trùng lặp.
