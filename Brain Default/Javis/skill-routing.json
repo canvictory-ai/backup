@@ -3,7 +3,7 @@
  "skills": {
   "javis-builder": {
    "learned": [],
-   "shown": 3,
+   "shown": 6,
    "used": 0
   },
   "security-audit": {
@@ -22,6 +22,16 @@
    "used": 0
   },
   "notes": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "html-to-webcake": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "lint-wiki": {
    "learned": [],
    "shown": 1,
    "used": 0

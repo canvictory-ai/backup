@@ -14,3 +14,4 @@
 - Khi khách hỏi theo model máy hoặc cách gọi khác, hãy suy luận mặt hàng tương thích và tra giá bán buôn; ví dụ Canon 2900 đối chiếu HP 12A.
 - Khi khách ở Việt Nam hỏi hộp mực theo model máy, ưu tiên mã thay thế thông dụng trong nước; mã theo máy chỉ nêu thêm khi cần hoặc khách hỏi.
 - Khi báo giá và tư vấn máy in cho khách hàng, chỉ dùng mã thay thế.
+- Khi tra giá, đối chiếu hai chiều giữa model máy và mã hộp mực thay thế; chỉ báo mã tương thích đã xác minh.

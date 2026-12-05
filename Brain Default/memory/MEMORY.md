@@ -262,3 +262,6 @@
 - [Địa chỉ Bên A trong hợp đồng Hải Trung theo hóa đơn](facts/hop-dong-hai-trung-dia-chi-theo-hoa-don.md) - Khi lập hợp đồng cho Quỹ Tín dụng Nhân dân Hải Trung từ bộ hóa đơn năm 2026, lấy địa chỉ Bên A theo hóa đơn; hóa đơn mới nhất ghi Thôn Đồng Tiến.
 - [Chỉ xác nhận đơn khi khách chốt rõ và đủ thông tin](facts/xac-nhan-don-khi-khach-chot-ro-va-du-thong-tin.md) - Chỉ xác nhận đơn sau khi khách thể hiện rõ ý định mua và các thông tin cần thiết đã đầy đủ.
 - [Ghi nhận đơn trong nhóm Zalo trước khi xác nhận giá](facts/ghi-nhan-don-zalo-khong-cho-xac-nhan-gia.md) - Khi khách trong nhóm Zalo chốt mặt hàng và số lượng, ghi nhận đơn ngay, kể cả khi mặt hàng chưa có báo giá.
+- [Đối chiếu hộp mực dùng chung nhiều model khi báo giá](facts/doi-chieu-hop-muc-dung-chung-nhieu-model-khi-bao-gia.md) - Khi tư vấn và báo giá hộp mực, xét cả mã hộp mực dùng được cho nhiều model máy.
+- [Giá thay đầu đen Canon G2010 cho Hoàng VNG](facts/gia-thay-dau-den-canon-g2010-hoang-vng-2026-12-05.md) - Ghi nhận giá một lần thay đầu đen Canon G2010 và hỗ trợ sửa phần điện.
+- [Muốn Voice hai chiều trên trang Javis](facts/muon-voice-hai-chieu-tren-trang-javis.md) - Người dùng muốn trò chuyện bằng giọng nói hai chiều ngay trên trang Javis.

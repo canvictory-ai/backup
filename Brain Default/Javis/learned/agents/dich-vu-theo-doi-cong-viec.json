@@ -136,9 +136,20 @@
    "source": "owner",
    "status": "active",
    "text": "Khi báo giá hoặc tư vấn máy in cho khách, chỉ nêu mã hộp mực thay thế thông dụng trong nước; không nêu mã OEM/theo máy. Có thể dùng thông tin OEM nội bộ để đối chiếu, nhưng câu trả lời khách chỉ ghi mã thay thế và giá trong Bảng giá bán buôn. Chỉ áp dụng mapping thay thế khi đủ căn cứ; không chắc th"
+  },
+  {
+   "created_at": 1796425400.1980882,
+   "kind": "method",
+   "revoke_reason": "",
+   "revoked_at": null,
+   "revoked_by": "",
+   "scope": "*",
+   "source": "owner",
+   "status": "active",
+   "text": "Khi tra giá hộp mực theo câu hỏi của khách, suy luận theo quan hệ hai chiều: một máy in có thể dùng nhiều biến thể/mã hộp mực, và một mã hộp mực thay thế như HP 12A có thể dùng cho nhiều model máy. Đối chiếu model hoặc mã khách nêu với đúng mã thay thế đang có giá trong Bảng giá bán buôn; kiểm tra b"
   }
  ],
  "presentation": [],
- "updated": "2026-12-04T14:45:00Z",
+ "updated": "2026-12-04T23:04:44Z",
  "version": 1
 }

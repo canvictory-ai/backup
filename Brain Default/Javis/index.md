@@ -5,7 +5,7 @@
 **Tổng quan:** 7 agents · 9 skills · 0 workflows (0 bật) · 0 loops (0 bật) · 36 plugins (35 chạy)
 
 ## Agents
-- **CSKH** (`dich-vu-theo-doi-cong-viec`) - Chăm sóc khách hàng! · tags: Vận hành
+- **CSKH** (`dich-vu-theo-doi-cong-viec`) - Chăm sóc khách hàng trong các nhóm Zalo được chủ thêm vào · tags: Vận hành
 - **Javis Core** (`javis-core`) - Trợ lý hệ thống nhận báo cáo và hỗ trợ công việc trong brain này.
 - **Luna Vũ - Hỗ trợ kỹ thuật Zalo** (`luna-vu`) - Hỗ trợ kỹ thuật và cung cấp thông tin Victory khi khách hỏi trong nhóm Zalo được phép. · model gpt-6-luna · tags: Vận hành, Kỹ thuật
 - **Lập Báo Giá** (`nhan-vien-sales-bao-gia`) - Lập, chỉnh sửa, kiểm tra và gửi báo giá Victory theo hồ sơ, bảng giá YSS và mẫu chuẩn đã lưu. · model gpt-6-luna · skills: lap-bao-gia-victory · tags: Bán hàng
