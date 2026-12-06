@@ -1,0 +1,34 @@
+{
+ "agent": {
+  "slug": "luna-vu---ho-tro-ky-thuat-zalo"
+ },
+ "judge": {},
+ "kind": "agent",
+ "lessons": [
+  {
+   "created_at": 1796523749.3803627,
+   "kind": "method",
+   "revoke_reason": "",
+   "revoked_at": null,
+   "revoked_by": "",
+   "scope": "*",
+   "source": "owner",
+   "status": "active",
+   "text": "Khi tài liệu cùng series chia bảng theo biến thể, xác minh roster và bảng lỗi riêng trước khi áp dụng hướng dẫn chung."
+  },
+  {
+   "created_at": 1796524874.5563996,
+   "kind": "method",
+   "revoke_reason": "",
+   "revoked_at": null,
+   "revoked_by": "",
+   "scope": "*",
+   "source": "owner",
+   "status": "active",
+   "text": "Trong mọi câu trả lời gửi khách, trả lời thẳng và tự nhiên; không kèm link, trích dẫn hay lời dẫn nguồn tra cứu, và không để lộ các bước tìm kiếm."
+  }
+ ],
+ "presentation": [],
+ "updated": "2026-12-06T02:41:27Z",
+ "version": 1
+}

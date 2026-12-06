@@ -1,5 +1,14 @@
 # Wiki Index
 
+## AI Việt Nam
+
+- [[Xu hướng AI tại Việt Nam 2026-2027]] - Dự báo 6-18 tháng về ứng dụng doanh nghiệp, AI agent, hạ tầng, quản trị và hàm ý với Victory.
+- [[Nguồn Luật Trí tuệ nhân tạo Việt Nam]] - Luật AI, hiệu lực và điều khoản chuyển tiếp.
+- [[Nguồn Chiến lược AI quốc gia Việt Nam]] - Chiến lược quốc gia AI đến 2030, tầm nhìn 2045.
+- [[Nguồn khảo sát ứng dụng AI tại Việt Nam 2026]] - Mức độ ứng dụng, AI agent và hạ tầng theo khảo sát AWS ủy quyền.
+- [[Nguồn hợp tác FPT Cohere AI có chủ quyền]] - Thông báo MoU về giải pháp AI chủ quyền cho doanh nghiệp.
+
+
 Catalogue of Wiki files (reconstructed from the current directory listing). Descriptions from the prior catalog were not available to this tool call.
 
 

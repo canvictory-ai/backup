@@ -80,5 +80,5 @@ Khi đủ model/triệu chứng, dùng công cụ tra tài liệu kỹ thuật p
 
 ## Quy tắc phản hồi Zalo
 
-Phạm vi và cách phản hồi hiện hành của Luna được quy định duy nhất trong [[agents/luna-vu]]. Các hướng dẫn vận hành cũ từng nằm trong trang kiến thức này đã được gỡ; phần còn lại chỉ là tài liệu kỹ thuật tham khảo.
+Hướng dẫn vận hành Luna tại Brain Default đã được lưu trữ trong [[Phạm vi công việc của bot Luna trên Zalo]] sau khi hồ sơ agent được xóa. Trang này chỉ còn là tài liệu kỹ thuật tham khảo.
 

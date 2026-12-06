@@ -1,0 +1,33 @@
+---
+type: wiki
+status: draft
+tags: [wiki, mang]
+created: 2026-11-24
+updated: 2026-11-24
+source: [[Nguồn cấu hình router TP-Link - hướng dẫn chính hãng]]
+---
+# Archer AX50 - tra cứu cấu hình
+
+**Loại thiết bị:** Router Wi-Fi Ethernet. **Mức xác minh: chưa xác minh theo revision.** Chưa có bằng chứng đủ điều kiện trong trang này để hướng dẫn thao tác cụ thể: chưa đối chiếu User Guide/Quick Installation Guide chính hãng cho đúng khu vực và Hardware Version của model. Không coi quy trình chung hoặc trang Download là bằng chứng cho menu hay thao tác của thiết bị này.
+
+## Phạm vi đã xác nhận
+
+- Trang hỗ trợ TP-Link Việt Nam theo model: https://www.tp-link.com/vn/support/download/archer-ax50/. Đây chỉ là đầu mối để chọn Hardware Version và tìm tài liệu; không chứng minh các bước cài đặt bên dưới.
+- Chưa xác nhận revision áp dụng, khu vực/revision của tài liệu, sơ đồ cổng thực tế, tên menu, lựa chọn WAN/DSL/APN, cách lưu, kiểm tra kết nối hay xử lý lỗi cho model này.
+
+## Cần tài liệu để hoàn tất
+
+Mở hướng dẫn User Guide hoặc Quick Installation Guide trực tiếp từ trang hỗ trợ sau khi chọn đúng Hardware Version trên nhãn thiết bị. Ghi URL PDF/guide sâu, tên mục hoặc số trang cho từng nội dung: cắm WAN/DSL hoặc lắp SIM; thiết lập lần đầu; đường dẫn menu; kiểu WAN/DSL/APN; Wi-Fi; lưu; xác nhận Internet; chẩn đoán và bước kế tiếp khi lỗi. Không suy rộng từ model khác hoặc revision khác.
+
+## Điều kiện nhà mạng
+
+PPPoE, VLAN ID, bridge, thông số đường DSL, APN và thông tin đăng nhập là dữ liệu cần ISP xác nhận cho thuê bao/địa bàn cụ thể. Trang này không cung cấp giá trị để nhập và không xác nhận khả năng tương thích nhà mạng. Chưa thao tác trên thiết bị thực tế hay thử thông tin đăng nhập.
+
+**Nguồn hãng:** [Trang hỗ trợ Archer AX50 - TP-Link Việt Nam](https://www.tp-link.com/vn/support/download/archer-ax50/), truy cập 24/11/2026. Cần chọn revision trên nhãn rồi mở tài liệu hướng dẫn; trang hỗ trợ không thay thế tài liệu hướng dẫn.
+
+
+## User Guide đã mở: REV1.0.0
+
+[User Guide chính hãng Archer AX50 REV1.0.0](https://static.tp-link.com/2020/202003/20200320/1910012590_Archer%20AX501.0_UG_V1.pdf). Đã đọc §2.2 đấu nối tr. 8; §4.1 và §4.3 cấu hình Internet tr. 14-19; §12.7 Wi-Fi tr. 70-71. Modem nối cổng WAN, hoặc Ethernet tường nối WAN; chạy Quick Setup. WAN thủ công tại `Basic > Internet`: Dynamic IP, Static IP, PPPoE, L2TP, PPTP; dùng giá trị ISP cấp, nhấn `Save`, rồi `Network Map` xác nhận Connected. Wi-Fi ở `Basic > Wireless`, đặt SSID/mật khẩu; nếu cần advanced settings `Advanced > Wireless > Wireless Settings`, nhấn `Save`. Nếu chưa kết nối, guide yêu cầu kiểm tra loại kết nối hoặc liên hệ ISP; FAQ có hướng dẫn theo lỗi.
+
+**Mức xác minh:** chỉ REV1.0.0; chưa xác định vùng và revision tem máy. Không suy rộng sang phiên bản phần cứng khác; mọi giá trị WAN/ISP phải nhà mạng xác nhận.

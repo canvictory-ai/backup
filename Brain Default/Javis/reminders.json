@@ -291,7 +291,29 @@
       "missed_last": 1,
       "missed_total": 1,
       "missed_at": 1795620305.1193843
+    },
+    {
+      "id": "r_ef5f8da12b",
+      "text": "Mỗi lần chạy, dùng tìm kiếm web để theo dõi tin mới trong 24-72 giờ về thị trường công nghệ Việt Nam và thế giới có thể ảnh hưởng thực tế đến Công ty Cổ phần Giải pháp Công nghệ và Truyền thông Victory Việt Nam. Bối cảnh công ty: kinh doanh máy tính, máy in mới/cũ, hộp mực, vật tư và linh kiện máy in; có bán buôn, khách hàng doanh nghiệp và giao dịch xuất khẩu tại chỗ; cung cấp/kinh doanh một số thiết bị mạng, camera, âm thanh, phụ kiện công nghệ; có hỗ trợ kỹ thuật và bảo hành. Công ty đang dùng KiotViet, MISA AMIS, MISA meInvoice và MISA ASP; đây là công cụ hiện có, không mặc định đề xuất thay thế.\n\nTheo dõi các tín hiệu có ý nghĩa như: giá và nguồn cung PC/laptop, RAM, SSD, CPU, GPU, máy in, mực/vật tư; thay đổi của hãng và nhà phân phối; sản phẩm ngừng hỗ trợ, đổi chuẩn hoặc tương thích; phần mềm, bản quyền, cập nhật và lỗ hổng an ninh; lừa đảo/cybersecurity; AI và tự động hóa có thể giảm chi phí hoặc mở dịch vụ; chính sách nhập khẩu, thuế, dữ liệu, thương mại điện tử và quy định liên quan; nhu cầu khách hàng doanh nghiệp và đối thủ nếu có nguồn đáng tin.\n\nChỉ nêu 2-5 tín hiệu đáng chú ý, ưu tiên cảnh báo sớm có khả năng hành động. Với mỗi tín hiệu, ghi: điều gì đã xảy ra và ngày xảy ra/đăng tin; tác động cụ thể đến Victory (chi phí, tồn kho, giá bán, biên lợi nhuận, nhu cầu, rủi ro vận hành hoặc cơ hội doanh thu); mức độ khẩn (cao/vừa/thấp); thời hạn dự kiến; đề xuất bước kiểm tra hoặc hành động. Đưa liên kết nguồn trực tiếp gần từng nhận định. Tách rõ sự kiện đã xác nhận, dự báo và tin chưa kiểm chứng; ghi mức tin cậy. Không suy diễn từ giá toàn cầu thành giá bán tại Việt Nam nếu chưa có dữ liệu trong nước. Nếu không có tín hiệu mới đủ quan trọng, nói rõ không có cảnh báo đáng kể hôm nay thay vì lặp lại tin cũ. Trả bằng tiếng Việt, ngắn gọn, kết quả ngay trong cuộc trò chuyện này.",
+      "mode": "task",
+      "due_at": 1796601600.0,
+      "chat_id": "web:e9bb65818b0149a8af26a749ec95da89",
+      "repeat_min": 0,
+      "cron": "0 7 * * *",
+      "script": "",
+      "label": "Theo dõi rủi ro và cơ hội công nghệ cho Victory",
+      "status": "pending",
+      "muc_quyen": "suggest",
+      "remember_last": false,
+      "speak": false,
+      "call": false,
+      "created_by": "javis_schedule",
+      "created_at": 1796519689.0435495,
+      "fired_at": 0.0,
+      "result": "",
+      "error": "",
+      "agent": "phan-tich---du-bao"
     }
   ],
-  "updated": 1796312612.3502812
+  "updated": 1796520207.2064247
 }

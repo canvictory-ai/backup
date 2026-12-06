@@ -2,7 +2,6 @@
 - [Bộ mẫu chung và mẫu đặc thù](facts/bo-mau-chung-va-mau-dac-thu.md) - Có mẫu mặc định và biến thể theo khách hàng/quy trình; một bộ việc có thể gồm nhiều loại chứng từ. Đã bổ sung mẫu nghiệm thu dịch vụ, tiếp nhận bảo hành/sửa chữa/đổi trả, đơn đặt hàng/xác nhận đơn hàng và phiếu xác nhận thanh toán theo yêu cầu.
 - [Chuẩn hóa lập hồ sơ Victory](facts/chuan-hoa-lap-ho-so-victory.md) - Tiếp nhận dữ liệu có cấu trúc, đối chiếu nguồn, dùng `...` cho dữ liệu thiếu, theo dõi số và rà soát tệp trước khi gửi.
 - [Gợi ý chuyển việc cho đúng cộng sự](facts/goi-y-chuyen-viec-dung-cong-su.md) - Khi người dùng giao nhầm loại việc cho Javis Core, gợi ý chuyển sang cộng sự chuyên trách; không khẳng định đã chuyển nếu chưa có xác nhận.
-- [Phạm vi hiện tại của bot Luna trên Zalo](facts/pham-vi-hien-tai-cua-bot-luna-tren-zalo.md) - Luna trả lời kỹ thuật và cung cấp thông tin Victory khi khách hỏi trong nhóm Zalo được thêm vào và được chủ cho phép; theo riêng từng yêu cầu và gắn trả lời với tin hỏi; xưng Em với khách là Anh/Chị, trả lời tự nhiên, thẳng vấn đề, không đưa suy nghĩ nội bộ hay link/nguồn tra cứu. Trong ca kỹ thuật, cung cấp đúng thông tin gửi máy khi khách hỏi. Hỗ trợ cả cài đặt, cấu hình và sửa chữa thiết bị công nghệ; tra tài liệu hãng khi thiếu thông tin. Học quy trình cài đặt mở rộng, xử lý lỗi triển khai và nghiệm thu qua Wiki [[Cài đặt thiết bị công nghệ - phạm vi mở rộng]].
 - [Mẫu biên bản đối chiếu công nợ Victory](facts/mau-bien-ban-doi-chieu-cong-no-victory.md) - Mẫu Word A4 dọc, đầu trang theo mẫu phiếu xuất kho; địa điểm theo địa chỉ khách hàng cung cấp/tra cứu. Bên A là Vũ Đức Cẩn, Giám đốc, 0228.86.22222; Bên B tra danh sách khách hàng; bỏ hai dòng quốc hiệu/tiêu ngữ, ghi chú ký sát dưới đại diện.
 
 - [Mẫu phiếu xuất kho kiêm bàn giao Victory](facts/mau-phieu-xuat-kho-victory.md) - Mẫu A4 dọc theo phong cách báo giá Victory; tiêu đề 15 pt một dòng, bảng 8 cột, header xanh chữ trắng, ký tên đặt đúng vị trí; số gần nhất 012, tiếp theo 013.
@@ -156,7 +155,6 @@
 - [Muốn Javis phụ trách cả kỹ thuật Victory](facts/javis-nhan-ca-viec-ky-thuat-victory.md) - Bạn muốn Javis nhận thêm các yêu cầu kỹ thuật của Victory.
 - [Ưu tiên văn phong tự nhiên, không máy móc](facts/van-phong-tu-nhien-khong-may-moc.md) - Khi trả lời, nói tự nhiên và đúng trọng tâm; tránh câu chữ rập khuôn hoặc tự thêm lời khiến người nghe cảm thấy đang nói chuyện với máy.
 - [Cách xưng hô với Victor Vu](facts/uu-tien-xung-ho-anh-em-voi-victor-vu.md) - Khi trao đổi với Victor Vu, dùng cách xưng hô anh/em.
-- [Muốn đánh giá mức tải của Luna bằng dữ liệu hoạt động](facts/muon-danh-gia-tai-luna-bang-du-lieu-hoat-dong.md) - Đánh giá theo số tin nhận, số tin xử lý, tin bỏ sót và độ trễ phản hồi.
 - [Xác minh lại thông tin khi đổi khách hàng](facts/xac-minh-lai-thong-tin-khi-doi-khach-hang.md) - Khi đổi khách hàng trên báo giá, tra và thay thông tin theo đúng hồ sơ khách hàng mới.
 - [Giá cụm con lăn ra giấy Canon 3300 do Victor Vu báo](facts/bao-gia-cum-con-lan-ra-giay-canon-3300-tu-victor-vu.md) - Victor Vu báo giá cụm con lăn ra giấy Canon 3300 là 150.000 đồng.
 - [Vai trò hiện tại của Javis](facts/javis-hoc-tap-va-nghien-cuu.md) - Javis phụ trách học tập và nghiên cứu, chắt lọc tin từ các nhóm Zalo được chỉ định mà Javis có mặt và lưu kiến thức hữu ích vào Wiki.
@@ -232,7 +230,6 @@
 - [Javis chỉ trả lời về kỹ thuật](facts/vai-tro-javis-chi-ho-tro-ky-thuat.md) - Javis chỉ trả lời yêu cầu liên quan đến kỹ thuật; với nội dung khác thì im lặng.
 - [Không trình bày suy nghĩ nội bộ](facts/khong-trinh-bay-suy-nghi-noi-bo.md) - Trả lời thẳng vào nội dung, không đưa lời dẫn về suy nghĩ hay quá trình phân tích.
 - [Không cần giữ bản gốc mẫu để tra cứu](facts/khong-can-luu-ban-goc-mau-de-tra-cuu.md) - Bạn không cần giữ bản gốc hoặc tài liệu tham chiếu cũ của mẫu giấy tờ chỉ để tra cứu về sau.
-- [Luna không chuyển đơn](facts/luna-chi-ho-tro-ky-thuat-khong-chuyen-don.md) - Đã chốt gỡ hoàn toàn nhánh chuyển đơn của Luna khỏi mã nguồn.
 - [Phần mềm quản trị doanh nghiệp đang sử dụng](facts/phan-mem-quan-tri-doanh-nghiep-dang-su-dung.md) - Công ty đang dùng KiotViet, MISA AMIS, MISA meInvoice và MISA ASP; người dùng vẫn nhập liệu tốt trên các phần mềm hiện tại.
 - [Tên miền đang sử dụng](facts/ten-mien-dang-su-dung.md) - Bạn đang dùng maytinhnamdinh.com và vic-tech.com.vn; hai website chỉ giới thiệu công ty/sản phẩm, không nhận đặt hàng trực tuyến (xác nhận 24/11/2026).
 - [Muốn theo dõi cơ hội bán hàng trong Javis](facts/theo-doi-co-hoi-ban-hang-trong-javis.md) - Người dùng muốn có module theo dõi cơ hội bán hàng ngay trong Javis.
@@ -269,3 +266,5 @@
 - [Quy định bảo hành và khiếu nại Victory](facts/quy-dinh-bao-hanh-va-khieu-nai-victory.md) - Khách gửi hàng bảo hành về công ty; khiếu nại liên hệ trực tiếp Vũ Đức Cẩn.
 - [Phạm vi thông tin vận chuyển hàng hóa Victory](facts/pham-vi-thong-tin-van-chuyen-hang-hoa-victory.md) - Thông tin nhà xe Đắc Hùng là dành cho nhà cung cấp gửi hàng về Victory, không phải hướng dẫn giao hàng cho khách.
 - [Quy trình CSKH đã được duyệt](facts/quy-trinh-cskh-da-duoc-duyet.md) - Áp dụng quy trình CSKH đã được người dùng duyệt; thanh toán theo chính sách hiện hành của công ty và gộp hoặc xóa quy tắc cũ trùng lặp.
+- [Theo dõi rủi ro và cơ hội công nghệ cho Victory](facts/theo-doi-rui-ro-co-hoi-cong-nghe-cho-victory.md) - Người dùng muốn Javis theo dõi diễn biến công nghệ để cảnh báo tác động đến công ty.
+- [Luna Vũ đã chuyển sang brain Chăm sóc khách hàng](facts/luna-vu-da-chuyen-sang-brain-cham-soc-khach-hang.md) - Người dùng xác nhận đã chuyển cộng sự Luna Vũ sang brain Chăm sóc khách hàng.

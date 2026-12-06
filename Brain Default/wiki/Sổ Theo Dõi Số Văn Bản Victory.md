@@ -3,7 +3,7 @@ type: wiki
 status: active
 tags: [wiki, vận-hành, đánh-số, Victory]
 created: 2026-11-21
-updated: 2026-12-04
+updated: 2026-12-06
 source: [[memory/facts/chuan-hoa-lap-ho-so-victory]]
 ---
 
@@ -13,7 +13,7 @@ Sổ theo dõi số đã phát hành để tra số kế tiếp, tránh trùng. 
 
 | Loại văn bản | Quy tắc | Số gần nhất đã xác minh | Số tiếp theo | Ghi chú |
 |---|---|---:|---:|---|
-| Báo giá Victory năm 2026 | `VIC-NNN-2026` | 131 | 132 | Lập VIC-131-2026 cho Công ty TNHH Viet Glory ngày 04/12/2026. |
+| Báo giá Victory năm 2026 | `VIC-NNN-2026` | 132 | 133 | Lập VIC-132-2026 cho Công ty TNHH Đường Mía Việt Nam - Đài Loan ngày 06/12/2026. |
 | Phiếu xuất kho Victory năm 2026 | `Mẫu số PXK-VIC-2026`; số phiếu tăng tuần tự | 019 | 020 | Cấp số 016–019 lần lượt cho Công ty TNHH Artiverse Apparel - Chi nhánh Yên Lư theo mã chứng từ bán hàng HD041181, HD041449, HD041450 và HD041601; tổng tiền theo bảng công nợ chi tiết ngày 04/12/2026. |
 | Biên bản bàn giao hàng hóa | `BBBGNT/YYYY-NN/VIC-ABC` | `BBBGNT/2026-32/VIC-AVA` | `BBBGNT/2026-33/VIC-ABC` | Số 32 cho Công ty Cổ phần Đầu tư và Xây dựng Avanta; ngày bàn giao để trống theo mẫu. |
 | Hợp đồng mua bán | `HĐKT/YYYY-NN/VIC-ABC` | `HĐKT/2026-04/VIC-HTR` | `HĐKT/2026-05/VIC-ABC` | Cấp cho Quỹ Tín dụng Nhân dân Hải Trung theo 11 hóa đơn GTGT ký hiệu 1C26TAA từ số 00000088 đến 00001114; dùng địa chỉ theo hóa đơn mới nhất: Thôn Đồng Tiến, Xã Hải Hậu, Tỉnh Ninh Bình. |

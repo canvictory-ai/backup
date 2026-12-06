@@ -4,7 +4,7 @@ status: active
 tags: [wiki, cài-đặt, hỗ-trợ-kỹ-thuật]
 created: 2026-12-04
 updated: 2026-12-04
-source: [[agents/luna-vu]]
+source: [[Phạm vi công việc của bot Luna trên Zalo]]
 ---
 
 # Cài đặt thiết bị công nghệ - phạm vi mở rộng

@@ -4,7 +4,7 @@ status: active
 tags: [wiki, javis, quy-trinh]
 created: 2026-11-10
 updated: 2026-11-10
-source: [[skills/query-wiki/SKILL.md]], [[agents/luna-vu]]
+source: [[skills/query-wiki/SKILL.md]]
 ---
 
 # Lưu câu trả lời có nguồn vào đúng brain

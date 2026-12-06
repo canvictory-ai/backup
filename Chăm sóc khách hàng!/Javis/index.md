@@ -2,11 +2,12 @@
 
 > Tự sinh từ file - ĐỪNG sửa tay. Chỉ mục mọi năng lực của Javis trong brain này để bất kỳ AI/engine đọc 1 chỗ là hiểu Javis làm được gì. Song song `wiki/index.md` (tri thức).
 
-**Tổng quan:** 2 agents · 7 skills · 0 workflows (0 bật) · 0 loops (0 bật) · 35 plugins (34 chạy)
+**Tổng quan:** 3 agents · 7 skills · 0 workflows (0 bật) · 0 loops (0 bật) · 35 plugins (34 chạy)
 
 ## Agents
 - **CSKH** (`cskh`) - Chăm sóc khách hàng trong các nhóm Zalo được chủ thêm vào · model gpt-6-luna
 - **Javis Core** (`javis-core`) - Trợ lý hệ thống nhận báo cáo và hỗ trợ công việc trong brain này.
+- **Luna Vũ - Hỗ trợ kỹ thuật Zalo** (`luna-vu---ho-tro-ky-thuat-zalo`) - Hỗ trợ kỹ thuật và cung cấp thông tin Victory khi khách hỏi trong nhóm Zalo được phép. · model gpt-6-luna · tags: Vận hành, Kỹ thuật
 
 ## Skills
 ### AI
@@ -64,4 +65,4 @@ _(chưa có)_
 - **Danh bạ Zalo** (`zalo-contactbook`) - user/chạy · tools: zalo_contactbook · Lưu và tra cứu danh bạ dùng chung, phân loại thành viên Zalo là người công ty hoặc đối tác.
 
 ## Cờ sức khoẻ
-- Agent chưa workflow nào dùng: cskh, javis-core
+- Agent chưa workflow nào dùng: cskh, javis-core, luna-vu---ho-tro-ky-thuat-zalo

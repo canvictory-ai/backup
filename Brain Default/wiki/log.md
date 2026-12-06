@@ -705,3 +705,22 @@ Mở rộng hướng dẫn vận hành và fact chuẩn để Luna tra cứu cá
 ## [2026-12-04] ingest | Mapping hộp mực thay thế cho 100 model laser
 
 Tạo [[Mã hộp mực thay thế cho 100 model máy in laser]] với 100 model duy nhất; ghi phương pháp chọn roster, mã G&G, OEM cầu nối, vùng/chip/yield và quy tắc CSKH. Tạo [[Nguồn xác minh hộp mực G&G và mã OEM cho roster laser]] lưu URL G&G, tài liệu hãng máy và nguồn phân phối Việt Nam. Không sửa Excel bảng giá hoặc nội dung YSS.
+
+## [2026-12-06] query | Xu hướng AI tại Việt Nam 2026-2027
+
+- Tổng hợp xu hướng ứng dụng doanh nghiệp, AI agent, hạ tầng và quản trị từ Chiến lược AI quốc gia, Luật AI, khảo sát ứng dụng đăng trên trang Bộ KH&CN và MoU FPT-Cohere.
+- Lưu [[Xu hướng AI tại Việt Nam 2026-2027]] cùng bốn trang nguồn web có URL và ngày truy cập; thêm vào [[index]]. Ghi rõ giới hạn khảo sát, phân biệt MoU với triển khai thực tế và nêu hàm ý thương mại cho Victory như giả thuyết cần kiểm chứng.
+
+## [2026-12-06] update | Xếp ưu tiên tận dụng AI cho Victory
+
+- Cập nhật [[Xu hướng AI tại Việt Nam 2026-2027]] với thứ tự: trợ lý nội bộ hỗ trợ kỹ thuật có người duyệt; kiểm chứng gói hạ tầng AI-ready với khách doanh nghiệp; triển khai AI doanh nghiệp qua đối tác sau khi rõ bài toán và trách nhiệm dữ liệu.
+- Bổ sung pilot 2-4 tuần với chỉ số thời gian phản hồi, giải quyết lần đầu, tỷ lệ sửa câu trả lời, lỗi nghiêm trọng và chi phí mỗi ca; giữ bot Zalo đúng phạm vi hiện hành.
+
+## [2026-12-06] update | Xóa hồ sơ và dữ liệu riêng của Luna khỏi Brain Default
+
+Đã xóa hồ sơ Luna, bộ nhớ vận hành riêng, trạng thái monitor, bản nháp và ba ghi nhớ chỉ về phạm vi/vận hành Luna; cập nhật chỉ mục memory. Giữ nguyên kết nối Zalo dùng chung, Wiki và các dữ liệu giá bán chung. Đã lưu trữ trang phạm vi Luna và gỡ các wikilink tới hồ sơ đã xóa.
+
+
+## [2026-12-06] create | Báo giá camera Imou A32 Đường Mía
+
+- Tạo VIC-132-2026 cho Công ty TNHH Đường Mía Việt Nam - Đài Loan: Camera Imou Ranger A32 3MP (IPC-A32EP-L), số lượng 1, đơn giá người dùng cung cấp 950.000 đồng, VAT 8%, có ảnh sản phẩm đã thu nhỏ. Tiền hàng 950.000 đồng, VAT 76.000 đồng, tổng 1.026.000 đồng. [[Sổ Theo Dõi Số Văn Bản Victory]]
