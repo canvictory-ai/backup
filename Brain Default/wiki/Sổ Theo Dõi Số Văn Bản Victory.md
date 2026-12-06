@@ -15,7 +15,7 @@ Sổ theo dõi số đã phát hành để tra số kế tiếp, tránh trùng. 
 |---|---|---:|---:|---|
 | Báo giá Victory năm 2026 | `VIC-NNN-2026` | 133 | 134 | Lập VIC-133-2026 cho Công ty TNHH Đường Mía Việt Nam - Đài Loan ngày 06/12/2026. |
 | Phiếu xuất kho Victory năm 2026 | `Mẫu số PXK-VIC-2026`; số phiếu tăng tuần tự | 019 | 020 | Cấp số 016–019 lần lượt cho Công ty TNHH Artiverse Apparel - Chi nhánh Yên Lư theo mã chứng từ bán hàng HD041181, HD041449, HD041450 và HD041601; tổng tiền theo bảng công nợ chi tiết ngày 04/12/2026. |
-| Biên bản bàn giao hàng hóa | `BBBGNT/YYYY-NN/VIC-ABC` | `BBBGNT/2026-32/VIC-AVA` | `BBBGNT/2026-33/VIC-ABC` | Số 32 cho Công ty Cổ phần Đầu tư và Xây dựng Avanta; ngày bàn giao để trống theo mẫu. |
+| Biên bản bàn giao hàng hóa | `BBBGNT/YYYY-NN/VIC-ABC` | `BBBGNT/2026-34/VIC-MAP` | `BBBGNT/2026-35/VIC-ABC` | Số 34 cho Công ty TNHH Maple; 4 mặt hàng theo yêu cầu ngày 06/12/2026; ngày bàn giao để trống theo mẫu. |
 | Hợp đồng mua bán | `HĐKT/YYYY-NN/VIC-ABC` | `HĐKT/2026-05/VIC-DMV` | `HĐKT/2026-06/VIC-ABC` | Cấp cho Công ty TNHH Đường Mía Việt Nam - Đài Loan theo báo giá VIC-132-2026 ngày 06/12/2026; địa chỉ và MST theo báo giá/hồ sơ khách hàng. |
 | Hợp đồng nguyên tắc | `HĐNT/YYYY-NN/VIC-ABC` | `HĐNT/2026-01/VIC-TVH` | `HĐNT/2026-02/VIC-ABC` | Hộ kinh doanh Trần Vĩnh Hải 61; hạn mức tín dụng 200.000.000 đồng theo mẫu hiện hành. |
 | Phiếu nhập kho | `PNK-VIC-YYYY-NNN` | Chưa phát hành theo quy tắc mới | `PNK-VIC-2026-001` | Dãy riêng theo năm, tăng từ 001. |

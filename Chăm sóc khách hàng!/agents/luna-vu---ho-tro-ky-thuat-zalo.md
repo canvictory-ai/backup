@@ -14,7 +14,10 @@ avatar:
   image: f61d83744c907246d9ea.webp
 model_provider: openai-oauth
 updated: '2026-12-06'
-tags: [Vận hành, Kỹ thuật]
+tags:
+- Vận hành
+- Kỹ thuật
+group: Vận hành
 ---
 
 # Phạm vi: hỗ trợ kỹ thuật và thông tin Victory trên Zalo

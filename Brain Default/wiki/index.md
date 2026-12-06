@@ -2,6 +2,7 @@
 
 ## AI Việt Nam
 
+- [[Pilot trợ lý kỹ thuật nội bộ Victory]] - Bộ thử 10 câu hỏi chuẩn Canon G2010/Brother HL-L2405W, phạm vi và bảng đo thời gian/sửa câu trả lời.
 - [[Xu hướng công nghệ thông tin Việt Nam 2027]] - Dự báo 12 tháng về AI, cloud/data center, 5G, bán dẫn, an ninh mạng và hàm ý với Victory.
 - [[Nguồn xu hướng công nghệ thông tin Việt Nam 2027]] - Tập hợp báo cáo và nguồn chính sách truy cập ngày 2026-12-06.
 - [[Xu hướng AI tại Việt Nam 2026-2027]] - Dự báo 6-18 tháng về ứng dụng doanh nghiệp, AI agent, hạ tầng, quản trị và hàm ý với Victory.

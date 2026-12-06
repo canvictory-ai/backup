@@ -5,3 +5,7 @@
 
 - [Gia đình Cẩn](facts/gia-dinh-can.md) - Gia đình Cẩn có bốn người, thông tin được cung cấp ngày 10/11/2026.
 - [Sân Bình Dương là sân Gò Đậu](facts/san-binh-duong-go-dau.md) - Khi lịch ghi “sân Bình Dương”, địa điểm cụ thể là sân vận động Gò Đậu.
+- [Câu lạc bộ cầu lông Bát Mì Tôm](facts/clb-cau-long-bat-mi-tom.md) - Cẩn tham gia câu lạc bộ cầu lông Bát Mì Tôm.
+- [Vận động viên giao lưu tại CLB Bát Mì Tôm](facts/clb-bat-mi-tom-giao-luu.md) - Thỉnh thoảng có một vài vận động viên đến giao lưu cùng CLB Bát Mì Tôm.
+- [Ghi lại và phân tích tỷ số cầu lông](facts/ghi-lai-va-phan-tich-ty-so-cau-long.md) - Cẩn muốn lưu tỷ số các cặp đấu hằng ngày để thỉnh thoảng xem báo cáo và phân tích.
+- [Mặc định ngày ghi tỷ số cầu lông](facts/mac-dinh-ngay-ghi-ty-so-cau-long.md) - Tỷ số không ghi ngày được tính là trận trong ngày nhắn.

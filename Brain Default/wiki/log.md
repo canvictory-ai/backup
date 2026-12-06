@@ -750,3 +750,23 @@ Tạo [[Mã hộp mực thay thế cho 100 model máy in laser]] với 100 model
 ## [2026-12-06] update | Điều chỉnh giá camera VIC-133-2026
 
 - Cập nhật đơn giá camera Dahua dòng 1 lên 880.000 đồng/cái, số lượng 5; các dòng khác giữ nguyên. Tiền hàng 6.600.000 đồng, VAT 528.000 đồng, tổng 7.128.000 đồng.
+
+
+## [2026-12-06] create | Biên bản bàn giao Capital Holding tủ lạnh Sharp
+
+- Lập biên bản BBBGNT/2026-33/VIC-CHD cho Công ty TNHH Capital Holding Development từ đơn HD041510 có trạng thái hoàn thành. Hàng hóa: Tủ lạnh Sharp Inverter 181 lít SJ-X198V-DG, 1 cái. Ngày bàn giao để trống theo mẫu; đại diện hai bên chưa có dữ liệu. Cập nhật [[Sổ Theo Dõi Số Văn Bản Victory]].
+
+
+## [2026-12-06] create | Bộ thử pilot trợ lý kỹ thuật nội bộ Victory
+
+- Tạo [[Pilot trợ lý kỹ thuật nội bộ Victory]] với 10 câu hỏi chuẩn theo tài liệu Canon G2010 và Brother HL-L2405W; xác định phạm vi chỉ soạn gợi ý nội bộ, nguyên tắc ẩn danh, cách đo thời gian/sửa câu trả lời và tiêu chí dừng/mở rộng. Cập nhật [[index]]. Chưa chạy ca thật vì chưa có dữ liệu đã ẩn danh và chưa cấu hình trợ lý truy xuất Wiki.
+
+
+## [2026-12-06] update | Bổ sung ca thử thật đã khử nhận diện cho pilot kỹ thuật
+
+- Rà lịch sử Zalo có trong cửa sổ đồng bộ hiện tại; đưa 1 câu hỏi kỹ thuật về hộp mực in kém vào [[Pilot trợ lý kỹ thuật nội bộ Victory]] dưới dạng diễn đạt lại, bỏ tên/ngữ cảnh nhận diện. Lịch sử báo thiếu một phần thời gian trước khi kết nối bắt đầu, nên không xem là mẫu đại diện; loại các tin hỏi giá/đơn hàng khỏi pilot. Chưa đo được thời gian xử lý vì chưa có mốc thao tác của kỹ thuật viên.
+
+## [2026-12-06] create | Biên bản bàn giao Công ty TNHH Maple
+
+- Tạo biên bản Word `BBBGNT/2026-34/VIC-MAP` theo mẫu hiện hành cho Công ty TNHH Maple, gồm Hộp mực StarInk 35A (5 hộp), Hộp mực StarInk HP 78A/ Canon 328 (26 hộp), Hộp mực StarInk 12A (8 hộp) và Điện thoại Samsung Galaxy A07s 4GB/64GB (2 cái).
+- Tên, MST 0201658007 và địa chỉ Maple theo danh sách khách hàng; ngày bàn giao để trống theo mẫu. Cập nhật [[Sổ Theo Dõi Số Văn Bản Victory]]. [[Danh sach khach hang Victory]] [[bien-ban/Bien ban ban giao BBBGNT 2026-34 VIC-MAP Maple 4 mat hang]]
