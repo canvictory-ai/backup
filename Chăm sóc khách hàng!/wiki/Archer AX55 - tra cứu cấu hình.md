@@ -3,7 +3,7 @@ type: wiki
 status: draft
 tags: [wiki, mang]
 created: 2026-11-24
-updated: 2026-11-24
+updated: 2026-12-06
 source: [[Nguồn cấu hình router TP-Link - hướng dẫn chính hãng]]
 ---
 # Archer AX55 - tra cứu cấu hình
@@ -24,6 +24,10 @@ Mở hướng dẫn User Guide hoặc Quick Installation Guide trực tiếp t�
 PPPoE, VLAN ID, bridge, thông số đường DSL, APN và thông tin đăng nhập là dữ liệu cần ISP xác nhận cho thuê bao/địa bàn cụ thể. Trang này không cung cấp giá trị để nhập và không xác nhận khả năng tương thích nhà mạng. Chưa thao tác trên thiết bị thực tế hay thử thông tin đăng nhập.
 
 **Nguồn hãng:** [Trang hỗ trợ Archer AX55 - TP-Link Việt Nam](https://www.tp-link.com/vn/support/download/archer-ax55/), truy cập 24/11/2026. Cần chọn revision trên nhãn rồi mở tài liệu hướng dẫn; trang hỗ trợ không thay thế tài liệu hướng dẫn.
+
+## Tài liệu Rev 4.0.0 bổ sung
+
+Đã đối chiếu thêm Quick Installation Guide Archer AX55 US hardware guide Rev 4.0.0 và User Guide Rev 4.0.0. Các mục đã xác nhận gồm nối modem vào WAN, bật/tắt Wi-Fi bằng nút WPS/Wi-Fi, ghép EasyMesh bằng WPS trong cửa sổ 2 phút và chẩn đoán WAN IP. Chi tiết lỗi WAN và điểm kiểm chứng được ghi trong [[Nghiên cứu thiết bị công nghệ - 30 mục - 2026-12-06]]. Tài liệu Rev 4.0.0 US không xác nhận menu/khả năng trên router thực tế nếu chưa đọc hardware version và khu vực trên tem máy; hướng dẫn bên dưới vẫn cần theo đúng revision của thiết bị. [[Nguồn TP-Link Archer AX55 - cài đặt và mạng]]
 
 ## Guide đã đọc, phạm vi kết quả (24/11/2026)
 

@@ -3,7 +3,7 @@ type: wiki
 status: active
 tags: [wiki, máy-in, epson, tra-cuu-loi]
 created: 2026-11-24
-updated: 2026-11-25
+updated: 2026-12-06
 source: "[[Epson L3250 L3251 User Guide]]"
 ---
 
@@ -31,3 +31,7 @@ Không in được nhưng không có cảnh báo đèn thì chạy product check
 ## Phạm vi
 
 User Guide gọi rõ L3250/L3251; các thao tác đèn áp dụng trong phạm vi hai model đó. Không suy sang L3210 vì L3210 dùng bảng đèn và nút xử lý khác, không có Wi-Fi. [[Epson L3250 L3251 User Guide]]
+
+## Mã lỗi trên báo cáo kết nối mạng
+
+Nếu network connection report hiện E-5, E-6, E-8, E-9, E-10 hoặc E-11, hãy dùng bảng theo từng mã tại [[Nghiên cứu thiết bị công nghệ - 30 mục - 2026-12-06]]. Đây là mã chẩn đoán mạng trong User's Guide L3250/L3251, không phải tổ hợp đèn trạng thái phía trên. Ghi nguyên mã và đối chiếu cấu hình router trước khi đổi thiết lập mạng. [[Nguồn Epson L3250 L3251 - mã lỗi mạng]]

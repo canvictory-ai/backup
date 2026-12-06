@@ -1,0 +1,15 @@
+{
+ "version": 1,
+ "skills": {
+  "lint-wiki": {
+   "learned": [],
+   "shown": 2,
+   "used": 0
+  },
+  "security-audit": {
+   "learned": [],
+   "shown": 2,
+   "used": 0
+  }
+ }
+}

@@ -13,3 +13,11 @@ Sao chép các trang Wiki, nguồn tham chiếu, ghi nhớ thanh toán công ty 
 ## [2026-12-06] update | Hoàn thiện tham chiếu sau đồng bộ Luna
 
 Bổ sung hai tài liệu hãng cho ghi chú HP M404dn và Canon LBP3500; cập nhật quy cách vật tư HP theo khu vực, chuyển các liên kết vai Luna sang slug hiện tại, và bỏ liên kết đến nhật ký chat/lô nghiên cứu không chuyển. Đã rà Wiki: 690 trang, 20 nguồn, không còn broken link.
+
+## [2026-12-06] ingest | Học cấu hình router Ruijie/Reyee
+
+Đối chiếu hướng dẫn chính thức Ruijie Reyee cho RG-EW1200G PRO, RG-EW300N và tài liệu triển khai Reyee EG; tạo hai trang nguồn và một quy trình cấu hình nền tảng có phân biệt dòng RG-EW/RG-EG, WAN, Wi-Fi, kiểm tra lỗi và giới hạn theo model. Gắn liên kết hướng dẫn vào hồ sơ Luna.
+
+## [2026-12-06] ingest | Nghiên cứu 30 mục thiết bị công nghệ
+
+Rà độ phủ Wiki (693 trang; mạnh về Brother/Epson/Canon/Xprinter/Pantum và router TP-Link). Bổ sung 30 mục riêng về Epson L3250/L3251 E-5 đến E-11, Dell ePSA/Windows, Hikvision/Reolink, Archer AX55/WAN, Synology DSM/storage và APC UPS. Tạo 6 trang nguồn hãng, một trang tổng hợp, cập nhật wiki/index.md; ghi phạm vi model/firmware và điểm chưa xác minh trực tiếp.

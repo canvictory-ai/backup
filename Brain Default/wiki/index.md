@@ -2,6 +2,8 @@
 
 ## AI Việt Nam
 
+- [[Xu hướng công nghệ thông tin Việt Nam 2027]] - Dự báo 12 tháng về AI, cloud/data center, 5G, bán dẫn, an ninh mạng và hàm ý với Victory.
+- [[Nguồn xu hướng công nghệ thông tin Việt Nam 2027]] - Tập hợp báo cáo và nguồn chính sách truy cập ngày 2026-12-06.
 - [[Xu hướng AI tại Việt Nam 2026-2027]] - Dự báo 6-18 tháng về ứng dụng doanh nghiệp, AI agent, hạ tầng, quản trị và hàm ý với Victory.
 - [[Nguồn Luật Trí tuệ nhân tạo Việt Nam]] - Luật AI, hiệu lực và điều khoản chuyển tiếp.
 - [[Nguồn Chiến lược AI quốc gia Việt Nam]] - Chiến lược quốc gia AI đến 2030, tầm nhìn 2045.

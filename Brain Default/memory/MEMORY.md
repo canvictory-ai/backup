@@ -268,3 +268,4 @@
 - [Quy trình CSKH đã được duyệt](facts/quy-trinh-cskh-da-duoc-duyet.md) - Áp dụng quy trình CSKH đã được người dùng duyệt; thanh toán theo chính sách hiện hành của công ty và gộp hoặc xóa quy tắc cũ trùng lặp.
 - [Theo dõi rủi ro và cơ hội công nghệ cho Victory](facts/theo-doi-rui-ro-co-hoi-cong-nghe-cho-victory.md) - Người dùng muốn Javis theo dõi diễn biến công nghệ để cảnh báo tác động đến công ty.
 - [Luna Vũ đã chuyển sang brain Chăm sóc khách hàng](facts/luna-vu-da-chuyen-sang-brain-cham-soc-khach-hang.md) - Người dùng xác nhận đã chuyển cộng sự Luna Vũ sang brain Chăm sóc khách hàng.
+- [Giá camera Dahua trong báo giá VIC-133-2026](facts/bao-gia-vic-133-2026-duong-mia.md) - Báo giá VIC-133-2026 cho Công ty Đường Mía dùng giá camera Dahua 880.000 đồng/cái sau khi người dùng điều chỉnh.

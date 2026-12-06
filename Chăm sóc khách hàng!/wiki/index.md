@@ -272,6 +272,7 @@
 - [[Epson L3210 User Guide]]: Tra cứu kỹ thuật và tương thích theo model.
 - [[Epson L3250 - tra cứu lỗi cơ bản]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
 - [[Epson L3250 L3251 User Guide]]: Tra cứu kỹ thuật và tương thích theo model.
+- [[Nguồn Epson L3250 L3251 - mã lỗi mạng]]: Bảng mã lỗi báo cáo kết nối mạng E-5 đến E-11 của Epson.
 - [[Epson L3251 - tra cứu lỗi cơ bản]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
 - [[Epson L355 - tra cứu lỗi cơ bản]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
 - [[Epson L355 User Guide]]: Tra cứu kỹ thuật và tương thích theo model.
@@ -561,6 +562,7 @@
 - [[Archer AX50 - tra cứu cấu hình]]: Tra cứu cấu hình theo model.
 - [[Archer AX53 - tra cứu cấu hình]]: Tra cứu cấu hình theo model.
 - [[Archer AX55 - tra cứu cấu hình]]: Tra cứu cấu hình theo model.
+- [[Nguồn TP-Link Archer AX55 - cài đặt và mạng]]: QIG/User Guide Rev 4 và chẩn đoán WAN của hãng.
 - [[Archer AX56 - tra cứu cấu hình]]: Tra cứu cấu hình theo model.
 - [[Archer AX6000 - tra cứu cấu hình]]: Tra cứu cấu hình theo model.
 - [[Archer AX72 - tra cứu cấu hình]]: Tra cứu cấu hình theo model.
@@ -596,10 +598,13 @@
 - [[Archer VR400 - tra cứu cấu hình]]: Tra cứu cấu hình theo model.
 - [[Archer VR600 - tra cứu cấu hình]]: Tra cứu cấu hình theo model.
 - [[Cài đặt NAS và lưu trữ mạng]]: Hướng dẫn cài đặt và cấu hình.
+- [[Cài đặt router Ruijie Reyee]]: Quy trình nền tảng, phân biệt dòng RG-EW và gateway RG-EG.
 - [[Deco X50-4G - tra cứu cấu hình]]: Tra cứu cấu hình theo model.
 - [[Lỗi cơ bản hệ thống mạng]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
 - [[Microsoft và TP-Link - Kiểm tra Wi-Fi và PoE]]: Tra cứu kỹ thuật và tương thích theo model.
 - [[Nguồn cấu hình router TP-Link - hướng dẫn chính hãng]]: Tài liệu tham khảo kỹ thuật theo hãng hoặc model.
+- [[Nguồn Reyee Series Implementation Cookbook]]: Tài liệu tham khảo kỹ thuật cho gateway và hệ sinh thái Reyee.
+- [[Nguồn Ruijie Reyee - hướng dẫn RG-EW1200G PRO và RG-EW300N]]: Tài liệu hãng cấu hình router RG-EW.
 - [[TD-W9960 - tra cứu cấu hình]]: Tra cứu cấu hình theo model.
 - [[TD-W9970 - tra cứu cấu hình]]: Tra cứu cấu hình theo model.
 - [[TL-WR846N - tra cứu cấu hình]]: Tra cứu cấu hình theo model.
@@ -608,6 +613,7 @@
 
 - [[Lỗi cơ bản camera IP và hệ thống giám sát]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
 - [[Nguồn Hikvision - đầu ghi kêu bíp sau khi khởi động]]: Tài liệu tham khảo kỹ thuật theo hãng hoặc model.
+- [[Nguồn Hikvision Reolink - chẩn đoán camera]]: Tài liệu hãng về NVR, lỗi mạng camera và lưu trữ.
 - [[Nguồn hãng - khắc phục sự cố camera IP và analog]]: Tài liệu tham khảo kỹ thuật theo hãng hoặc model.
 - [[Xử lý camera analog chập chờn qua dây đồng trục]]: Tra cứu kỹ thuật và tương thích theo model.
 
@@ -618,6 +624,7 @@
 - [[Lỗi máy tính để bàn có nguồn nhưng không lên hình]]: Tra cứu kỹ thuật và tương thích theo model.
 - [[Nguồn Dell - xử lý máy tính không hình]]: Tài liệu tham khảo kỹ thuật theo hãng hoặc model.
 - [[Nguồn Dell Inspiron 15 3520 Service Manual]]: Tài liệu tham khảo kỹ thuật theo hãng hoặc model.
+- [[Nguồn Dell Microsoft - chẩn đoán máy tính]]: Bảng ePSA Dell và Startup Repair của Microsoft.
 - [[Nguồn hãng - kiểm tra nguồn pin và màn hình laptop]]: Tài liệu tham khảo kỹ thuật theo hãng hoặc model.
 - [[Nguồn Microsoft - khởi động và phục hồi Windows]]: Tài liệu tham khảo kỹ thuật theo hãng hoặc model.
 
@@ -632,15 +639,19 @@
 - [[Cài đặt Windows và Microsoft 365]]: Hướng dẫn cài đặt và cấu hình.
 - [[Cài đặt điện thoại và máy tính bảng]]: Hướng dẫn cài đặt và cấu hình.
 - [[Tài liệu hãng - cài đặt NAS và sao lưu]]: Tài liệu tham khảo kỹ thuật theo hãng hoặc model.
+- [[Nguồn Synology - DSM và lưu trữ]]: Tài liệu hãng về cài DSM, tìm NAS, ổ đĩa, SMART và SMB.
 - [[Tài liệu hãng - cài đặt POS và thiết bị mã vạch]]: Tài liệu tham khảo kỹ thuật theo hãng hoặc model.
 - [[Tài liệu hãng - Google Home và Matter]]: Tài liệu tham khảo kỹ thuật theo hãng hoặc model.
 - [[Tài liệu hãng - kiểm soát ra vào UniFi Access]]: Tài liệu tham khảo kỹ thuật theo hãng hoặc model.
 - [[Tài liệu hãng - lắp đặt và vận hành UPS]]: Tài liệu tham khảo kỹ thuật theo hãng hoặc model.
+- [[Nguồn Schneider Electric APC - tiếng bíp và cảnh báo UPS]]: Nhận diện âm báo Back-UPS và Smart-UPS.
 - [[Tài liệu hãng - phòng họp và trình chiếu]]: Tài liệu tham khảo kỹ thuật theo hãng hoặc model.
 - [[Tài liệu hãng - thiết lập điện thoại và máy tính bảng]]: Tài liệu tham khảo kỹ thuật theo hãng hoặc model.
 - [[Tài liệu hãng - Windows và Microsoft 365]]: Tài liệu tham khảo kỹ thuật theo hãng hoặc model.
 
 ### Thiết bị và tra cứu kỹ thuật
+
+- [[Nghiên cứu thiết bị công nghệ - 30 mục - 2026-12-06]]: 30 mục hãng đã đối chiếu về máy in, máy tính, camera, mạng, NAS và UPS.
 
 - [[Brother DCP-L2640DW - tra cứu lỗi theo model]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
 - [[Brother DCP-L2647DW - tra cứu lỗi theo model]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.

@@ -13,10 +13,10 @@ Sổ theo dõi số đã phát hành để tra số kế tiếp, tránh trùng. 
 
 | Loại văn bản | Quy tắc | Số gần nhất đã xác minh | Số tiếp theo | Ghi chú |
 |---|---|---:|---:|---|
-| Báo giá Victory năm 2026 | `VIC-NNN-2026` | 132 | 133 | Lập VIC-132-2026 cho Công ty TNHH Đường Mía Việt Nam - Đài Loan ngày 06/12/2026. |
+| Báo giá Victory năm 2026 | `VIC-NNN-2026` | 133 | 134 | Lập VIC-133-2026 cho Công ty TNHH Đường Mía Việt Nam - Đài Loan ngày 06/12/2026. |
 | Phiếu xuất kho Victory năm 2026 | `Mẫu số PXK-VIC-2026`; số phiếu tăng tuần tự | 019 | 020 | Cấp số 016–019 lần lượt cho Công ty TNHH Artiverse Apparel - Chi nhánh Yên Lư theo mã chứng từ bán hàng HD041181, HD041449, HD041450 và HD041601; tổng tiền theo bảng công nợ chi tiết ngày 04/12/2026. |
 | Biên bản bàn giao hàng hóa | `BBBGNT/YYYY-NN/VIC-ABC` | `BBBGNT/2026-32/VIC-AVA` | `BBBGNT/2026-33/VIC-ABC` | Số 32 cho Công ty Cổ phần Đầu tư và Xây dựng Avanta; ngày bàn giao để trống theo mẫu. |
-| Hợp đồng mua bán | `HĐKT/YYYY-NN/VIC-ABC` | `HĐKT/2026-04/VIC-HTR` | `HĐKT/2026-05/VIC-ABC` | Cấp cho Quỹ Tín dụng Nhân dân Hải Trung theo 11 hóa đơn GTGT ký hiệu 1C26TAA từ số 00000088 đến 00001114; dùng địa chỉ theo hóa đơn mới nhất: Thôn Đồng Tiến, Xã Hải Hậu, Tỉnh Ninh Bình. |
+| Hợp đồng mua bán | `HĐKT/YYYY-NN/VIC-ABC` | `HĐKT/2026-05/VIC-DMV` | `HĐKT/2026-06/VIC-ABC` | Cấp cho Công ty TNHH Đường Mía Việt Nam - Đài Loan theo báo giá VIC-132-2026 ngày 06/12/2026; địa chỉ và MST theo báo giá/hồ sơ khách hàng. |
 | Hợp đồng nguyên tắc | `HĐNT/YYYY-NN/VIC-ABC` | `HĐNT/2026-01/VIC-TVH` | `HĐNT/2026-02/VIC-ABC` | Hộ kinh doanh Trần Vĩnh Hải 61; hạn mức tín dụng 200.000.000 đồng theo mẫu hiện hành. |
 | Phiếu nhập kho | `PNK-VIC-YYYY-NNN` | Chưa phát hành theo quy tắc mới | `PNK-VIC-2026-001` | Dãy riêng theo năm, tăng từ 001. |
 | Biên bản nghiệm thu dịch vụ | `BBNTDV/YYYY-NN/VIC-ABC` | `BBNTDV/2026-01/VIC-AAP` | `BBNTDV/2026-02/VIC-ABC` | Lập cho dịch vụ bảo trì, bảo dưỡng Camera của Công ty TNHH Artiverse Apparel theo hóa đơn 1C26TAA số 00000991; kết quả thực tế để bổ sung khi nghiệm thu. |

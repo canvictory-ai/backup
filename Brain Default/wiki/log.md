@@ -724,3 +724,29 @@ Tạo [[Mã hộp mực thay thế cho 100 model máy in laser]] với 100 model
 ## [2026-12-06] create | Báo giá camera Imou A32 Đường Mía
 
 - Tạo VIC-132-2026 cho Công ty TNHH Đường Mía Việt Nam - Đài Loan: Camera Imou Ranger A32 3MP (IPC-A32EP-L), số lượng 1, đơn giá người dùng cung cấp 950.000 đồng, VAT 8%, có ảnh sản phẩm đã thu nhỏ. Tiền hàng 950.000 đồng, VAT 76.000 đồng, tổng 1.026.000 đồng. [[Sổ Theo Dõi Số Văn Bản Victory]]
+
+
+## [2026-12-06] create | Hợp đồng mua bán Đường Mía Việt Nam - Đài Loan
+
+- Lập hợp đồng Word `HĐKT/2026-05/VIC-DMV` theo mẫu bán ra, căn cứ báo giá `VIC-132-2026` ngày 06/12/2026. Hàng hóa: Camera quan sát Imou Ranger A32 3MP (IPC-A32EP-L), 1 cái; tiền hàng 950.000 đồng, VAT 76.000 đồng, tổng thanh toán 1.026.000 đồng.
+- Địa chỉ, MST, email theo báo giá và danh sách khách hàng; đại diện, chức vụ, số điện thoại và tài khoản bên mua chưa có, thể hiện là `...`. Thanh toán theo báo giá trong 15 ngày kể từ khi giao hàng hóa và giấy tờ liên quan. Cập nhật [[Sổ Theo Dõi Số Văn Bản Victory]] và [[So theo doi hop dong Victory]].
+
+
+## [2026-12-06] query | Xu hướng công nghệ thông tin Việt Nam 2027
+
+- Tổng hợp dự báo 12 tháng từ báo cáo e-Conomy SEA 2026, chính sách AI, thông tin 5G, bán dẫn, cloud/data center và an ninh mạng. Tách chỉ tiêu/đề xuất khỏi thực tế vận hành, ghi độ tin cậy và giới hạn số liệu. Tạo [[Xu hướng công nghệ thông tin Việt Nam 2027]] cùng [[Nguồn xu hướng công nghệ thông tin Việt Nam 2027]], cập nhật [[index]].
+
+
+## [2026-12-06] create | Báo giá camera Dahua Đường Mía
+
+- Tạo VIC-133-2026 cho Công ty TNHH Đường Mía Việt Nam - Đài Loan, gồm 5 camera Dahua DH-HAC-HFW1200TLMP-IL-T, 5 nguồn 12V 2A và 20 giắc nối BNC; đơn giá do người dùng cung cấp, VAT 8%, có ảnh đã thu nhỏ. Tiền hàng 3.600.000 đồng, VAT 288.000 đồng, tổng 3.888.000 đồng. Cập nhật [[Sổ Theo Dõi Số Văn Bản Victory]].
+
+
+## [2026-12-06] update | Bổ sung công lắp đặt VIC-133-2026
+
+- Bổ sung công lắp đặt 5 Mắt (theo 5 camera), đơn giá 300.000 đồng/mắt, VAT 8% cho báo giá Đường Mía. Tiền hàng cập nhật 5.100.000 đồng, VAT 408.000 đồng, tổng 5.508.000 đồng.
+
+
+## [2026-12-06] update | Điều chỉnh giá camera VIC-133-2026
+
+- Cập nhật đơn giá camera Dahua dòng 1 lên 880.000 đồng/cái, số lượng 5; các dòng khác giữ nguyên. Tiền hàng 6.600.000 đồng, VAT 528.000 đồng, tổng 7.128.000 đồng.
