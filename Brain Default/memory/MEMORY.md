@@ -272,3 +272,6 @@
 - [Điều chỉnh giá báo giá VIC-133-2026](facts/bao-gia-vic-133-2026-dieu-chinh-gia-2026-12-07.md) - Người dùng chốt lại đơn giá bốn dòng trong báo giá VIC-133-2026 ngày 07/12/2026.
 - [Giá máy đục lỗ CD-910 trong báo giá VIC-134-2026](facts/bao-gia-vic-134-2026-may-duc-lo-cd-910.md) - Người dùng cung cấp giá máy đục lỗ giấy CD-910 cho báo giá Artiverse Apparel.
 - [Giá SSD Kingmax trong báo giá Viet Glory VIC-135-2026](facts/gia-ssd-kingmax-viet-glory-vic-135-2026.md) - Giá người dùng cung cấp cho hai ổ SSD Kingmax trong báo giá Viet Glory ngày 07/12/2026.
+- [Tra danh mục nhà cung cấp khi lập hồ sơ](facts/tra-danh-muc-nha-cung-cap-khi-lap-ho-so.md) - Khi lập hồ sơ có nhà cung cấp, tra danh mục đã lưu; không suy diễn ô trống và ưu tiên chứng từ giao dịch hiện tại nếu có khác biệt.
+- [Địa điểm ký hồ sơ Victory](facts/diem-ky-ho-so-victory.md) - Hợp đồng, nghiệm thu, bàn giao và hồ sơ giao dịch có chữ ký mặc định ký tại văn phòng bên mua; thiếu địa chỉ thì ghi `...`.
+- [Giao dịch mua hàng Trần Vỹ Plus ngày 03/12/2026](facts/giao-dich-mua-hang-tran-vy-plus-2026-12-03.md) - Giao dịch mua hàng gần nhất được ghi nhận với Trần Vỹ Plus theo hóa đơn ngày 03/12/2026.

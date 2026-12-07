@@ -653,6 +653,8 @@
 
 - [[Nghiên cứu thiết bị công nghệ - 30 mục - 2026-12-06]]: 30 mục hãng đã đối chiếu về máy in, máy tính, camera, mạng, NAS và UPS.
 - [[Nghiên cứu thiết bị công nghệ - 30 mục - 2026-12-07]]: 30 mã lỗi/triệu chứng mới từ HP Smart Tank, Lenovo ThinkPad, Reolink và UniFi.
+- [[Nghiên cứu Lexmark MX521 - 30 mã chẩn đoán phần cứng - 2026-12-07]]: 30 mã phần cứng mới được đối chiếu trong service manual nhóm Lexmark MX521.
+- [[Nguồn Lexmark MX521 - Service Manual mã lỗi 121 128 133]]: Service Manual tháng 11/2026, phạm vi MX521 và các model cùng nền tảng.
 - [[Nguồn HP Smart Tank 6000 7000 7300 - mã lỗi]]: Bảng lỗi E1-E9 theo tài liệu HP cho ba series Smart Tank.
 - [[Nguồn Lenovo ThinkPad X13 Detachable Gen 1 - mã đèn]]: Mã đèn amber/white theo Hardware Maintenance Manual đúng model.
 - [[Nguồn Reolink - thẻ SD và hình ảnh camera]]: Hướng dẫn hãng về SD, playback, ảnh đêm, IR, kết nối và reset.
@@ -719,6 +721,8 @@
 - [[Nguồn Brother nhóm HL-L2405W - Đặt lại bộ đếm trống]]: Tài liệu tham khảo kỹ thuật theo hãng hoặc model.
 - [[Nguồn Brother nhóm HL-L5210DN - Xem tuổi thọ linh kiện]]: Tài liệu tham khảo kỹ thuật theo hãng hoặc model.
 - [[Nguồn Canon 057 và 070 model máy]]: Tài liệu tham khảo kỹ thuật theo hãng hoặc model.
+- [[Nguồn Lexmark MX521 - Service Manual mã lỗi 121 128 133]]: Service Manual Lexmark cho nhóm MX521 và model cùng nền tảng, gồm các bảng mã phần cứng.
+- [[Nghiên cứu Lexmark MX521 - 30 mã chẩn đoán phần cứng - 2026-12-07]]: 30 mã bộ sấy, cảm biến mật độ mực và CTLS theo tài liệu service Lexmark.
 - [[Nguồn hãng Pantum M6500 M6550 M6600 - tài liệu tra lỗi]]: Tài liệu tham khảo kỹ thuật theo hãng hoặc model.
 - [[Nguồn hãng Pantum M6500 Series - tài liệu tra lỗi]]: Tài liệu tham khảo kỹ thuật theo hãng hoặc model.
 - [[Nguồn hãng Pantum M6550 M6600 Series - tài liệu tra lỗi]]: Tài liệu tham khảo kỹ thuật theo hãng hoặc model.

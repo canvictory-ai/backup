@@ -2311,7 +2311,7 @@
       "capability": "research",
       "execution_mode": "full",
       "priority": 2,
-      "status": "done",
+      "status": "archived",
       "needs_approval": false,
       "block_kind": "",
       "block_reason": "",
@@ -2327,7 +2327,7 @@
       "current_run_id": "",
       "result": "Đã thấy trong Wiki có sẵn mapping và cảnh báo quan trọng về mã theo vùng, hậu tố, chip và model rút gọn. G&G có catalog tra từng SKU, trong đó mỗi trang nêu mã thay thế, mã OEM làm cầu nối, danh sách model, vùng/chip; mình đang lấy danh sách này để chọn 100 model có thể kiểm chứng thay vì lấp danh sách bằng suy đoán.\nDanh sách catalog đủ rộng để lập roster 100 model mà không cần nhân bản tên. Mình đang khóa bảng theo model riêng lẻ, ghi riêng mã thay thế G&G và mã OEM cầu nối, đồng thời gắn cảnh báo ở các nhóm có mã theo vùng hoặc thông tin chip để không biến catalog toàn cầu thành cam kết lắp vừa mọi máy nhập khẩu.\nĐã tạo roster **đúng 100 model duy nhất** và lưu các mapping G&G, mã OEM cầu nối, vùng, chip và yield trong [[Mã hộp mực thay thế cho 100 model máy in laser]]. Đã tạo trang URL và ngày truy cập [[Nguồn xác minh hộp mực G&G và mã OEM cho roster laser]], cập nhật `wiki/index.md` và ghi nhật ký trong `wiki/log.md`.\n\nĐã đọc lại các trang, đếm 100 dòng liên tiếp và kiểm tra wikilink trong hai trang mới. Không sửa Excel bảng giá hoặc nội dung YSS. Với máy nhập khẩu hoặc mã OEM theo vùng, trang yêu cầu đối chiếu tem máy và chip trước khi tư vấn; giá chỉ tra từ [[Bang gia ban buon]]. Hai nguồn bị chặn khi kiểm tra trực tiếp bằng HTTP (403/429), nhưng đã được tra cứu và ghi lại URL trong trang nguồn.",
       "created_at": 1796395803.1019533,
-      "updated_at": 1796397506.0809348,
+      "updated_at": 1796656710.1783137,
       "lane": "",
       "team_id": "",
       "team_seq": 0,
@@ -2446,9 +2446,13 @@
         {
           "ts": "2026-12-04 15:18",
           "msg": "done"
+        },
+        {
+          "ts": "2026-12-07 15:18",
+          "msg": "done -> archived: đã kết thúc quá 3 ngày"
         }
       ]
     }
   ],
-  "updated": 1796621545.259725
+  "updated": 1796656710.2125177
 }

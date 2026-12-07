@@ -6,3 +6,5 @@
 - [Gửi mã QR cho khách thanh toán](facts/gui-qr-khi-khach-thanh-toan.md) - Khi khách cần thanh toán, gửi mã QR tài khoản công ty đã lưu.
 - [Ưu tiên đào sâu lỗi và model còn thiếu](facts/uu-tien-hoc-sau-ma-thieu-sot.md) - Lịch học kỹ thuật hằng ngày nên đào sâu nội dung còn thiếu trước, rồi chuyển sang mã hoặc model mới khi đã tương đối đầy đủ.
 - [Thu thập báo giá bán buôn từ nhóm Zalo](facts/thu-thap-bao-gia-ban-buon-tu-zalo.md) - Người dùng muốn lưu các tin nhắn báo giá BÁN BUÔN trong nhóm Zalo để tham khảo khi báo giá cho khách.
+- [Canon 243dw dùng hộp mực 070/70A](facts/canon-243dw-hop-muc-070-70a.md) - Với Canon 243dw, mã 070 cũng được gọi là 70A.
+- [Mã hộp mực có thể có hoặc không có chữ A cuối](facts/ma-hop-muc-co-the-bo-chu-a-cuoi.md) - Mã hộp mực có và không có chữ A cuối có thể chỉ cùng một mã.

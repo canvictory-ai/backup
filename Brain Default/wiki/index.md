@@ -1,5 +1,10 @@
 # Wiki Index
 
+## Hồ sơ giao dịch Victory
+
+- [[Địa điểm ký hồ sơ Victory]] - Hợp đồng, nghiệm thu, bàn giao và hồ sơ giao dịch mặc định ký tại văn phòng bên mua.
+
+
 ## AI Việt Nam
 
 - [[Pilot trợ lý kỹ thuật nội bộ Victory]] - Bộ thử 10 câu hỏi chuẩn Canon G2010/Brother HL-L2405W, phạm vi và bảng đo thời gian/sửa câu trả lời.
@@ -62,6 +67,10 @@ Catalogue of Wiki files (reconstructed from the current directory listing). Desc
 - [[Nguồn Brother HL-L2405W và cùng dòng - thông báo lỗi]] - Online User's Guide, mục Error and Maintenance Messages; truy cập 2026-12-02.
 - [[Nguồn Brother DCP-L2640DW và cùng dòng - thông báo lỗi]] - Online User's Guide, mục Error and Maintenance Messages; truy cập 2026-12-02.
 
+
+## Danh mục nhà cung cấp
+
+- [[Danh sách nhà cung cấp Victory]] - Danh mục 273 nhà cung cấp, tra theo mã, tên và mã số thuế; dữ liệu chi tiết nằm trong nguồn Excel đã chuyển sang Markdown.
 
 ## Bảng giá
 

@@ -3,8 +3,8 @@ type: wiki
 status: active
 tags: [wiki, cầu-lông, câu-lạc-bộ]
 created: 2026-12-06
-updated: 2026-12-06
-source: [[CLB Bát Mì Tôm - Ghi chú của chủ]], [[CLB Bát Mì Tôm - Tỷ số 2026-12-05]], [[CLB Bát Mì Tôm - Tỷ số 2026-12-06]], [[CLB Bát Mì Tôm - Tỷ số 2026-12-06 trận 2]], [[CLB Bát Mì Tôm - Tỷ số 2026-12-06 trận 3]]
+updated: 2026-12-07
+source: [[CLB Bát Mì Tôm - Ghi chú của chủ]], [[CLB Bát Mì Tôm - Tỷ số 2026-12-05]], [[CLB Bát Mì Tôm - Tỷ số 2026-12-06]], [[CLB Bát Mì Tôm - Tỷ số 2026-12-06 trận 2]], [[CLB Bát Mì Tôm - Tỷ số 2026-12-06 trận 3]], [[CLB Bát Mì Tôm - Tỷ số 2026-12-07]], [[CLB Bát Mì Tôm - Tỷ số 2026-12-07 trận 2]], [[CLB Bát Mì Tôm - Tỷ số 2026-12-07 trận 3]]
 ---
 
 # CLB Bát Mì Tôm
@@ -19,6 +19,9 @@ CLB cầu lông của chủ. Thành viên thường xuyên được ghi nhận: 
 | 2026-12-06 | Tiệp – Cẩn vs Thành – Thức | 23–25 (1 ván) | Thành – Thức | Theo tỷ số do chủ cung cấp. [[CLB Bát Mì Tôm - Tỷ số 2026-12-06]] |
 | 2026-12-06 | Thành – Thức vs Tiệp – Việt | 25–18 (1 ván) | Thành – Thức | Theo tỷ số do chủ cung cấp. [[CLB Bát Mì Tôm - Tỷ số 2026-12-06 trận 2]] |
 | 2026-12-06 | Tiệp – Cẩn vs Thành – Thức | 25–15 (1 ván) | Tiệp – Cẩn | Đính chính đối thủ theo chủ. [[CLB Bát Mì Tôm - Tỷ số 2026-12-06 trận 3]] |
+| 2026-12-07 | Xuân – Cẩn vs Thành – Nhất | 25–17 (1 ván) | Xuân – Cẩn | Theo tỷ số do chủ cung cấp. [[CLB Bát Mì Tôm - Tỷ số 2026-12-07]] |
+| 2026-12-07 | Xuân – Cẩn vs Tiệp – Nhất | 18–25 (1 ván) | Tiệp – Nhất | Theo tỷ số do chủ cung cấp. [[CLB Bát Mì Tôm - Tỷ số 2026-12-07 trận 2]] |
+| 2026-12-07 | Xuân – Việt vs Tiệp – Tuấn Lan | 25–12 (1 ván) | Xuân – Việt | Theo tỷ số do chủ cung cấp. [[CLB Bát Mì Tôm - Tỷ số 2026-12-07 trận 3]] |
 
 Nếu ngày, cặp đấu, nội dung hoặc tỷ số từng ván thiếu, hỏi lại trước khi ghi để tránh nhầm. Không tự suy ra người thắng nếu tỷ số chưa rõ.
 

@@ -800,3 +800,21 @@ Tạo [[Mã hộp mực thay thế cho 100 model máy in laser]] với 100 model
 
 - Tạo hai biên bản Word theo mẫu hiện hành cho Công ty TNHH Maxport Limited (Viet Nam), dùng số `BBBGNT/2026-35/VIC-MAX` và `BBBGNT/2026-36/VIC-MAX`. Hồ sơ thứ nhất: thuê 2 máy chiếu trong 5 ngày, gồm màn chiếu chân 100 inch và cáp HDMI 20 mét, đơn giá 200.000 đồng/máy/ngày, thành tiền tính theo dữ liệu cung cấp 2.000.000 đồng. Hồ sơ thứ hai: thuê 1 máy chiếu trong 11 ngày, đơn giá 15.000 đồng/máy/ngày, thành tiền tính theo dữ liệu cung cấp 165.000 đồng.
 - Tên pháp lý, MST 0107721413 và địa chỉ theo danh sách khách hàng; ngày bàn giao để trống. Cập nhật [[Sổ Theo Dõi Số Văn Bản Victory]]. [[Danh sach khach hang Victory]] [[bien-ban/Bien ban ban giao BBBGNT 2026-35 VIC-MAX Maxport cho thue 2 may chieu]] [[bien-ban/Bien ban ban giao BBBGNT 2026-36 VIC-MAX Maxport cho thue 1 may chieu]]
+
+## [2026-12-07] create | Hợp đồng mua bán và bàn giao Trần Vỹ Plus
+
+- Lập hợp đồng Word `HĐKT/2026-06/VIC-TVP` theo mẫu Victory bán ra nhưng đảo vai trò: Victory là bên mua, Công ty TNHH Thương mại Dịch vụ và Phát triển Trần Vỹ Plus là bên bán. Ngày hợp đồng 07/12/2026. Hàng hóa theo hóa đơn ký hiệu 1C26TYY ngày 03/12/2026, hóa đơn chưa được cấp số: 4 mặt hàng, tiền hàng 32.824.074 đồng, VAT 2.625.926 đồng, tổng thanh toán 35.450.000 đồng.
+- Lập biên bản bàn giao Word `BBBGNT/2026-37/VIC-TVP` cho cùng giao dịch, Victory là bên mua/nhận; ngày bàn giao để trống. Thông tin bên bán, tài khoản, số điện thoại và email theo hóa đơn; đại diện/chức vụ bên bán để `...` do hóa đơn không thể hiện.
+- Cập nhật [[Sổ Theo Dõi Số Văn Bản Victory]] và [[So theo doi hop dong Victory]]. [[hop-dong/Hop dong kinh te HĐKT-2026-06-VIC-TVP Tran Vy Plus hoa don 03-12-2026]] [[bien-ban/Bien ban ban giao BBBGNT 2026-37 VIC-TVP Tran Vy Plus hoa don 1C26TYY]]
+
+## [2026-12-07] ingest | Danh sách nhà cung cấp Victory
+
+- Chuyển bảng Excel người dùng gửi thành [[Danh sach nha cung cap Victory 2026-12-07]] với 273 bản ghi và tạo [[Danh sách nhà cung cấp Victory]] để tra cứu. Trần Vỹ Plus đã có mã `NCC000204`, MST `0109970133`, nên không thêm dòng trùng.
+
+## [2026-12-07] create | Hai hợp đồng nguyên tắc mua bán nhà cung cấp
+
+- Lập hai hợp đồng Word theo mẫu HĐNT Victory, Victory là Bên A/bên mua. Đất Việt: `HĐNT/2026-02/VIC-DVI`; Hoàng Phát: `HĐNT/2026-03/VIC-HPD`. Ngày/tháng ký, địa điểm ký, người đại diện, điện thoại/email chưa có nên ghi `...`; phần năm ghi 2026. Thông tin tên pháp lý, địa chỉ và MST tra từ [[Danh sách nhà cung cấp Victory]]. Cập nhật [[Sổ Theo Dõi Số Văn Bản Victory]] và [[hop-dong/So theo doi hop dong Victory]].
+
+## [2026-12-07] update | Địa điểm ký hồ sơ Victory
+
+- Ghi nhận mặc định hợp đồng, nghiệm thu, bàn giao và hồ sơ giao dịch ký tại văn phòng bên mua; khi chưa có địa chỉ phù hợp ghi `...`. Cập nhật hướng dẫn hợp đồng mua bán, hợp đồng nguyên tắc, biên bản bàn giao/nghiệm thu và tiếp nhận bảo hành; thay thế quy tắc cũ của hợp đồng Victory bán ra vốn lấy địa chỉ bên bán. [[Địa điểm ký hồ sơ Victory]]

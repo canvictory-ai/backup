@@ -205,7 +205,120 @@
           "msg": "done"
         }
       ]
+    },
+    {
+      "id": "t_3ea70c911ce5",
+      "brain_root": "/brains/Chăm sóc khách hàng!",
+      "title": "Học tiếp 30 mã kỹ thuật mới",
+      "intent": "Sau khi việc t_48ba724b6254 hoàn tất, thực hiện một lượt nghiên cứu tiếp theo để bổ sung 30 mã lỗi/mục kỹ thuật mới, không trùng với Wiki hiện có, 30 mục đã học trong ngày, hoặc kết quả của việc phụ thuộc. Rà Wiki và kết quả lượt trước để loại trùng; chọn các mã/model còn thiếu hoặc mỏng trong máy in, máy tính, camera, thiết bị mạng và thiết bị công nghệ khác. Với mỗi mục, xác minh bằng tài liệu chính hãng đúng model/phiên bản; ghi thiết bị/model, mã hoặc triệu chứng/thao tác, ý nghĩa/nguyên nhân có căn cứ, bước xử lý an toàn, mức xác minh và nguồn. Không bịa; nếu không đủ 30 mục có nguồn đáng tin thì báo đúng số đã xác minh và lý do. Cập nhật/hợp nhất vào trang Wiki phù hợp, citation [[Nguồn]] trong thân bài, cập nhật wiki/index.md và append wiki/log.md theo schema; tránh tạo trang trùng và không sửa sources. Báo kết quả ngắn trong đúng khung chat này, nêu model/nhóm đã bổ sung và mục chưa xác minh.",
+      "route": "auto",
+      "capability": "research",
+      "execution_mode": "auto",
+      "priority": 2,
+      "status": "done",
+      "needs_approval": false,
+      "block_kind": "",
+      "block_reason": "",
+      "created_by": "chat",
+      "chat_id": "web:a9f81312d5df4ff1b00fb9deebbced3e",
+      "idempotency_key": "",
+      "attempts": 1,
+      "max_attempts": 3,
+      "claimed_by": "",
+      "claim_expires_at": 0.0,
+      "not_before": 0.0,
+      "last_heartbeat_at": 1796654798.6778111,
+      "current_run_id": "",
+      "result": "Đã bổ sung **30 mã mới, không trùng**, cho nhóm máy in Lexmark MX521 và các model cùng nền tảng: 21 mã bộ sấy, 6 mã cảm biến mật độ mực và 3 mã CTLS của imaging unit. Mỗi mục có ý nghĩa, hướng xử lý an toàn, mức xác minh và citation từ tài liệu hãng.\n\nĐã tạo [[Nghiên cứu Lexmark MX521 - 30 mã chẩn đoán phần cứng - 2026-12-07]] và [[Nguồn Lexmark MX521 - Service Manual mã lỗi 121 128 133]], đồng thời cập nhật `wiki/index.md` và ghi nhật ký `wiki/log.md`. Tự kiểm tra đủ 30 mã riêng biệt và các wikilink đều hợp lệ.\n\n**Chưa xác minh tại máy thực tế** liệu mã có xuất hiện trên màn hình của từng thiết bị hay không. Đây là mã chẩn đoán trong service manual dành cho kỹ thuật viên, nên Wiki hướng dẫn người dùng ghi mã và chuyển kỹ thuật viên, không tự mở máy.",
+      "created_at": 1796654414.6649678,
+      "updated_at": 1796654798.6778111,
+      "lane": "",
+      "team_id": "",
+      "team_seq": 0,
+      "team_prio": null,
+      "team_rev": 0,
+      "assignee_key": "",
+      "coordinator_key": "",
+      "source_ref": "",
+      "acceptance_ready": 0,
+      "acceptance_revision": 0,
+      "acceptance_contract_version": 0,
+      "metadata": {
+        "acceptance_fixed": [
+          "Đã rà Wiki và kết quả các lượt học trước, bảo đảm 30 mã/mục mới không trùng.",
+          "Đã xác minh các mục bằng nguồn chính hãng đúng model/phiên bản; báo đúng số lượng nếu không đủ căn cứ cho 30.",
+          "Đã cập nhật/hợp nhất Wiki có citation trong thân bài, cập nhật wiki/index.md và append wiki/log.md.",
+          "Đã gửi kết quả vào đúng khung chat này."
+        ],
+        "acceptance": [
+          "Đã rà Wiki và kết quả các lượt học trước, bảo đảm 30 mã/mục mới không trùng.",
+          "Đã xác minh các mục bằng nguồn chính hãng đúng model/phiên bản; báo đúng số lượng nếu không đủ căn cứ cho 30.",
+          "Đã cập nhật/hợp nhất Wiki có citation trong thân bài, cập nhật wiki/index.md và append wiki/log.md.",
+          "Đã gửi kết quả vào đúng khung chat này."
+        ],
+        "specifier": "ai",
+        "route": "auto",
+        "capability": "research",
+        "execution_mode": "auto",
+        "tool_calls": [
+          "command_execution",
+          "command_execution",
+          "command_execution",
+          "command_execution",
+          "command_execution",
+          "command_execution",
+          "command_execution",
+          "command_execution",
+          "command_execution",
+          "command_execution",
+          "command_execution",
+          "command_execution"
+        ],
+        "provider": "openai-oauth",
+        "model": "gpt-6-luna",
+        "acceptance_check": "ai",
+        "run_seconds": 368
+      },
+      "artifacts": [
+        {
+          "type": "file",
+          "path": "wiki/index.md"
+        },
+        {
+          "type": "file",
+          "path": "wiki/log.md"
+        }
+      ],
+      "deps": [
+        "t_48ba724b6254"
+      ],
+      "log": [
+        {
+          "ts": "2026-12-07 14:40",
+          "msg": "created by chat"
+        },
+        {
+          "ts": "2026-12-07 14:40",
+          "msg": "all dependencies completed"
+        },
+        {
+          "ts": "2026-12-07 14:40",
+          "msg": "claimed by worker:7:c6adde69"
+        },
+        {
+          "ts": "2026-12-07 14:40",
+          "msg": "capability=research"
+        },
+        {
+          "ts": "2026-12-07 14:40",
+          "msg": "claimed by worker:7:c0dc959a"
+        },
+        {
+          "ts": "2026-12-07 14:46",
+          "msg": "done"
+        }
+      ]
     }
   ],
-  "updated": 1796612690.0331514
+  "updated": 1796654798.7533545
 }

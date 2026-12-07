@@ -3,13 +3,15 @@ type: wiki
 status: active
 tags: [wiki, hợp-đồng, định-dạng, Victory]
 created: 2026-11-17
-updated: 2026-11-17
+updated: 2026-12-07
 source:
   - "[[hop-dong/Mau hop dong mua ban Victory ban ra]]"
   - "[[hop-dong/Hop dong mua ban hang hoa VIC-MT86 17112026]]"
 ---
 
 # Quy Cách Trình Bày Hợp Đồng Victory
+
+- Địa điểm ký của hợp đồng mặc định là văn phòng bên mua hàng; nếu chưa biết địa chỉ thì ghi `...`, không thay bằng địa chỉ bên bán. [[Địa điểm ký hồ sơ Victory]]
 
 Áp dụng cho tất cả hợp đồng được lập từ các mẫu Victory, đồng thời giữ bố cục và các điều khoản riêng của mẫu đã chọn.
 

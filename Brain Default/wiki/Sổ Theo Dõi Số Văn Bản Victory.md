@@ -3,7 +3,7 @@ type: wiki
 status: active
 tags: [wiki, vận-hành, đánh-số, Victory]
 created: 2026-11-21
-updated: 2026-12-06
+updated: 2026-12-07
 source: [[memory/facts/chuan-hoa-lap-ho-so-victory]]
 ---
 
@@ -15,9 +15,9 @@ Sổ theo dõi số đã phát hành để tra số kế tiếp, tránh trùng. 
 |---|---|---:|---:|---|
 | Báo giá Victory năm 2026 | `VIC-NNN-2026` | 137 | 138 | Lập VIC-137-2026 cho Công ty TNHH Hải Vinh VN - Chi nhánh Ninh Bình ngày 07/12/2026. |
 | Phiếu xuất kho Victory năm 2026 | `Mẫu số PXK-VIC-2026`; số phiếu tăng tuần tự | 019 | 020 | Cấp số 016–019 lần lượt cho Công ty TNHH Artiverse Apparel - Chi nhánh Yên Lư theo mã chứng từ bán hàng HD041181, HD041449, HD041450 và HD041601; tổng tiền theo bảng công nợ chi tiết ngày 04/12/2026. |
-| Biên bản bàn giao hàng hóa | `BBBGNT/YYYY-NN/VIC-ABC` | `BBBGNT/2026-36/VIC-MAX` | `BBBGNT/2026-37/VIC-ABC` | Số 35 và 36 cho Công ty TNHH Maxport Limited (Viet Nam): thuê 2 máy chiếu trong 5 ngày và thuê 1 máy chiếu trong 11 ngày; ngày bàn giao để trống theo mẫu. |
-| Hợp đồng mua bán | `HĐKT/YYYY-NN/VIC-ABC` | `HĐKT/2026-05/VIC-DMV` | `HĐKT/2026-06/VIC-ABC` | Cấp cho Công ty TNHH Đường Mía Việt Nam - Đài Loan theo báo giá VIC-132-2026 ngày 06/12/2026; địa chỉ và MST theo báo giá/hồ sơ khách hàng. |
-| Hợp đồng nguyên tắc | `HĐNT/YYYY-NN/VIC-ABC` | `HĐNT/2026-01/VIC-TVH` | `HĐNT/2026-02/VIC-ABC` | Hộ kinh doanh Trần Vĩnh Hải 61; hạn mức tín dụng 200.000.000 đồng theo mẫu hiện hành. |
+| Biên bản bàn giao hàng hóa | `BBBGNT/YYYY-NN/VIC-ABC` | `BBBGNT/2026-37/VIC-TVP` | `BBBGNT/2026-38/VIC-ABC` | Số 37 cho Công ty TNHH Thương mại Dịch vụ và Phát triển Trần Vỹ Plus; 4 mặt hàng theo hóa đơn ký hiệu 1C26TYY ngày 03/12/2026; Victory là bên mua, ngày bàn giao để trống. |
+| Hợp đồng mua bán | `HĐKT/YYYY-NN/VIC-ABC` | `HĐKT/2026-06/VIC-TVP` | `HĐKT/2026-07/VIC-ABC` | Cấp cho Công ty TNHH Thương mại Dịch vụ và Phát triển Trần Vỹ Plus theo hóa đơn ký hiệu 1C26TYY ngày 03/12/2026; Victory là bên mua. |
+| Hợp đồng nguyên tắc | `HĐNT/YYYY-NN/VIC-ABC` | `HĐNT/2026-03/VIC-HPD` | `HĐNT/2026-04/VIC-ABC` | Số 01: Hộ kinh doanh Trần Vĩnh Hải 61; số 02: CÔNG TY CỔ PHẦN ĐIỆN MÁY ĐẤT VIỆT; số 03: CÔNG TY TNHH PHÁT TRIỂN DỊCH VỤ THƯƠNG MẠI HOÀNG PHÁT. [[hop-dong/Hop dong nguyen tac mua ban HĐNT-2026-02 VIC-DVI Dien May Dat Viet]] [[hop-dong/Hop dong nguyen tac mua ban HĐNT-2026-03 VIC-HPD Hoang Phat]] |
 | Phiếu nhập kho | `PNK-VIC-YYYY-NNN` | Chưa phát hành theo quy tắc mới | `PNK-VIC-2026-001` | Dãy riêng theo năm, tăng từ 001. |
 | Biên bản nghiệm thu dịch vụ | `BBNTDV/YYYY-NN/VIC-ABC` | `BBNTDV/2026-01/VIC-AAP` | `BBNTDV/2026-02/VIC-ABC` | Lập cho dịch vụ bảo trì, bảo dưỡng Camera của Công ty TNHH Artiverse Apparel theo hóa đơn 1C26TAA số 00000991; kết quả thực tế để bổ sung khi nghiệm thu. |
 | Biên bản tiếp nhận bảo hành/sửa chữa/đổi trả | `BBTN/YYYY-NN/VIC-ABC` | Chưa phát hành theo quy tắc mới | `BBTN/2026-01/VIC-ABC` | Dãy riêng theo năm và loại; `ABC` là mã đối tác. |

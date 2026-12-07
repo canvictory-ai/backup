@@ -25,3 +25,7 @@ Rà độ phủ Wiki (693 trang; mạnh về Brother/Epson/Canon/Xprinter/Pantum
 ## [2026-12-07] ingest | Nghiên cứu 30 mục thiết bị công nghệ
 
 Rà wiki/index.md, wiki/log.md và bài nghiên cứu ngày 2026-12-06; loại trừ các mã và triệu chứng đã học về Epson L3250/L3251, Dell/Windows, Hikvision/Reolink, Archer AX55, Synology DSM và APC UPS. Đối chiếu 30 mục mới bằng tài liệu chính hãng: 8 mã HP Smart Tank 6000/7000/7300, 8 mã đèn Lenovo ThinkPad X13 Detachable Gen 1, 7 triệu chứng Reolink và 7 trạng thái LED UniFi. Tạo 4 trang nguồn và trang nghiên cứu, cập nhật wiki/index.md. Không xác minh trực tiếp thiết bị thực tế; đã ghi phạm vi model, giới hạn và các bước cần kỹ thuật viên.
+
+## [2026-12-07] ingest | Nghiên cứu 30 mã chẩn đoán Lexmark MX521
+
+Rà Wiki, kết quả lượt phụ thuộc và nghiên cứu 30 mục cùng ngày; xác nhận nhóm Lexmark MX521 và 30 mã chọn từ ba nhóm 121, 128, 133 chưa có trong Wiki. Đối chiếu bảng lỗi phần cứng trong Service Manual Lexmark tháng 11/2026 cho MX521 và các model cùng nền tảng; tạo trang nguồn và trang tổng hợp, cập nhật wiki/index.md. Ghi rõ đây là chẩn đoán service, không xác nhận mã luôn hiển thị cho người dùng; hướng dẫn không tự mở máy và chuyển kỹ thuật viên.

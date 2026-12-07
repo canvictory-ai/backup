@@ -3,7 +3,7 @@ type: wiki
 status: active
 tags: [wiki, hợp đồng, mẫu]
 created: 2026-10-20
-updated: 2026-11-24
+updated: 2026-12-07
 source:
   - "[[hop-dong/Mau hop dong nguyen tac mua ban Victory]]"
   - "[[Xac Nhan Mau Hop Dong Khanh Toan 2026-10-20]]"
@@ -16,6 +16,10 @@ source:
 Mẫu Word `.docx` mặc định được người dùng chọn làm khung dùng lại là [[hop-dong/Mau hop dong nguyen tac mua ban Victory]]. Tệp HTML tham chiếu trước đây đã được thay thế; mặc định dùng mẫu Word và xuất hợp đồng nguyên tắc thành Word `.docx`; biến thể khác chỉ dùng khi được yêu cầu hoặc duyệt. Giữ bố cục của mẫu, nhưng điều khoản pháp lý cần linh hoạt theo khách hàng và giao dịch; không áp cứng toàn bộ điều khoản riêng của Khánh Toàn cho đối tác khác. Các mặc định chung người dùng đã chốt vẫn áp dụng; điều kiện riêng cần dựa trên thông tin hoặc xác nhận của giao dịch đó. [[Điều khoản hợp đồng linh hoạt theo khách hàng]] [[Xac Nhan Mau Hop Dong Khanh Toan 2026-10-20]]
 
 ## Các điều khoản mặc định đã được người dùng chốt
+
+## Địa điểm ký
+
+Điền địa điểm ký theo văn phòng bên mua hàng; nếu chưa có địa chỉ phù hợp thì ghi `...`. Quy tắc này áp dụng chung kể cả khi Victory là bên mua. [[Địa điểm ký hồ sơ Victory]]
 
 ## Quy tắc số hợp đồng
 
