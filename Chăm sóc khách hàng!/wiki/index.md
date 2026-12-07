@@ -248,7 +248,7 @@
 - [[Epson L121 - tra cứu lỗi cơ bản]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
 - [[Epson L121 User Guide]]: Tra cứu kỹ thuật và tương thích theo model.
 - [[Epson L1250 - tra cứu lỗi cơ bản]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
-- [[Epson L1250 User Guide]]: Tra cứu kỹ thuật và tương thích theo model.
+… [đã đọc dòng 1-250 trên tổng 735. Đọc tiếp: gọi lại với offset=251]- [[Epson L1250 User Guide]]: Tra cứu kỹ thuật và tương thích theo model.
 - [[Epson L1300 - tra cứu lỗi cơ bản]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
 - [[Epson L1300 User Guide]]: Tra cứu kỹ thuật và tương thích theo model.
 - [[Epson L14150 - tra cứu lỗi cơ bản]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
@@ -498,7 +498,7 @@
 - [[Nguồn hãng cartridge cho model máy bán buôn]]: Tài liệu tham khảo kỹ thuật theo hãng hoặc model.
 - [[Nguồn hãng về tương thích hộp mực]]: Tài liệu tham khảo kỹ thuật theo hãng hoặc model.
 - [[Nguồn hãng Xprinter tem nhãn - tài liệu tra lỗi]]: Tài liệu tham khảo kỹ thuật theo hãng hoặc model.
-- [[Nguồn Xprinter XP-350B XP-360B XP-365B User Manual]]: Tài liệu tham khảo kỹ thuật theo hãng hoặc model.
+… [đã đọc dòng 251-500 trên tổng 735. Đọc tiếp: gọi lại với offset=501]- [[Nguồn Xprinter XP-350B XP-360B XP-365B User Manual]]: Tài liệu tham khảo kỹ thuật theo hãng hoặc model.
 - [[Nguồn Xprinter XP-420B User Manual]]: Tài liệu tham khảo kỹ thuật theo hãng hoặc model.
 - [[Nguồn xác minh hộp mực G&G và mã OEM cho roster laser]]: Tài liệu tham khảo kỹ thuật theo hãng hoặc model.
 - [[Nguồn đối chiếu bên thứ ba cho cartridge máy in bán buôn]]: Tài liệu tham khảo kỹ thuật theo hãng hoặc model.
@@ -513,221 +513,223 @@
 - [[Pantum M6550W - tra cứu lỗi theo model]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
 - [[Pantum M6558NW - tra cứu lỗi theo model]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
 - [[Pantum M6559 - tra cứu lỗi theo model]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
-- [[Pantum M6559NW - tra cứu lỗi theo model]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
-- [[Pantum M6600NW - tra cứu lỗi theo model]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
-- [[Pantum M6609NW - tra cứu lỗi theo model]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
-- [[Pantum P2500 - nhận diện lỗi cơ bản]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
-- [[Pantum P2500 - tra cứu lỗi theo model]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
-- [[Pantum P2500W - tra cứu lỗi theo model]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
-- [[Pantum P2502 - tra cứu lỗi theo model]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
-- [[Pantum P2502W - tra cứu lỗi theo model]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
-- [[Pantum P2506 - tra cứu lỗi theo model]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
-- [[Pantum P2509 - tra cứu lỗi theo model]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
-- [[Pantum P2509W - tra cứu lỗi theo model]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
-- [[Tương thích hộp mực HP và Canon đã tra cứu]]: Tra cứu kỹ thuật và tương thích theo model.
-- [[Tương thích máy in và vật tư trong Bảng giá bán buôn]]: Tra cứu kỹ thuật và tương thích theo model.
-- [[Xprinter tem nhãn - nhận diện lỗi cơ bản]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
-- [[Xprinter XP-200B - tra cứu lỗi theo model]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
-- [[Xprinter XP-220B - tra cứu lỗi theo model]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
-- [[Xprinter XP-235B - tra cứu lỗi theo model]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
-- [[Xprinter XP-245B - tra cứu lỗi theo model]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
-- [[Xprinter XP-300B - tra cứu lỗi theo model]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
-- [[Xprinter XP-350B - tra cứu lỗi theo model]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
-- [[Xprinter XP-365B - tra cứu lỗi theo model]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
-- [[Xprinter XP-370B - tra cứu lỗi theo model]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
-- [[Xprinter XP-410B - tra cứu lỗi theo model]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
-- [[Xprinter XP-420B - tra cứu lỗi theo model]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
-- [[Xprinter XP-4601B - tra cứu lỗi theo model]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
-- [[Xprinter XP-460B - tra cứu lỗi theo model]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
-- [[Xprinter XP-470B - tra cứu lỗi theo model]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
-- [[Xprinter XP-D362B - tra cứu lỗi theo model]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
-- [[Xprinter XP-D367B - tra cứu lỗi theo model]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
-- [[Xprinter XP-D462B - tra cứu lỗi theo model]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
-- [[Xprinter XP-D463B - tra cứu lỗi theo model]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
-- [[Xprinter XP-D463E - tra cứu lỗi theo model]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
-- [[Xprinter XP-D465B - tra cứu lỗi theo model]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
-- [[Xprinter XP-Q302F - tra cứu lỗi theo model]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
+… [đã đọc dòng 1-515 trên tổng 738. Đọc tiếp: gọi lại với offset=516]
+## Thiết bị và tra cứu kỹ thuật
 
-### Mạng và kết nối
+### Router và mạng
 
-- [[Archer A64 - tra cứu cấu hình]]: Tra cứu cấu hình theo model.
-- [[Archer A8 - tra cứu cấu hình]]: Tra cứu cấu hình theo model.
-- [[Archer A9 - tra cứu cấu hình]]: Tra cứu cấu hình theo model.
-- [[Archer AX10 - tra cứu cấu hình]]: Tra cứu cấu hình theo model.
-- [[Archer AX11000 - tra cứu cấu hình]]: Tra cứu cấu hình theo model.
-- [[Archer AX12 - tra cứu cấu hình]]: Tra cứu cấu hình theo model.
-- [[Archer AX1500 - tra cứu cấu hình]]: Tra cứu cấu hình theo model.
-- [[Archer AX20 - tra cứu cấu hình]]: Tra cứu cấu hình theo model.
-- [[Archer AX23 - tra cứu cấu hình]]: Tra cứu cấu hình theo model.
-- [[Archer AX50 - tra cứu cấu hình]]: Tra cứu cấu hình theo model.
-- [[Archer AX53 - tra cứu cấu hình]]: Tra cứu cấu hình theo model.
-- [[Archer AX55 - tra cứu cấu hình]]: Tra cứu cấu hình theo model.
-- [[Nguồn TP-Link Archer AX55 - cài đặt và mạng]]: QIG/User Guide Rev 4 và chẩn đoán WAN của hãng.
-- [[Archer AX56 - tra cứu cấu hình]]: Tra cứu cấu hình theo model.
-- [[Archer AX6000 - tra cứu cấu hình]]: Tra cứu cấu hình theo model.
-- [[Archer AX72 - tra cứu cấu hình]]: Tra cứu cấu hình theo model.
-- [[Archer AX73 - tra cứu cấu hình]]: Tra cứu cấu hình theo model.
-- [[Archer AX80 - tra cứu cấu hình]]: Tra cứu cấu hình theo model.
-- [[Archer AX90 - tra cứu cấu hình]]: Tra cứu cấu hình theo model.
-- [[Archer AXE75 - tra cứu cấu hình]]: Tra cứu cấu hình theo model.
-- [[Archer BE230 - tra cứu cấu hình]]: Tra cứu cấu hình theo model.
-- [[Archer BE550 - tra cứu cấu hình]]: Tra cứu cấu hình theo model.
-- [[Archer BE800 - tra cứu cấu hình]]: Tra cứu cấu hình theo model.
-- [[Archer C1200 - tra cứu cấu hình]]: Tra cứu cấu hình theo model.
-- [[Archer C20 - tra cứu cấu hình]]: Tra cứu cấu hình theo model.
-- [[Archer C2300 - tra cứu cấu hình]]: Tra cứu cấu hình theo model.
-- [[Archer C24 - tra cứu cấu hình]]: Tra cứu cấu hình theo model.
-- [[Archer C5 - tra cứu cấu hình]]: Tra cứu cấu hình theo model.
-- [[Archer C50 - tra cứu cấu hình]]: Tra cứu cấu hình theo model.
-- [[Archer C54 - tra cứu cấu hình]]: Tra cứu cấu hình theo model.
-- [[Archer C58HP - tra cứu cấu hình]]: Tra cứu cấu hình theo model.
-- [[Archer C6 - tra cứu cấu hình]]: Tra cứu cấu hình theo model.
-- [[Archer C64 - tra cứu cấu hình]]: Tra cứu cấu hình theo model.
-- [[Archer C80 - tra cứu cấu hình]]: Tra cứu cấu hình theo model.
-- [[Archer C86 - tra cứu cấu hình]]: Tra cứu cấu hình theo model.
-- [[Archer C9 - tra cứu cấu hình]]: Tra cứu cấu hình theo model.
-- [[Archer GX90 - tra cứu cấu hình]]: Tra cứu cấu hình theo model.
-- [[Archer MR100 - tra cứu cấu hình]]: Tra cứu cấu hình theo model.
-- [[Archer MR105 - tra cứu cấu hình]]: Tra cứu cấu hình theo model.
-- [[Archer MR200 - tra cứu cấu hình]]: Tra cứu cấu hình theo model.
-- [[Archer MR400 - tra cứu cấu hình]]: Tra cứu cấu hình theo model.
-- [[Archer MR600 - tra cứu cấu hình]]: Tra cứu cấu hình theo model.
-- [[Archer MR6400 - tra cứu cấu hình]]: Tra cứu cấu hình theo model.
-- [[Archer NX200 - tra cứu cấu hình]]: Tra cứu cấu hình theo model.
-- [[Archer VR300 - tra cứu cấu hình]]: Tra cứu cấu hình theo model.
-- [[Archer VR400 - tra cứu cấu hình]]: Tra cứu cấu hình theo model.
-- [[Archer VR600 - tra cứu cấu hình]]: Tra cứu cấu hình theo model.
-- [[Cài đặt NAS và lưu trữ mạng]]: Hướng dẫn cài đặt và cấu hình.
-- [[Cài đặt router Ruijie Reyee]]: Quy trình nền tảng, phân biệt dòng RG-EW và gateway RG-EG.
-- [[Deco X50-4G - tra cứu cấu hình]]: Tra cứu cấu hình theo model.
-- [[Lỗi cơ bản hệ thống mạng]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
-- [[Microsoft và TP-Link - Kiểm tra Wi-Fi và PoE]]: Tra cứu kỹ thuật và tương thích theo model.
-- [[Nguồn cấu hình router TP-Link - hướng dẫn chính hãng]]: Tài liệu tham khảo kỹ thuật theo hãng hoặc model.
-- [[Nguồn Reyee Series Implementation Cookbook]]: Tài liệu tham khảo kỹ thuật cho gateway và hệ sinh thái Reyee.
-- [[Nguồn Ruijie Reyee - hướng dẫn RG-EW1200G PRO và RG-EW300N]]: Tài liệu hãng cấu hình router RG-EW.
-- [[TD-W9960 - tra cứu cấu hình]]: Tra cứu cấu hình theo model.
-- [[TD-W9970 - tra cứu cấu hình]]: Tra cứu cấu hình theo model.
-- [[TL-WR846N - tra cứu cấu hình]]: Tra cứu cấu hình theo model.
+- [[Archer A64 - tra cứu cấu hình]]: Trang cấu hình hoặc khắc phục sự cố theo model.
+- [[Archer A8 - tra cứu cấu hình]]: Trang cấu hình hoặc khắc phục sự cố theo model.
+- [[Archer A9 - tra cứu cấu hình]]: Trang cấu hình hoặc khắc phục sự cố theo model.
+- [[Archer AX10 - tra cứu cấu hình]]: Trang cấu hình hoặc khắc phục sự cố theo model.
+- [[Archer AX11000 - tra cứu cấu hình]]: Trang cấu hình hoặc khắc phục sự cố theo model.
+- [[Archer AX12 - tra cứu cấu hình]]: Trang cấu hình hoặc khắc phục sự cố theo model.
+- [[Archer AX1500 - tra cứu cấu hình]]: Trang cấu hình hoặc khắc phục sự cố theo model.
+- [[Archer AX20 - tra cứu cấu hình]]: Trang cấu hình hoặc khắc phục sự cố theo model.
+- [[Archer AX23 - tra cứu cấu hình]]: Trang cấu hình hoặc khắc phục sự cố theo model.
+- [[Archer AX50 - tra cứu cấu hình]]: Trang cấu hình hoặc khắc phục sự cố theo model.
+- [[Archer AX53 - tra cứu cấu hình]]: Trang cấu hình hoặc khắc phục sự cố theo model.
+- [[Archer AX55 - tra cứu cấu hình]]: Trang cấu hình hoặc khắc phục sự cố theo model.
+- [[Archer AX56 - tra cứu cấu hình]]: Trang cấu hình hoặc khắc phục sự cố theo model.
+- [[Archer AX6000 - tra cứu cấu hình]]: Trang cấu hình hoặc khắc phục sự cố theo model.
+- [[Archer AX72 - tra cứu cấu hình]]: Trang cấu hình hoặc khắc phục sự cố theo model.
+- [[Archer AX73 - tra cứu cấu hình]]: Trang cấu hình hoặc khắc phục sự cố theo model.
+- [[Archer AX80 - tra cứu cấu hình]]: Trang cấu hình hoặc khắc phục sự cố theo model.
+- [[Archer AX90 - tra cứu cấu hình]]: Trang cấu hình hoặc khắc phục sự cố theo model.
+- [[Archer AXE75 - tra cứu cấu hình]]: Trang cấu hình hoặc khắc phục sự cố theo model.
+- [[Archer BE230 - tra cứu cấu hình]]: Trang cấu hình hoặc khắc phục sự cố theo model.
+- [[Archer BE550 - tra cứu cấu hình]]: Trang cấu hình hoặc khắc phục sự cố theo model.
+- [[Archer BE800 - tra cứu cấu hình]]: Trang cấu hình hoặc khắc phục sự cố theo model.
+- [[Archer C1200 - tra cứu cấu hình]]: Trang cấu hình hoặc khắc phục sự cố theo model.
+- [[Archer C20 - tra cứu cấu hình]]: Trang cấu hình hoặc khắc phục sự cố theo model.
+- [[Archer C2300 - tra cứu cấu hình]]: Trang cấu hình hoặc khắc phục sự cố theo model.
+- [[Archer C24 - tra cứu cấu hình]]: Trang cấu hình hoặc khắc phục sự cố theo model.
+- [[Archer C5 - tra cứu cấu hình]]: Trang cấu hình hoặc khắc phục sự cố theo model.
+- [[Archer C50 - tra cứu cấu hình]]: Trang cấu hình hoặc khắc phục sự cố theo model.
+- [[Archer C54 - tra cứu cấu hình]]: Trang cấu hình hoặc khắc phục sự cố theo model.
+- [[Archer C58HP - tra cứu cấu hình]]: Trang cấu hình hoặc khắc phục sự cố theo model.
+- [[Archer C6 - tra cứu cấu hình]]: Trang cấu hình hoặc khắc phục sự cố theo model.
+- [[Archer C64 - tra cứu cấu hình]]: Trang cấu hình hoặc khắc phục sự cố theo model.
+- [[Archer C80 - tra cứu cấu hình]]: Trang cấu hình hoặc khắc phục sự cố theo model.
+- [[Archer C86 - tra cứu cấu hình]]: Trang cấu hình hoặc khắc phục sự cố theo model.
+- [[Archer C9 - tra cứu cấu hình]]: Trang cấu hình hoặc khắc phục sự cố theo model.
+- [[Archer GX90 - tra cứu cấu hình]]: Trang cấu hình hoặc khắc phục sự cố theo model.
+- [[Archer MR100 - tra cứu cấu hình]]: Trang cấu hình hoặc khắc phục sự cố theo model.
+- [[Archer MR105 - tra cứu cấu hình]]: Trang cấu hình hoặc khắc phục sự cố theo model.
+- [[Archer MR200 - tra cứu cấu hình]]: Trang cấu hình hoặc khắc phục sự cố theo model.
+- [[Archer MR400 - tra cứu cấu hình]]: Trang cấu hình hoặc khắc phục sự cố theo model.
+- [[Archer MR600 - tra cứu cấu hình]]: Trang cấu hình hoặc khắc phục sự cố theo model.
+- [[Archer MR6400 - tra cứu cấu hình]]: Trang cấu hình hoặc khắc phục sự cố theo model.
+- [[Archer NX200 - tra cứu cấu hình]]: Trang cấu hình hoặc khắc phục sự cố theo model.
+- [[Archer VR300 - tra cứu cấu hình]]: Trang cấu hình hoặc khắc phục sự cố theo model.
+- [[Archer VR400 - tra cứu cấu hình]]: Trang cấu hình hoặc khắc phục sự cố theo model.
+- [[Archer VR600 - tra cứu cấu hình]]: Trang cấu hình hoặc khắc phục sự cố theo model.
+- [[Cài đặt router Ruijie Reyee]]: Trang cấu hình hoặc khắc phục sự cố theo model.
+- [[Deco X50-4G - tra cứu cấu hình]]: Trang cấu hình hoặc khắc phục sự cố theo model.
+- [[Lỗi cơ bản hệ thống mạng]]: Trang cấu hình hoặc khắc phục sự cố theo model.
+- [[Nguồn cấu hình router TP-Link - hướng dẫn chính hãng]]: Trang cấu hình hoặc khắc phục sự cố theo model.
+- [[TD-W9960 - tra cứu cấu hình]]: Trang cấu hình hoặc khắc phục sự cố theo model.
+- [[TD-W9970 - tra cứu cấu hình]]: Trang cấu hình hoặc khắc phục sự cố theo model.
+- [[TL-WR846N - tra cứu cấu hình]]: Trang cấu hình hoặc khắc phục sự cố theo model.
 
-### Camera và giám sát
+### Máy in và vật tư
 
-- [[Lỗi cơ bản camera IP và hệ thống giám sát]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
-- [[Nguồn Hikvision - đầu ghi kêu bíp sau khi khởi động]]: Tài liệu tham khảo kỹ thuật theo hãng hoặc model.
-- [[Nguồn Hikvision Reolink - chẩn đoán camera]]: Tài liệu hãng về NVR, lỗi mạng camera và lưu trữ.
-- [[Nguồn hãng - khắc phục sự cố camera IP và analog]]: Tài liệu tham khảo kỹ thuật theo hãng hoặc model.
-- [[Xử lý camera analog chập chờn qua dây đồng trục]]: Tra cứu kỹ thuật và tương thích theo model.
+- [[Brother DCP-L2640DW - tra cứu lỗi theo model]]: Tra cứu lỗi, thao tác hoặc tương thích theo model.
+- [[Brother DCP-L2647DW - tra cứu lỗi theo model]]: Tra cứu lỗi, thao tác hoặc tương thích theo model.
+- [[Brother DCP-T530DW - tra cứu lỗi theo model]]: Tra cứu lỗi, thao tác hoặc tương thích theo model.
+- [[Brother DCP-T535DW - tra cứu lỗi theo model]]: Tra cứu lỗi, thao tác hoặc tương thích theo model.
+- [[Brother DCP-T536DW - tra cứu lỗi theo model]]: Tra cứu lỗi, thao tác hoặc tương thích theo model.
+- [[Brother DCP-T580DW - tra cứu lỗi theo model]]: Tra cứu lỗi, thao tác hoặc tương thích theo model.
+- [[Brother DCP-T583DW - tra cứu lỗi theo model]]: Tra cứu lỗi, thao tác hoặc tương thích theo model.
+- [[Brother DCP-T730DW - tra cứu lỗi theo model]]: Tra cứu lỗi, thao tác hoặc tương thích theo model.
+- [[Brother DCP-T735DW - tra cứu lỗi theo model]]: Tra cứu lỗi, thao tác hoặc tương thích theo model.
+- [[Brother DCP-T780DW - tra cứu lỗi theo model]]: Tra cứu lỗi, thao tác hoặc tương thích theo model.
+- [[Brother DCP-T830DW - tra cứu lỗi theo model]]: Tra cứu lỗi, thao tác hoặc tương thích theo model.
+- [[Brother DCP-T835DW - tra cứu lỗi theo model]]: Tra cứu lỗi, thao tác hoặc tương thích theo model.
+- [[Brother HL-L2405W - tra cứu lỗi theo model]]: Tra cứu lỗi, thao tác hoặc tương thích theo model.
+- [[Brother HL-L2420DW - tra cứu lỗi theo model]]: Tra cứu lỗi, thao tác hoặc tương thích theo model.
+- [[Brother HL-L2460DW - tra cứu lỗi theo model]]: Tra cứu lỗi, thao tác hoặc tương thích theo model.
+- [[Brother HL-L2460DWXL - tra cứu lỗi theo model]]: Tra cứu lỗi, thao tác hoặc tương thích theo model.
+- [[Brother HL-L2465DW - tra cứu lỗi theo model]]: Tra cứu lỗi, thao tác hoặc tương thích theo model.
+- [[Brother HL-L2480DW - tra cứu lỗi theo model]]: Tra cứu lỗi, thao tác hoặc tương thích theo model.
+- [[Brother HL-L2865DW - tra cứu lỗi theo model]]: Tra cứu lỗi, thao tác hoặc tương thích theo model.
+- [[Brother MFC-L2760DW - tra cứu lỗi theo model]]: Tra cứu lỗi, thao tác hoặc tương thích theo model.
+- [[Brother MFC-L2807DW - tra cứu lỗi theo model]]: Tra cứu lỗi, thao tác hoặc tương thích theo model.
+- [[Brother MFC-L2820DW - tra cứu lỗi theo model]]: Tra cứu lỗi, thao tác hoặc tương thích theo model.
+- [[Brother MFC-L2820DWXL - tra cứu lỗi theo model]]: Tra cứu lỗi, thao tác hoặc tương thích theo model.
+- [[Brother MFC-L2900DW - tra cứu lỗi theo model]]: Tra cứu lỗi, thao tác hoặc tương thích theo model.
+- [[Brother MFC-L2900DWXL - tra cứu lỗi theo model]]: Tra cứu lỗi, thao tác hoặc tương thích theo model.
+- [[Brother MFC-T580DW - tra cứu lỗi theo model]]: Tra cứu lỗi, thao tác hoặc tương thích theo model.
+- [[Brother MFC-T780DW - tra cứu lỗi theo model]]: Tra cứu lỗi, thao tác hoặc tương thích theo model.
+- [[Brother MFC-T930DW - tra cứu lỗi theo model]]: Tra cứu lỗi, thao tác hoặc tương thích theo model.
+- [[Brother MFC-T935DW - tra cứu lỗi theo model]]: Tra cứu lỗi, thao tác hoặc tương thích theo model.
+- [[Brother MFC-T980DW - tra cứu lỗi theo model]]: Tra cứu lỗi, thao tác hoặc tương thích theo model.
+- [[Canon LBP3500 - bản in đen toàn trang sau khi nạp mực]]: Tra cứu lỗi, thao tác hoặc tương thích theo model.
+- [[Pantum M6559NW - tra cứu lỗi theo model]]: Tra cứu lỗi, thao tác hoặc tương thích theo model.
+- [[Pantum M6600NW - tra cứu lỗi theo model]]: Tra cứu lỗi, thao tác hoặc tương thích theo model.
+- [[Pantum M6609NW - tra cứu lỗi theo model]]: Tra cứu lỗi, thao tác hoặc tương thích theo model.
+- [[Pantum P2500 - nhận diện lỗi cơ bản]]: Tra cứu lỗi, thao tác hoặc tương thích theo model.
+- [[Pantum P2500 - tra cứu lỗi theo model]]: Tra cứu lỗi, thao tác hoặc tương thích theo model.
+- [[Pantum P2500W - tra cứu lỗi theo model]]: Tra cứu lỗi, thao tác hoặc tương thích theo model.
+- [[Pantum P2502 - tra cứu lỗi theo model]]: Tra cứu lỗi, thao tác hoặc tương thích theo model.
+- [[Pantum P2502W - tra cứu lỗi theo model]]: Tra cứu lỗi, thao tác hoặc tương thích theo model.
+- [[Pantum P2506 - tra cứu lỗi theo model]]: Tra cứu lỗi, thao tác hoặc tương thích theo model.
+- [[Pantum P2509 - tra cứu lỗi theo model]]: Tra cứu lỗi, thao tác hoặc tương thích theo model.
+- [[Pantum P2509W - tra cứu lỗi theo model]]: Tra cứu lỗi, thao tác hoặc tương thích theo model.
+- [[Tương thích hộp mực HP và Canon đã tra cứu]]: Tra cứu lỗi, thao tác hoặc tương thích theo model.
+- [[Tương thích máy in và vật tư trong Bảng giá bán buôn]]: Tra cứu lỗi, thao tác hoặc tương thích theo model.
+- [[Xprinter XP-200B - tra cứu lỗi theo model]]: Tra cứu lỗi, thao tác hoặc tương thích theo model.
+- [[Xprinter XP-220B - tra cứu lỗi theo model]]: Tra cứu lỗi, thao tác hoặc tương thích theo model.
+- [[Xprinter XP-235B - tra cứu lỗi theo model]]: Tra cứu lỗi, thao tác hoặc tương thích theo model.
+- [[Xprinter XP-245B - tra cứu lỗi theo model]]: Tra cứu lỗi, thao tác hoặc tương thích theo model.
+- [[Xprinter XP-300B - tra cứu lỗi theo model]]: Tra cứu lỗi, thao tác hoặc tương thích theo model.
+- [[Xprinter XP-350B - tra cứu lỗi theo model]]: Tra cứu lỗi, thao tác hoặc tương thích theo model.
+- [[Xprinter XP-365B - tra cứu lỗi theo model]]: Tra cứu lỗi, thao tác hoặc tương thích theo model.
+- [[Xprinter XP-370B - tra cứu lỗi theo model]]: Tra cứu lỗi, thao tác hoặc tương thích theo model.
+- [[Xprinter XP-410B - tra cứu lỗi theo model]]: Tra cứu lỗi, thao tác hoặc tương thích theo model.
+- [[Xprinter XP-420B - tra cứu lỗi theo model]]: Tra cứu lỗi, thao tác hoặc tương thích theo model.
+- [[Xprinter XP-4601B - tra cứu lỗi theo model]]: Tra cứu lỗi, thao tác hoặc tương thích theo model.
+- [[Xprinter XP-460B - tra cứu lỗi theo model]]: Tra cứu lỗi, thao tác hoặc tương thích theo model.
+- [[Xprinter XP-470B - tra cứu lỗi theo model]]: Tra cứu lỗi, thao tác hoặc tương thích theo model.
+- [[Xprinter XP-D362B - tra cứu lỗi theo model]]: Tra cứu lỗi, thao tác hoặc tương thích theo model.
+- [[Xprinter XP-D367B - tra cứu lỗi theo model]]: Tra cứu lỗi, thao tác hoặc tương thích theo model.
+- [[Xprinter XP-D462B - tra cứu lỗi theo model]]: Tra cứu lỗi, thao tác hoặc tương thích theo model.
+- [[Xprinter XP-D463B - tra cứu lỗi theo model]]: Tra cứu lỗi, thao tác hoặc tương thích theo model.
+- [[Xprinter XP-D463E - tra cứu lỗi theo model]]: Tra cứu lỗi, thao tác hoặc tương thích theo model.
+- [[Xprinter XP-D465B - tra cứu lỗi theo model]]: Tra cứu lỗi, thao tác hoặc tương thích theo model.
+- [[Xprinter XP-Q302F - tra cứu lỗi theo model]]: Tra cứu lỗi, thao tác hoặc tương thích theo model.
+- [[Xprinter tem nhãn - nhận diện lỗi cơ bản]]: Tra cứu lỗi, thao tác hoặc tương thích theo model.
 
-### Máy tính và phần mềm
+### Máy tính, camera và thiết bị khác
 
-- [[Dell Inspiron 15 3520 - đèn chẩn đoán]]: Tra cứu kỹ thuật và tương thích theo model.
-- [[Lỗi cơ bản laptop và cách nhận diện]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
-- [[Lỗi máy tính để bàn có nguồn nhưng không lên hình]]: Tra cứu kỹ thuật và tương thích theo model.
-- [[Nguồn Dell - xử lý máy tính không hình]]: Tài liệu tham khảo kỹ thuật theo hãng hoặc model.
-- [[Nguồn Dell Inspiron 15 3520 Service Manual]]: Tài liệu tham khảo kỹ thuật theo hãng hoặc model.
-- [[Nguồn Dell Microsoft - chẩn đoán máy tính]]: Bảng ePSA Dell và Startup Repair của Microsoft.
-- [[Nguồn hãng - kiểm tra nguồn pin và màn hình laptop]]: Tài liệu tham khảo kỹ thuật theo hãng hoặc model.
-- [[Nguồn Microsoft - khởi động và phục hồi Windows]]: Tài liệu tham khảo kỹ thuật theo hãng hoặc model.
+- [[Cài đặt NAS và lưu trữ mạng]]: Hướng dẫn kỹ thuật hoặc tra cứu theo triệu chứng/model.
+- [[Cài đặt POS và thiết bị mã vạch]]: Hướng dẫn kỹ thuật hoặc tra cứu theo triệu chứng/model.
+- [[Cài đặt Windows và Microsoft 365]]: Hướng dẫn kỹ thuật hoặc tra cứu theo triệu chứng/model.
+- [[Cài đặt hệ thống kiểm soát ra vào và chấm công]]: Hướng dẫn kỹ thuật hoặc tra cứu theo triệu chứng/model.
+- [[Cài đặt nhà thông minh và thiết bị IoT]]: Hướng dẫn kỹ thuật hoặc tra cứu theo triệu chứng/model.
+- [[Cài đặt thiết bị công nghệ - phạm vi mở rộng]]: Hướng dẫn kỹ thuật hoặc tra cứu theo triệu chứng/model.
+- [[Cài đặt thiết bị trình chiếu và phòng họp]]: Hướng dẫn kỹ thuật hoặc tra cứu theo triệu chứng/model.
+- [[Cài đặt và cấu hình UPS]]: Hướng dẫn kỹ thuật hoặc tra cứu theo triệu chứng/model.
+- [[Cài đặt điện thoại và máy tính bảng]]: Hướng dẫn kỹ thuật hoặc tra cứu theo triệu chứng/model.
+- [[Dell Inspiron 15 3520 - đèn chẩn đoán]]: Hướng dẫn kỹ thuật hoặc tra cứu theo triệu chứng/model.
+- [[Lỗi cơ bản camera IP và hệ thống giám sát]]: Hướng dẫn kỹ thuật hoặc tra cứu theo triệu chứng/model.
+- [[Lỗi cơ bản laptop và cách nhận diện]]: Hướng dẫn kỹ thuật hoặc tra cứu theo triệu chứng/model.
+- [[Lỗi máy tính để bàn có nguồn nhưng không lên hình]]: Hướng dẫn kỹ thuật hoặc tra cứu theo triệu chứng/model.
+- [[Microsoft và TP-Link - Kiểm tra Wi-Fi và PoE]]: Hướng dẫn kỹ thuật hoặc tra cứu theo triệu chứng/model.
+- [[Xử lý camera analog chập chờn qua dây đồng trục]]: Hướng dẫn kỹ thuật hoặc tra cứu theo triệu chứng/model.
+- [[Zebra ZT411-ZT421 - 30 lỗi và cách chẩn đoán]]: Hướng dẫn kỹ thuật hoặc tra cứu theo triệu chứng/model.
 
-### Cài đặt thiết bị
+### Nguồn, hướng dẫn và báo cáo nghiên cứu
 
-- [[Cài đặt hệ thống kiểm soát ra vào và chấm công]]: Hướng dẫn cài đặt và cấu hình.
-- [[Cài đặt nhà thông minh và thiết bị IoT]]: Hướng dẫn cài đặt và cấu hình.
-- [[Cài đặt POS và thiết bị mã vạch]]: Hướng dẫn cài đặt và cấu hình.
-- [[Cài đặt thiết bị công nghệ - phạm vi mở rộng]]: Hướng dẫn cài đặt và cấu hình.
-- [[Cài đặt thiết bị trình chiếu và phòng họp]]: Hướng dẫn cài đặt và cấu hình.
-- [[Cài đặt và cấu hình UPS]]: Hướng dẫn cài đặt và cấu hình.
-- [[Cài đặt Windows và Microsoft 365]]: Hướng dẫn cài đặt và cấu hình.
-- [[Cài đặt điện thoại và máy tính bảng]]: Hướng dẫn cài đặt và cấu hình.
-- [[Tài liệu hãng - cài đặt NAS và sao lưu]]: Tài liệu tham khảo kỹ thuật theo hãng hoặc model.
-- [[Nguồn Synology - DSM và lưu trữ]]: Tài liệu hãng về cài DSM, tìm NAS, ổ đĩa, SMART và SMB.
-- [[Tài liệu hãng - cài đặt POS và thiết bị mã vạch]]: Tài liệu tham khảo kỹ thuật theo hãng hoặc model.
-- [[Tài liệu hãng - Google Home và Matter]]: Tài liệu tham khảo kỹ thuật theo hãng hoặc model.
-- [[Tài liệu hãng - kiểm soát ra vào UniFi Access]]: Tài liệu tham khảo kỹ thuật theo hãng hoặc model.
-- [[Tài liệu hãng - lắp đặt và vận hành UPS]]: Tài liệu tham khảo kỹ thuật theo hãng hoặc model.
-- [[Nguồn Schneider Electric APC - tiếng bíp và cảnh báo UPS]]: Nhận diện âm báo Back-UPS và Smart-UPS.
-- [[Tài liệu hãng - phòng họp và trình chiếu]]: Tài liệu tham khảo kỹ thuật theo hãng hoặc model.
-- [[Tài liệu hãng - thiết lập điện thoại và máy tính bảng]]: Tài liệu tham khảo kỹ thuật theo hãng hoặc model.
-- [[Tài liệu hãng - Windows và Microsoft 365]]: Tài liệu tham khảo kỹ thuật theo hãng hoặc model.
+- [[Nghiên cứu Lexmark MX521 - 30 mã chẩn đoán phần cứng - 2026-12-07]]: Nguồn hãng, tài liệu tham khảo hoặc báo cáo nghiên cứu.
+- [[Nghiên cứu thiết bị công nghệ - 30 mục - 2026-12-06]]: Nguồn hãng, tài liệu tham khảo hoặc báo cáo nghiên cứu.
+- [[Nghiên cứu thiết bị công nghệ - 30 mục - 2026-12-07]]: Nguồn hãng, tài liệu tham khảo hoặc báo cáo nghiên cứu.
+- [[Nghiên cứu thiết bị công nghệ - Zebra ZT411 ZT421 - 30 mục - 2026-12-07]]: Nguồn hãng, tài liệu tham khảo hoặc báo cáo nghiên cứu.
+- [[Nguồn Brother DCP-7090DW - bảng lỗi cho đợt 100 mã]]: Nguồn hãng, tài liệu tham khảo hoặc báo cáo nghiên cứu.
+- [[Nguồn Brother DCP-J1050DW - bảng lỗi cho đợt 100 mã]]: Nguồn hãng, tài liệu tham khảo hoặc báo cáo nghiên cứu.
+- [[Nguồn Brother DCP-L2531DW - bảng lỗi cho đợt 100 mã]]: Nguồn hãng, tài liệu tham khảo hoặc báo cáo nghiên cứu.
+- [[Nguồn Brother DCP-L2640DW và cùng dòng - thông báo lỗi]]: Nguồn hãng, tài liệu tham khảo hoặc báo cáo nghiên cứu.
+- [[Nguồn Brother DCP-L3510CDW - bảng lỗi cho đợt 100 mã]]: Nguồn hãng, tài liệu tham khảo hoặc báo cáo nghiên cứu.
+- [[Nguồn Brother DCP-L3515CDW - bảng lỗi cho đợt 100 mã]]: Nguồn hãng, tài liệu tham khảo hoặc báo cáo nghiên cứu.
+- [[Nguồn Brother DCP-L3520CDW - bảng lỗi cho đợt 100 mã]]: Nguồn hãng, tài liệu tham khảo hoặc báo cáo nghiên cứu.
+- [[Nguồn Brother DCP-L5510DN và cùng dòng - thông báo lỗi]]: Nguồn hãng, tài liệu tham khảo hoặc báo cáo nghiên cứu.
+- [[Nguồn Brother DCP-T310 - bảng lỗi cho đợt 100 mã]]: Nguồn hãng, tài liệu tham khảo hoặc báo cáo nghiên cứu.
+- [[Nguồn Brother DCP-T520W - bảng lỗi cho đợt 100 mã]]: Nguồn hãng, tài liệu tham khảo hoặc báo cáo nghiên cứu.
+- [[Nguồn Brother DCP-T530DW - bảng lỗi cho đợt 100 mã]]: Nguồn hãng, tài liệu tham khảo hoặc báo cáo nghiên cứu.
+- [[Nguồn Brother HL-L2325DW - bảng lỗi cho đợt 100 mã]]: Nguồn hãng, tài liệu tham khảo hoặc báo cáo nghiên cứu.
+- [[Nguồn Brother HL-L2390DW - bảng lỗi cho đợt 100 mã]]: Nguồn hãng, tài liệu tham khảo hoặc báo cáo nghiên cứu.
+- [[Nguồn Brother HL-L2405W và cùng dòng - thông báo lỗi]]: Nguồn hãng, tài liệu tham khảo hoặc báo cáo nghiên cứu.
+- [[Nguồn Brother HL-L2464DW - bảng lỗi cho đợt 100 mã]]: Nguồn hãng, tài liệu tham khảo hoặc báo cáo nghiên cứu.
+- [[Nguồn Brother HL-L3210CW - bảng lỗi cho đợt 100 mã]]: Nguồn hãng, tài liệu tham khảo hoặc báo cáo nghiên cứu.
+- [[Nguồn Brother HL-L3290CDW - bảng lỗi cho đợt 100 mã]]: Nguồn hãng, tài liệu tham khảo hoặc báo cáo nghiên cứu.
+- [[Nguồn Brother HL-L3300CDW - bảng lỗi cho đợt 100 mã]]: Nguồn hãng, tài liệu tham khảo hoặc báo cáo nghiên cứu.
+- [[Nguồn Brother HL-L5210DN và cùng dòng - thông báo lỗi]]: Nguồn hãng, tài liệu tham khảo hoặc báo cáo nghiên cứu.
+- [[Nguồn Brother MFC-J1010DW - bảng lỗi cho đợt 100 mã]]: Nguồn hãng, tài liệu tham khảo hoặc báo cáo nghiên cứu.
+- [[Nguồn Brother MFC-J3540DW - bảng lỗi cho đợt 100 mã]]: Nguồn hãng, tài liệu tham khảo hoặc báo cáo nghiên cứu.
+- [[Nguồn Brother MFC-J805DW - bảng lỗi cho đợt 100 mã]]: Nguồn hãng, tài liệu tham khảo hoặc báo cáo nghiên cứu.
+- [[Nguồn Brother MFC-T580DW - bảng lỗi cho đợt 100 mã]]: Nguồn hãng, tài liệu tham khảo hoặc báo cáo nghiên cứu.
+- [[Nguồn Brother nhóm DCP-L2640DW - Đặt lại bộ đếm trống]]: Nguồn hãng, tài liệu tham khảo hoặc báo cáo nghiên cứu.
+- [[Nguồn Brother nhóm DCP-L5510DN - Đọc cảnh báo trên bảng điều khiển]]: Nguồn hãng, tài liệu tham khảo hoặc báo cáo nghiên cứu.
+- [[Nguồn Brother nhóm HL-L2405W - Đặt lại bộ đếm trống]]: Nguồn hãng, tài liệu tham khảo hoặc báo cáo nghiên cứu.
+- [[Nguồn Brother nhóm HL-L5210DN - Xem tuổi thọ linh kiện]]: Nguồn hãng, tài liệu tham khảo hoặc báo cáo nghiên cứu.
+- [[Nguồn Canon 057 và 070 model máy]]: Nguồn hãng, tài liệu tham khảo hoặc báo cáo nghiên cứu.
+- [[Nguồn Dell - xử lý máy tính không hình]]: Nguồn hãng, tài liệu tham khảo hoặc báo cáo nghiên cứu.
+- [[Nguồn Dell Inspiron 15 3520 Service Manual]]: Nguồn hãng, tài liệu tham khảo hoặc báo cáo nghiên cứu.
+- [[Nguồn Dell Microsoft - chẩn đoán máy tính]]: Nguồn hãng, tài liệu tham khảo hoặc báo cáo nghiên cứu.
+- [[Nguồn HP Smart Tank 6000 7000 7300 - mã lỗi]]: Nguồn hãng, tài liệu tham khảo hoặc báo cáo nghiên cứu.
+- [[Nguồn Hikvision - đầu ghi kêu bíp sau khi khởi động]]: Nguồn hãng, tài liệu tham khảo hoặc báo cáo nghiên cứu.
+- [[Nguồn Hikvision Reolink - chẩn đoán camera]]: Nguồn hãng, tài liệu tham khảo hoặc báo cáo nghiên cứu.
+- [[Nguồn Lenovo ThinkPad X13 Detachable Gen 1 - mã đèn]]: Nguồn hãng, tài liệu tham khảo hoặc báo cáo nghiên cứu.
+- [[Nguồn Lexmark MX521 - Service Manual mã lỗi 121 128 133]]: Nguồn hãng, tài liệu tham khảo hoặc báo cáo nghiên cứu.
+- [[Nguồn Microsoft - khởi động và phục hồi Windows]]: Nguồn hãng, tài liệu tham khảo hoặc báo cáo nghiên cứu.
+- [[Nguồn Reolink - thẻ SD và hình ảnh camera]]: Nguồn hãng, tài liệu tham khảo hoặc báo cáo nghiên cứu.
+- [[Nguồn Reyee Series Implementation Cookbook]]: Nguồn hãng, tài liệu tham khảo hoặc báo cáo nghiên cứu.
+- [[Nguồn Ruijie Reyee - hướng dẫn RG-EW1200G PRO và RG-EW300N]]: Nguồn hãng, tài liệu tham khảo hoặc báo cáo nghiên cứu.
+- [[Nguồn Schneider Electric APC - tiếng bíp và cảnh báo UPS]]: Nguồn hãng, tài liệu tham khảo hoặc báo cáo nghiên cứu.
+- [[Nguồn Synology - DSM và lưu trữ]]: Nguồn hãng, tài liệu tham khảo hoặc báo cáo nghiên cứu.
+- [[Nguồn TP-Link Archer AX55 - cài đặt và mạng]]: Nguồn hãng, tài liệu tham khảo hoặc báo cáo nghiên cứu.
+- [[Nguồn Ubiquiti UniFi - trạng thái đèn thiết bị]]: Nguồn hãng, tài liệu tham khảo hoặc báo cáo nghiên cứu.
+- [[Nguồn Zebra ZT411 ZT421 - User Guide chính hãng]]: Nguồn hãng, tài liệu tham khảo hoặc báo cáo nghiên cứu.
+- [[Nguồn hãng - khắc phục sự cố camera IP và analog]]: Nguồn hãng, tài liệu tham khảo hoặc báo cáo nghiên cứu.
+- [[Nguồn hãng - kiểm tra nguồn pin và màn hình laptop]]: Nguồn hãng, tài liệu tham khảo hoặc báo cáo nghiên cứu.
+- [[Nguồn hãng Pantum M6500 M6550 M6600 - tài liệu tra lỗi]]: Nguồn hãng, tài liệu tham khảo hoặc báo cáo nghiên cứu.
+- [[Nguồn hãng Pantum M6500 Series - tài liệu tra lỗi]]: Nguồn hãng, tài liệu tham khảo hoặc báo cáo nghiên cứu.
+- [[Nguồn hãng Pantum M6550 M6600 Series - tài liệu tra lỗi]]: Nguồn hãng, tài liệu tham khảo hoặc báo cáo nghiên cứu.
+- [[Nguồn hãng Pantum P2500 - tài liệu tra lỗi]]: Nguồn hãng, tài liệu tham khảo hoặc báo cáo nghiên cứu.
+- [[Tài liệu hãng - Google Home và Matter]]: Nguồn hãng, tài liệu tham khảo hoặc báo cáo nghiên cứu.
+- [[Tài liệu hãng - Windows và Microsoft 365]]: Nguồn hãng, tài liệu tham khảo hoặc báo cáo nghiên cứu.
+- [[Tài liệu hãng - cài đặt NAS và sao lưu]]: Nguồn hãng, tài liệu tham khảo hoặc báo cáo nghiên cứu.
+- [[Tài liệu hãng - cài đặt POS và thiết bị mã vạch]]: Nguồn hãng, tài liệu tham khảo hoặc báo cáo nghiên cứu.
+- [[Tài liệu hãng - kiểm soát ra vào UniFi Access]]: Nguồn hãng, tài liệu tham khảo hoặc báo cáo nghiên cứu.
+- [[Tài liệu hãng - lắp đặt và vận hành UPS]]: Nguồn hãng, tài liệu tham khảo hoặc báo cáo nghiên cứu.
+- [[Tài liệu hãng - phòng họp và trình chiếu]]: Nguồn hãng, tài liệu tham khảo hoặc báo cáo nghiên cứu.
+- [[Tài liệu hãng - thiết lập điện thoại và máy tính bảng]]: Nguồn hãng, tài liệu tham khảo hoặc báo cáo nghiên cứu.
 
-### Thiết bị và tra cứu kỹ thuật
+### Thông tin và vận hành
 
-- [[Nghiên cứu thiết bị công nghệ - 30 mục - 2026-12-06]]: 30 mục hãng đã đối chiếu về máy in, máy tính, camera, mạng, NAS và UPS.
-- [[Nghiên cứu thiết bị công nghệ - 30 mục - 2026-12-07]]: 30 mã lỗi/triệu chứng mới từ HP Smart Tank, Lenovo ThinkPad, Reolink và UniFi.
-- [[Nghiên cứu Lexmark MX521 - 30 mã chẩn đoán phần cứng - 2026-12-07]]: 30 mã phần cứng mới được đối chiếu trong service manual nhóm Lexmark MX521.
-- [[Nguồn Lexmark MX521 - Service Manual mã lỗi 121 128 133]]: Service Manual tháng 11/2026, phạm vi MX521 và các model cùng nền tảng.
-- [[Nguồn HP Smart Tank 6000 7000 7300 - mã lỗi]]: Bảng lỗi E1-E9 theo tài liệu HP cho ba series Smart Tank.
-- [[Nguồn Lenovo ThinkPad X13 Detachable Gen 1 - mã đèn]]: Mã đèn amber/white theo Hardware Maintenance Manual đúng model.
-- [[Nguồn Reolink - thẻ SD và hình ảnh camera]]: Hướng dẫn hãng về SD, playback, ảnh đêm, IR, kết nối và reset.
-- [[Nguồn Ubiquiti UniFi - trạng thái đèn thiết bị]]: Giải nghĩa LED và hướng kiểm tra kết nối/recovery của UniFi.
-
-- [[Brother DCP-L2640DW - tra cứu lỗi theo model]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
-- [[Brother DCP-L2647DW - tra cứu lỗi theo model]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
-- [[Brother DCP-T530DW - tra cứu lỗi theo model]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
-- [[Brother DCP-T535DW - tra cứu lỗi theo model]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
-- [[Brother DCP-T536DW - tra cứu lỗi theo model]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
-- [[Brother DCP-T580DW - tra cứu lỗi theo model]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
-- [[Brother DCP-T583DW - tra cứu lỗi theo model]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
-- [[Brother DCP-T730DW - tra cứu lỗi theo model]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
-- [[Brother DCP-T735DW - tra cứu lỗi theo model]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
-- [[Brother DCP-T780DW - tra cứu lỗi theo model]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
-- [[Brother DCP-T830DW - tra cứu lỗi theo model]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
-- [[Brother DCP-T835DW - tra cứu lỗi theo model]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
-- [[Brother HL-L2405W - tra cứu lỗi theo model]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
-- [[Brother HL-L2420DW - tra cứu lỗi theo model]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
-- [[Brother HL-L2460DW - tra cứu lỗi theo model]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
-- [[Brother HL-L2460DWXL - tra cứu lỗi theo model]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
-- [[Brother HL-L2465DW - tra cứu lỗi theo model]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
-- [[Brother HL-L2480DW - tra cứu lỗi theo model]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
-- [[Brother HL-L2865DW - tra cứu lỗi theo model]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
-- [[Brother MFC-L2760DW - tra cứu lỗi theo model]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
-- [[Brother MFC-L2807DW - tra cứu lỗi theo model]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
-- [[Brother MFC-L2820DW - tra cứu lỗi theo model]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
-- [[Brother MFC-L2820DWXL - tra cứu lỗi theo model]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
-- [[Brother MFC-L2900DW - tra cứu lỗi theo model]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
-- [[Brother MFC-L2900DWXL - tra cứu lỗi theo model]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
-- [[Brother MFC-T580DW - tra cứu lỗi theo model]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
-- [[Brother MFC-T780DW - tra cứu lỗi theo model]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
-- [[Brother MFC-T930DW - tra cứu lỗi theo model]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
-- [[Brother MFC-T935DW - tra cứu lỗi theo model]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
-- [[Brother MFC-T980DW - tra cứu lỗi theo model]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
-- [[Canon LBP3500 - bản in đen toàn trang sau khi nạp mực]]: Tra cứu kỹ thuật và tương thích theo model.
-- [[Cong Ty Co Phan Giai Phap Cong Nghe va Truyen Thong Victory Viet Nam]]: Thông tin công ty, liên hệ, thanh toán và nhận hàng.
-- [[Diễn đạt mức độ chắc chắn khi chẩn đoán từ xa]]: Tra cứu kỹ thuật và tương thích theo model.
-- [[Nguồn Brother DCP-7090DW - bảng lỗi cho đợt 100 mã]]: Tài liệu tham khảo kỹ thuật theo hãng hoặc model.
-- [[Nguồn Brother DCP-J1050DW - bảng lỗi cho đợt 100 mã]]: Tài liệu tham khảo kỹ thuật theo hãng hoặc model.
-- [[Nguồn Brother DCP-L2531DW - bảng lỗi cho đợt 100 mã]]: Tài liệu tham khảo kỹ thuật theo hãng hoặc model.
-- [[Nguồn Brother DCP-L2640DW và cùng dòng - thông báo lỗi]]: Tài liệu tham khảo kỹ thuật theo hãng hoặc model.
-- [[Nguồn Brother DCP-L3510CDW - bảng lỗi cho đợt 100 mã]]: Tài liệu tham khảo kỹ thuật theo hãng hoặc model.
-- [[Nguồn Brother DCP-L3515CDW - bảng lỗi cho đợt 100 mã]]: Tài liệu tham khảo kỹ thuật theo hãng hoặc model.
-- [[Nguồn Brother DCP-L3520CDW - bảng lỗi cho đợt 100 mã]]: Tài liệu tham khảo kỹ thuật theo hãng hoặc model.
-- [[Nguồn Brother DCP-L5510DN và cùng dòng - thông báo lỗi]]: Tài liệu tham khảo kỹ thuật theo hãng hoặc model.
-- [[Nguồn Brother DCP-T310 - bảng lỗi cho đợt 100 mã]]: Tài liệu tham khảo kỹ thuật theo hãng hoặc model.
-- [[Nguồn Brother DCP-T520W - bảng lỗi cho đợt 100 mã]]: Tài liệu tham khảo kỹ thuật theo hãng hoặc model.
-- [[Nguồn Brother DCP-T530DW - bảng lỗi cho đợt 100 mã]]: Tài liệu tham khảo kỹ thuật theo hãng hoặc model.
-- [[Nguồn Brother HL-L2325DW - bảng lỗi cho đợt 100 mã]]: Tài liệu tham khảo kỹ thuật theo hãng hoặc model.
-- [[Nguồn Brother HL-L2390DW - bảng lỗi cho đợt 100 mã]]: Tài liệu tham khảo kỹ thuật theo hãng hoặc model.
-- [[Nguồn Brother HL-L2405W và cùng dòng - thông báo lỗi]]: Tài liệu tham khảo kỹ thuật theo hãng hoặc model.
-- [[Nguồn Brother HL-L2464DW - bảng lỗi cho đợt 100 mã]]: Tài liệu tham khảo kỹ thuật theo hãng hoặc model.
-- [[Nguồn Brother HL-L3210CW - bảng lỗi cho đợt 100 mã]]: Tài liệu tham khảo kỹ thuật theo hãng hoặc model.
-- [[Nguồn Brother HL-L3290CDW - bảng lỗi cho đợt 100 mã]]: Tài liệu tham khảo kỹ thuật theo hãng hoặc model.
-- [[Nguồn Brother HL-L3300CDW - bảng lỗi cho đợt 100 mã]]: Tài liệu tham khảo kỹ thuật theo hãng hoặc model.
-- [[Nguồn Brother HL-L5210DN và cùng dòng - thông báo lỗi]]: Tài liệu tham khảo kỹ thuật theo hãng hoặc model.
-- [[Nguồn Brother MFC-J1010DW - bảng lỗi cho đợt 100 mã]]: Tài liệu tham khảo kỹ thuật theo hãng hoặc model.
-- [[Nguồn Brother MFC-J3540DW - bảng lỗi cho đợt 100 mã]]: Tài liệu tham khảo kỹ thuật theo hãng hoặc model.
-- [[Nguồn Brother MFC-J805DW - bảng lỗi cho đợt 100 mã]]: Tài liệu tham khảo kỹ thuật theo hãng hoặc model.
-- [[Nguồn Brother MFC-T580DW - bảng lỗi cho đợt 100 mã]]: Tài liệu tham khảo kỹ thuật theo hãng hoặc model.
-- [[Nguồn Brother nhóm DCP-L2640DW - Đặt lại bộ đếm trống]]: Tài liệu tham khảo kỹ thuật theo hãng hoặc model.
-- [[Nguồn Brother nhóm DCP-L5510DN - Đọc cảnh báo trên bảng điều khiển]]: Tài liệu tham khảo kỹ thuật theo hãng hoặc model.
-- [[Nguồn Brother nhóm HL-L2405W - Đặt lại bộ đếm trống]]: Tài liệu tham khảo kỹ thuật theo hãng hoặc model.
-- [[Nguồn Brother nhóm HL-L5210DN - Xem tuổi thọ linh kiện]]: Tài liệu tham khảo kỹ thuật theo hãng hoặc model.
-- [[Nguồn Canon 057 và 070 model máy]]: Tài liệu tham khảo kỹ thuật theo hãng hoặc model.
-- [[Nguồn Lexmark MX521 - Service Manual mã lỗi 121 128 133]]: Service Manual Lexmark cho nhóm MX521 và model cùng nền tảng, gồm các bảng mã phần cứng.
-- [[Nghiên cứu Lexmark MX521 - 30 mã chẩn đoán phần cứng - 2026-12-07]]: 30 mã bộ sấy, cảm biến mật độ mực và CTLS theo tài liệu service Lexmark.
-- [[Nguồn hãng Pantum M6500 M6550 M6600 - tài liệu tra lỗi]]: Tài liệu tham khảo kỹ thuật theo hãng hoặc model.
-- [[Nguồn hãng Pantum M6500 Series - tài liệu tra lỗi]]: Tài liệu tham khảo kỹ thuật theo hãng hoặc model.
-- [[Nguồn hãng Pantum M6550 M6600 Series - tài liệu tra lỗi]]: Tài liệu tham khảo kỹ thuật theo hãng hoặc model.
-- [[Nguồn hãng Pantum P2500 - tài liệu tra lỗi]]: Tài liệu tham khảo kỹ thuật theo hãng hoặc model.
-- [[Phạm vi công việc của bot Luna trên Zalo]]: Tóm tắt phạm vi hỗ trợ kỹ thuật của Luna trên Zalo.
+- [[Báo giá bán buôn - chờ duyệt]]: Thông tin công ty, phạm vi hỗ trợ hoặc ghi chú vận hành.
+- [[Diễn đạt mức độ chắc chắn khi chẩn đoán từ xa]]: Thông tin công ty, phạm vi hỗ trợ hoặc ghi chú vận hành.
+- [[Phạm vi công việc của bot Luna trên Zalo]]: Thông tin công ty, phạm vi hỗ trợ hoặc ghi chú vận hành.
 
 ## Thông tin Victory
 

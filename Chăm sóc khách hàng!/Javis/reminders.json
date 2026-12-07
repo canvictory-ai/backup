@@ -4,7 +4,7 @@
       "id": "r_6101683c31",
       "text": "Mỗi ngày nghiên cứu và chắt lọc 30 mục về mã lỗi/triệu chứng hoặc cách cài đặt, cấu hình, chẩn đoán của máy in, máy tính, camera, thiết bị mạng và thiết bị công nghệ khác. Trước tiên rà Wiki để đánh giá độ phủ theo đúng hãng/model/phiên bản. Ưu tiên học sâu các mã/model còn thiếu sót: thiếu nguồn hãng, chưa rõ biến thể, thiếu nguyên nhân có căn cứ, bước xử lý hoặc kiểm chứng nghiệm thu. Khi một mã/model đã tương đối đầy đủ và có nguồn phù hợp, đánh dấu đủ độ phủ và chuyển sang mã/model mới chưa có hoặc còn mỏng; không lặp lại nội dung đã đủ. Luân phiên các nhóm thiết bị để mở rộng kiến thức. Ưu tiên tài liệu chính hãng đúng model/phiên bản; không bịa mã lỗi hay hướng dẫn, ghi rõ phần chưa xác minh. Với từng mục, lưu tên thiết bị/model, mã lỗi hoặc thao tác, dấu hiệu/nguyên nhân, bước xử lý an toàn, mức độ xác minh và nguồn chính hãng. Cập nhật hoặc tạo trang Wiki phù hợp, thêm citation [[Nguồn]] trong thân bài, cập nhật wiki/index.md và append wiki/log.md theo schema vault. Trước khi sửa, kiểm tra trang và nguồn đã có để tránh trùng lặp; hợp nhất kiến thức mới vào trang liên quan. Báo cáo ngắn số mục đã hoàn thiện, mục còn thiếu và các mã/model mới đã chuyển sang.",
       "mode": "task",
-      "due_at": 1796662800.0,
+      "due_at": 1796749200.0,
       "chat_id": "web:a9f81312d5df4ff1b00fb9deebbced3e",
       "repeat_min": 0,
       "cron": "0 0 * * *",
@@ -17,12 +17,12 @@
       "call": false,
       "created_by": "javis_schedule",
       "created_at": 1796542052.8772876,
-      "fired_at": 1796576484.6885042,
-      "result": "Wiki đã có 30 mục được kiểm chứng trong ngày, phủ Epson L3250/L3251, Dell/Windows, Hikvision/Reolink, TP-Link Archer AX55, Synology DSM và APC UPS. Em không tạo thêm mục trùng; lượt này không có mục mới để bổ sung.",
+      "fired_at": 1796663234.54783,
+      "result": "Đã hoàn thiện 30 mục về Zebra ZT411/ZT421, cập nhật Wiki, mục lục và nhật ký. Còn thiếu hướng dẫn sâu theo từng tùy chọn RFID và cutter linerless; đã ghi làm phần cần nghiên cứu tiếp, rồi luân phiên sang nhóm máy tính hoặc camera.",
       "error": "",
       "agent": "luna-vu---ho-tro-ky-thuat-zalo",
-      "last_slot": 1796576400.0
+      "last_slot": 1796662800.0
     }
   ],
-  "updated": 1796576484.6897066
+  "updated": 1796663234.5487473
 }

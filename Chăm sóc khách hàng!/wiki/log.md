@@ -29,3 +29,7 @@ Rà wiki/index.md, wiki/log.md và bài nghiên cứu ngày 2026-12-06; loại t
 ## [2026-12-07] ingest | Nghiên cứu 30 mã chẩn đoán Lexmark MX521
 
 Rà Wiki, kết quả lượt phụ thuộc và nghiên cứu 30 mục cùng ngày; xác nhận nhóm Lexmark MX521 và 30 mã chọn từ ba nhóm 121, 128, 133 chưa có trong Wiki. Đối chiếu bảng lỗi phần cứng trong Service Manual Lexmark tháng 11/2026 cho MX521 và các model cùng nền tảng; tạo trang nguồn và trang tổng hợp, cập nhật wiki/index.md. Ghi rõ đây là chẩn đoán service, không xác nhận mã luôn hiển thị cho người dùng; hướng dẫn không tự mở máy và chuyển kỹ thuật viên.
+
+## [2026-12-07] ingest | Nghiên cứu 30 lỗi Zebra ZT411/ZT421
+
+Rà Wiki trước, xác nhận chưa có mục Zebra ZT411/ZT421; đối chiếu User Guide chính hãng bản 2026-12-03 và chắt lọc 30 cảnh báo/triệu chứng cùng bước xử lý an toàn về media, ribbon, đầu in, chất lượng bản in và kết nối. Tạo trang nguồn và trang lỗi theo model, cập nhật báo cáo nghiên cứu và wiki/index.md. Chưa kiểm tra trực tiếp phần cứng; RFID/cutter linerless còn thiếu biến thể theo option, được chuyển thành nhóm nghiên cứu tiếp.
