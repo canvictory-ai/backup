@@ -21,3 +21,7 @@ Bổ sung hai tài liệu hãng cho ghi chú HP M404dn và Canon LBP3500; cập 
 ## [2026-12-06] ingest | Nghiên cứu 30 mục thiết bị công nghệ
 
 Rà độ phủ Wiki (693 trang; mạnh về Brother/Epson/Canon/Xprinter/Pantum và router TP-Link). Bổ sung 30 mục riêng về Epson L3250/L3251 E-5 đến E-11, Dell ePSA/Windows, Hikvision/Reolink, Archer AX55/WAN, Synology DSM/storage và APC UPS. Tạo 6 trang nguồn hãng, một trang tổng hợp, cập nhật wiki/index.md; ghi phạm vi model/firmware và điểm chưa xác minh trực tiếp.
+
+## [2026-12-07] ingest | Nghiên cứu 30 mục thiết bị công nghệ
+
+Rà wiki/index.md, wiki/log.md và bài nghiên cứu ngày 2026-12-06; loại trừ các mã và triệu chứng đã học về Epson L3250/L3251, Dell/Windows, Hikvision/Reolink, Archer AX55, Synology DSM và APC UPS. Đối chiếu 30 mục mới bằng tài liệu chính hãng: 8 mã HP Smart Tank 6000/7000/7300, 8 mã đèn Lenovo ThinkPad X13 Detachable Gen 1, 7 triệu chứng Reolink và 7 trạng thái LED UniFi. Tạo 4 trang nguồn và trang nghiên cứu, cập nhật wiki/index.md. Không xác minh trực tiếp thiết bị thực tế; đã ghi phạm vi model, giới hạn và các bước cần kỹ thuật viên.

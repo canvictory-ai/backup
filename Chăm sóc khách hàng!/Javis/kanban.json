@@ -111,7 +111,101 @@
           "msg": "done"
         }
       ]
+    },
+    {
+      "id": "t_48ba724b6254",
+      "brain_root": "/brains/Chăm sóc khách hàng!",
+      "title": "Bổ sung 30 mã kỹ thuật khác, tránh trùng lượt hôm nay",
+      "intent": "Thực hiện một lượt nghiên cứu mới để bổ sung 30 mã lỗi/mục kỹ thuật KHÁC các mục đã được kiểm chứng trong ngày. Trước tiên rà Wiki và báo cáo lượt học hôm nay, đặc biệt các nội dung đã nêu: Epson L3250/L3251, Dell/Windows, Hikvision/Reolink, TP-Link Archer AX55, Synology DSM và APC UPS; không chọn lại cùng mã hoặc mục đã đủ độ phủ. Chọn các mã/model mới còn thiếu hoặc mỏng trong máy in, máy tính, camera, thiết bị mạng và thiết bị công nghệ khác. Với mỗi mục, xác minh bằng tài liệu chính hãng đúng model/phiên bản; ghi thiết bị/model, mã hoặc triệu chứng/thao tác, ý nghĩa/nguyên nhân có căn cứ, bước xử lý an toàn, mức xác minh và nguồn. Không bịa; nếu chưa đủ 30 mục có nguồn đáng tin thì ghi rõ số lượng đạt được và lý do, không lấp bằng suy đoán. Cập nhật hoặc hợp nhất vào trang Wiki phù hợp, citation [[Nguồn]] trong thân bài, cập nhật wiki/index.md và append wiki/log.md theo schema. Tránh trang trùng và không sửa sources. Báo kết quả ngắn trong đúng khung chat này, liệt kê nhóm/model đã bổ sung và nêu các mục chưa xác minh.",
+      "route": "auto",
+      "capability": "research",
+      "execution_mode": "auto",
+      "priority": 2,
+      "status": "done",
+      "needs_approval": false,
+      "block_kind": "",
+      "block_reason": "",
+      "created_by": "chat",
+      "chat_id": "web:a9f81312d5df4ff1b00fb9deebbced3e",
+      "idempotency_key": "",
+      "attempts": 1,
+      "max_attempts": 3,
+      "claimed_by": "",
+      "claim_expires_at": 0.0,
+      "not_before": 0.0,
+      "last_heartbeat_at": 1796612689.9848597,
+      "current_run_id": "",
+      "result": "Đợt học hôm nay đã được ghi ngày **2026-12-06**: 30 mục bao phủ Epson L3250/L3251, Dell/Windows, Hikvision/Reolink, Archer AX55, Synology và APC. Mình sẽ loại toàn bộ các mã và triệu chứng đó, rồi bổ sung các mục khác từ HP Smart Tank, Lenovo ThinkPad, Reolink và UniFi, giữ rõ phạm vi từng tài liệu.\nĐã bổ sung **30 mục mới**, tất cả có trích dẫn Wiki tới nguồn chính hãng và đã được rà để không lặp các mục trong lượt học ngày 2026-12-06:\n\n- HP Smart Tank 6000/7000/7300: 8 mã E1/E2 đến E9.\n- Lenovo ThinkPad X13 Detachable Gen 1: 8 mã đèn.\n- Reolink: 7 triệu chứng về thẻ SD, playback, hình ảnh đêm, kết nối và reset.\n- UniFi: 7 trạng thái đèn thiết bị.\n\nĐã tạo [trang nghiên cứu](wiki/Nghiên cứu thiết bị công nghệ - 30 mục - 2026-12-07.md) và 4 trang nguồn hãng, cập nhật [wiki/index.md](wiki/index.md) và ghi nối tiếp vào [wiki/log.md](wiki/log.md).\n\nKiểm tra hoàn tất: đủ 30 mục được đánh số, mỗi mục có citation Wiki, các liên kết nội bộ mới đều trỏ tới trang tồn tại. **Chưa xác minh trực tiếp trên thiết bị thực tế**; những bước cần mở máy Lenovo hoặc có thể xóa dữ liệu/cấu hình được đánh dấu để làm theo hướng dẫn đúng model hoặc chuyển kỹ thuật viên.",
+      "created_at": 1796612379.1784883,
+      "updated_at": 1796612689.9848597,
+      "lane": "",
+      "team_id": "",
+      "team_seq": 0,
+      "team_prio": null,
+      "team_rev": 0,
+      "assignee_key": "",
+      "coordinator_key": "",
+      "source_ref": "",
+      "acceptance_ready": 0,
+      "acceptance_revision": 0,
+      "acceptance_contract_version": 0,
+      "metadata": {
+        "acceptance_fixed": [
+          "Đã rà danh mục Wiki và nội dung 30 mục đã học trong ngày, loại trừ mục trùng.",
+          "Đã bổ sung 30 mã/mục kỹ thuật khác bằng tài liệu chính hãng đúng model/phiên bản; nếu không đủ nguồn thì báo đúng số đã xác minh, không suy đoán.",
+          "Đã cập nhật/hợp nhất Wiki có citation trong thân bài, cập nhật wiki/index.md và append wiki/log.md.",
+          "Đã gửi kết quả vào đúng khung chat này."
+        ],
+        "acceptance": [
+          "Đã rà danh mục Wiki và nội dung 30 mục đã học trong ngày, loại trừ mục trùng.",
+          "Đã bổ sung 30 mã/mục kỹ thuật khác bằng tài liệu chính hãng đúng model/phiên bản; nếu không đủ nguồn thì báo đúng số đã xác minh, không suy đoán.",
+          "Đã cập nhật/hợp nhất Wiki có citation trong thân bài, cập nhật wiki/index.md và append wiki/log.md.",
+          "Đã gửi kết quả vào đúng khung chat này."
+        ],
+        "specifier": "ai",
+        "route": "auto",
+        "capability": "research",
+        "execution_mode": "auto",
+        "tool_calls": [
+          "command_execution",
+          "command_execution",
+          "command_execution",
+          "command_execution",
+          "command_execution",
+          "command_execution",
+          "command_execution",
+          "command_execution"
+        ],
+        "provider": "openai-oauth",
+        "model": "gpt-6-luna",
+        "acceptance_check": "ai",
+        "run_seconds": 295
+      },
+      "artifacts": [],
+      "deps": [],
+      "log": [
+        {
+          "ts": "2026-12-07 02:59",
+          "msg": "created by chat"
+        },
+        {
+          "ts": "2026-12-07 02:59",
+          "msg": "claimed by worker:7:9909f133"
+        },
+        {
+          "ts": "2026-12-07 02:59",
+          "msg": "capability=research"
+        },
+        {
+          "ts": "2026-12-07 02:59",
+          "msg": "claimed by worker:7:c8e77246"
+        },
+        {
+          "ts": "2026-12-07 03:04",
+          "msg": "done"
+        }
+      ]
     }
   ],
-  "updated": 1796543687.2891958
+  "updated": 1796612690.0331514
 }

@@ -770,3 +770,8 @@ Tạo [[Mã hộp mực thay thế cho 100 model máy in laser]] với 100 model
 
 - Tạo biên bản Word `BBBGNT/2026-34/VIC-MAP` theo mẫu hiện hành cho Công ty TNHH Maple, gồm Hộp mực StarInk 35A (5 hộp), Hộp mực StarInk HP 78A/ Canon 328 (26 hộp), Hộp mực StarInk 12A (8 hộp) và Điện thoại Samsung Galaxy A07s 4GB/64GB (2 cái).
 - Tên, MST 0201658007 và địa chỉ Maple theo danh sách khách hàng; ngày bàn giao để trống theo mẫu. Cập nhật [[Sổ Theo Dõi Số Văn Bản Victory]]. [[Danh sach khach hang Victory]] [[bien-ban/Bien ban ban giao BBBGNT 2026-34 VIC-MAP Maple 4 mat hang]]
+
+
+## [2026-12-07] create | Báo giá máy đục lỗ giấy Artiverse Apparel
+
+- Tạo VIC-134-2026 cho Công ty TNHH Artiverse Apparel: Máy đục lỗ giấy, model CD-910, 1 cái, đơn giá người dùng cung cấp 7.300.000 đồng, VAT 8%, dùng ảnh đính kèm đã thu nhỏ. Tiền hàng 7.300.000 đồng, VAT 584.000 đồng, tổng 7.884.000 đồng. Cập nhật [[Sổ Theo Dõi Số Văn Bản Victory]].

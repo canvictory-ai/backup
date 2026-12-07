@@ -652,6 +652,11 @@
 ### Thiết bị và tra cứu kỹ thuật
 
 - [[Nghiên cứu thiết bị công nghệ - 30 mục - 2026-12-06]]: 30 mục hãng đã đối chiếu về máy in, máy tính, camera, mạng, NAS và UPS.
+- [[Nghiên cứu thiết bị công nghệ - 30 mục - 2026-12-07]]: 30 mã lỗi/triệu chứng mới từ HP Smart Tank, Lenovo ThinkPad, Reolink và UniFi.
+- [[Nguồn HP Smart Tank 6000 7000 7300 - mã lỗi]]: Bảng lỗi E1-E9 theo tài liệu HP cho ba series Smart Tank.
+- [[Nguồn Lenovo ThinkPad X13 Detachable Gen 1 - mã đèn]]: Mã đèn amber/white theo Hardware Maintenance Manual đúng model.
+- [[Nguồn Reolink - thẻ SD và hình ảnh camera]]: Hướng dẫn hãng về SD, playback, ảnh đêm, IR, kết nối và reset.
+- [[Nguồn Ubiquiti UniFi - trạng thái đèn thiết bị]]: Giải nghĩa LED và hướng kiểm tra kết nối/recovery của UniFi.
 
 - [[Brother DCP-L2640DW - tra cứu lỗi theo model]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
 - [[Brother DCP-L2647DW - tra cứu lỗi theo model]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.

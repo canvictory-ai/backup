@@ -13216,3 +13216,4 @@
 {"ts": 1796312487.4, "kind": "reminder", "ref": "r_81e3e079d6", "title": "Đối soát tin kỹ thuật TESTBOT mỗi phút", "status": "ok", "seconds": 0.2, "mode": "script"}
 {"ts": 1796312547.6, "kind": "reminder", "ref": "r_81e3e079d6", "title": "Đối soát tin kỹ thuật TESTBOT mỗi phút", "status": "ok", "seconds": 0.3, "mode": "script"}
 {"ts": 1796312607.7, "kind": "reminder", "ref": "r_81e3e079d6", "title": "Đối soát tin kỹ thuật TESTBOT mỗi phút", "status": "ok", "seconds": 0.2, "mode": "script"}
+{"ts": 1796601682.7, "kind": "reminder", "ref": "r_ef5f8da12b", "title": "Theo dõi rủi ro và cơ hội công nghệ cho Victory", "status": "ok", "seconds": 80.2, "mode": "task"}

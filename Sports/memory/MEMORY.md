@@ -9,3 +9,4 @@
 - [Vận động viên giao lưu tại CLB Bát Mì Tôm](facts/clb-bat-mi-tom-giao-luu.md) - Thỉnh thoảng có một vài vận động viên đến giao lưu cùng CLB Bát Mì Tôm.
 - [Ghi lại và phân tích tỷ số cầu lông](facts/ghi-lai-va-phan-tich-ty-so-cau-long.md) - Cẩn muốn lưu tỷ số các cặp đấu hằng ngày để thỉnh thoảng xem báo cáo và phân tích.
 - [Mặc định ngày ghi tỷ số cầu lông](facts/mac-dinh-ngay-ghi-ty-so-cau-long.md) - Tỷ số không ghi ngày được tính là trận trong ngày nhắn.
+- [Mục tiêu tổ chức giải cầu lông IT mở rộng](facts/to-chuc-giai-cau-long-it-mo-rong.md) - Cẩn muốn tổ chức một giải cầu lông IT mở rộng chuyên nghiệp, bài bản.
