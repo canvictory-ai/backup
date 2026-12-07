@@ -2213,7 +2213,7 @@
       "capability": "research",
       "execution_mode": "full",
       "priority": 2,
-      "status": "done",
+      "status": "archived",
       "needs_approval": false,
       "block_kind": "",
       "block_reason": "",
@@ -2229,7 +2229,7 @@
       "current_run_id": "",
       "result": "Đã rà soát **106 dòng máy in, hộp mực, vật tư và linh kiện** trong 113 dòng giá; mỗi model hoặc dòng hàng hiện có mapping kèm nguồn, hoặc được ghi rõ là cần xác minh. Bảy dòng ngoài phạm vi máy in được loại khỏi phần đối chiếu.\n\n- Mở rộng [[Tương thích máy in và vật tư trong Bảng giá bán buôn]].\n- Tạo [[Nguồn hãng cartridge cho model máy bán buôn]] và [[Nguồn đối chiếu bên thứ ba cho cartridge máy in bán buôn]]. Các mã từ catalog bên thứ ba được phân biệt rõ với xác nhận OEM. Các nguồn có URL và ngày truy cập.\n- Cập nhật [[wiki/index.md]] và append-only [[wiki/log.md]].\n- Đọc lại các trang đã sửa và xác minh wikilink tới nguồn mới. Không sửa Excel, giá hay nội dung YSS.",
       "created_at": 1796361880.1310475,
-      "updated_at": 1796362344.2183166,
+      "updated_at": 1796621545.235175,
       "lane": "",
       "team_id": "",
       "team_seq": 0,
@@ -2295,6 +2295,10 @@
         {
           "ts": "2026-12-04 05:32",
           "msg": "done"
+        },
+        {
+          "ts": "2026-12-07 05:32",
+          "msg": "done -> archived: đã kết thúc quá 3 ngày"
         }
       ]
     },
@@ -2446,5 +2450,5 @@
       ]
     }
   ],
-  "updated": 1796397506.1405103
+  "updated": 1796621545.259725
 }

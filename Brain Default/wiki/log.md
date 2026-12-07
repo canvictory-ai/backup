@@ -775,3 +775,28 @@ Tạo [[Mã hộp mực thay thế cho 100 model máy in laser]] với 100 model
 ## [2026-12-07] create | Báo giá máy đục lỗ giấy Artiverse Apparel
 
 - Tạo VIC-134-2026 cho Công ty TNHH Artiverse Apparel: Máy đục lỗ giấy, model CD-910, 1 cái, đơn giá người dùng cung cấp 7.300.000 đồng, VAT 8%, dùng ảnh đính kèm đã thu nhỏ. Tiền hàng 7.300.000 đồng, VAT 584.000 đồng, tổng 7.884.000 đồng. Cập nhật [[Sổ Theo Dõi Số Văn Bản Victory]].
+
+
+## [2026-12-07] create | Báo giá SSD Kingmax Viet Glory
+
+- Tạo VIC-135-2026 cho Công ty TNHH Viet Glory, gồm SSD Kingmax 240GB SATA III và SSD Kingmax SMV32 480GB; mỗi loại 1 cái, đơn giá theo người dùng cung cấp, VAT 8%, không ảnh. Tiền hàng 3.100.000 đồng, VAT 248.000 đồng, tổng 3.348.000 đồng. Cập nhật [[Sổ Theo Dõi Số Văn Bản Victory]].
+
+
+## [2026-12-07] update | Bỏ SSD Kingmax 480GB khỏi VIC-135-2026
+
+- Xóa dòng SSD Kingmax SMV32 480GB theo yêu cầu. Giữ SSD Kingmax 240GB, số lượng 1, đơn giá 1.250.000 đồng. Tiền hàng 1.250.000 đồng, VAT 100.000 đồng, tổng 1.350.000 đồng.
+
+
+## [2026-12-07] create | Báo giá sửa chữa máy in kim Viet Glory
+
+- Tạo VIC-136-2026 cho Công ty TNHH Viet Glory: Sửa chữa máy in Epson LQ2190, thay đầu kim, số lượng 1, đơn giá người dùng cung cấp 3.200.000 đồng, VAT 8%, không ảnh. Ghi chú bảo hành 12 tháng nếu kim gãy; không bảo hành nếu chập hoặc đứt cuộn dây theo biểu hiện người dùng mô tả. Tiền hàng 3.200.000 đồng, VAT 256.000 đồng, tổng 3.456.000 đồng. Cập nhật [[Sổ Theo Dõi Số Văn Bản Victory]].
+
+
+## [2026-12-07] create | Báo giá Ugreen 20518 Hải Vinh chi nhánh Ninh Bình
+
+- Tạo VIC-137-2026 cho Công ty TNHH Hải Vinh VN - Chi nhánh Ninh Bình: cáp chuyển USB 3.0 sang HDMI + VGA Ugreen 20518, 1 cái, giá người dùng cung cấp 580.000 đồng, VAT 8%, ảnh sản phẩm thu nhỏ lấy từ Ugreen Việt Nam. Tiền hàng 580.000 đồng, VAT 46.400 đồng, tổng 626.400 đồng. Cập nhật [[Sổ Theo Dõi Số Văn Bản Victory]].
+
+## [2026-12-07] create | Hai biên bản bàn giao dịch vụ thuê máy chiếu Maxport
+
+- Tạo hai biên bản Word theo mẫu hiện hành cho Công ty TNHH Maxport Limited (Viet Nam), dùng số `BBBGNT/2026-35/VIC-MAX` và `BBBGNT/2026-36/VIC-MAX`. Hồ sơ thứ nhất: thuê 2 máy chiếu trong 5 ngày, gồm màn chiếu chân 100 inch và cáp HDMI 20 mét, đơn giá 200.000 đồng/máy/ngày, thành tiền tính theo dữ liệu cung cấp 2.000.000 đồng. Hồ sơ thứ hai: thuê 1 máy chiếu trong 11 ngày, đơn giá 15.000 đồng/máy/ngày, thành tiền tính theo dữ liệu cung cấp 165.000 đồng.
+- Tên pháp lý, MST 0107721413 và địa chỉ theo danh sách khách hàng; ngày bàn giao để trống. Cập nhật [[Sổ Theo Dõi Số Văn Bản Victory]]. [[Danh sach khach hang Victory]] [[bien-ban/Bien ban ban giao BBBGNT 2026-35 VIC-MAX Maxport cho thue 2 may chieu]] [[bien-ban/Bien ban ban giao BBBGNT 2026-36 VIC-MAX Maxport cho thue 1 may chieu]]

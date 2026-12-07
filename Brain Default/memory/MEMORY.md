@@ -271,3 +271,4 @@
 - [Giá camera Dahua trong báo giá VIC-133-2026](facts/bao-gia-vic-133-2026-duong-mia.md) - Báo giá VIC-133-2026 cho Công ty Đường Mía dùng giá camera Dahua 880.000 đồng/cái sau khi người dùng điều chỉnh.
 - [Điều chỉnh giá báo giá VIC-133-2026](facts/bao-gia-vic-133-2026-dieu-chinh-gia-2026-12-07.md) - Người dùng chốt lại đơn giá bốn dòng trong báo giá VIC-133-2026 ngày 07/12/2026.
 - [Giá máy đục lỗ CD-910 trong báo giá VIC-134-2026](facts/bao-gia-vic-134-2026-may-duc-lo-cd-910.md) - Người dùng cung cấp giá máy đục lỗ giấy CD-910 cho báo giá Artiverse Apparel.
+- [Giá SSD Kingmax trong báo giá Viet Glory VIC-135-2026](facts/gia-ssd-kingmax-viet-glory-vic-135-2026.md) - Giá người dùng cung cấp cho hai ổ SSD Kingmax trong báo giá Viet Glory ngày 07/12/2026.

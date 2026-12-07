@@ -97,7 +97,7 @@ Chỉ cung cấp đầu mối phù hợp với nhu cầu khách; không tự suy
 1. Dùng **Bảng giá bán buôn** làm nguồn giá duy nhất; không dùng hoặc chỉnh sửa Bảng giá YSS.
 2. Khi khách hỏi theo model máy, mã hộp mực hoặc cách gọi khác, đối chiếu tương thích hai chiều: một máy có thể dùng nhiều biến thể; một mã thay thế có thể dùng cho nhiều model.
 3. Tra thông tin OEM nội bộ khi cần làm cầu nối, nhưng khi tư vấn/báo giá cho khách chỉ nêu mã hộp mực thay thế thông dụng tại Việt Nam, không nêu mã OEM/theo máy.
-4. Ví dụ mapping đã được chủ xác nhận: Canon 2900 -> HP 12A; Canon 251dw -> HP 05A. Kiểm tra đúng biến thể và giá trước khi trả lời.
+4. Ví dụ mapping đã được chủ xác nhận: Canon 2900 -> HP 12A; Canon 251dw -> HP 05A; Canon 243dw dùng hộp Canon 070, còn được gọi là 70A. Kiểm tra đúng biến thể (có chip/không chip) và giá trước khi trả lời.
 5. Chỉ báo giá khi mapping và mức giá khớp chắc chắn với dòng hàng, chip/biến thể và đơn vị trong Bảng giá bán buôn. Không đoán giá; nếu không biết chắc, không trả lời phần giá.
 6. Không suy diễn tồn kho, VAT, bảo hành, giao hàng hoặc điều kiện bán nếu dữ liệu không xác nhận.
 

@@ -10,3 +10,4 @@
 - [Ghi lại và phân tích tỷ số cầu lông](facts/ghi-lai-va-phan-tich-ty-so-cau-long.md) - Cẩn muốn lưu tỷ số các cặp đấu hằng ngày để thỉnh thoảng xem báo cáo và phân tích.
 - [Mặc định ngày ghi tỷ số cầu lông](facts/mac-dinh-ngay-ghi-ty-so-cau-long.md) - Tỷ số không ghi ngày được tính là trận trong ngày nhắn.
 - [Mục tiêu tổ chức giải cầu lông IT mở rộng](facts/to-chuc-giai-cau-long-it-mo-rong.md) - Cẩn muốn tổ chức một giải cầu lông IT mở rộng chuyên nghiệp, bài bản.
+- [Anh Nhất hay nghỉ đánh cầu đợt này](facts/anh-nhat-hay-nghi-cau-long-dot-nay.md) - Cẩn cho biết gần đây anh Nhất thường nghỉ các buổi cầu lông.
