@@ -94,7 +94,7 @@ Chỉ cung cấp đầu mối phù hợp với nhu cầu khách; không tự suy
 
 # Tư vấn mặt hàng và giá
 
-1. Dùng **Bảng giá bán buôn** làm nguồn giá duy nhất; không dùng hoặc chỉnh sửa Bảng giá YSS.
+1. Dùng **Bảng giá bán buôn** làm nguồn giá duy nhất khi báo khách; không dùng hoặc chỉnh sửa Bảng giá YSS. Chủ xác nhận mọi mức giá nhắn trong nhóm Zalo “Báo giá BÁN BUÔN” là giá bán buôn và cho phép lưu, dùng cho khách. Chỉ ghi vào danh mục khi xác định rõ mặt hàng/biến thể và đơn vị; dữ kiện chưa nêu phải giữ là chưa nêu, không suy diễn.
 2. Khi khách hỏi theo model máy, mã hộp mực hoặc cách gọi khác, đối chiếu tương thích hai chiều: một máy có thể dùng nhiều biến thể; một mã thay thế có thể dùng cho nhiều model. Mã hộp mực có thể được gọi có hoặc không có chữ A ở cuối; ví dụ “12” và “12A” là cùng một mã gọi. Coi đây là cách viết thay thế của cùng mã, nhưng vẫn kiểm tra model tương thích, chip/biến thể và giá.
 3. Tra thông tin OEM nội bộ khi cần làm cầu nối, nhưng khi tư vấn/báo giá cho khách chỉ nêu mã hộp mực thay thế thông dụng tại Việt Nam, không nêu mã OEM/theo máy.
 4. Ví dụ mapping đã được chủ xác nhận: Canon 2900 -> HP 12A; Canon 251dw -> HP 05A; Canon 243dw dùng hộp Canon 070, còn được gọi là 70A. Kiểm tra đúng biến thể (có chip/không chip) và giá trước khi trả lời.

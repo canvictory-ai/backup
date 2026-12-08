@@ -8,3 +8,5 @@
 - [Thu thập báo giá bán buôn từ nhóm Zalo](facts/thu-thap-bao-gia-ban-buon-tu-zalo.md) - Người dùng muốn lưu các tin nhắn báo giá BÁN BUÔN trong nhóm Zalo để tham khảo khi báo giá cho khách.
 - [Canon 243dw dùng hộp mực 070/70A](facts/canon-243dw-hop-muc-070-70a.md) - Với Canon 243dw, mã 070 cũng được gọi là 70A.
 - [Mã hộp mực có thể có hoặc không có chữ A cuối](facts/ma-hop-muc-co-the-bo-chu-a-cuoi.md) - Mã hộp mực có và không có chữ A cuối có thể chỉ cùng một mã.
+- [Ưu tiên học ngữ cảnh và cách nói tự nhiên từ nhóm Zalo](facts/uu-tien-hoc-ngu-canh-va-cach-noi-tu-nhien-tu-nhom-zalo.md) - Người dùng muốn Javis học cách nói tự nhiên, ngắn gọn và nắm ngữ cảnh từ các nhóm Zalo đã được đưa vào.
+- [Xác nhận giá trong nhóm Zalo là giá bán buôn](facts/xac-nhan-moi-gia-trong-nhom-zalo-la-gia-ban-buon.md) - Mọi giá được nhắn trong nhóm Zalo báo giá đều là giá bán buôn và cần lưu để dùng khi báo giá sau này.

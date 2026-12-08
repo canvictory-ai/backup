@@ -1,16 +1,20 @@
 ---
 type: wiki
-status: draft
-tags: [wiki, báo-giá, chờ-duyệt]
+status: archived
+tags: [wiki, báo-giá]
 created: 2026-12-06
-updated: 2026-12-06
+updated: 2026-12-08
 source: [[Nhóm Zalo Báo giá BÁN BUÔN]]
 ---
 
-# Báo giá bán buôn - chờ duyệt
+# Bản nháp báo giá cũ
 
-Các tin dưới đây là ứng viên giá để chủ duyệt, chưa phải giá chuẩn và không dùng để báo khách.
+Chủ xác nhận mọi giá được nhắn trong nhóm Zalo “Báo giá BÁN BUÔN” là giá bán buôn và cho phép lưu, sử dụng. Các mức đã xác định rõ được đưa vào Bang_gia_ban_buon.xlsx và bản tra cứu Bang_gia_ban_buon_tra_cuu.md.
 
-| Nội dung nguyên văn | Người gửi | Thời điểm | Message ID |
-| --- | --- | --- | --- |
-| hộp mực 136a giá 150k | Victor Vu - Vũ Đức Cẩn | 2026-12-06T07:44:31.475Z | 8567477885264 |
+Các trường hợp còn thiếu dữ liệu được lưu nguyên tình trạng chưa rõ, không suy đoán: tin 8575497609371 không nêu nhãn hiệu/đơn vị của mã 071; ảnh tin 8575039056801 không ghi đơn vị của cụm trống Starink 19A. Bản này không còn là danh sách chờ duyệt.
+
+## Tin báo giá ghi nhận từ lịch sử nhóm
+
+### 2026-12-06 | 8567477885264
+- Người gửi: Victor Vu - Vũ Đức Cẩn
+- Nội dung nguyên văn: “hộp mực 136a giá 150k”

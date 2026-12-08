@@ -11,3 +11,4 @@
 - [Mặc định ngày ghi tỷ số cầu lông](facts/mac-dinh-ngay-ghi-ty-so-cau-long.md) - Tỷ số không ghi ngày được tính là trận trong ngày nhắn.
 - [Mục tiêu tổ chức giải cầu lông IT mở rộng](facts/to-chuc-giai-cau-long-it-mo-rong.md) - Cẩn muốn tổ chức một giải cầu lông IT mở rộng chuyên nghiệp, bài bản.
 - [Anh Nhất hay nghỉ đánh cầu đợt này](facts/anh-nhat-hay-nghi-cau-long-dot-nay.md) - Cẩn cho biết gần đây anh Nhất thường nghỉ các buổi cầu lông.
+- [Tỷ số Xuân – Cẩn và Nhật – Việt ngày 8/12/2026](facts/ty-so-xuan-can-nhat-viet-2026-12-08.md) - Trận cầu lông ngày 8/12/2026: Xuân – Cẩn thắng Nhật – Việt 25–17.

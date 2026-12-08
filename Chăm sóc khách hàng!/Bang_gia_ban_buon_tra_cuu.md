@@ -1,6 +1,6 @@
 # Bảng giá bán buôn - bản tra cứu
 
-Bản này được trích từ `Bang_gia_ban_buon.xlsx` ngày 2026-12-06 để bot tra cứu nội dung. File Excel là nguồn gốc; khi Excel thay đổi, cần tạo lại bản này.
+Bản này được trích từ `Bang_gia_ban_buon.xlsx` ngày 2026-12-08 để bot tra cứu nội dung. File Excel là nguồn gốc; khi Excel thay đổi, cần tạo lại bản này.
 
 ## Danh muc gia
 
@@ -112,19 +112,22 @@ Bản này được trích từ `Bang_gia_ban_buon.xlsx` ngày 2026-12-06 để 
 | Linh kiện máy in | Bộ vỏ Canon 2900 | Canon 2900 | Tình trạng chưa nêu | bộ | 250000 | Chưa nêu | 2026-11-07 | Nguồn: ảnh nhóm Báo giá Luna, tin 8461055199015; số lượng trên ảnh: 1. |
 | Linh kiện máy in | Mặt trên (ốp sấy) máy in Canon 2900 | Canon 2900 | Chưa nêu | cái | 85000 | Chưa nêu | 2026-11-07 | Nguồn: ảnh nhóm Báo giá Luna, tin 8461055199015; số lượng trên ảnh: 1. |
 | Hộp mực | Mực Gmax 140g | Gmax 140g | Chưa nêu | hộp | 27000 | Chưa nêu | 2026-11-08 | Nguồn: nhóm Báo giá Luna, tin 8464465413316. |
-| Hộp mực | Hộp mực 136A | 136A | Chưa nêu | hộp | 150000 | Chưa nêu | 2026-11-08 | Nguồn: nhóm Báo giá Luna, tin 8465617718858. |
+| Hộp mực | Hộp mực 136A | 136A | Chưa nêu | hộp | 150000 | Chưa nêu | 2026-12-06 | Nguồn: nhóm Báo giá Luna, tin 8465617718858. Xác nhận bổ sung: nhóm Zalo Báo giá BÁN BUÔN, tin 8567477885264; chủ xác nhận giá trong nhóm là giá bán buôn. |
 | Hộp mực | Hộp mực Canon 057 | Canon 057 | Không chip | hộp | 140000 | Chưa nêu | 2026-11-08 | Nguồn: nhóm Báo giá Luna, tin 8464576544947. |
 | Hộp mực | Hộp mực Canon 057 | Canon 057 | Có chip | hộp | 220000 | Chưa nêu | 2026-11-08 | Nguồn: nhóm Báo giá Luna, tin 8464576544947. |
 | Máy in A3 mới | HP 706N | HP 706N | Mới; “full V” theo tin nguồn | máy | 12800000 | Chưa nêu | 2026-11-08 | Nguồn: nhóm Báo giá Luna, tin 8464784248508. |
 | Linh kiện máy in | Thanh nhiệt máy in A3 |  | Chưa nêu | Chưa nêu | 250000 | Chưa nêu | 2026-11-08 | Nguồn: nhóm Báo giá Luna, tin 8465621882385. |
 | Phụ kiện máy tính | Bộ chuyển Type-C sang LAN loại rẻ |  | Loại rẻ | Chưa nêu | 95000 | Chưa nêu | 2026-11-08 | Nguồn: nhóm Báo giá Luna, tin 8465624923094. |
 | Phần mềm | BKAV Pro 1 năm cho 1 máy tính |  | 1 năm; 1 máy tính | license | 165000 | Chưa nêu | 2026-11-08 | Nguồn: nhóm Báo giá Luna, tin 8465629272603. |
+| Hộp mực | Hộp mực HP Starink 17A | HP Starink 17A | Có chip | hộp | 95000 | Chưa nêu | 2026-12-08 | Nguồn: nhóm Zalo Báo giá BÁN BUÔN, tin ảnh 8575039056801; số lượng trên ảnh: 2; đơn giá 95.000đ/hộp. Chủ xác nhận giá trong nhóm là giá bán buôn. |
+| Hộp mực | Hộp mực 071 (nhãn hiệu chưa nêu) | 071 | Có chip | Chưa nêu | 165000 | Chưa nêu | 2026-12-08 | Nguồn: nhóm Zalo Báo giá BÁN BUÔN, tin 8575497609371 (“071 có chip giá 165k”); nhãn hiệu và đơn vị chưa nêu. Chủ xác nhận giá trong nhóm là giá bán buôn. |
+| Cụm mực/trống | Cụm trống Starink 19A | Starink 19A | Cụm trống | Chưa nêu | 145000 | Chưa nêu | 2026-12-08 | Nguồn: nhóm Zalo Báo giá BÁN BUÔN, tin ảnh 8575039056801; số lượng trên ảnh: 2; đơn vị không ghi trong ảnh. Chủ xác nhận giá trong nhóm là giá bán buôn. |
 
 ## Ghi chu
 
 - Bảng này là danh mục giá chung; bảng giá YSS được giữ riêng.
 - Bảng giá YSS được giữ riêng và chỉ dùng để lập file báo giá YSS.
-- Không đưa giá nhà cung cấp, báo giá theo khách/đơn hoặc giá từ nguồn chưa được chủ duyệt vào bảng giá dùng cho khách trong nhóm.
+- Không đưa giá nhà cung cấp, báo giá theo khách/đơn hoặc giá từ nguồn chưa được chủ duyệt vào bảng giá dùng cho khách. Chủ xác nhận mọi giá được nhắn trong nhóm Zalo “Báo giá BÁN BUÔN” là giá bán buôn và cho phép lưu, sử dụng; vẫn giữ nguyên biến thể hoặc đơn vị chưa rõ, không tự suy diễn.
 - Các ô VAT ghi “Chưa nêu” có nghĩa là người dùng chưa cung cấp điều kiện VAT; không tự suy ra.
 - Ưu tiên mức mới nhất cho đúng mã, model, tình trạng, biến thể và đơn vị.
 - Danh mục đã hợp nhất các mức giá được ghi nhận; giá không đủ căn cứ bị loại khỏi danh sách áp dụng.
