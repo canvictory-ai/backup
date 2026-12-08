@@ -275,3 +275,5 @@
 - [Tra danh mục nhà cung cấp khi lập hồ sơ](facts/tra-danh-muc-nha-cung-cap-khi-lap-ho-so.md) - Khi lập hồ sơ có nhà cung cấp, tra danh mục đã lưu; không suy diễn ô trống và ưu tiên chứng từ giao dịch hiện tại nếu có khác biệt.
 - [Địa điểm ký hồ sơ Victory](facts/diem-ky-ho-so-victory.md) - Hợp đồng, nghiệm thu, bàn giao và hồ sơ giao dịch có chữ ký mặc định ký tại văn phòng bên mua; thiếu địa chỉ thì ghi `...`.
 - [Giao dịch mua hàng Trần Vỹ Plus ngày 03/12/2026](facts/giao-dich-mua-hang-tran-vy-plus-2026-12-03.md) - Giao dịch mua hàng gần nhất được ghi nhận với Trần Vỹ Plus theo hóa đơn ngày 03/12/2026.
+- [Hai biên bản bàn giao Artiverse Apparel ngày 08/12/2026](facts/ban-giao-artiverse-apparel-2026-12-08-dot-1.md) - Hai biên bản bàn giao cho Công ty TNHH Artiverse Apparel: máy khoan CD-910 và SSD Kingston A400 480GB.
+- [Giá hộp mực plotter H51CC615A cho Artiverse Apparel](facts/gia-hop-muc-plotter-h51cc615a-artiverse-vic-138-2026.md) - Giá người dùng cung cấp cho báo giá VIC-138-2026.

@@ -830,3 +830,25 @@ Tạo [[Mã hộp mực thay thế cho 100 model máy in laser]] với 100 model
 ## [2026-12-08] create | Biên bản bàn giao Artiverse Apparel CD-910
 
 - Lập biên bản Word `BBBGNT/2026-40/VIC-AAP` cho Công ty TNHH Artiverse Apparel, MST 2400972701, địa chỉ theo danh sách khách hàng; một Máy khoan đóng chứng từ CD-910, đơn vị cái. Ngày để `...`, địa điểm ký/lập tại văn phòng bên mua. Cập nhật [[Sổ Theo Dõi Số Văn Bản Victory]]. [[bien-ban/Bien ban ban giao BBBGNT 2026-40 VIC-AAP Artiverse Apparel May khoan CD-910]]
+
+## [2026-12-08] create | Biên bản bàn giao Artiverse Apparel SSD Kingston A400
+
+- Lập biên bản Word `BBBGNT/2026-41/VIC-AAP` cho Công ty TNHH Artiverse Apparel, MST 2400972701, địa chỉ theo danh sách khách hàng; SSD Kingston A400 480Gb 2.5 inch Sata3, 1 cái. Ngày để `...`, địa điểm ký/lập tại văn phòng bên mua. Cập nhật [[Sổ Theo Dõi Số Văn Bản Victory]]. [[bien-ban/Bien ban ban giao BBBGNT 2026-41 VIC-AAP Artiverse Apparel SSD Kingston A400]]
+
+## [2026-12-08] create | Biên bản bàn giao Artiverse Apparel mực HP45 và bàn phím L411
+
+- Lập biên bản Word `BBBGNT/2026-42/VIC-AAP` cho Công ty TNHH Artiverse Apparel, MST 2400972701, địa chỉ theo danh sách khách hàng: Mực in HP CC625AA (HP45), 2 hộp; Bàn phím vi tính Fuhlen L411, 1 chiếc. Ngày để `...`, địa điểm ký/lập tại văn phòng bên mua. Cập nhật [[Sổ Theo Dõi Số Văn Bản Victory]] và tra tên hàng theo [[Danh Mục Hàng Hóa Dịch Vụ]]. [[bien-ban/Bien ban ban giao BBBGNT 2026-42 VIC-AAP Artiverse Apparel HP45 Fuhlen L411]]
+
+
+## [2026-12-08] create | Báo giá hộp mực H51CC615A Artiverse Apparel
+
+- Tạo VIC-138-2026 cho Công ty TNHH Artiverse Apparel: hộp mực máy in phun vẽ sơ đồ ngành may Inkjet Plotter, túi 42 ml, mã H51CC615A, 1 hộp, đơn giá người dùng cung cấp 4.900.000 đồng, VAT 8%, không ảnh. Danh mục hiện có mã tương tự H51CC645A, khác mã được người dùng cung cấp; giữ H51CC615A theo yêu cầu và không thay bằng biến thể khác. Tiền hàng 4.900.000 đồng, VAT 392.000 đồng, tổng 5.292.000 đồng. Cập nhật [[Sổ Theo Dõi Số Văn Bản Victory]].
+
+
+## [2026-12-08] update | Thêm ảnh người dùng vào VIC-138-2026
+
+- Thêm ảnh người dùng cung cấp vào dòng H51CC615A của VIC-138-2026 theo xác nhận của người dùng; giữ nguyên mô tả, giá và tổng tiền. Ảnh hiển thị nhãn Lectra Alys 200 ml, PN 703730, khác thông tin dòng hàng H51CC615A 42 ml; người dùng đã xác nhận vẫn dùng ảnh này.
+
+## [2026-12-08] create | Hợp đồng mua bán và bàn giao Avanta hóa đơn 00000005
+
+- Lập hợp đồng Word `HĐKT/2026-08/VIC-AVA` và biên bản bàn giao Word `BBBGNT/2026-43/VIC-AVA` cho Công ty Cổ phần Đầu tư và Xây dựng Avanta từ hóa đơn 00000005, ký hiệu 1C26TYY, ngày 08/12/2026. Victory là bên bán. Sáu mặt hàng; tiền hàng 27.037.036 đồng, VAT 2.162.964 đồng, tổng 29.200.000 đồng. Đại diện Bên Mua tra hồ sơ Avanta; địa điểm ký tại văn phòng Bên Mua. Ngày bàn giao để `...`. Cập nhật [[So theo doi hop dong Victory]] và [[Sổ Theo Dõi Số Văn Bản Victory]]. [[hop-dong/Hop dong kinh te HĐKT-2026-08-VIC-AVA Avanta HD005]] [[bien-ban/Bien ban ban giao BBBGNT 2026-43 VIC-AVA Avanta HD005]]
