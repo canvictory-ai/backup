@@ -818,3 +818,15 @@ Tạo [[Mã hộp mực thay thế cho 100 model máy in laser]] với 100 model
 ## [2026-12-07] update | Địa điểm ký hồ sơ Victory
 
 - Ghi nhận mặc định hợp đồng, nghiệm thu, bàn giao và hồ sơ giao dịch ký tại văn phòng bên mua; khi chưa có địa chỉ phù hợp ghi `...`. Cập nhật hướng dẫn hợp đồng mua bán, hợp đồng nguyên tắc, biên bản bàn giao/nghiệm thu và tiếp nhận bảo hành; thay thế quy tắc cũ của hợp đồng Victory bán ra vốn lấy địa chỉ bên bán. [[Địa điểm ký hồ sơ Victory]]
+
+## [2026-12-08] create | Biên bản bàn giao Xingu 2 hộp mực
+
+- Lập biên bản Word `BBBGNT/2026-38/VIC-XIN` cho Công ty TNHH Công nghệ An Toàn Xingu Việt Nam: cụm trống HP 32A/HP 203/227 Starink (Ko Chip), 1 hộp; hộp mực Starink 070 - không chip, 1 hộp. Địa chỉ bên mua và nơi ký theo ảnh; MST chưa có nên ghi `...`. Ngày trên biên bản để `...` theo quy tắc. Cập nhật [[Sổ Theo Dõi Số Văn Bản Victory]]. [[bien-ban/Bien ban ban giao BBBGNT 2026-38 VIC-XIN Xingu 2 hop muc]]
+
+## [2026-12-08] create | Hợp đồng mua bán và bàn giao Hồng Phú Gia
+
+- Lập hợp đồng Word `HĐKT/2026-07/VIC-HPG` và biên bản bàn giao Word `BBBGNT/2026-39/VIC-HPG` từ hóa đơn ký hiệu 1C26TYY ngày 04/12/2026, Victory là bên mua. Hợp đồng ghi 6 mặt hàng, tiền hàng 18.703.704 đồng, VAT 1.496.296 đồng, tổng thanh toán 20.200.000 đồng; thời hạn giao hàng để `...`, hình thức thanh toán tiền mặt hoặc chuyển khoản theo hóa đơn. Tên, MST, địa chỉ, điện thoại và tài khoản bên bán lấy từ hóa đơn; người đại diện/chức vụ và email chưa có, để `...`. Biên bản không ghi giá, ngày để `...`, nơi ký tại văn phòng bên mua Victory. Cập nhật [[So theo doi hop dong Victory]] và [[Sổ Theo Dõi Số Văn Bản Victory]]. [[hop-dong/Hop dong kinh te HĐKT-2026-07-VIC-HPG Hong Phu Gia hoa don 04-12-2026]] [[bien-ban/Bien ban ban giao BBBGNT 2026-39 VIC-HPG Hong Phu Gia hoa don 04-12-2026]]
+
+## [2026-12-08] create | Biên bản bàn giao Artiverse Apparel CD-910
+
+- Lập biên bản Word `BBBGNT/2026-40/VIC-AAP` cho Công ty TNHH Artiverse Apparel, MST 2400972701, địa chỉ theo danh sách khách hàng; một Máy khoan đóng chứng từ CD-910, đơn vị cái. Ngày để `...`, địa điểm ký/lập tại văn phòng bên mua. Cập nhật [[Sổ Theo Dõi Số Văn Bản Victory]]. [[bien-ban/Bien ban ban giao BBBGNT 2026-40 VIC-AAP Artiverse Apparel May khoan CD-910]]
