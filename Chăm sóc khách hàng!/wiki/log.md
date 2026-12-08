@@ -33,3 +33,7 @@ Rà Wiki, kết quả lượt phụ thuộc và nghiên cứu 30 mục cùng ng�
 ## [2026-12-07] ingest | Nghiên cứu 30 lỗi Zebra ZT411/ZT421
 
 Rà Wiki trước, xác nhận chưa có mục Zebra ZT411/ZT421; đối chiếu User Guide chính hãng bản 2026-12-03 và chắt lọc 30 cảnh báo/triệu chứng cùng bước xử lý an toàn về media, ribbon, đầu in, chất lượng bản in và kết nối. Tạo trang nguồn và trang lỗi theo model, cập nhật báo cáo nghiên cứu và wiki/index.md. Chưa kiểm tra trực tiếp phần cứng; RFID/cutter linerless còn thiếu biến thể theo option, được chuyển thành nhóm nghiên cứu tiếp.
+
+## [2026-12-08] ingest | Nghiên cứu 30 mã lỗi cài đặt và nâng cấp Windows
+
+Rà Wiki xác nhận phần Windows mới có hướng dẫn chung và liên kết tài liệu hãng, chưa có chắt lọc theo mã. Đối chiếu 30 mã/biến thể trong bảng Microsoft Support cho Windows 10/11 và tài liệu Microsoft Learn về result code, extend code, phase và log. Tạo trang nguồn và bài tổng hợp, bổ sung liên kết từ trang hướng dẫn Windows, cập nhật wiki/index.md. Mục còn thiếu: phân rã SetupDiag theo build, mã theo model/driver cụ thể và kiểm tra thực tế từng máy; hướng thay đổi phân vùng/firmware yêu cầu backup, model và xác minh tại chỗ.

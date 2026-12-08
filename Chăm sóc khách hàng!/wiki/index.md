@@ -198,6 +198,8 @@
 - [[Canon TS5353 - tra cứu lỗi cơ bản]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
 - [[Canon TS5360 - tra cứu lỗi cơ bản]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
 - [[Canon TS5365 - tra cứu lỗi cơ bản]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
+- [[Canon TS5365 - tra cứu lỗi cơ bản]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
+- [[Canon TS5365 - tra cứu lỗi cơ bản]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
 - [[Canon TS5370 - tra cứu lỗi cơ bản]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
 - [[Canon TS5390 - tra cứu lỗi cơ bản]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
 - [[Canon TS5391 - tra cứu lỗi cơ bản]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
@@ -642,6 +644,8 @@
 
 ### Máy tính, camera và thiết bị khác
 
+- [[Windows 10-11 - 30 mã lỗi cài đặt và nâng cấp]]: 30 mã cài/nâng cấp Windows, cách xử lý ban đầu và hướng kiểm chứng.
+
 - [[Cài đặt NAS và lưu trữ mạng]]: Hướng dẫn kỹ thuật hoặc tra cứu theo triệu chứng/model.
 - [[Cài đặt POS và thiết bị mã vạch]]: Hướng dẫn kỹ thuật hoặc tra cứu theo triệu chứng/model.
 - [[Cài đặt Windows và Microsoft 365]]: Hướng dẫn kỹ thuật hoặc tra cứu theo triệu chứng/model.
@@ -660,6 +664,8 @@
 - [[Zebra ZT411-ZT421 - 30 lỗi và cách chẩn đoán]]: Hướng dẫn kỹ thuật hoặc tra cứu theo triệu chứng/model.
 
 ### Nguồn, hướng dẫn và báo cáo nghiên cứu
+
+- [[Nguồn Microsoft - mã lỗi Windows upgrade]]: Tài liệu Microsoft Support/Learn về mã lỗi nâng cấp và log.
 
 - [[Nghiên cứu Lexmark MX521 - 30 mã chẩn đoán phần cứng - 2026-12-07]]: Nguồn hãng, tài liệu tham khảo hoặc báo cáo nghiên cứu.
 - [[Nghiên cứu thiết bị công nghệ - 30 mục - 2026-12-06]]: Nguồn hãng, tài liệu tham khảo hoặc báo cáo nghiên cứu.
@@ -735,3 +741,4 @@
 
 - [[Cong Ty Co Phan Giai Phap Cong Nghe va Truyen Thong Victory Viet Nam]]: Hồ sơ pháp nhân, liên hệ, hóa đơn, thanh toán và nhận hàng.
 - [[Công ty Cổ phần Giải pháp công nghệ và Truyền thông Victory Việt Nam]]: Tên pháp nhân liên kết tới trang hồ sơ công ty.
+
