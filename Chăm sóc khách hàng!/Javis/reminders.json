@@ -25,27 +25,27 @@
     },
     {
       "id": "r_1d38e0123b",
-      "text": "Mỗi lần chạy, chỉ theo dõi nhóm Zalo Nhập hàng VICTORY (threadId 7285020172824046792). Đọc tin mới từ lần kiểm tra trước bằng công cụ Zalo lấy tin mới và lưu/đọc cursor bền tại attachments/nhap-hang-victory/checkpoint.json để không bỏ sót hoặc xử lý trùng. Chỉ xử lý tin mới có phiếu nhập hàng hoặc chứng từ hàng hóa; mặc định đây là nhà cung cấp bán/xuất hàng cho Công ty Victory. Xác định nhà cung cấp theo phần người bán/nhà cung cấp trên chứng từ; không nhầm bên mua. Đọc ảnh phiếu bằng công cụ zalo_read_images cho đúng message_id; nếu là file tài liệu không truy cập/đọc được, báo rõ và đề nghị chủ gửi lại dạng ảnh hoặc PDF có thể đọc. Dùng mẫu tại attachments/nhap-hang-victory/MauFileNhapHang.xlsx. Tạo hoặc cập nhật MỘT file Excel riêng cho mỗi nhà cung cấp trong attachments/nhap-hang-victory/, đặt tên theo nhà cung cấp; dùng bản sao mẫu, chỉ điền các cột Tên hàng, Đơn vị tính, Đơn giá, Số lượng. Giữ nguyên các cột khác, cấu trúc và định dạng; thêm các dòng hàng mới vào file đúng nhà cung cấp. Quy tắc chống trùng bắt buộc: chuẩn hóa tên nhà cung cấp/công ty; nếu cùng một công ty có cùng số phiếu/hóa đơn đã xử lý, coi là gửi trùng và tuyệt đối không nhập thêm lần nữa, kể cả ảnh đến từ message_id khác. Lưu khóa nhà cung cấp + số phiếu trong checkpoint.json để tra ở mọi lượt. Đã xử lý: Laptop Trường An, số HD060118; Công ty TNHH Khánh Toàn, số BH124424. Nếu không có số phiếu, chống trùng theo message_id; nếu message_id khác nhưng chứng từ có đủ thông tin nhận dạng trùng rõ ràng thì không nhập lại và báo chủ. Không suy đoán; nếu tên nhà cung cấp hoặc dữ liệu một trong bốn cột không đọc rõ, để trống trường chưa rõ và báo chủ xác nhận. Không gửi tin trong nhóm Zalo. Chỉ báo chủ trong khung chat này khi có phiếu mới đã nhập, phiếu trùng bị bỏ qua, hoặc có phiếu không đọc/không xác định được; nếu không có tin mới cần xử lý thì kết thúc bằng [SILENT].",
+      "text": "Mỗi ngày lúc 18:30, kiểm tra tin nhắn mới trong nhóm Zalo “Nhập hàng VICTORY” (thread ID 7285020172824046792) kể từ checkpoint lần trước và xử lý phiếu xuất kho/phiếu giao hàng do nhà cung cấp gửi cho Victory. Mặc định mọi phiếu trong nhóm là nhà cung cấp xuất hàng cho công ty.\n\nTRƯỚC KHI ĐỐI CHIẾU:\n- Dùng file hàng hóa mới xuất từ KiotViet mà chủ gửi/cập nhật trước 18:30; cập nhật master bằng mã, tên, đơn vị tính, barcode nếu có. Cùng mã/cùng sản phẩm thì bỏ trùng; cùng mã nhưng khác sản phẩm thì báo xung đột, không ghi đè.\n- Với từng dòng hàng trên phiếu, tìm ứng viên trên TOÀN BỘ master, không chỉ tìm chuỗi tên giống hệt. So sánh tuần tự: (a) mã hàng/barcode; (b) hãng; (c) model cốt lõi và các mã model nằm trong tên; (d) loại sản phẩm, thông số phân biệt, đơn vị/thuộc tính; (e) tên gọi và mã nhà cung cấp. Chuẩn hóa hoa/thường, dấu, dấu câu, khoảng trắng, dấu gạch và cách viết thường gặp; bỏ khác biệt trình bày nhưng không bỏ khác biệt model hay thông số có ý nghĩa.\n- Dùng mã công ty hiện có khi bằng chứng cho thấy cùng mặt hàng: mã/barcode trùng; hoặc cùng hãng và model cốt lõi với khác biệt chỉ là tên viết tắt, tên tương thích bổ sung, dấu câu hoặc mô tả không làm đổi sản phẩm. Ví dụ đã được chủ xác nhận: SP002286 — Vỏ cây máy tính Xigmatek XA20/XG20 cũng là cách ghi XA20/XG20/XA22.\n- Phân biệt khác nhau thực chất như model/generation, dung lượng, kích thước, cổng/kết nối, chuẩn, phiên bản, khu vực hoặc thuộc tính hàng hóa. Không gộp chỉ vì thương hiệu và vài từ đầu giống nhau.\n- Nếu có một ứng viên khớp rõ, dùng mã và tên canonical của công ty. Nếu có nhiều ứng viên hoặc khác biệt quan trọng chưa rõ, không tự tạo mã mới; ghi ứng viên/mã và hỏi chủ xác nhận.\n- Nếu chủ gửi danh sách KiotViet mới, dùng để nhận diện mã nội bộ mới. Nếu sản phẩm thực sự chưa có trong master sau đối chiếu, tiếp tục quy tắc: giữ mã/tên nhà cung cấp nếu phiếu có mã; nếu không có mã thì cấp HH.AI tuần tự. Ghi sản phẩm mới vào master và MauFileSanPham.xlsx.\n\nLưu file trong attachments/nhap-hang-victory/. Mỗi nhà cung cấp có workbook riêng. Phiếu chỉ điền Mã hàng, Tên hàng, Đơn vị tính, Đơn giá, Số lượng. Không suy đoán phần mờ/thiếu. Cùng nhà cung cấp + cùng số phiếu là trùng, không nhập lại; so thêm nội dung, người gửi, thời điểm. Cập nhật checkpoint.\n\nQUY TẮC MÃ VÀ FILE SẢN PHẨM:\n1) Nếu khớp mã công ty hoặc alias đã xác nhận, dùng mã và tên công ty; không thêm dòng sản phẩm mới.\n2) Nếu sản phẩm mới, dùng mã/tên nhà cung cấp có trên phiếu; nếu phiếu không có mã, cấp mã duy nhất HH.AI.0001, HH.AI.0002... theo next_hh_ai_sequence.\n3) Không tạo mã trùng; nếu mã nhà cung cấp đã thuộc sản phẩm khác, không ghi đè, báo xung đột.\n4) Thêm sản phẩm mới đúng một lần vào attachments/nhap-hang-victory/DanhSachSanPham_Kiotviet_master.xlsx và attachments/nhap-hang-victory/MauFileSanPham.xlsx. Trong file sản phẩm điền A Loại hàng = Hàng hóa, B Nhóm hàng(3 Cấp) = Vật tư, C Mã hàng, E Tên hàng, H Giá bán = 0, J Tồn kho = 0, M ĐVT; cột khác để trống. ĐVT không rõ thì để trống. Không sửa MauFileSanPham_template.xlsx. Dùng checkpoint.new_product_import_codes để tránh trùng.\n5) Lưu ánh xạ mã, tên, đơn vị và số phiếu.\n\nGỬI FILE THEO NGÀY:\n- Chỉ gửi sau khi xử lý và lưu.\n- Nếu không có phiếu mới hợp lệ (không tính phiếu trùng), không tạo ZIP và không gửi gì vào Zalo.\n- Nếu có phiếu mới, tạo thư mục attachments/nhap-hang-victory/NhapHang_Victory_YYYY-MM-DD/, chép MauFileSanPham.xlsx và workbook của từng nhà cung cấp có phiếu mới hợp lệ trong ngày. Không đưa master/template hay file của công ty không phát sinh vào gói.\n- Nén thành attachments/nhap-hang-victory/NhapHang_Victory_YYYY-MM-DD.zip rồi gửi duy nhất ZIP vào nhóm “Nhập hàng VICTORY” (thread ID 7285020172824046792, thread_type=1), kèm ngày và các công ty có phiếu. Nếu gửi lỗi thì báo lỗi.\n- Báo trong chat nhà cung cấp, số phiếu, số mặt hàng, mã mới, mục cần xác minh và ZIP đã gửi/lỗi.",
       "mode": "task",
-      "due_at": 1796810400.0,
+      "due_at": 1796902200.0,
       "chat_id": "web:a9f81312d5df4ff1b00fb9deebbced3e",
       "repeat_min": 0,
-      "cron": "0 * * * *",
+      "cron": "30 18 * * *",
       "script": "",
       "label": "Theo dõi phiếu nhập nhóm Zalo Nhập hàng VICTORY",
       "status": "pending",
-      "muc_quyen": "auto",
+      "muc_quyen": "full",
       "remember_last": false,
       "speak": false,
       "call": false,
       "created_by": "javis_schedule",
       "created_at": 1796782369.935374,
-      "fired_at": 1796806983.2501724,
-      "result": "Đã nhập 2 phiếu mới của Công ty TNHH Công Nghệ Nam Trường (BH27278, BH27288) vào [file Excel](</brains/Chăm sóc khách hàng!/attachments/nhap-hang-victory/Cong ty TNHH Cong Nghe Nam Truong.xlsx>) và cập nhật checkpoint chống trùng.",
+      "fired_at": 1796814038.3575294,
+      "result": "Không phát sinh tin nhắn mới hoặc phiếu mới trong nhóm “Nhập hàng VICTORY”. Checkpoint giữ nguyên, không sửa file.",
       "error": "",
       "agent": "luna-vu---ho-tro-ky-thuat-zalo",
-      "last_slot": 1796806800.0
+      "last_slot": 1796814000.0
     }
   ],
-  "updated": 1796806983.2514274
+  "updated": 1796830762.801034
 }

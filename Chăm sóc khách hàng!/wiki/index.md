@@ -739,6 +739,8 @@
 
 ## Thông tin Victory
 
+- [[Danh mục mã hàng Victory]]: Danh mục mã hàng nội bộ, quy tắc đối chiếu với nhà cung cấp và mã HH.AI.
+
 - [[Cong Ty Co Phan Giai Phap Cong Nghe va Truyen Thong Victory Viet Nam]]: Hồ sơ pháp nhân, liên hệ, hóa đơn, thanh toán và nhận hàng.
 - [[Công ty Cổ phần Giải pháp công nghệ và Truyền thông Victory Việt Nam]]: Tên pháp nhân liên kết tới trang hồ sơ công ty.
 

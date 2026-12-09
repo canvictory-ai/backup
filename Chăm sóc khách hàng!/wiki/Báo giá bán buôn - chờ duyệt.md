@@ -18,3 +18,8 @@ Các trường hợp còn thiếu dữ liệu được lưu nguyên tình trạn
 ### 2026-12-06 | 8567477885264
 - Người gửi: Victor Vu - Vũ Đức Cẩn
 - Nội dung nguyên văn: “hộp mực 136a giá 150k”
+
+### Bổ sung từ lịch sử nhóm | 8575497609371
+- Người gửi: Victor Vu - Vũ Đức Cẩn
+- Nội dung nguyên văn: “071 có chip giá 165k”
+- Ghi chú: Chưa nêu nhãn hiệu và đơn vị; giữ nguyên thông tin chưa rõ, không tự xác định mặt hàng.

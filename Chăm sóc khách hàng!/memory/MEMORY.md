@@ -12,3 +12,9 @@
 - [Xác nhận giá trong nhóm Zalo là giá bán buôn](facts/xac-nhan-moi-gia-trong-nhom-zalo-la-gia-ban-buon.md) - Mọi giá được nhắn trong nhóm Zalo báo giá đều là giá bán buôn và cần lưu để dùng khi báo giá sau này.
 - [Theo dõi phiếu nhập hàng từ nhóm Zalo](facts/theo-doi-phieu-nhap-hang-zalo.md) - Người dùng muốn trích thông tin phiếu nhập trong nhóm Zalo Nhập hàng Victory vào file riêng theo nhà phân phối.
 - [Không nhập trùng phiếu cùng nhà cung cấp](facts/khong-nhap-trung-phieu-cung-nha-cung-cap.md) - Cùng nhà cung cấp và cùng số phiếu nghĩa là phiếu bị gửi trùng, chỉ nhập một lần.
+- [Dùng danh mục KiotViet để đối chiếu phiếu nhà cung cấp](facts/dung-danh-muc-kiotviet-doi-chieu-phieu-nha-cung-cap.md) - Dùng danh mục sản phẩm của công ty làm chuẩn khi đối chiếu phiếu nhà cung cấp.
+- [Cập nhật mã hàng mới từ phiếu xuất kho](facts/cap-nhat-ma-hang-moi-tu-phieu-xuat-kho.md) - Người dùng muốn đối chiếu phiếu xuất kho hằng ngày và cập nhật sản phẩm chưa có vào hai file danh mục.
+- [Giá trị mặc định cho file mẫu sản phẩm](facts/gia-tri-mac-dinh-file-mau-san-pham.md) - Sản phẩm mới dùng các giá trị mặc định do người dùng yêu cầu.
+- [Gửi gói phiếu nhập hàng hằng ngày vào Zalo](facts/gui-goi-phieu-nhap-hang-hang-ngay-vao-zalo.md) - Sau khi cập nhật phiếu nhập, gửi một gói ZIP theo ngày vào nhóm Nhập hàng VICTORY lúc 17:00 nếu có phiếu mới hợp lệ.
+- [Kiểm tra mã KiotViet trước khi tạo mã mới](facts/kiem-tra-ma-kiotviet-truoc-khi-tao-ma-moi.md) - Nhân viên có thể tạo mã hàng trực tiếp trên KiotViet trước khi nhập kho, trong khi file mã hàng Javis quản lý chưa được cập nhật.
+- [Đối chiếu mã hàng gần giống trước khi tạo mã mới](facts/doi-chieu-ma-hang-gan-giong-truoc-khi-tao-moi.md) - Khi mã trên phiếu chỉ khác vài ký tự so với mã đã có, cần kiểm tra xem có phải cùng một mặt hàng trước khi tạo mã mới.

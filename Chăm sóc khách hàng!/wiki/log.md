@@ -37,3 +37,39 @@ Rà Wiki trước, xác nhận chưa có mục Zebra ZT411/ZT421; đối chiếu
 ## [2026-12-08] ingest | Nghiên cứu 30 mã lỗi cài đặt và nâng cấp Windows
 
 Rà Wiki xác nhận phần Windows mới có hướng dẫn chung và liên kết tài liệu hãng, chưa có chắt lọc theo mã. Đối chiếu 30 mã/biến thể trong bảng Microsoft Support cho Windows 10/11 và tài liệu Microsoft Learn về result code, extend code, phase và log. Tạo trang nguồn và bài tổng hợp, bổ sung liên kết từ trang hướng dẫn Windows, cập nhật wiki/index.md. Mục còn thiếu: phân rã SetupDiag theo build, mã theo model/driver cụ thể và kiểm tra thực tế từng máy; hướng thay đổi phân vùng/firmware yêu cầu backup, model và xác minh tại chỗ.
+
+## [2026-12-09] ingest | Danh mục sản phẩm và mã hàng KiotViet
+
+Nhập 4.245 sản phẩm và 6 cột từ Excel vào source Markdown; sao chép workbook thành danh mục làm việc. Không thấy mã trùng trong bản nhập. Tạo trang [[Danh mục mã hàng Victory]] và nguồn [[Quy tắc đối chiếu mã hàng phiếu nhập]]. Đối chiếu phiếu đã có, áp mã công ty cho sản phẩm khớp, giữ mã nhà cung cấp khi khác, cấp `HH.AI.0001` cho biến thể Lenovo 13ACN05 vì danh mục chỉ có 12ACN05; cập nhật file phiếu và checkpoint.
+
+## [2026-12-09] update | Lưu mẫu nhập sản phẩm và bổ sung mã mới
+
+Lưu mẫu Excel trống của người dùng thành workbook mẫu và tạo workbook tích lũy sản phẩm mới. Cập nhật master lên 4.248 mã duy nhất, trong đó hai mã nhà cung cấp mới được thêm; ghi ba sản phẩm mới vào workbook nhập sản phẩm, chỉ điền mã hàng, tên hàng và đơn vị tính. Cập nhật lịch kiểm tra nhóm Nhập hàng VICTORY mỗi giờ để tự đối chiếu master và cập nhật hai workbook khi có sản phẩm mới.
+
+## [2026-12-09] update | Thiết lập giá trị mặc định cho file sản phẩm
+
+Đặt Loại hàng = Hàng hóa, Nhóm hàng(3 Cấp) = Vật tư, Giá bán = 0 và Tồn kho = 0 cho các dòng hiện có trong MauFileSanPham.xlsx. Cập nhật lịch theo dõi mỗi giờ để áp dụng bốn giá trị này cho mọi sản phẩm mới được thêm sau này.
+
+## [2026-12-09] update | Gửi workbook phiếu nhập vào nhóm Zalo mỗi ngày
+
+Đổi lịch theo dõi nhóm Nhập hàng VICTORY từ mỗi giờ sang 17:00 hằng ngày. Sau khi cập nhật, gửi MauFileSanPham.xlsx và các workbook của nhà cung cấp có phiếu mới trong ngày vào đúng nhóm; không gửi các file master/template hay workbook của nhà cung cấp không phát sinh. Cấp quyền gửi file Zalo cho lịch theo phạm vi người dùng yêu cầu.
+
+## [2026-12-09] update | Chỉ gửi file khi có phiếu mới
+
+Điều chỉnh lịch 17:00: nếu ngày đó không có phiếu mới hợp lệ thì không gửi file vào nhóm Zalo. Nếu có ít nhất một phiếu mới, mới gửi MauFileSanPham.xlsx và workbook của các nhà cung cấp phát sinh phiếu mới trong ngày.
+
+## [2026-12-09] update | Gửi bộ file nhập hàng dưới dạng ZIP theo ngày
+
+Cập nhật lịch 17:00: khi có ít nhất một phiếu mới hợp lệ, gom MauFileSanPham.xlsx và các workbook nhà cung cấp phát sinh vào thư mục NhapHang_Victory_YYYY-MM-DD, nén thành ZIP và gửi duy nhất gói ZIP vào nhóm. Ngày không có phiếu mới thì không tạo gói và không gửi file.
+
+## [2026-12-09] update | Tiếp tục cấp mã cho mặt hàng mới sau đối chiếu master
+
+Theo chỉnh hướng của chủ, danh sách KiotViet cập nhật trước 17:00 dùng để nhận diện mã nhân viên đã tạo. Nếu sau khi cập nhật master, mặt hàng trên phiếu vẫn chưa có mã nội bộ tương ứng, tiếp tục quy tắc hiện hành: dùng mã nhà cung cấp nếu phiếu có; nếu không có thì cấp HH.AI tuần tự, cập nhật master và workbook sản phẩm. Cập nhật lịch chạy 17:00 theo quy tắc này.
+
+## [2026-12-09] update | Hợp nhất cách ghi vỏ Xigmatek về mã có sẵn
+
+Chủ xác nhận Vỏ cây máy tính Xigmatek XA20/XG20 và cách ghi XA20/XG20/XA22 là cùng mặt hàng. Sửa dòng phiếu Khánh Toàn về mã/tên công ty SP002286; gỡ mã trùng khỏi workbook sản phẩm và master; lưu alias trong checkpoint; cập nhật cách so model trong lịch 18:30. Mã trên KiotViet thực tế không bị chỉnh sửa bởi thao tác này.
+
+## [2026-12-09] update | Áp dụng đối chiếu theo model cốt lõi cho toàn danh mục
+
+Mở rộng quy tắc từ trường hợp Xigmatek sang mọi mặt hàng: tìm ứng viên trên toàn master; so mã/barcode, hãng, model cốt lõi, thuộc tính và thông số; chuẩn hóa khác biệt trình bày nhưng giữ khác biệt thực chất. Dùng mã công ty khi khớp rõ, hỏi chủ khi nhiều ứng viên hoặc chưa rõ, và chỉ cấp mã cho sản phẩm mới đã đối chiếu. Cập nhật lịch 18:30.
