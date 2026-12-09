@@ -13,7 +13,7 @@ Sổ theo dõi số đã phát hành để tra số kế tiếp, tránh trùng. 
 
 | Loại văn bản | Quy tắc | Số gần nhất đã xác minh | Số tiếp theo | Ghi chú |
 |---|---|---:|---:|---|
-| Báo giá Victory năm 2026 | `VIC-NNN-2026` | 138 | 139 | Lập VIC-138-2026 cho Công ty TNHH Artiverse Apparel ngày 08/12/2026. |
+| Báo giá Victory năm 2026 | `VIC-NNN-2026` | 139 | 140 | Lập VIC-139-2026 cho Công ty TNHH Artiverse Apparel ngày 09/12/2026. |
 | Phiếu xuất kho Victory năm 2026 | `Mẫu số PXK-VIC-2026`; số phiếu tăng tuần tự | 019 | 020 | Cấp số 016–019 lần lượt cho Công ty TNHH Artiverse Apparel - Chi nhánh Yên Lư theo mã chứng từ bán hàng HD041181, HD041449, HD041450 và HD041601; tổng tiền theo bảng công nợ chi tiết ngày 04/12/2026. |
 | Biên bản bàn giao hàng hóa | `BBBGNT/YYYY-NN/VIC-ABC` | `BBBGNT/2026-43/VIC-AVA` | `BBBGNT/2026-44/VIC-ABC` | Số 43 cho Công ty Cổ phần Đầu tư và Xây dựng Avanta; 6 mặt hàng theo hóa đơn 00000005, ký hiệu 1C26TYY ngày 08/12/2026; Victory là bên bán. Ngày để `...`. [[bien-ban/Bien ban ban giao BBBGNT 2026-43 VIC-AVA Avanta HD005]] |
 | Hợp đồng mua bán | `HĐKT/YYYY-NN/VIC-ABC` | `HĐKT/2026-08/VIC-AVA` | `HĐKT/2026-09/VIC-ABC` | Số 08 cho Công ty Cổ phần Đầu tư và Xây dựng Avanta theo hóa đơn 00000005, ký hiệu 1C26TYY ngày 08/12/2026; Victory là bên bán. Tổng thanh toán 29.200.000 đồng. [[hop-dong/Hop dong kinh te HĐKT-2026-08-VIC-AVA Avanta HD005]] |

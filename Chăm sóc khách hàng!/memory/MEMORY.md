@@ -10,3 +10,5 @@
 - [Mã hộp mực có thể có hoặc không có chữ A cuối](facts/ma-hop-muc-co-the-bo-chu-a-cuoi.md) - Mã hộp mực có và không có chữ A cuối có thể chỉ cùng một mã.
 - [Ưu tiên học ngữ cảnh và cách nói tự nhiên từ nhóm Zalo](facts/uu-tien-hoc-ngu-canh-va-cach-noi-tu-nhien-tu-nhom-zalo.md) - Người dùng muốn Javis học cách nói tự nhiên, ngắn gọn và nắm ngữ cảnh từ các nhóm Zalo đã được đưa vào.
 - [Xác nhận giá trong nhóm Zalo là giá bán buôn](facts/xac-nhan-moi-gia-trong-nhom-zalo-la-gia-ban-buon.md) - Mọi giá được nhắn trong nhóm Zalo báo giá đều là giá bán buôn và cần lưu để dùng khi báo giá sau này.
+- [Theo dõi phiếu nhập hàng từ nhóm Zalo](facts/theo-doi-phieu-nhap-hang-zalo.md) - Người dùng muốn trích thông tin phiếu nhập trong nhóm Zalo Nhập hàng Victory vào file riêng theo nhà phân phối.
+- [Không nhập trùng phiếu cùng nhà cung cấp](facts/khong-nhap-trung-phieu-cung-nha-cung-cap.md) - Cùng nhà cung cấp và cùng số phiếu nghĩa là phiếu bị gửi trùng, chỉ nhập một lần.

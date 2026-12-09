@@ -9,7 +9,7 @@
      "at": 1796527385.7277818
     }
    ],
-   "shown": 7,
+   "shown": 10,
    "used": 0
   },
   "security-audit": {
@@ -40,6 +40,11 @@
   "lint-wiki": {
    "learned": [],
    "shown": 3,
+   "used": 0
+  },
+  "ingest-source": {
+   "learned": [],
+   "shown": 1,
    "used": 0
   }
  }

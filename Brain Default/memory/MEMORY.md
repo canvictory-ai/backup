@@ -277,3 +277,6 @@
 - [Giao dịch mua hàng Trần Vỹ Plus ngày 03/12/2026](facts/giao-dich-mua-hang-tran-vy-plus-2026-12-03.md) - Giao dịch mua hàng gần nhất được ghi nhận với Trần Vỹ Plus theo hóa đơn ngày 03/12/2026.
 - [Hai biên bản bàn giao Artiverse Apparel ngày 08/12/2026](facts/ban-giao-artiverse-apparel-2026-12-08-dot-1.md) - Hai biên bản bàn giao cho Công ty TNHH Artiverse Apparel: máy khoan CD-910 và SSD Kingston A400 480GB.
 - [Giá hộp mực plotter H51CC615A cho Artiverse Apparel](facts/gia-hop-muc-plotter-h51cc615a-artiverse-vic-138-2026.md) - Giá người dùng cung cấp cho báo giá VIC-138-2026.
+- [Giá HPE 2.4TB SAS trong báo giá Hải Vinh](facts/gia-hpe-2-4tb-sas-hai-vinh-vic-140-2026.md) - Tra cứu giá đã cung cấp cho mặt hàng HPE trong báo giá Hải Vinh VIC-140-2026.
+- [Giá linh kiện trong báo giá Đường Mía VIC-141-2026](facts/gia-linh-kien-duong-mia-vic-141-2026.md) - Tra cứu các đơn giá người dùng cung cấp cho báo giá Đường Mía VIC-141-2026.
+- [Báo giá bộ sạc HOCO cho Viet Power VIC-142-2026](facts/bao-gia-viet-power-vic-142-2026.md) - Tra cứu thông tin mặt hàng và điều kiện thuế đã cung cấp cho báo giá Viet Power.

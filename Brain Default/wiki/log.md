@@ -852,3 +852,8 @@ Tạo [[Mã hộp mực thay thế cho 100 model máy in laser]] với 100 model
 ## [2026-12-08] create | Hợp đồng mua bán và bàn giao Avanta hóa đơn 00000005
 
 - Lập hợp đồng Word `HĐKT/2026-08/VIC-AVA` và biên bản bàn giao Word `BBBGNT/2026-43/VIC-AVA` cho Công ty Cổ phần Đầu tư và Xây dựng Avanta từ hóa đơn 00000005, ký hiệu 1C26TYY, ngày 08/12/2026. Victory là bên bán. Sáu mặt hàng; tiền hàng 27.037.036 đồng, VAT 2.162.964 đồng, tổng 29.200.000 đồng. Đại diện Bên Mua tra hồ sơ Avanta; địa điểm ký tại văn phòng Bên Mua. Ngày bàn giao để `...`. Cập nhật [[So theo doi hop dong Victory]] và [[Sổ Theo Dõi Số Văn Bản Victory]]. [[hop-dong/Hop dong kinh te HĐKT-2026-08-VIC-AVA Avanta HD005]] [[bien-ban/Bien ban ban giao BBBGNT 2026-43 VIC-AVA Avanta HD005]]
+
+
+## [2026-12-09] create | Báo giá cáp CommScope Cat6 Artiverse Apparel
+
+- Tạo VIC-139-2026 cho Công ty TNHH Artiverse Apparel: Cáp mạng CommScope Cat6, 1 cuộn theo mặc định, đơn giá người dùng cung cấp 4.000.000 đồng, VAT mặc định 8%, có ảnh minh họa cáp CommScope Cat6. Tiền hàng 4.000.000 đồng, VAT 320.000 đồng, tổng 4.320.000 đồng. Cập nhật [[Sổ Theo Dõi Số Văn Bản Victory]].
