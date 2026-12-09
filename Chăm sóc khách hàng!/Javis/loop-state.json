@@ -1,11 +1,11 @@
 {
   "gom-bao-gia-ban-buon-moi-5-phut": {
-    "auto_paused_reason": "Tự tạm dừng 08/12 17:47: 3 lần lỗi/kiểm chứng không đạt liên tiếp",
-    "fail_streak": 3,
-    "last_run": 1796726848.1977763,
-    "last_summary": "Đã đọc lịch sử nhóm “Báo giá BÁN BUÔN” và đối chiếu với [bản nháp](</brains/Chăm sóc khách hàng!/wiki/Báo giá bán buôn - chờ duyệt.md>). Lịch sử đồng bộ đầy đủ; các tin có nội dung giá đều đã được ghi nhận hoặc ID đã có trong bản nháp.\n\nKhông có nội dung báo giá mới được thêm hoặc sửa trong bản nháp.",
-    "last_status": "✗ Chưa đạt: Bản nháp ghi các ID còn thiếu dữ liệu, nhưng lịch sử Zalo trả sync.complete=false; vì vậy không thể khẳng định lịch sử đồng bộ đầy đủ.",
-    "runs_today": 6,
-    "day": "2026-12-08"
+    "auto_paused_reason": "",
+    "fail_streak": 0,
+    "last_run": 1796807875.92818,
+    "last_summary": "Không có nội dung báo giá mới được thêm hoặc sửa trong bản nháp. Các tin có giá và ảnh báo giá trong lịch sử đều đã được ghi nhận; lịch sử đồng bộ đầy đủ. Dữ liệu đọc từ nhóm Zalo và đối chiếu với [bản nháp](</brains/Chăm sóc khách hàng!/wiki/Báo giá bán buôn - chờ duyệt.md>).",
+    "last_status": "✓ Đạt: Lịch sử Zalo đồng bộ đầy đủ; hai tin giá và ảnh báo giá đều có trong bảng giá. Bản nháp lưu trữ không bị sửa; chỉ đọc dữ liệu qua MCP, không có hành động tiền, đơn, quảng cáo, đăng bài hay gửi tin.",
+    "runs_today": 3,
+    "day": "2026-12-09"
   }
 }

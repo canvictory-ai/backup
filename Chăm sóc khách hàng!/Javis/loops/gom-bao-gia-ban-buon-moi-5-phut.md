@@ -5,14 +5,14 @@ slug: gom-bao-gia-ban-buon-moi-5-phut
 enabled: true
 goal: custom
 mode: auto
-interval_min: 5
+interval_min: 60
 workspace: vault
 tools_profile: vault-safe
 quiet_hours: ''
 max_runs_per_day: 0
 owner_chat: web:d1f5e50a26c14619bda7e05aed356023
 notify: false
-updated: '2026-12-08'
+updated: '2026-12-09'
 agent: cskh
 ---
 

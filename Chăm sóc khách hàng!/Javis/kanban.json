@@ -12,7 +12,7 @@
       "capability": "research",
       "execution_mode": "auto",
       "priority": 2,
-      "status": "done",
+      "status": "archived",
       "needs_approval": false,
       "block_kind": "",
       "block_reason": "",
@@ -28,7 +28,7 @@
       "current_run_id": "",
       "result": "Wiki hiện có 693 trang và phủ rất dày Brother, Epson, Canon, Xprinter, Pantum cùng nhiều router TP-Link. Tôi đang chuyển lượt này sang các lỗ hổng cụ thể hơn: mã báo cáo mạng Epson, chẩn đoán Dell/Windows, camera/NVR, NAS Synology và cảnh báo UPS, đồng thời bổ sung vài nhánh cấu hình mạng chưa được ghi sâu.\nĐã hoàn thiện **30 mục** và cập nhật Wiki, chỉ mục cùng nhật ký. Nội dung được chia đều giữa Epson, Dell/Windows, camera, mạng, NAS và UPS; các hướng dẫn có citation trong thân bài và ghi rõ phạm vi model, mức xác minh cùng giới hạn.\n\nTrang tổng hợp: [wiki/Nghiên cứu thiết bị công nghệ - 30 mục - 2026-12-06](/brains/Ch%C4%83m%20s%C3%B3c%20kh%C3%A1ch%20h%C3%A0ng!/wiki/Nghi%C3%AAn%20c%E1%BB%A9u%20thi%E1%BA%BFt%20b%E1%BB%8B%20c%C3%B4ng%20ngh%E1%BB%87%20-%2030%20m%E1%BB%A5c%20-%202026-12-06.md)\n\nCác mã/model mới đã nghiên cứu gồm Epson L3250/L3251 E-5 đến E-11; Dell ePSA 2000-0141, 0142, 0146, 0151; Hikvision DVR/NVR, Reolink camera; TP-Link Archer AX55 và lỗi WAN; Synology DSM/storage; APC Back-UPS và Smart-UPS. Đã bổ sung mã mạng Epson vào trang model và ghi tài liệu Rev 4 US cùng giới hạn revision trong trang Archer AX55.\n\nCác điểm còn thiếu là xác minh trên thiết bị thực tế và xác nhận revision/firmware đúng của máy khách. Các mục phụ thuộc biến thể đã được đánh dấu, không suy rộng thành kết luận chắc chắn.\n\nĐã kiểm tra đủ 30 mục đánh số, 6 trang nguồn đều tồn tại, liên kết trong trang tổng hợp hợp lệ; `wiki/index.md` và `wiki/log.md` đã cập nhật. Chỉ mục hiện ghi 701 trang Wiki.",
       "created_at": 1796543166.425244,
-      "updated_at": 1796543687.2543805,
+      "updated_at": 1796802889.0165098,
       "lane": "",
       "team_id": "",
       "team_seq": 0,
@@ -109,6 +109,10 @@
         {
           "ts": "2026-12-06 07:54",
           "msg": "done"
+        },
+        {
+          "ts": "2026-12-09 07:54",
+          "msg": "done -> archived: đã kết thúc quá 3 ngày"
         }
       ]
     },
@@ -320,5 +324,5 @@
       ]
     }
   ],
-  "updated": 1796654798.7533545
+  "updated": 1796802889.0211978
 }

@@ -27,7 +27,7 @@
       "id": "r_1d38e0123b",
       "text": "Mỗi lần chạy, chỉ theo dõi nhóm Zalo Nhập hàng VICTORY (threadId 7285020172824046792). Đọc tin mới từ lần kiểm tra trước bằng công cụ Zalo lấy tin mới và lưu/đọc cursor bền tại attachments/nhap-hang-victory/checkpoint.json để không bỏ sót hoặc xử lý trùng. Chỉ xử lý tin mới có phiếu nhập hàng hoặc chứng từ hàng hóa; mặc định đây là nhà cung cấp bán/xuất hàng cho Công ty Victory. Xác định nhà cung cấp theo phần người bán/nhà cung cấp trên chứng từ; không nhầm bên mua. Đọc ảnh phiếu bằng công cụ zalo_read_images cho đúng message_id; nếu là file tài liệu không truy cập/đọc được, báo rõ và đề nghị chủ gửi lại dạng ảnh hoặc PDF có thể đọc. Dùng mẫu tại attachments/nhap-hang-victory/MauFileNhapHang.xlsx. Tạo hoặc cập nhật MỘT file Excel riêng cho mỗi nhà cung cấp trong attachments/nhap-hang-victory/, đặt tên theo nhà cung cấp; dùng bản sao mẫu, chỉ điền các cột Tên hàng, Đơn vị tính, Đơn giá, Số lượng. Giữ nguyên các cột khác, cấu trúc và định dạng; thêm các dòng hàng mới vào file đúng nhà cung cấp. Quy tắc chống trùng bắt buộc: chuẩn hóa tên nhà cung cấp/công ty; nếu cùng một công ty có cùng số phiếu/hóa đơn đã xử lý, coi là gửi trùng và tuyệt đối không nhập thêm lần nữa, kể cả ảnh đến từ message_id khác. Lưu khóa nhà cung cấp + số phiếu trong checkpoint.json để tra ở mọi lượt. Đã xử lý: Laptop Trường An, số HD060118; Công ty TNHH Khánh Toàn, số BH124424. Nếu không có số phiếu, chống trùng theo message_id; nếu message_id khác nhưng chứng từ có đủ thông tin nhận dạng trùng rõ ràng thì không nhập lại và báo chủ. Không suy đoán; nếu tên nhà cung cấp hoặc dữ liệu một trong bốn cột không đọc rõ, để trống trường chưa rõ và báo chủ xác nhận. Không gửi tin trong nhóm Zalo. Chỉ báo chủ trong khung chat này khi có phiếu mới đã nhập, phiếu trùng bị bỏ qua, hoặc có phiếu không đọc/không xác định được; nếu không có tin mới cần xử lý thì kết thúc bằng [SILENT].",
       "mode": "task",
-      "due_at": 1796788800.0,
+      "due_at": 1796810400.0,
       "chat_id": "web:a9f81312d5df4ff1b00fb9deebbced3e",
       "repeat_min": 0,
       "cron": "0 * * * *",
@@ -40,12 +40,12 @@
       "call": false,
       "created_by": "javis_schedule",
       "created_at": 1796782369.935374,
-      "fired_at": 1796785284.7303114,
-      "result": "[SILENT]",
+      "fired_at": 1796806983.2501724,
+      "result": "Đã nhập 2 phiếu mới của Công ty TNHH Công Nghệ Nam Trường (BH27278, BH27288) vào [file Excel](</brains/Chăm sóc khách hàng!/attachments/nhap-hang-victory/Cong ty TNHH Cong Nghe Nam Truong.xlsx>) và cập nhật checkpoint chống trùng.",
       "error": "",
       "agent": "luna-vu---ho-tro-ky-thuat-zalo",
-      "last_slot": 1796785200.0
+      "last_slot": 1796806800.0
     }
   ],
-  "updated": 1796785284.7310913
+  "updated": 1796806983.2514274
 }

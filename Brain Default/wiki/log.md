@@ -857,3 +857,7 @@ Tạo [[Mã hộp mực thay thế cho 100 model máy in laser]] với 100 model
 ## [2026-12-09] create | Báo giá cáp CommScope Cat6 Artiverse Apparel
 
 - Tạo VIC-139-2026 cho Công ty TNHH Artiverse Apparel: Cáp mạng CommScope Cat6, 1 cuộn theo mặc định, đơn giá người dùng cung cấp 4.000.000 đồng, VAT mặc định 8%, có ảnh minh họa cáp CommScope Cat6. Tiền hàng 4.000.000 đồng, VAT 320.000 đồng, tổng 4.320.000 đồng. Cập nhật [[Sổ Theo Dõi Số Văn Bản Victory]].
+
+## [2026-12-09] create | Biên bản bàn giao Capital Holding cáp Ugreen 20518
+
+- Lập biên bản Word `BBBGNT/2026-44/VIC-CHD` cho Công ty TNHH Capital Holding Development, MST 1001289428, địa chỉ lấy theo danh sách khách hàng; cáp chuyển đổi USB 3.0 sang HDMI + VGA 1080P/60Hz Ugreen (20518), 2 cái. Ngày để `...`; địa điểm ký/lập tại văn phòng bên mua. Cập nhật [[Sổ Theo Dõi Số Văn Bản Victory]]. [[bien-ban/Bien ban ban giao BBBGNT 2026-44 VIC-CHD Capital Holding Ugreen 20518]]
