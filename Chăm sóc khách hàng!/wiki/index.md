@@ -2,6 +2,11 @@
 
 ## Hỗ trợ Luna
 
+### Máy tính và thiết bị công nghệ
+
+- [[ThinkPad T14 Gen 4 P14s Gen 4 - mã lỗi và chẩn đoán]]: Bảng mã POST, lỗi màn hình và chẩn đoán an toàn theo model.
+- [[Nghiên cứu thiết bị công nghệ - 30 mục - 2026-12-09]]: 30 mục lỗi và chẩn đoán theo tài liệu hãng, ngày 2026-12-09.
+
 ### Máy in và vật tư
 
 - [[Brother DCP-7090DW - tra cứu lỗi theo model]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
@@ -743,4 +748,3 @@
 
 - [[Cong Ty Co Phan Giai Phap Cong Nghe va Truyen Thong Victory Viet Nam]]: Hồ sơ pháp nhân, liên hệ, hóa đơn, thanh toán và nhận hàng.
 - [[Công ty Cổ phần Giải pháp công nghệ và Truyền thông Victory Việt Nam]]: Tên pháp nhân liên kết tới trang hồ sơ công ty.
-

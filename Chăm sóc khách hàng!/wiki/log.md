@@ -73,3 +73,7 @@ Chủ xác nhận Vỏ cây máy tính Xigmatek XA20/XG20 và cách ghi XA20/XG2
 ## [2026-12-09] update | Áp dụng đối chiếu theo model cốt lõi cho toàn danh mục
 
 Mở rộng quy tắc từ trường hợp Xigmatek sang mọi mặt hàng: tìm ứng viên trên toàn master; so mã/barcode, hãng, model cốt lõi, thuộc tính và thông số; chuẩn hóa khác biệt trình bày nhưng giữ khác biệt thực chất. Dùng mã công ty khi khớp rõ, hỏi chủ khi nhiều ứng viên hoặc chưa rõ, và chỉ cấp mã cho sản phẩm mới đã đối chiếu. Cập nhật lịch 18:30.
+
+## [2026-12-09] ingest | Nghiên cứu 30 mục ThinkPad T14 Gen 4/P14s Gen 4
+
+Rà Wiki và các lượt nghiên cứu 06-08/12; chưa có trang cho ThinkPad T14 Gen 4/P14s Gen 4. Đối chiếu Hardware Maintenance Manual Lenovo đúng machine type 21HD/21HE/21K3/21K4 và 21HF/21HG/21K5/21K6; chắt lọc 19 mã POST, 3 thông báo nguồn/nhiệt, SmartBeep, chẩn đoán UEFI, màn hình đen, tự phục hồi BIOS và kiểm tra treo máy. Tạo trang model, nguồn hãng và báo cáo 30 mục; cập nhật wiki/index.md. Còn thiếu: xác nhận machine type/CPU trên thiết bị thực tế, kiểm tra phần cứng và quy trình service FRU do kỹ thuật viên thực hiện.

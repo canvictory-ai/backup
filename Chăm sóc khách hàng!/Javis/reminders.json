@@ -4,7 +4,7 @@
       "id": "r_6101683c31",
       "text": "Mỗi ngày nghiên cứu và chắt lọc 30 mục về mã lỗi/triệu chứng hoặc cách cài đặt, cấu hình, chẩn đoán của máy in, máy tính, camera, thiết bị mạng và thiết bị công nghệ khác. Trước tiên rà Wiki để đánh giá độ phủ theo đúng hãng/model/phiên bản. Ưu tiên học sâu các mã/model còn thiếu sót: thiếu nguồn hãng, chưa rõ biến thể, thiếu nguyên nhân có căn cứ, bước xử lý hoặc kiểm chứng nghiệm thu. Khi một mã/model đã tương đối đầy đủ và có nguồn phù hợp, đánh dấu đủ độ phủ và chuyển sang mã/model mới chưa có hoặc còn mỏng; không lặp lại nội dung đã đủ. Luân phiên các nhóm thiết bị để mở rộng kiến thức. Ưu tiên tài liệu chính hãng đúng model/phiên bản; không bịa mã lỗi hay hướng dẫn, ghi rõ phần chưa xác minh. Với từng mục, lưu tên thiết bị/model, mã lỗi hoặc thao tác, dấu hiệu/nguyên nhân, bước xử lý an toàn, mức độ xác minh và nguồn chính hãng. Cập nhật hoặc tạo trang Wiki phù hợp, thêm citation [[Nguồn]] trong thân bài, cập nhật wiki/index.md và append wiki/log.md theo schema vault. Trước khi sửa, kiểm tra trang và nguồn đã có để tránh trùng lặp; hợp nhất kiến thức mới vào trang liên quan. Báo cáo ngắn số mục đã hoàn thiện, mục còn thiếu và các mã/model mới đã chuyển sang.",
       "mode": "task",
-      "due_at": 1796835600.0,
+      "due_at": 1796922000.0,
       "chat_id": "web:a9f81312d5df4ff1b00fb9deebbced3e",
       "repeat_min": 0,
       "cron": "0 0 * * *",
@@ -17,11 +17,11 @@
       "call": false,
       "created_by": "javis_schedule",
       "created_at": 1796542052.8772876,
-      "fired_at": 1796749540.7740755,
-      "result": "Đã hoàn thiện 30 mục mã lỗi cài đặt/nâng cấp Windows, tạo trang nguồn Microsoft và cập nhật Wiki, chỉ mục cùng nhật ký. Còn thiếu phần phân tích SetupDiag theo từng build và hướng dẫn theo model máy; chuyển sang đào sâu nhóm này ở lượt tiếp theo.",
+      "fired_at": 1796835856.6218483,
+      "result": "Đã hoàn thiện 30 mục theo manual Lenovo và cập nhật Wiki, chỉ mục cùng nhật ký. Hồ sơ mới: ThinkPad T14 Gen 4 và P14s Gen 4, gồm 19 mã POST và 11 triệu chứng/quy trình chẩn đoán.\n\nCòn thiếu xác nhận machine type, cấu hình và tình trạng máy thực tế; các bước tháo lắp, thay linh kiện cần kỹ thuật viên thực hiện.",
       "error": "",
       "agent": "luna-vu---ho-tro-ky-thuat-zalo",
-      "last_slot": 1796749200.0
+      "last_slot": 1796835600.0
     },
     {
       "id": "r_1d38e0123b",
@@ -47,5 +47,5 @@
       "last_slot": 1796814000.0
     }
   ],
-  "updated": 1796830762.801034
+  "updated": 1796835856.6229663
 }
