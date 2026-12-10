@@ -930,3 +930,15 @@ Tạo [[Mã hộp mực thay thế cho 100 model máy in laser]] với 100 model
 ## [2026-12-10] create | HĐKT và BBBG riêng Hải Trung hóa đơn 00001114
 
 - Lập riêng HĐKT/2026-18/VIC-HTR và BBBGNT/2026-60/VIC-HTR cho hóa đơn 1C26TAA số 00001114, 5 mặt hàng, tổng 3.072.600 đồng. Địa chỉ theo hóa đơn; hợp đồng ngày 10/12/2026 tại văn phòng Bên Mua; ngày bàn giao để `...`. Lưu ý hóa đơn nằm trong dải hóa đơn của hợp đồng tổng hợp HĐKT/2026-04/VIC-HTR; ghi nhận hồ sơ riêng theo yêu cầu người dùng và cần đối chiếu trước khi ký. [[hop-dong/Hop dong kinh te HĐKT-2026-18-VIC-HTR Hai Trung HD00001114]] [[bien-ban/Bien ban ban giao BBBGNT 2026-60 VIC-HTR Hai Trung HD00001114]]
+
+## [2026-12-10] create | Hợp đồng và bàn giao Quang Anh VN hóa đơn 00000015
+
+- Lập HĐKT Word `HĐKT/2026-19/VIC-QAV` và BBBG Word `BBBGNT/2026-61/VIC-QAV` cho Công ty TNHH Thương mại Công nghệ Quang Anh VN theo hóa đơn 1C26TYY số 00000015 ngày 10/12/2026: 2 ti vi Samsung UA85U8500HKXXV; tiền hàng 38.888.889 đồng, VAT 3.111.111 đồng, tổng 42.000.000 đồng. Dùng đại diện Ông Phạm Quang Đạo, Giám đốc; địa chỉ theo hóa đơn; địa điểm văn phòng Bên Mua; ngày bàn giao để `...`. Cập nhật [[Sổ Theo Dõi Số Văn Bản Victory]]. [[hop-dong/Hop dong kinh te HĐKT-2026-19-VIC-QAV Quang Anh hoa don 00000015]] [[bien-ban/Bien ban ban giao BBBGNT 2026-61 VIC-QAV Quang Anh HD00000015]]
+
+## [2026-12-10] create | Biên bản bàn giao Artiverse Knit PO 66221082
+
+- Lập biên bản Word `BBBGNT/2026-62/VIC-ARK` cho Công ty TNHH Artiverse Knit theo ảnh PO 66221082, 4 mặt hàng, tổng số lượng 6. Địa chỉ theo danh sách khách hàng; ngày để `...`; đại diện Bên Mua chưa có thông tin nên giữ chỗ điền. Cập nhật [[Sổ Theo Dõi Số Văn Bản Victory]]. [[bien-ban/Bien ban ban giao BBBGNT 2026-62 VIC-ARK Artiverse Knit PO 66221082]]
+
+## [2026-12-10] create | Biên bản bàn giao IN Artiverse HD041787
+
+- Lập biên bản Word `BBBGNT/2026-63/VIC-INA` cho Công ty TNHH IN Artiverse theo hóa đơn bán hàng HD041787 ngày 10/12/2026, gồm 3 mặt hàng, tổng số lượng 4. Địa chỉ theo danh sách khách hàng; ngày bàn giao để `...`; đại diện Bên Mua giữ chỗ điền tay do ảnh không nêu. Cập nhật [[Sổ Theo Dõi Số Văn Bản Victory]]. [[bien-ban/Bien ban ban giao BBBGNT 2026-63 VIC-INA IN ARTIVERSE HD041787]]

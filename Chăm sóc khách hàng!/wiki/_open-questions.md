@@ -6,3 +6,5 @@ Câu hỏi wiki chưa trả lời đủ. Format mỗi dòng:
 - [ ] (2026-12-09) [[Danh mục mã hàng Victory]]: đề xuất bổ sung từ chat 2026-12-09 (dedup) - status: open
 
 - [ ] (2026-12-09) [[Danh mục mã hàng Victory]]: đề xuất bổ sung từ chat 2026-12-09 (dedup) - status: open
+
+- [ ] (2026-12-10) [[Danh mục mã hàng Victory]]: đề xuất bổ sung từ chat 2026-12-10 (dedup) - status: open

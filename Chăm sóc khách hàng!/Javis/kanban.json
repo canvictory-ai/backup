@@ -223,7 +223,7 @@
       "capability": "research",
       "execution_mode": "auto",
       "priority": 2,
-      "status": "done",
+      "status": "archived",
       "needs_approval": false,
       "block_kind": "",
       "block_reason": "",
@@ -239,7 +239,7 @@
       "current_run_id": "",
       "result": "Đã bổ sung **30 mã mới, không trùng**, cho nhóm máy in Lexmark MX521 và các model cùng nền tảng: 21 mã bộ sấy, 6 mã cảm biến mật độ mực và 3 mã CTLS của imaging unit. Mỗi mục có ý nghĩa, hướng xử lý an toàn, mức xác minh và citation từ tài liệu hãng.\n\nĐã tạo [[Nghiên cứu Lexmark MX521 - 30 mã chẩn đoán phần cứng - 2026-12-07]] và [[Nguồn Lexmark MX521 - Service Manual mã lỗi 121 128 133]], đồng thời cập nhật `wiki/index.md` và ghi nhật ký `wiki/log.md`. Tự kiểm tra đủ 30 mã riêng biệt và các wikilink đều hợp lệ.\n\n**Chưa xác minh tại máy thực tế** liệu mã có xuất hiện trên màn hình của từng thiết bị hay không. Đây là mã chẩn đoán trong service manual dành cho kỹ thuật viên, nên Wiki hướng dẫn người dùng ghi mã và chuyển kỹ thuật viên, không tự mở máy.",
       "created_at": 1796654414.6649678,
-      "updated_at": 1796654798.6778111,
+      "updated_at": 1796914002.0823593,
       "lane": "",
       "team_id": "",
       "team_seq": 0,
@@ -324,9 +324,13 @@
         {
           "ts": "2026-12-07 14:46",
           "msg": "done"
+        },
+        {
+          "ts": "2026-12-10 14:46",
+          "msg": "done -> archived: đã kết thúc quá 3 ngày"
         }
       ]
     }
   ],
-  "updated": 1796871893.484666
+  "updated": 1796914002.0948374
 }

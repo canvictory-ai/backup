@@ -77,3 +77,7 @@ Mở rộng quy tắc từ trường hợp Xigmatek sang mọi mặt hàng: tìm
 ## [2026-12-09] ingest | Nghiên cứu 30 mục ThinkPad T14 Gen 4/P14s Gen 4
 
 Rà Wiki và các lượt nghiên cứu 06-08/12; chưa có trang cho ThinkPad T14 Gen 4/P14s Gen 4. Đối chiếu Hardware Maintenance Manual Lenovo đúng machine type 21HD/21HE/21K3/21K4 và 21HF/21HG/21K5/21K6; chắt lọc 19 mã POST, 3 thông báo nguồn/nhiệt, SmartBeep, chẩn đoán UEFI, màn hình đen, tự phục hồi BIOS và kiểm tra treo máy. Tạo trang model, nguồn hãng và báo cáo 30 mục; cập nhật wiki/index.md. Còn thiếu: xác nhận machine type/CPU trên thiết bị thực tế, kiểm tra phần cứng và quy trình service FRU do kỹ thuật viên thực hiện.
+
+## [2026-12-10] update | Đồng bộ mã hàng mới SP019163 từ KiotViet
+
+Đối chiếu file danh sách hàng mới do chủ cung cấp; bổ sung SP019163, Cụm trống Pantum O3012D/6702DW/7102DW/3302DW DR412 INKNET, vào master. Không đưa vào MauFileSanPham.xlsx vì mã đã có trong KiotViet. Ghi checkpoint để xử lý lặp an toàn. SP019104 có tên gần giống DR412-DL410, nhưng giữ tách riêng do khác mô tả nhãn và model tương thích; cần rà lại nếu chủ xác nhận chúng cùng một vật tư.
