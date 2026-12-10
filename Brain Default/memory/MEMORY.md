@@ -280,3 +280,4 @@
 - [Giá HPE 2.4TB SAS trong báo giá Hải Vinh](facts/gia-hpe-2-4tb-sas-hai-vinh-vic-140-2026.md) - Tra cứu giá đã cung cấp cho mặt hàng HPE trong báo giá Hải Vinh VIC-140-2026.
 - [Giá linh kiện trong báo giá Đường Mía VIC-141-2026](facts/gia-linh-kien-duong-mia-vic-141-2026.md) - Tra cứu các đơn giá người dùng cung cấp cho báo giá Đường Mía VIC-141-2026.
 - [Báo giá bộ sạc HOCO cho Viet Power VIC-142-2026](facts/bao-gia-viet-power-vic-142-2026.md) - Tra cứu thông tin mặt hàng và điều kiện thuế đã cung cấp cho báo giá Viet Power.
+- [Thông tin Quỹ Tín dụng Nhân dân Hải Anh](facts/quy-tin-dung-nhan-dan-hai-anh.md) - Thông tin bên mua được cung cấp khi lập hợp đồng nguyên tắc ngày 10/12/2026.

@@ -861,3 +861,72 @@ Tạo [[Mã hộp mực thay thế cho 100 model máy in laser]] với 100 model
 ## [2026-12-09] create | Biên bản bàn giao Capital Holding cáp Ugreen 20518
 
 - Lập biên bản Word `BBBGNT/2026-44/VIC-CHD` cho Công ty TNHH Capital Holding Development, MST 1001289428, địa chỉ lấy theo danh sách khách hàng; cáp chuyển đổi USB 3.0 sang HDMI + VGA 1080P/60Hz Ugreen (20518), 2 cái. Ngày để `...`; địa điểm ký/lập tại văn phòng bên mua. Cập nhật [[Sổ Theo Dõi Số Văn Bản Victory]]. [[bien-ban/Bien ban ban giao BBBGNT 2026-44 VIC-CHD Capital Holding Ugreen 20518]]
+
+## [2026-12-10] create | Hợp đồng nguyên tắc Quỹ Tín dụng Nhân dân Hải Anh
+
+- Lập hợp đồng Word `HĐNT/2026-04/VIC-HAI` theo mẫu HĐNT đã lưu; Quỹ Tín dụng Nhân dân Hải Anh là Bên A/bên mua, Victory là Bên B/bên bán. Điền người đại diện Ông Nguyễn Quang Tuyến, Giám đốc; MST 0600374046; địa chỉ Thôn 3, Xã Hải Anh, Tỉnh Ninh Bình, Việt Nam. Tài khoản bên mua chưa có, để `...`. Địa điểm ký tại văn phòng bên mua. Cập nhật [[Sổ Theo Dõi Số Văn Bản Victory]] và [[So theo doi hop dong Victory]]. [[hop-dong/Hop dong nguyen tac mua ban HĐNT-2026-04 VIC-HAI Quy Tin Dung Hai Anh]]
+
+## [2026-12-10] create | Biên bản bàn giao Hải Anh hóa đơn 00000052
+
+- Lập biên bản Word `BBBGNT/2026-45/VIC-HAI` cho Quỹ Tín dụng Nhân dân Hải Anh, MST 0600374046, gồm SSD Lexar LNS10LT-480BCN 480GB 2.5-inch SATA III (1 chiếc), SSD ADATA ASU650SS-256GT-R 256GB (1 chiếc) và hộp mực CBT-Q7516A (1 hộp). Dùng địa chỉ Thôn 3 theo hóa đơn; danh sách khách hàng hiện ghi Thôn 5. Ngày bàn giao để `...`; địa điểm ký/lập theo địa chỉ trên hóa đơn. Cập nhật [[Sổ Theo Dõi Số Văn Bản Victory]]. [[bien-ban/Bien ban ban giao BBBGNT 2026-45 VIC-HAI Quy Tin Dung Hai Anh HD00000052]]
+
+
+## [2026-12-10] create | Biên bản bàn giao Hải Anh hóa đơn 00000784
+
+- Lập biên bản Word `BBBGNT/2026-46/VIC-HAI` cho Quỹ Tín dụng Nhân dân Hải Anh theo hóa đơn 1C26TAA số 00000784; 5 mặt hàng theo hóa đơn. Ngày bàn giao để `...`; địa điểm tại văn phòng Bên Mua theo địa chỉ trên hóa đơn. Cập nhật [[Sổ Theo Dõi Số Văn Bản Victory]]. [[bien-ban/Bien ban ban giao BBBGNT 2026-46 VIC-HAI Quy Tin Dung Hai Anh HD00000784]]
+
+## [2026-12-10] create | Biên bản bàn giao Hải Anh hóa đơn 00000876
+
+- Lập biên bản Word `BBBGNT/2026-47/VIC-HAI` cho Quỹ Tín dụng Nhân dân Hải Anh theo hóa đơn 1C26TAA số 00000876; 4 mặt hàng theo hóa đơn. Ngày bàn giao để `...`; địa điểm tại văn phòng Bên Mua theo địa chỉ trên hóa đơn. Cập nhật [[Sổ Theo Dõi Số Văn Bản Victory]]. [[bien-ban/Bien ban ban giao BBBGNT 2026-47 VIC-HAI Quy Tin Dung Hai Anh HD00000876]]
+
+## [2026-12-10] create | Biên bản bàn giao Hải Anh hóa đơn 00000986
+
+- Lập biên bản Word `BBBGNT/2026-48/VIC-HAI` cho Quỹ Tín dụng Nhân dân Hải Anh theo hóa đơn 1C26TAA số 00000986; 6 mặt hàng theo hóa đơn. Ngày bàn giao để `...`; địa điểm tại văn phòng Bên Mua theo địa chỉ trên hóa đơn. Cập nhật [[Sổ Theo Dõi Số Văn Bản Victory]]. [[bien-ban/Bien ban ban giao BBBGNT 2026-48 VIC-HAI Quy Tin Dung Hai Anh HD00000986]]
+
+## [2026-12-10] create | Biên bản bàn giao Hải Anh hóa đơn 00001115
+
+- Lập biên bản Word `BBBGNT/2026-49/VIC-HAI` cho Quỹ Tín dụng Nhân dân Hải Anh theo hóa đơn 1C26TAA số 00001115; 6 mặt hàng theo hóa đơn. Ngày bàn giao để `...`; địa điểm tại văn phòng Bên Mua theo địa chỉ trên hóa đơn. Cập nhật [[Sổ Theo Dõi Số Văn Bản Victory]]. [[bien-ban/Bien ban ban giao BBBGNT 2026-49 VIC-HAI Quy Tin Dung Hai Anh HD00001115]]
+
+## [2026-12-10] create | Biên bản bàn giao Hải Trung hóa đơn 00000088
+
+- Lập biên bản Word `BBBGNT/2026-50/VIC-HTR` cho Quỹ Tín dụng Nhân dân Hải Trung theo hóa đơn 1C26TAA số 00000088 ngày 29/01/2026, gồm 6 mặt hàng. Dùng địa chỉ trên hóa đơn (Thôn 14 Hải Trung); ngày bàn giao để `...`; địa điểm tại văn phòng Bên Mua. Hóa đơn này đã nằm trong hợp đồng tổng hợp `HĐKT/2026-04/VIC-HTR`, nên không lập thêm hợp đồng trùng. Cập nhật [[Sổ Theo Dõi Số Văn Bản Victory]]. [[bien-ban/Bien ban ban giao BBBGNT 2026-50 VIC-HTR Hai Trung HD00000088]]
+
+## [2026-12-10] create | Hợp đồng kinh tế và bàn giao Hải Trung hóa đơn 00000199
+
+- Lập hợp đồng Word `HĐKT/2026-09/VIC-HTR` và biên bản bàn giao Word `BBBGNT/2026-51/VIC-HTR` theo hóa đơn 1C26TAA số 00000199 ngày 11/03/2026 cho Quỹ Tín dụng Nhân dân Hải Trung, 5 dòng hàng; tiền hàng 2.810.000 đồng, VAT 224.800 đồng, tổng thanh toán 3.034.800 đồng. Dùng địa chỉ Thôn 14 Hải Trung theo hóa đơn; hợp đồng ngày 10/12/2026 và tại văn phòng Bên Mua; ngày bàn giao để `...`. Lưu ý hóa đơn cũng nằm trong hợp đồng tổng hợp HĐKT/2026-04/VIC-HTR, cần đối chiếu việc lập hợp đồng riêng trước khi ký. Cập nhật [[Sổ Theo Dõi Số Văn Bản Victory]]. [[hop-dong/Hop dong kinh te HĐKT-2026-09-VIC-HTR Hai Trung HD00000199]] [[bien-ban/Bien ban ban giao BBBGNT 2026-51 VIC-HTR Hai Trung HD00000199]]
+
+## [2026-12-10] create | Hợp đồng kinh tế và bàn giao Hải Trung hóa đơn 00000267
+
+- Lập hợp đồng Word `HĐKT/2026-10/VIC-HTR` và biên bản bàn giao Word `BBBGNT/2026-52/VIC-HTR` theo hóa đơn 1C26TAA số 00000267 ngày 28/03/2026 cho Quỹ Tín dụng Nhân dân Hải Trung, 5 dòng hàng; tiền hàng 2.819.000 đồng, VAT 225.520 đồng, tổng thanh toán 3.044.520 đồng. Dùng địa chỉ Thôn 14 Hải Trung theo hóa đơn; hợp đồng ngày 10/12/2026 và tại văn phòng Bên Mua; ngày bàn giao để `...`. Hóa đơn thuộc khoảng số đã được ghi vào hợp đồng tổng hợp HĐKT/2026-04/VIC-HTR, cần đối chiếu việc lập hợp đồng riêng trước khi ký. Cập nhật [[Sổ Theo Dõi Số Văn Bản Victory]]. [[hop-dong/Hop dong kinh te HĐKT-2026-10-VIC-HTR Hai Trung HD00000267]] [[bien-ban/Bien ban ban giao BBBGNT 2026-52 VIC-HTR Hai Trung HD00000267]]
+
+## [2026-12-10] create | Hợp đồng kinh tế và bàn giao Hải Trung hóa đơn 00000349
+
+- Lập hợp đồng Word `HĐKT/2026-11/VIC-HTR` và biên bản Word `BBBGNT/2026-53/VIC-HTR` theo hóa đơn 1C26TAA số 00000349 của Quỹ Tín dụng Nhân dân Hải Trung, 4 dòng hàng, tổng thanh toán 2.907.360 đồng. Địa chỉ bên mua theo hóa đơn là Thôn 14 Hải Trung; hợp đồng lập ngày 10/12/2026 tại văn phòng Bên Mua; ngày bàn giao để `...`. Hóa đơn này cũng có mặt trong hợp đồng tổng hợp HĐKT/2026-04/VIC-HTR; cần đối chiếu trước khi ký riêng. Cập nhật [[Sổ Theo Dõi Số Văn Bản Victory]]. [[hop-dong/Hop dong kinh te HĐKT-2026-11-VIC-HTR Hai Trung HD00000349]] [[bien-ban/Bien ban ban giao BBBGNT 2026-53 VIC-HTR Hai Trung HD00000349]]
+
+## [2026-12-10] create | Hợp đồng kinh tế và bàn giao Hải Trung hóa đơn 00000457
+
+- Lập hợp đồng Word `HĐKT/2026-12/VIC-HTR` và biên bản Word `BBBGNT/2026-54/VIC-HTR` theo hóa đơn 1C26TAA số 00000457 của Quỹ Tín dụng Nhân dân Hải Trung, 10 dòng hàng, tổng thanh toán 2.965.680 đồng. Địa chỉ bên mua theo hóa đơn là Thôn 14 Hải Trung; hợp đồng lập ngày 10/12/2026 tại văn phòng Bên Mua; ngày bàn giao để `...`. Hóa đơn này cũng có mặt trong hợp đồng tổng hợp HĐKT/2026-04/VIC-HTR; cần đối chiếu trước khi ký riêng. Cập nhật [[Sổ Theo Dõi Số Văn Bản Victory]]. [[hop-dong/Hop dong kinh te HĐKT-2026-12-VIC-HTR Hai Trung HD00000457]] [[bien-ban/Bien ban ban giao BBBGNT 2026-54 VIC-HTR Hai Trung HD00000457]]
+
+## [2026-12-10] create | HĐKT và BBBG riêng Hải Trung hóa đơn 00000555
+
+- Lập riêng HĐKT/2026-13/VIC-HTR và BBBGNT/2026-55/VIC-HTR cho hóa đơn 1C26TAA số 00000555, 7 mặt hàng, tổng 2.998.080 đồng. Địa chỉ theo hóa đơn; hợp đồng ngày 10/12/2026 tại văn phòng Bên Mua; ngày bàn giao để `...`. Lưu ý hóa đơn nằm trong dải hóa đơn của hợp đồng tổng hợp HĐKT/2026-04/VIC-HTR; ghi nhận hồ sơ riêng theo yêu cầu người dùng và cần đối chiếu trước khi ký. [[hop-dong/Hop dong kinh te HĐKT-2026-13-VIC-HTR Hai Trung HD00000555]] [[bien-ban/Bien ban ban giao BBBGNT 2026-55 VIC-HTR Hai Trung HD00000555]]
+
+## [2026-12-10] create | HĐKT và BBBG riêng Hải Trung hóa đơn 00000680
+
+- Lập riêng HĐKT/2026-14/VIC-HTR và BBBGNT/2026-56/VIC-HTR cho hóa đơn 1C26TAA số 00000680, 4 mặt hàng, tổng 2.986.092 đồng. Địa chỉ theo hóa đơn; hợp đồng ngày 10/12/2026 tại văn phòng Bên Mua; ngày bàn giao để `...`. Lưu ý hóa đơn nằm trong dải hóa đơn của hợp đồng tổng hợp HĐKT/2026-04/VIC-HTR; ghi nhận hồ sơ riêng theo yêu cầu người dùng và cần đối chiếu trước khi ký. [[hop-dong/Hop dong kinh te HĐKT-2026-14-VIC-HTR Hai Trung HD00000680]] [[bien-ban/Bien ban ban giao BBBGNT 2026-56 VIC-HTR Hai Trung HD00000680]]
+
+## [2026-12-10] create | HĐKT và BBBG riêng Hải Trung hóa đơn 00000783
+
+- Lập riêng HĐKT/2026-15/VIC-HTR và BBBGNT/2026-57/VIC-HTR cho hóa đơn 1C26TAA số 00000783, 5 mặt hàng, tổng 3.007.800 đồng. Địa chỉ theo hóa đơn; hợp đồng ngày 10/12/2026 tại văn phòng Bên Mua; ngày bàn giao để `...`. Lưu ý hóa đơn nằm trong dải hóa đơn của hợp đồng tổng hợp HĐKT/2026-04/VIC-HTR; ghi nhận hồ sơ riêng theo yêu cầu người dùng và cần đối chiếu trước khi ký. [[hop-dong/Hop dong kinh te HĐKT-2026-15-VIC-HTR Hai Trung HD00000783]] [[bien-ban/Bien ban ban giao BBBGNT 2026-57 VIC-HTR Hai Trung HD00000783]]
+
+## [2026-12-10] create | HĐKT và BBBG riêng Hải Trung hóa đơn 00000875
+
+- Lập riêng HĐKT/2026-16/VIC-HTR và BBBGNT/2026-58/VIC-HTR cho hóa đơn 1C26TAA số 00000875, 6 mặt hàng, tổng 3.029.400 đồng. Địa chỉ theo hóa đơn; hợp đồng ngày 10/12/2026 tại văn phòng Bên Mua; ngày bàn giao để `...`. Lưu ý hóa đơn nằm trong dải hóa đơn của hợp đồng tổng hợp HĐKT/2026-04/VIC-HTR; ghi nhận hồ sơ riêng theo yêu cầu người dùng và cần đối chiếu trước khi ký. [[hop-dong/Hop dong kinh te HĐKT-2026-16-VIC-HTR Hai Trung HD00000875]] [[bien-ban/Bien ban ban giao BBBGNT 2026-58 VIC-HTR Hai Trung HD00000875]]
+
+## [2026-12-10] create | HĐKT và BBBG riêng Hải Trung hóa đơn 00000985
+
+- Lập riêng HĐKT/2026-17/VIC-HTR và BBBGNT/2026-59/VIC-HTR cho hóa đơn 1C26TAA số 00000985, 4 mặt hàng, tổng 3.300.480 đồng. Địa chỉ theo hóa đơn; hợp đồng ngày 10/12/2026 tại văn phòng Bên Mua; ngày bàn giao để `...`. Lưu ý hóa đơn nằm trong dải hóa đơn của hợp đồng tổng hợp HĐKT/2026-04/VIC-HTR; ghi nhận hồ sơ riêng theo yêu cầu người dùng và cần đối chiếu trước khi ký. [[hop-dong/Hop dong kinh te HĐKT-2026-17-VIC-HTR Hai Trung HD00000985]] [[bien-ban/Bien ban ban giao BBBGNT 2026-59 VIC-HTR Hai Trung HD00000985]]
+
+## [2026-12-10] create | HĐKT và BBBG riêng Hải Trung hóa đơn 00001114
+
+- Lập riêng HĐKT/2026-18/VIC-HTR và BBBGNT/2026-60/VIC-HTR cho hóa đơn 1C26TAA số 00001114, 5 mặt hàng, tổng 3.072.600 đồng. Địa chỉ theo hóa đơn; hợp đồng ngày 10/12/2026 tại văn phòng Bên Mua; ngày bàn giao để `...`. Lưu ý hóa đơn nằm trong dải hóa đơn của hợp đồng tổng hợp HĐKT/2026-04/VIC-HTR; ghi nhận hồ sơ riêng theo yêu cầu người dùng và cần đối chiếu trước khi ký. [[hop-dong/Hop dong kinh te HĐKT-2026-18-VIC-HTR Hai Trung HD00001114]] [[bien-ban/Bien ban ban giao BBBGNT 2026-60 VIC-HTR Hai Trung HD00001114]]
