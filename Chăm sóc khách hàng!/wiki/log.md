@@ -81,3 +81,7 @@ Rà Wiki và các lượt nghiên cứu 06-08/12; chưa có trang cho ThinkPad T
 ## [2026-12-10] update | Đồng bộ mã hàng mới SP019163 từ KiotViet
 
 Đối chiếu file danh sách hàng mới do chủ cung cấp; bổ sung SP019163, Cụm trống Pantum O3012D/6702DW/7102DW/3302DW DR412 INKNET, vào master. Không đưa vào MauFileSanPham.xlsx vì mã đã có trong KiotViet. Ghi checkpoint để xử lý lặp an toàn. SP019104 có tên gần giống DR412-DL410, nhưng giữ tách riêng do khác mô tả nhãn và model tương thích; cần rà lại nếu chủ xác nhận chúng cùng một vật tư.
+
+## [2026-12-10] ingest | Bổ sung 30 mục Zebra RFID và cutter linerless
+
+Rà Wiki và báo cáo Zebra ngày 2026-12-07; tập trung đúng phần còn thiếu đã được ghi nhận. Đối chiếu User Guide chính hãng ZT411/ZT421, bổ sung 15 mục RFID và 15 mục linerless cutter, tạo trang chẩn đoán chi tiết và báo cáo ngày 10/12. Cập nhật nguồn Zebra, gắn trang mới vào bài lỗi model và wiki/index.md. Độ xác minh cao theo tài liệu cho đúng option; chưa kiểm tra máy thực tế. Còn cần xác nhận kit/firmware/serial/region và khác biệt phần cứng từng biến thể trước khi chỉ dẫn thao tác tại chỗ.

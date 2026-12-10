@@ -55,3 +55,7 @@ Phạm vi: Zebra ZT411/ZT421 Industrial Printer User Guide, bản phát hành đ
 Độ xác minh cao cho ý nghĩa cảnh báo và bước xử lý được nêu trong User Guide chính hãng đúng nhóm model ZT411/ZT421; chưa xác minh trực tiếp trên máy khách. Phần RFID tùy chọn, biến thể đầu in, firmware, media và giao diện có thể làm thay đổi triệu chứng; cần đối chiếu đúng cấu hình thiết bị trước khi thao tác. Không mở đầu in, cắt, hay khôi phục cài đặt nếu chưa xác nhận an toàn và backup cấu hình. [[Nguồn Zebra ZT411 ZT421 - User Guide chính hãng]]
 
 Liên quan: [[Các lỗi cơ bản thường gặp ở máy in]] · [[Nguồn Zebra ZT411 ZT421 - User Guide chính hãng]]
+
+## Mở rộng theo option: RFID và linerless cutter
+
+Đợt nghiên cứu ngày 2026-12-10 bổ sung 30 mục riêng: 15 RFID và 15 linerless cutter. Chỉ áp dụng khi máy có option tương ứng; không suy rộng sang cutter tiêu chuẩn hoặc máy khác. Độ xác minh cao theo User Guide hãng, chưa kiểm tra máy thực tế. Chi tiết: [[Zebra ZT411-ZT421 - 30 RFID và cutter linerless]]. [[Nguồn Zebra ZT411 ZT421 - User Guide chính hãng]]

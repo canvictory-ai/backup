@@ -9,6 +9,8 @@
 
 ### Máy in và vật tư
 
+- [[Nghiên cứu thiết bị công nghệ - 30 mục - 2026-12-10]]: 30 mục RFID và cutter linerless theo User Guide Zebra ZT411/ZT421.
+- [[Zebra ZT411-ZT421 - 30 RFID và cutter linerless]]: Chẩn đoán theo option RFID và linerless cutter, có giới hạn model và an toàn.
 - [[Brother DCP-7090DW - tra cứu lỗi theo model]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
 - [[Brother DCP-7190DW - tra cứu lỗi theo model]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
 - [[Brother DCP-7195DW - tra cứu lỗi theo model]]: Tra cứu dấu hiệu lỗi và hướng xử lý theo model.
