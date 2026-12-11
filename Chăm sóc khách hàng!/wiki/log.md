@@ -85,3 +85,7 @@ Rà Wiki và các lượt nghiên cứu 06-08/12; chưa có trang cho ThinkPad T
 ## [2026-12-10] ingest | Bổ sung 30 mục Zebra RFID và cutter linerless
 
 Rà Wiki và báo cáo Zebra ngày 2026-12-07; tập trung đúng phần còn thiếu đã được ghi nhận. Đối chiếu User Guide chính hãng ZT411/ZT421, bổ sung 15 mục RFID và 15 mục linerless cutter, tạo trang chẩn đoán chi tiết và báo cáo ngày 10/12. Cập nhật nguồn Zebra, gắn trang mới vào bài lỗi model và wiki/index.md. Độ xác minh cao theo tài liệu cho đúng option; chưa kiểm tra máy thực tế. Còn cần xác nhận kit/firmware/serial/region và khác biệt phần cứng từng biến thể trước khi chỉ dẫn thao tác tại chỗ.
+## [2026-12-11] ingest | Nghiên cứu 30 mục Google Nest Wifi và macOS
+
+Rà catalog và các lượt nghiên cứu gần nhất, chọn hai chủ đề chưa có trong catalog: trạng thái đèn/kết nối Google Nest Wifi và dấu hiệu khởi động macOS. Đối chiếu 15 mục Nest Wifi theo đời router/point và 15 mục Mac theo tài liệu Google/Apple chính hãng; phân biệt Nest Wifi Pro, Nest Wifi, Google Wifi, Apple silicon và Intel. Tạo hai trang nguồn và báo cáo 30 mục, cập nhật wiki/index.md. Xác minh theo tài liệu hãng, chưa thử thiết bị thực; ghi rõ bước có rủi ro dữ liệu/firmware cần model và backup trước khi hướng dẫn.
+

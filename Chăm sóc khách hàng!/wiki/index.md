@@ -4,6 +4,10 @@
 
 ### Máy tính và thiết bị công nghệ
 
+- [[Nghiên cứu thiết bị công nghệ - 30 mục - 2026-12-11]]: 15 dấu hiệu/luồng xử lý Google Nest Wifi và 15 dấu hiệu khởi động macOS, phân biệt đúng biến thể.
+- [[Nguồn hãng Google Nest Wifi - trạng thái đèn và khắc phục mạng]]: Tài liệu Google về đèn trạng thái, setup, mesh test và kết nối Nest Wifi/Google Wifi.
+- [[Nguồn Apple - khởi động macOS và Recovery]]: Hướng dẫn Apple về lỗi startup, Recovery, Safe Mode, Diagnostics và firmware.
+
 - [[ThinkPad T14 Gen 4 P14s Gen 4 - mã lỗi và chẩn đoán]]: Bảng mã POST, lỗi màn hình và chẩn đoán an toàn theo model.
 - [[Nghiên cứu thiết bị công nghệ - 30 mục - 2026-12-09]]: 30 mục lỗi và chẩn đoán theo tài liệu hãng, ngày 2026-12-09.
 
