@@ -3,7 +3,7 @@ type: wiki
 status: active
 tags: [wiki, khach-hang, bao-gia]
 created: 2026-10-16
-updated: 2026-11-23
+updated: 2026-12-11
 source: [[Danh sach khach hang chuan co ma so thue]]
 ---
 
@@ -16,3 +16,6 @@ Các cột gồm STT, mã người mua, tên người mua, mã số thuế, tên
 Trong workbook này chưa tìm thấy tên “Vietpower”. Trước đó người dùng đã nêu Vietpower trong yêu cầu làm báo giá, nên hiện chưa có dữ liệu hồ sơ của đơn vị này trong danh sách; cần người dùng cung cấp hoặc xác nhận tên pháp lý/mã số thuế để đối chiếu. [[Danh sach khach hang chuan co ma so thue]]
 
 Khi lập hồ sơ, tra dữ liệu trong CSV; quy tắc chọn tên và xử lý bản ghi mơ hồ xem [[Ưu Tiên Tên Khách Hàng Và Hàng Hóa Theo Danh Mục]]. [[Danh sach khach hang chuan co ma so thue]]
+## Cập nhật cách ghi địa danh
+
+Theo yêu cầu ngày 11/12/2026, trong cột địa chỉ của danh sách khách hàng, các cụm `Tỉnh Bắc Ninh` được đổi thành `Thành phố Bắc Ninh`, và `Tỉnh Quảng Ninh` thành `Thành phố Quảng Ninh`. Workbook và CSV tra cứu đã được đồng bộ; chỉ cột địa chỉ được chỉnh sửa. [[inbox/telegram/Danh sach khach hang chuan co ma so thue.xlsx]] [[Danh sach khach hang Victory.csv]]

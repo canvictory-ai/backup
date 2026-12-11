@@ -12,3 +12,7 @@ Javis phụ trách học tập và nghiên cứu để làm bộ não công ty �
 
 ## Lịch sử
 - [2026-11-19] Bị thay thế bởi [[vai-tro-javis-chi-truc-zalo-va-ho-tro-ky-thuat]] (user đổi thông tin).
+
+
+## Lịch sử
+- [2026-12-11] Bị thay thế bởi [[vai-tro-javis-ho-tro-van-hanh-doanh-nghiep]] (user đổi thông tin).

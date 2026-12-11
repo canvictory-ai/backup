@@ -284,3 +284,8 @@
 - [Lập riêng HĐKT và BBBG cho từng hóa đơn](facts/moi-hoa-don-mot-hdkt-va-mot-bbbg.md) - Khi xử lý nhiều hóa đơn, không gộp: mỗi hóa đơn có HĐKT và biên bản bàn giao riêng, địa chỉ theo hóa đơn.
 - [Giá Dell SE2725HG trong báo giá Shirts Bảo Minh VIC-143-2026](facts/bao-gia-shirts-bao-minh-vic-143-2026.md) - Giá người dùng cung cấp cho màn hình Dell SE2725HG trong báo giá Shirts Bảo Minh ngày 10/12/2026.
 - [Thông tin đối tác Công ty Cổ phần Điện Máy Đất Việt](facts/doi-tac-dien-may-dat-viet.md) - Thông tin đại diện đối tác đã được cung cấp để lập hợp đồng với Victory.
+- [Giá cáp chuyển USB sang LAN Ugreen cho Artiverse Apparel](facts/gia-cap-chuyen-usb-lan-ugreen-artiverse-2026-12-11.md) - Giá người dùng cung cấp cho cáp chuyển USB 3.0 sang LAN Ugreen mã 20255–20256.
+- [Thông tin hợp đồng nguyên tắc Hoàng Phát](facts/thong-tin-hop-dong-nguyen-tac-hoang-phat.md) - Thông tin đối tác và ngày bắt đầu do người dùng cung cấp khi yêu cầu lập hợp đồng nguyên tắc.
+- [Đã kết nối Telegram qua Kênh Admin](facts/kenh-admin-telegram-da-ket-noi.md) - Telegram đã được kết nối qua Kênh Admin của Javis.
+- [Vai trò hiện tại của Javis trong vận hành doanh nghiệp](facts/vai-tro-javis-ho-tro-van-hanh-doanh-nghiep.md) - Javis hỗ trợ Victory về hồ sơ pháp chế, chăm sóc khách hàng, phiếu nhập kho, Google Drive và KiotViet.
+- [Chỉ đọc và cảnh báo khi theo dõi công nợ](facts/theo-doi-cong-no-chi-doc-va-canh-bao.md) - Khi theo dõi tình trạng khách được nợ, chỉ đọc dữ liệu, báo tình trạng và cảnh báo; không tự ghi nhận hay thay đổi dữ liệu.

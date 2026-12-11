@@ -19,27 +19,27 @@
   },
   "lap-bao-gia-victory": {
    "learned": [],
-   "shown": 3,
+   "shown": 4,
    "used": 0
   },
   "query-wiki": {
    "learned": [],
-   "shown": 2,
+   "shown": 3,
    "used": 0
   },
   "notes": {
    "learned": [],
-   "shown": 2,
+   "shown": 3,
    "used": 0
   },
   "html-to-webcake": {
    "learned": [],
-   "shown": 3,
+   "shown": 4,
    "used": 0
   },
   "lint-wiki": {
    "learned": [],
-   "shown": 3,
+   "shown": 5,
    "used": 0
   },
   "ingest-source": {

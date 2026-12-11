@@ -19,3 +19,5 @@
 - [Kiểm tra mã KiotViet trước khi tạo mã mới](facts/kiem-tra-ma-kiotviet-truoc-khi-tao-ma-moi.md) - Nhân viên có thể tạo mã hàng trực tiếp trên KiotViet trước khi nhập kho, trong khi file mã hàng Javis quản lý chưa được cập nhật.
 - [Đối chiếu mã hàng gần giống trước khi tạo mã mới](facts/doi-chieu-ma-hang-gan-giong-truoc-khi-tao-moi.md) - Khi mã trên phiếu chỉ khác vài ký tự so với mã đã có, cần kiểm tra xem có phải cùng một mặt hàng trước khi tạo mã mới.
 - [Đèn Scan Canon 221/241 dùng mã chuẩn SP003318](facts/den-scan-canon-221-241-dung-ma-chuan-sp003318.md) - Xem các tên Đèn máy Scan 241, Đèn Scan máy in Canon 221/241 và Đèn Scan 241D là cùng mặt hàng.
+- [KiotViet đã kết nối với Javis](facts/kiotviet-da-ket-noi-voi-javis.md) - Phần mềm quản lý bán hàng KiotViet của công ty đã kết nối thành công với Javis.
+- [Ngày gửi phiếu quyết định ngày nhập hàng](facts/ngay-gui-phieu-quyet-dinh-ngay-nhap-hang.md) - Xếp phiếu nhập theo ngày gửi trong nhóm, kể cả khi ngày trên chứng từ khác.

@@ -959,3 +959,41 @@ Tạo [[Mã hộp mực thay thế cho 100 model máy in laser]] với 100 model
 - Tạo báo giá từ mẫu Victory cho Cáp chuyển USB 3.0 to Lan Ugreen (20255 - 20256), số lượng 1 chiếc, đơn giá 280.000 đồng.
 - Thuế GTGT 8%: 22.400 đồng; tổng thanh toán: 302.400 đồng.
 - Cập nhật [[Sổ Theo Dõi Số Văn Bản Victory]]: số gần nhất 141, số tiếp theo 142.
+
+## [2026-12-11] update | Hoàn thiện HĐNT Hoàng Phát
+
+- Cập nhật hồ sơ HĐNT/2026-03/VIC-HPD đã có: ghi ngày 01/01/2026, đại diện Bên B Ông HOÀNG MẠNH NGỌC, Giám đốc, và địa chỉ theo thông tin người dùng cung cấp. Giữ nguyên số hợp đồng; cập nhật cùng thông tin trong [[hop-dong/So theo doi hop dong Victory]] và [[Sổ Theo Dõi Số Văn Bản Victory]]. [[hop-dong/Hop dong nguyen tac mua ban HĐNT-2026-03 VIC-HPD Hoang Phat]]
+
+## [2026-12-11] create | Biên bản bàn giao Hải Vinh VN GoChek S25-03
+
+- Lập biên bản bàn giao số BBBGNT/2026-66/VIC-HAV cho Công ty TNHH Hải Vinh VN: micro thu âm không dây GoChek Ultra S25 - 03, số lượng 1 cái. Ngày để trống theo quy tắc; thông tin MST và địa chỉ lấy từ danh sách khách hàng. Cập nhật [[Sổ Theo Dõi Số Văn Bản Victory]] và dùng số tiếp theo BBBGNT/2026-67/VIC-ABC. [[bien-ban/Bien ban ban giao BBBGNT 2026-66 VIC-HAV Hai Vinh VN Micro GoChek S25-03]]
+
+## [2026-12-11] create | Biên bản bàn giao Hải Vinh VN Tivi LG 75NU855BPSA
+
+- Lập biên bản bàn giao số BBBGNT/2026-67/VIC-HAV cho Công ty TNHH Hải Vinh VN: Smart Tivi LG AI 4K 75 inch 75NU855BPSA, số lượng 1 cái. Ngày để trống; MST và địa chỉ lấy từ danh sách khách hàng. Cập nhật [[Sổ Theo Dõi Số Văn Bản Victory]], số tiếp theo BBBGNT/2026-68/VIC-ABC. [[bien-ban/Bien ban ban giao BBBGNT 2026-67 VIC-HAV Hai Vinh VN Tivi LG 75NU855BPSA]]
+
+## [2026-12-11] create | Biên bản bàn giao Genesis vật tư mực in
+
+- Lập biên bản bàn giao số BBBGNT/2026-68/VIC-GEN cho Công ty TNHH Genesis Sports Technology (MST 0601205033): Hộp mực StarInk 12A, 2 hộp; Hộp mực StarInk HP 78A/ Canon 328, 1 hộp; Mực chai OEM 402 (80g), 10 chai. Ngày để trống; địa chỉ lấy theo danh sách khách hàng. Cập nhật [[Sổ Theo Dõi Số Văn Bản Victory]], số tiếp theo BBBGNT/2026-69/VIC-ABC. [[bien-ban/Bien ban ban giao BBBGNT 2026-68 VIC-GEN Genesis vat tu muc in]]
+
+## [2026-12-11] update | Chuẩn hóa địa chỉ Bắc Ninh và Quảng Ninh trong danh sách khách hàng
+
+- Theo yêu cầu người dùng, thay `Tỉnh Bắc Ninh` bằng `Thành phố Bắc Ninh` và `Tỉnh Quảng Ninh` bằng `Thành phố Quảng Ninh` ở cột địa chỉ. Workbook được sửa 4 địa chỉ Bắc Ninh và 2 địa chỉ Quảng Ninh; CSV tra cứu sửa 2 địa chỉ Quảng Ninh (4 địa chỉ Bắc Ninh đã theo cách ghi mới). Hai bảng được đồng bộ, các cột khác giữ nguyên. [[Danh sách khách hàng Victory]] [[inbox/telegram/Danh sach khach hang chuan co ma so thue.xlsx]] [[Danh sach khach hang Victory.csv]]
+
+## [2026-12-11] create | Đề nghị tạm ứng đợt 1 HĐKT Trung Dũng
+
+- Tạo giấy đề nghị tạm ứng Word số DNTT/2026-01/VIC-TD cho Công ty Cổ phần Tư vấn Kiến trúc và Xây dựng Trung Dũng, tạm ứng đợt 1 là 50% theo lịch tại Điều 4, tương ứng 48.508.200 đồng. Cập nhật [[Sổ Theo Dõi Số Văn Bản Victory]]. Hợp đồng có chênh lệch giữa tổng giá trị Điều 2 (98.096.400 đồng) và căn cứ/lịch trả tại Điều 4 (97.016.400 đồng); đã báo người dùng để đối chiếu. [[thanh-toan/Giay de nghi tam ung dot 1 DNTT-2026-01 VIC-TD Trung Dung]]
+
+## [2026-12-11] update | Sửa tổng hợp giá trị HĐKT Trung Dũng theo báo giá chuẩn
+
+- Cập nhật bản hợp đồng Word theo báo giá chuẩn: thiết bị/vật tư 66.780.000 đồng, nhân công 23.050.000 đồng, trước thuế 89.830.000 đồng, VAT 8% là 7.186.400 đồng, tổng sau thuế 97.016.400 đồng. Giữ nguyên lịch thanh toán 50%/30%/20% (48.508.200/29.104.920/19.403.280 đồng). Tệp đầu vào chưa có số hợp đồng/ngày ký; các chỗ đó giữ nguyên để điền sau. [[hop-dong/Hop dong kinh te Trung Dung Camera - theo bao gia chuan]]
+
+## [2026-12-11] update | Cập nhật đề nghị tạm ứng Trung Dũng theo hợp đồng sửa
+
+- Cập nhật giấy đề nghị tạm ứng số DNTT/2026-01/VIC-TD để ghi tổng giá trị hợp đồng đã sửa 97.016.400 đồng và tạm ứng đợt 1 là 48.508.200 đồng (50%). Giữ nguyên ngày và số hợp đồng chưa được cung cấp ở dạng chỗ điền. [[thanh-toan/Giay de nghi tam ung dot 1 DNTT-2026-01 VIC-TD Trung Dung]] [[hop-dong/Hop dong kinh te Trung Dung Camera - theo bao gia chuan]]
+
+## [2026-12-11] hồ sơ | Báo giá, hợp đồng và bàn giao cho Trường Tiểu học Đông A
+
+- Tạo [Báo giá VIC-142-2026](../bao-gia/bao-gia-TRUONG-TIEU-HOC-DONG-A-VIC-142-2026.html), [Hợp đồng HĐKT/2026-22/VIC-DOA](../hop-dong/Hop%20dong%20kinh%20te%20HĐKT-2026-22-VIC-DOA%20Truong%20Tieu%20Hoc%20Dong%20A.docx) và [Biên bản BBBGNT/2026-69/VIC-DOA](../bien-ban/Bien%20ban%20ban%20giao%20BBBGNT%202026-69%20VIC-DOA%20Truong%20Tieu%20Hoc%20Dong%20A.docx).
+- 6 dòng theo ảnh; cộng tiền hàng 19.025.000 đồng, GTGT 8% là 1.522.000 đồng, tổng 20.547.000 đồng.
+- Biên bản để trống ngày; hợp đồng và báo giá ngày 11/12/2026.

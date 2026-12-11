@@ -6,3 +6,5 @@
 - Khi đối chiếu phiếu nhà cung cấp, dùng mã và tên nội bộ nếu khớp; nếu không khớp dùng mã và tên nhà cung cấp; nếu phiếu thiếu mã thì tạo mã HH.AI theo số tăng dần và cập nhật danh mục cùng phiếu.
 - Mỗi sản phẩm mới chưa có trong danh mục chính phải được thêm vào master và bảng MauFileSanPham.xlsx, chỉ điền mã hàng, tên hàng và đơn vị tính.
 - Với các tên gần nhau như đèn scan Canon 221/241/241D, xem là cùng một mặt hàng, dùng mã SP003318 và không sinh mã mới chỉ vì khác cách ghi hoặc thiếu hậu tố model.
+- Không yêu cầu chủ gửi danh sách hàng hóa hằng ngày; tự đọc KiotViet qua API để cập nhật master.
+- Ngày gửi phiếu trong nhóm Nhập hàng VICTORY là ngày nhập hàng và quyết định file theo ngày; không dùng ngày ghi trên phiếu để phân loại.
