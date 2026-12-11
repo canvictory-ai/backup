@@ -942,3 +942,20 @@ Tạo [[Mã hộp mực thay thế cho 100 model máy in laser]] với 100 model
 ## [2026-12-10] create | Biên bản bàn giao IN Artiverse HD041787
 
 - Lập biên bản Word `BBBGNT/2026-63/VIC-INA` cho Công ty TNHH IN Artiverse theo hóa đơn bán hàng HD041787 ngày 10/12/2026, gồm 3 mặt hàng, tổng số lượng 4. Địa chỉ theo danh sách khách hàng; ngày bàn giao để `...`; đại diện Bên Mua giữ chỗ điền tay do ảnh không nêu. Cập nhật [[Sổ Theo Dõi Số Văn Bản Victory]]. [[bien-ban/Bien ban ban giao BBBGNT 2026-63 VIC-INA IN ARTIVERSE HD041787]]
+
+## [2026-12-11] create | HĐKT và bàn giao mua hàng Đất Việt hóa đơn 00028049
+
+- Lập HĐKT/2026-20/VIC-DVI và BBBGNT/2026-64/VIC-DVI riêng theo hóa đơn 1C26TBB/00028049; Điện Máy Đất Việt là bên bán/giao, Victory là bên mua/nhận; tổng thanh toán 41.000.000 đồng. Đại diện Bên Bán Ông Vũ Văn Toàn, Giám đốc; địa điểm tại văn phòng Bên Mua; ngày bàn giao để `...`. Cập nhật [[Sổ Theo Dõi Số Văn Bản Victory]]. [[hop-dong/Hop dong kinh te HĐKT-2026-20-VIC-DVI Dat Viet HD00028049]] [[bien-ban/Bien ban ban giao BBBGNT 2026-64 VIC-DVI Dat Viet HD00028049]]
+
+## [2026-12-11] create | HĐKT và bàn giao mua hàng Đất Việt hóa đơn 00028050
+
+- Lập HĐKT/2026-21/VIC-DVI và BBBGNT/2026-65/VIC-DVI riêng theo hóa đơn 1C26TBB/00028050; Điện Máy Đất Việt là bên bán/giao, Victory là bên mua/nhận; tổng thanh toán 17.600.000 đồng. Đại diện Bên Bán Ông Vũ Văn Toàn, Giám đốc; địa điểm tại văn phòng Bên Mua; ngày bàn giao để `...`. Cập nhật [[Sổ Theo Dõi Số Văn Bản Victory]]. [[hop-dong/Hop dong kinh te HĐKT-2026-21-VIC-DVI Dat Viet HD00028050]] [[bien-ban/Bien ban ban giao BBBGNT 2026-65 VIC-DVI Dat Viet HD00028050]]
+
+## [2026-12-11] update | Hoàn thiện HĐNT Đất Việt
+
+- Hoàn thiện HĐNT/2026-02/VIC-DVI đã lưu: điền ngày 01/01/2026, đại diện Bên B Ông Vũ Văn Toàn, Giám đốc; cập nhật địa chỉ và số điện thoại Bên B theo hóa đơn gần nhất. Giữ nguyên số hợp đồng, địa điểm lập tại văn phòng Bên A (Victory). [[hop-dong/Hop dong nguyen tac mua ban HĐNT-2026-02 VIC-DVI Dien May Dat Viet]] [[Sổ Theo Dõi Số Văn Bản Victory]]
+## [2026-12-11] create | Báo giá VIC-141-2026 cho Artiverse Apparel
+
+- Tạo báo giá từ mẫu Victory cho Cáp chuyển USB 3.0 to Lan Ugreen (20255 - 20256), số lượng 1 chiếc, đơn giá 280.000 đồng.
+- Thuế GTGT 8%: 22.400 đồng; tổng thanh toán: 302.400 đồng.
+- Cập nhật [[Sổ Theo Dõi Số Văn Bản Victory]]: số gần nhất 141, số tiếp theo 142.

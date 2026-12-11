@@ -283,3 +283,4 @@
 - [Thông tin Quỹ Tín dụng Nhân dân Hải Anh](facts/quy-tin-dung-nhan-dan-hai-anh.md) - Thông tin bên mua được cung cấp khi lập hợp đồng nguyên tắc ngày 10/12/2026.
 - [Lập riêng HĐKT và BBBG cho từng hóa đơn](facts/moi-hoa-don-mot-hdkt-va-mot-bbbg.md) - Khi xử lý nhiều hóa đơn, không gộp: mỗi hóa đơn có HĐKT và biên bản bàn giao riêng, địa chỉ theo hóa đơn.
 - [Giá Dell SE2725HG trong báo giá Shirts Bảo Minh VIC-143-2026](facts/bao-gia-shirts-bao-minh-vic-143-2026.md) - Giá người dùng cung cấp cho màn hình Dell SE2725HG trong báo giá Shirts Bảo Minh ngày 10/12/2026.
+- [Thông tin đối tác Công ty Cổ phần Điện Máy Đất Việt](facts/doi-tac-dien-may-dat-viet.md) - Thông tin đại diện đối tác đã được cung cấp để lập hợp đồng với Victory.
