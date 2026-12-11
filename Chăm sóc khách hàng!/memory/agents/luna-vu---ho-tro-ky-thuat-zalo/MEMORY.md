@@ -8,3 +8,6 @@
 - Với các tên gần nhau như đèn scan Canon 221/241/241D, xem là cùng một mặt hàng, dùng mã SP003318 và không sinh mã mới chỉ vì khác cách ghi hoặc thiếu hậu tố model.
 - Không yêu cầu chủ gửi danh sách hàng hóa hằng ngày; tự đọc KiotViet qua API để cập nhật master.
 - Ngày gửi phiếu trong nhóm Nhập hàng VICTORY là ngày nhập hàng và quyết định file theo ngày; không dùng ngày ghi trên phiếu để phân loại.
+
+## Bài học (tự học)
+- Khi ảnh Zalo báo application/octet-stream, kiểm tra nội dung tệp vì URL vẫn có thể chứa ảnh JPEG hợp lệ.

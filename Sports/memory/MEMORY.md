@@ -12,3 +12,7 @@
 - [Mục tiêu tổ chức giải cầu lông IT mở rộng](facts/to-chuc-giai-cau-long-it-mo-rong.md) - Cẩn muốn tổ chức một giải cầu lông IT mở rộng chuyên nghiệp, bài bản.
 - [Anh Nhất hay nghỉ đánh cầu đợt này](facts/anh-nhat-hay-nghi-cau-long-dot-nay.md) - Cẩn cho biết gần đây anh Nhất thường nghỉ các buổi cầu lông.
 - [Tỷ số Xuân – Cẩn và Nhật – Việt ngày 8/12/2026](facts/ty-so-xuan-can-nhat-viet-2026-12-08.md) - Trận cầu lông ngày 8/12/2026: Xuân – Cẩn thắng Nhật – Việt 25–17.
+- [Tỷ số Xuân – Cẩn và Nhất – Trưởng ngày 11/12/2026](facts/ty-so-xuan-can-nhat-truong-2026-12-11.md) - Trận cầu lông ngày 11/12/2026: Nhất – Trưởng thắng Xuân – Cẩn 25–20.
+- [Tỷ số Nhật – Thành và Tiệp – Việt ngày 11/12/2026](facts/ty-so-nhat-thanh-tiep-viet-2026-12-11.md) - Ngày 11/12/2026, Tiệp – Việt thắng Nhật – Thành 25–18.
+- [Đính chính tỷ số Xuân – Cẩn và Nhất – Trưởng ngày 11/12/2026](facts/ty-so-xuan-can-nhat-truong-2026-12-11-dinh-chinh.md) - Tỷ số được ghi lại là Nhất – Trưởng thắng Xuân – Cẩn 25–22.
+- [Tỷ số Thành – Tiệp và Nhật – Linh ngày 11/12/2026](facts/ty-so-thanh-tiep-nhat-linh-2026-12-11.md) - Ngày 11/12/2026, Thành – Tiệp thắng Nhật – Linh 25–20.
