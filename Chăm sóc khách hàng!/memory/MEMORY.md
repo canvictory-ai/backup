@@ -23,3 +23,6 @@
 - [Ngày gửi phiếu quyết định ngày nhập hàng](facts/ngay-gui-phieu-quyet-dinh-ngay-nhap-hang.md) - Xếp phiếu nhập theo ngày gửi trong nhóm, kể cả khi ngày trên chứng từ khác.
 - [Ghi nhớ các nhóm Zalo dùng cho việc sau](facts/ghi-nho-96-nhom-zalo-chung.md) - Người dùng muốn Javis ghi nhớ danh sách 96 nhóm Zalo chung để tra cứu khi giao việc liên quan.
 - [Báo phiếu nhập thiếu thông tin vào nhóm Nhập hàng Victory](facts/xu-ly-phieu-nhap-thieu-thong-tin.md) - Khi phiếu nhập thiếu tên nhà cung cấp hoặc số phiếu, gửi chi tiết tình trạng thiếu vào nhóm Nhập hàng Victory để người dùng nắm.
+- [Thứ tự ưu tiên mã hàng trên phiếu nhập](facts/thu-tu-uu-tien-ma-hang-phieu-nhap.md) - Chọn mã KiotViet khi tên và thuộc tính khớp; nếu không, dùng mã nhà cung cấp, rồi mới tạo mã HH.AI.
+- [Đối chiếu từng dòng phiếu nhập trước khi gửi](facts/doi-chieu-tung-dong-phieu-nhap-truoc-khi-gui.md) - Rà từng mặt hàng và đơn giá với phiếu gốc, để trống giá nếu phiếu không ghi, rồi kiểm tra file trước khi gửi.
+- [Báo cáo tổng tiền phiếu nhập theo nhà cung cấp](facts/bao-cao-tong-tien-phieu-nhap-theo-nha-cung-cap.md) - Khi báo cáo và gửi gói file nén vào nhóm Nhập hàng Victory, liệt kê từng nhà cung cấp trong ngày, số tiền từng bên và tổng cộng trong ngày.

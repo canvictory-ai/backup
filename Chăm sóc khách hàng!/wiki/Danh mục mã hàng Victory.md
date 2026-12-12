@@ -16,10 +16,10 @@ Bản nguồn nguyên trạng được lưu tại [[Danh sách sản phẩm và 
 
 ## Quy tắc đối chiếu
 
-1. Tìm ứng viên trong toàn bộ master, không chỉ tìm tên trùng nguyên văn. So mã hàng/barcode trước, sau đó hãng, model cốt lõi, các mã model nêu trong tên, thông số phân biệt, đơn vị/thuộc tính, tên gọi và mã nhà cung cấp. Chuẩn hóa hoa/thường, dấu, dấu câu, dấu gạch và khoảng trắng; không bỏ qua khác biệt model hay thông số quan trọng. [[Quy tắc đối chiếu mã hàng phiếu nhập]]
-2. Nếu mã/barcode trùng, hoặc hãng và model cốt lõi trùng và phần khác chỉ là cách viết/tên tương thích bổ sung, dùng mã và tên canonical của công ty. Chủ xác nhận vỏ Xigmatek XA20/XG20 và cách ghi XA20/XG20/XA22 là cùng mặt hàng, dùng SP002286. [[Quy tắc đối chiếu mã hàng phiếu nhập]]
-3. Không gộp khác biệt thực chất như model/generation, dung lượng, kích thước, kết nối, chuẩn, phiên bản, khu vực hoặc thuộc tính. Nếu có nhiều ứng viên hoặc khác biệt chưa rõ, hỏi chủ trước khi cấp mã mới. [[Quy tắc đối chiếu mã hàng phiếu nhập]]
-4. Trước khi kết luận không khớp, đối chiếu danh mục KiotViet mới nhất đã đồng bộ vào master qua kết nối API. Nếu API chưa đọc đủ dữ liệu hoặc bị lỗi, không coi mặt hàng là chắc chắn chưa có; để chờ xác minh. Khi đã xác nhận chưa có, giữ mã/tên nhà cung cấp; nếu phiếu không có mã, cấp mã duy nhất theo dạng HH.AI.<số tăng dần> và thêm hàng vào bản làm việc. [[Quy tắc đối chiếu mã hàng phiếu nhập]] Với mặt hàng đèn scan Canon 221/241/241D, các tên gần nhau như “Đèn máy Scan 241”, “Đèn Scan máy in Canon 221/241” và “Đèn Scan 241D” được xem là cùng mặt hàng; dùng mã công ty SP003318 làm mã chuẩn, không tạo mã mới cho khác biệt tên/model ghi thiếu hậu tố.
+1. Đồng bộ và tra danh mục KiotViet mới nhất trước khi chọn mã. So tên sản phẩm sau khi chuẩn hóa hoa/thường, dấu và dấu câu; chỉ dùng mã, tên và đơn vị KiotViet khi tên khớp và model/thuộc tính phân biệt cũng phù hợp. Không bỏ qua khác biệt thực chất như model/generation, dung lượng, kích thước, kết nối, chuẩn, phiên bản hoặc khu vực. Nếu API lỗi hoặc không đọc đủ dữ liệu, để chờ xác minh. [[Quy tắc đối chiếu mã hàng phiếu nhập]]
+2. Nếu không có sản phẩm tên khớp trong KiotViet, dùng mã, tên và đơn vị ghi trên phiếu nhà cung cấp. Không thay mã nhà cung cấp chỉ vì có một tên tương tự trong KiotViet, trừ các trường hợp tên đồng nghĩa/biến thể chủ đã xác nhận là cùng mặt hàng. [[Quy tắc đối chiếu mã hàng phiếu nhập]]
+3. Nếu phiếu không có mã nhà cung cấp thì mới cấp mã nội bộ duy nhất dạng HH.AI.<số tăng dần>, sau khi xác nhận KiotViet không có tên sản phẩm khớp. Nếu phiếu có mã thì giữ mã đó khi không có tên khớp trong KiotViet. [[Quy tắc đối chiếu mã hàng phiếu nhập]]
+4. Các trường hợp chủ đã xác nhận cùng mặt hàng: vỏ Xigmatek XA20/XG20/XA22 dùng mã SP002286; đèn scan Canon 221/241/241D, gồm “Đèn máy Scan 241”, dùng mã SP003318.
 
 ## Mã AI đã cấp
 

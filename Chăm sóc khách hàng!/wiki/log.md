@@ -89,3 +89,11 @@ Rà Wiki và báo cáo Zebra ngày 2026-12-07; tập trung đúng phần còn th
 
 Rà catalog và các lượt nghiên cứu gần nhất, chọn hai chủ đề chưa có trong catalog: trạng thái đèn/kết nối Google Nest Wifi và dấu hiệu khởi động macOS. Đối chiếu 15 mục Nest Wifi theo đời router/point và 15 mục Mac theo tài liệu Google/Apple chính hãng; phân biệt Nest Wifi Pro, Nest Wifi, Google Wifi, Apple silicon và Intel. Tạo hai trang nguồn và báo cáo 30 mục, cập nhật wiki/index.md. Xác minh theo tài liệu hãng, chưa thử thiết bị thực; ghi rõ bước có rủi ro dữ liệu/firmware cần model và backup trước khi hướng dẫn.
 
+## [2026-12-12] ingest | tự học từ chat
+
+Đã tạo:
+- [[Đối chiếu và báo cáo phiếu nhập nhà cung cấp]]
+
+## [2026-12-12] ingest | Nghiên cứu 30 mục Synology DSM/NAS
+
+Rà Wiki và lượt nghiên cứu ngày 06/12: đã có hướng dẫn NAS và nhóm lỗi cơ bản, bổ sung phần vận hành DSM 7 series còn thiếu theo tài liệu Synology Knowledge Center. Chắt lọc 30 mục lưu trữ/pool, system partition, SMART/scrubbing, Hyper Backup, SMB/LAN, đăng nhập và bảo mật; cập nhật trang nguồn Synology, tạo báo cáo riêng và wiki/index.md. Độ xác minh cao theo tài liệu hãng, chưa thử NAS thực tế; còn thiếu phân biệt theo model DS, phiên bản DSM cụ thể, danh sách ổ tương thích và từng loại đích backup.

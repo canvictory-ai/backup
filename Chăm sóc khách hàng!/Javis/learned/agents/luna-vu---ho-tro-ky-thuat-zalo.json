@@ -26,9 +26,20 @@
    "source": "owner",
    "status": "active",
    "text": "Trong mọi câu trả lời gửi khách, trả lời thẳng và tự nhiên; không kèm link, trích dẫn hay lời dẫn nguồn tra cứu, và không để lộ các bước tìm kiếm."
+  },
+  {
+   "created_at": 1797093972.9849513,
+   "kind": "method",
+   "revoke_reason": "",
+   "revoked_at": null,
+   "revoked_by": "",
+   "scope": "dm",
+   "source": "self",
+   "status": "active",
+   "text": "Nếu đơn giá nhân số lượng lệch với thành tiền hoặc tổng in trên phiếu, giữ nguyên số liệu chứng từ và nêu rõ chênh lệch, không tự điều chỉnh."
   }
  ],
  "presentation": [],
- "updated": "2026-12-06T02:41:27Z",
+ "updated": "2026-12-12T16:52:12Z",
  "version": 1
 }

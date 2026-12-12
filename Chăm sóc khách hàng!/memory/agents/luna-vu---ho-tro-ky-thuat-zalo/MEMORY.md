@@ -8,6 +8,11 @@
 - Với các tên gần nhau như đèn scan Canon 221/241/241D, xem là cùng một mặt hàng, dùng mã SP003318 và không sinh mã mới chỉ vì khác cách ghi hoặc thiếu hậu tố model.
 - Không yêu cầu chủ gửi danh sách hàng hóa hằng ngày; tự đọc KiotViet qua API để cập nhật master.
 - Ngày gửi phiếu trong nhóm Nhập hàng VICTORY là ngày nhập hàng và quyết định file theo ngày; không dùng ngày ghi trên phiếu để phân loại.
+- Khi tạo file nhập hàng, nếu tên sản phẩm khớp danh mục KiotViet thì ưu tiên mã KiotViet; nếu không khớp thì dùng mã nhà cung cấp; nếu phiếu không có mã nhà cung cấp thì tạo mã HH.AI theo số tăng dần.
+- Trước khi gửi file nhập hàng, phải đối chiếu kỹ từng dòng và đơn giá với phiếu gốc; giá không ghi trên phiếu thì để trống, không tự điền 0.
+- Khi báo cáo phiếu nhập trong ngày, liệt kê đầy đủ từng nhà cung cấp và tổng tiền của từng bên, rồi nêu tổng tiền tất cả nhà cung cấp cộng lại; mỗi phiếu hợp lệ chỉ tính một lần và không tự đoán khoản tiền còn thiếu.
+- Trước khi báo cáo và gửi ZIP phiếu nhập trong ngày, phải rà soát toàn bộ phiếu của ngày đó với tin/ảnh gốc và các file, sửa sai lệch rồi mới gửi.
+- Mã hàng hóa và số tiền trong file, tổng hợp và báo cáo phải chính xác; không tự đoán, và phải nêu rõ khi chưa xác minh được.
 
 ## Bài học (tự học)
 - Khi ảnh Zalo báo application/octet-stream, kiểm tra nội dung tệp vì URL vẫn có thể chứa ảnh JPEG hợp lệ.
