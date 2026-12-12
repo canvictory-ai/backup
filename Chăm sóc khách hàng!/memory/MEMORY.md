@@ -21,3 +21,4 @@
 - [Đèn Scan Canon 221/241 dùng mã chuẩn SP003318](facts/den-scan-canon-221-241-dung-ma-chuan-sp003318.md) - Xem các tên Đèn máy Scan 241, Đèn Scan máy in Canon 221/241 và Đèn Scan 241D là cùng mặt hàng.
 - [KiotViet đã kết nối với Javis](facts/kiotviet-da-ket-noi-voi-javis.md) - Phần mềm quản lý bán hàng KiotViet của công ty đã kết nối thành công với Javis.
 - [Ngày gửi phiếu quyết định ngày nhập hàng](facts/ngay-gui-phieu-quyet-dinh-ngay-nhap-hang.md) - Xếp phiếu nhập theo ngày gửi trong nhóm, kể cả khi ngày trên chứng từ khác.
+- [Ghi nhớ các nhóm Zalo dùng cho việc sau](facts/ghi-nho-96-nhom-zalo-chung.md) - Người dùng muốn Javis ghi nhớ danh sách 96 nhóm Zalo chung để tra cứu khi giao việc liên quan.

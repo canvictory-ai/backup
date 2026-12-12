@@ -997,3 +997,13 @@ Tạo [[Mã hộp mực thay thế cho 100 model máy in laser]] với 100 model
 - Tạo [Báo giá VIC-142-2026](../bao-gia/bao-gia-TRUONG-TIEU-HOC-DONG-A-VIC-142-2026.html), [Hợp đồng HĐKT/2026-22/VIC-DOA](../hop-dong/Hop%20dong%20kinh%20te%20HĐKT-2026-22-VIC-DOA%20Truong%20Tieu%20Hoc%20Dong%20A.docx) và [Biên bản BBBGNT/2026-69/VIC-DOA](../bien-ban/Bien%20ban%20ban%20giao%20BBBGNT%202026-69%20VIC-DOA%20Truong%20Tieu%20Hoc%20Dong%20A.docx).
 - 6 dòng theo ảnh; cộng tiền hàng 19.025.000 đồng, GTGT 8% là 1.522.000 đồng, tổng 20.547.000 đồng.
 - Biên bản để trống ngày; hợp đồng và báo giá ngày 11/12/2026.
+
+## [2026-12-12] hồ sơ | Báo giá dịch vụ Trường Tiểu học Đông A
+
+- Tạo [Báo giá VIC-146-2026](../bao-gia/bao-gia-TRUONG-TIEU-HOC-DONG-A-VIC-146-2026.html), một dòng trọn gói theo tổng giá người dùng cung cấp.
+- Tiền hàng 21.060.000 đồng, VAT 8% là 1.684.800 đồng, tổng cộng 22.744.800 đồng.
+
+## [2026-12-12] hồ sơ | Hợp đồng Đông A và chứng từ báo giá 135
+
+- Tạo [Hợp đồng HĐKT/2026-23/VIC-DOA](../hop-dong/Hop%20dong%20kinh%20te%20HĐKT-2026-23-VIC-DOA%20Truong%20Tieu%20Hoc%20Dong%20A.docx) và [Biên bản BBBGNT/2026-70/VIC-DOA](../bien-ban/Bien%20ban%20ban%20giao%20BBBGNT%202026-70%20VIC-DOA%20Truong%20Tieu%20Hoc%20Dong%20A%20dich%20vu.docx) theo báo giá VIC-146-2026. Tổng giá trị hợp đồng 22.744.800 đồng; ngày biên bản để trống.
+- Theo yêu cầu tiếp nối, tạo [Biên bản BBBGNT/2026-71/VIC-VGL](../bien-ban/Bien%20ban%20ban%20giao%20BBBGNT%202026-71%20VIC-VGL%20Viet%20Glory%20SSD%20240GB.docx) và [Giấy đề nghị thanh toán DNTT/2026-02/VIC-VGL](../thanh-toan/Giay%20de%20nghi%20thanh%20toan%20DNTT-2026-02%20VIC-VGL%20Viet%20Glory%20bao%20gia%20VIC-135.docx) theo báo giá VIC-135-2026. Báo giá ghi 1 ổ cứng Kingmax SSD 2.5-inch SATA III 240GB, tổng thanh toán 1.350.000 đồng đã gồm VAT 8%.

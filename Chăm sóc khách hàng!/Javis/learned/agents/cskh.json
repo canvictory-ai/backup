@@ -1,0 +1,23 @@
+{
+ "agent": {
+  "slug": "cskh"
+ },
+ "judge": {},
+ "kind": "agent",
+ "lessons": [
+  {
+   "created_at": 1797032314.835798,
+   "kind": "method",
+   "revoke_reason": "",
+   "revoked_at": null,
+   "revoked_by": "",
+   "scope": "*",
+   "source": "owner",
+   "status": "active",
+   "text": "Danh sách nhóm Zalo đã rà ngày 2026-12-11: tìm theo các chữ cái a-p cho ra 96 tên duy nhất, khớp số chủ cung cấp. Tên nhóm gồm: 3S - Công Ty VIC; A KHẢI CỔ LỄ - VICTORY; A Trứ Laptop - VICTORY; AN AN - VICTORY; ATP - VICTORY; BBT & VIC; BH NETIT - VICTORY; BÁCH KHOA GT-VICTORY; BÁCH NAM - VICTORY; B"
+  }
+ ],
+ "presentation": [],
+ "updated": "2026-12-11T23:42:07Z",
+ "version": 1
+}
