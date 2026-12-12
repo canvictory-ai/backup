@@ -1007,3 +1007,8 @@ Tạo [[Mã hộp mực thay thế cho 100 model máy in laser]] với 100 model
 
 - Tạo [Hợp đồng HĐKT/2026-23/VIC-DOA](../hop-dong/Hop%20dong%20kinh%20te%20HĐKT-2026-23-VIC-DOA%20Truong%20Tieu%20Hoc%20Dong%20A.docx) và [Biên bản BBBGNT/2026-70/VIC-DOA](../bien-ban/Bien%20ban%20ban%20giao%20BBBGNT%202026-70%20VIC-DOA%20Truong%20Tieu%20Hoc%20Dong%20A%20dich%20vu.docx) theo báo giá VIC-146-2026. Tổng giá trị hợp đồng 22.744.800 đồng; ngày biên bản để trống.
 - Theo yêu cầu tiếp nối, tạo [Biên bản BBBGNT/2026-71/VIC-VGL](../bien-ban/Bien%20ban%20ban%20giao%20BBBGNT%202026-71%20VIC-VGL%20Viet%20Glory%20SSD%20240GB.docx) và [Giấy đề nghị thanh toán DNTT/2026-02/VIC-VGL](../thanh-toan/Giay%20de%20nghi%20thanh%20toan%20DNTT-2026-02%20VIC-VGL%20Viet%20Glory%20bao%20gia%20VIC-135.docx) theo báo giá VIC-135-2026. Báo giá ghi 1 ổ cứng Kingmax SSD 2.5-inch SATA III 240GB, tổng thanh toán 1.350.000 đồng đã gồm VAT 8%.
+
+## [2026-12-12] hồ sơ | Bàn giao Hải Phượng theo danh sách PO tháng 11
+
+- Tạo hai biên bản riêng theo hai số PO trong bảng: [BBBGNT/2026-72/VIC-HPV, PO 63015003](../bien-ban/Bien%20ban%20ban%20giao%20BBBGNT%202026-72%20VIC-HPV%20Hai%20Phuong%20VN%20PO%2063015003.docx) gồm 3 mặt hàng và [BBBGNT/2026-73/VIC-HPV, PO 63014992](../bien-ban/Bien%20ban%20ban%20giao%20BBBGNT%202026-73%20VIC-HPV%20Hai%20Phuong%20VN%20PO%2063014992.docx) gồm 1 mặt hàng.
+- Lấy khách hàng, mã số thuế, địa chỉ, đại diện, mặt hàng và số lượng từ bảng PO. Ngày lập biên bản để trống; đơn vị tính chưa ghi trong bảng nên để `...`.
