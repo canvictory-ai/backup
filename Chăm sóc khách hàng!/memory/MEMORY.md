@@ -22,3 +22,4 @@
 - [KiotViet đã kết nối với Javis](facts/kiotviet-da-ket-noi-voi-javis.md) - Phần mềm quản lý bán hàng KiotViet của công ty đã kết nối thành công với Javis.
 - [Ngày gửi phiếu quyết định ngày nhập hàng](facts/ngay-gui-phieu-quyet-dinh-ngay-nhap-hang.md) - Xếp phiếu nhập theo ngày gửi trong nhóm, kể cả khi ngày trên chứng từ khác.
 - [Ghi nhớ các nhóm Zalo dùng cho việc sau](facts/ghi-nho-96-nhom-zalo-chung.md) - Người dùng muốn Javis ghi nhớ danh sách 96 nhóm Zalo chung để tra cứu khi giao việc liên quan.
+- [Báo phiếu nhập thiếu thông tin vào nhóm Nhập hàng Victory](facts/xu-ly-phieu-nhap-thieu-thong-tin.md) - Khi phiếu nhập thiếu tên nhà cung cấp hoặc số phiếu, gửi chi tiết tình trạng thiếu vào nhóm Nhập hàng Victory để người dùng nắm.

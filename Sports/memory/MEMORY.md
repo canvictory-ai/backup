@@ -16,3 +16,4 @@
 - [Tỷ số Nhật – Thành và Tiệp – Việt ngày 11/12/2026](facts/ty-so-nhat-thanh-tiep-viet-2026-12-11.md) - Ngày 11/12/2026, Tiệp – Việt thắng Nhật – Thành 25–18.
 - [Đính chính tỷ số Xuân – Cẩn và Nhất – Trưởng ngày 11/12/2026](facts/ty-so-xuan-can-nhat-truong-2026-12-11-dinh-chinh.md) - Tỷ số được ghi lại là Nhất – Trưởng thắng Xuân – Cẩn 25–22.
 - [Tỷ số Thành – Tiệp và Nhật – Linh ngày 11/12/2026](facts/ty-so-thanh-tiep-nhat-linh-2026-12-11.md) - Ngày 11/12/2026, Thành – Tiệp thắng Nhật – Linh 25–20.
+- [Xuân – Cẩn thua Thành – Nhất ngày 12/12/2026](facts/tran-xuan-can-thanh-nhat-2026-12-12.md) - Ngày 12/12/2026, Thành – Nhất thắng Xuân – Cẩn; chưa có tỷ số.
