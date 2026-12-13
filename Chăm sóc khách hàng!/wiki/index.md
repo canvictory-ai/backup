@@ -733,6 +733,10 @@
 - [[Zebra ZT411-ZT421 - 30 RFID và cutter linerless]]: Tra cứu lỗi, hướng dẫn hoặc nguồn tham khảo theo thiết bị.
 - [[Zebra ZT411-ZT421 - 30 lỗi và cách chẩn đoán]]: Tra cứu lỗi, hướng dẫn hoặc nguồn tham khảo theo thiết bị.
 
+- [[Eaton 5E Gen 2 - 30 dấu hiệu và thao tác]]: UPS Eaton 5E Gen 2, trạng thái cảnh báo và hướng xử lý theo manual.
+- [[Nghiên cứu thiết bị công nghệ - 30 mục Eaton 5E UPS - 2026-12-13]]: Báo cáo 30 mục đã rà theo model.
+- [[Nguồn Eaton 5E Gen 2 - Advanced User Guide]]: Tài liệu chính hãng Eaton cho Eaton 5E Gen 2.
+
 ## Thông tin và vận hành
 
 - [[Báo giá bán buôn - chờ duyệt]]

@@ -109,3 +109,7 @@ Cập nhật quy trình nhập hàng: nhận mọi phiếu theo ngày gửi kể
 
 Chuyển workbook người dùng gửi thành source Markdown với 275 dòng nhà cung cấp và các trường mã, tên, địa chỉ, mã số thuế, điện thoại. Tạo trang tra cứu nhà cung cấp, cập nhật wiki index, checkpoint và quy trình lịch 18:30 để đối chiếu theo địa chỉ/mã số thuế; không tự đoán tên khi không có dữ liệu nhận diện. [[Danh sách nhà cung cấp Victory]] [[Danh sách nhà cung cấp KiotViet]]
 
+## [2026-12-13] ingest | Nghiên cứu 30 mục Eaton 5E Gen 2 UPS
+
+Rà Wiki: UPS đã có hướng dẫn tổng quát và nhóm APC, chưa có lượt riêng Eaton 5E Gen 2. Đối chiếu 30 trạng thái, cảnh báo, thao tác vận hành/lắp đặt/nghiệm thu theo Advanced User Guide Eaton; tạo nguồn chính hãng, trang model và báo cáo nghiên cứu, cập nhật wiki/index.md. Xác minh cao theo manual đúng phạm vi model ghi rõ, chưa thử UPS thực tế. Bảng lỗi có điểm gộp quá tải/lỗi pin; để lại xác minh theo LCD/model trước kết luận. Chuyển lượt sau sang camera/đầu ghi hoặc model máy tính còn mỏng.
+
