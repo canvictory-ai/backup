@@ -28,3 +28,4 @@
 - [Báo cáo tổng tiền phiếu nhập theo nhà cung cấp](facts/bao-cao-tong-tien-phieu-nhap-theo-nha-cung-cap.md) - Khi báo cáo và gửi gói file nén vào nhóm Nhập hàng Victory, liệt kê từng nhà cung cấp trong ngày, số tiền từng bên và tổng cộng trong ngày.
 - [Đơn giá nhập kho phải gồm thuế GTGT](facts/gia-nhap-kho-hoa-don-gom-vat.md) - Khi hóa đơn tách đơn giá và thuế GTGT, đơn giá nhập kho phải cộng phần thuế tương ứng.
 - [Nguyên tắc rà soát hóa đơn GTGT đầu ra](facts/nguyen-tac-ra-soat-hoa-don-gtgt-dau-ra.md) - Hóa đơn GTGT đầu ra cần được kế toán kiểm tra trước khi phát hành.
+- [Đơn hàng trên KiotViet, hóa đơn trên MISA meInvoice](facts/don-hang-kiotviet-hoa-don-misa-meinvoice.md) - Đơn hàng chủ yếu được quản lý trên KiotViet, còn hóa đơn được xuất trên MISA meInvoice.

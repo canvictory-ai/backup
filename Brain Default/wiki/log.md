@@ -1012,3 +1012,7 @@ Tạo [[Mã hộp mực thay thế cho 100 model máy in laser]] với 100 model
 
 - Tạo hai biên bản riêng theo hai số PO trong bảng: [BBBGNT/2026-72/VIC-HPV, PO 63015003](../bien-ban/Bien%20ban%20ban%20giao%20BBBGNT%202026-72%20VIC-HPV%20Hai%20Phuong%20VN%20PO%2063015003.docx) gồm 3 mặt hàng và [BBBGNT/2026-73/VIC-HPV, PO 63014992](../bien-ban/Bien%20ban%20ban%20giao%20BBBGNT%202026-73%20VIC-HPV%20Hai%20Phuong%20VN%20PO%2063014992.docx) gồm 1 mặt hàng.
 - Lấy khách hàng, mã số thuế, địa chỉ, đại diện, mặt hàng và số lượng từ bảng PO. Ngày lập biên bản để trống; đơn vị tính chưa ghi trong bảng nên để `...`.
+
+## [2026-12-13] sổ hợp đồng | Bổ sung hai hợp đồng Đông A
+
+- Bổ sung HĐKT/2026-22/VIC-DOA và HĐKT/2026-23/VIC-DOA vào [sổ chi tiết hợp đồng](../hop-dong/So%20theo%20doi%20hop%20dong%20Victory.xlsx). Sau cập nhật, sổ có 29 hợp đồng: 24 HĐKT, 4 HĐNT và 1 HĐBT.
