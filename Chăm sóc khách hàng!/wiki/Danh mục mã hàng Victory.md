@@ -38,6 +38,9 @@ Mặt hàng mới chưa có mã trong danh mục gốc đã được thêm vào 
 - Master tích lũy, giữ danh mục qua nhiều ngày: `attachments/nhap-hang-victory/DanhSachSanPham_Kiotviet_master.xlsx`. Lịch 18:30 đọc trực tiếp danh sách hàng hóa qua kết nối KiotViet API, đồng bộ mã, tên, mã vạch và đơn vị mới/cập nhật vào master; chủ không cần gửi file danh sách hàng hóa hàng ngày. Không xóa dữ liệu cũ chỉ vì API không trả về trong một truy vấn.
 - `attachments/nhap-hang-victory/MauFileSanPham.xlsx` là mẫu cấu trúc và mặc định: Loại hàng = Hàng hóa, Nhóm hàng(3 Cấp) = Vật tư, Giá bán = 0, Tồn kho = 0. Các cột sản phẩm cần điền gồm Mã hàng, Tên hàng, ĐVT; các cột khác để trống.
 - Mỗi ngày tạo file đầu ra riêng chỉ chứa dữ liệu phát sinh trong ngày gửi phiếu. Ngày gửi tin phiếu trong nhóm Zalo quyết định ngày nhập hàng và ngày của file; không dùng ngày ghi trên chứng từ. Nếu xử lý muộn, vẫn phân phiếu theo ngày tin được gửi. Mỗi nhà cung cấp có file riêng; file danh sách sản phẩm ngày đó chỉ gồm sản phẩm mới từ các phiếu gửi trong ngày ấy và chưa có trong KiotViet/master trước khi xử lý. Không đưa phiếu, dòng hàng hoặc sản phẩm từ ngày khác vào file của ngày đó.
+
+- Mọi phiếu gửi vào nhóm đều được nhập theo ngày gửi, kể cả hóa đơn chưa phát hành hoặc hàng chưa giao. Dùng địa chỉ hoặc mã số thuế để tự gán nhà cung cấp khi khớp; nếu không có thông tin nhận diện thì tạo file riêng tên NCC1, NCC2... theo thứ tự phát hiện. Thiếu số hóa đơn không phải lý do loại phiếu nếu người dùng xác nhận có thể xử lý thiếu số. [[Đối chiếu và báo cáo phiếu nhập nhà cung cấp]]
+- Giá nhập gồm VAT khi chứng từ tách thuế; trước khi gửi phải soát từng dòng và đối chiếu tổng tiền. [[Đối chiếu và báo cáo phiếu nhập nhà cung cấp]]
 - Các file đầu ra trong ngày được gom thành `NhapHang_Victory_YYYY-MM-DD.zip` nếu có phiếu mới hợp lệ. Ngày không có phiếu mới thì không tạo ZIP và không gửi file.
 - Các file phiếu theo nhà cung cấp và các ZIP theo ngày nằm trong `attachments/nhap-hang-victory/`.
 

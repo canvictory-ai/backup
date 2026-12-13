@@ -29,3 +29,6 @@
 - [Đơn giá nhập kho phải gồm thuế GTGT](facts/gia-nhap-kho-hoa-don-gom-vat.md) - Khi hóa đơn tách đơn giá và thuế GTGT, đơn giá nhập kho phải cộng phần thuế tương ứng.
 - [Nguyên tắc rà soát hóa đơn GTGT đầu ra](facts/nguyen-tac-ra-soat-hoa-don-gtgt-dau-ra.md) - Hóa đơn GTGT đầu ra cần được kế toán kiểm tra trước khi phát hành.
 - [Đơn hàng trên KiotViet, hóa đơn trên MISA meInvoice](facts/don-hang-kiotviet-hoa-don-misa-meinvoice.md) - Đơn hàng chủ yếu được quản lý trên KiotViet, còn hóa đơn được xuất trên MISA meInvoice.
+- [Hàng đã nhập vẫn tổng hợp khi hóa đơn chưa phát hành](facts/hoa-don-chua-phat-hanh-van-tong-hop-nhap-kho.md) - Mặc định đưa hàng đã nhập kho vào file tổng hợp gửi nhóm, kể cả khi hóa đơn chưa phát hành.
+- [Phiếu Minh Tâm không bắt buộc có số hóa đơn](facts/minh-tam-khong-can-so-hoa-don.md) - Có thể tổng hợp phiếu của Minh Tâm dù thiếu số hóa đơn.
+- [CD850 và LCD850 là cùng một mặt hàng](facts/cd850-va-lcd850-cung-mat-hang.md) - Đối chiếu CD850 với mặt hàng KiotViet LCD850, mã SP019074.

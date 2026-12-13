@@ -739,6 +739,7 @@
 - [[Diễn đạt mức độ chắc chắn khi chẩn đoán từ xa]]
 - [[Phạm vi công việc của bot Luna trên Zalo]]
 - [[Danh mục mã hàng Victory]]
+- [[Danh sách nhà cung cấp Victory]]: Danh sách và quy tắc đối chiếu nhà cung cấp.
 - [[Cong Ty Co Phan Giai Phap Cong Nghe va Truyen Thong Victory Viet Nam]]
 - [[Công ty Cổ phần Giải pháp công nghệ và Truyền thông Victory Việt Nam]]
 

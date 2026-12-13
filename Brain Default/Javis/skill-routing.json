@@ -14,12 +14,12 @@
   },
   "security-audit": {
    "learned": [],
-   "shown": 6,
+   "shown": 7,
    "used": 0
   },
   "lap-bao-gia-victory": {
    "learned": [],
-   "shown": 4,
+   "shown": 5,
    "used": 0
   },
   "query-wiki": {
@@ -29,7 +29,7 @@
   },
   "notes": {
    "learned": [],
-   "shown": 5,
+   "shown": 6,
    "used": 0
   },
   "html-to-webcake": {
@@ -49,7 +49,7 @@
   },
   "soan-thao-ho-so-victory": {
    "learned": [],
-   "shown": 1,
+   "shown": 2,
    "used": 0
   }
  }

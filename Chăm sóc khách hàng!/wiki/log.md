@@ -102,3 +102,10 @@ Rà Wiki và lượt nghiên cứu ngày 06/12: đã có hướng dẫn NAS và 
 
 Đã tạo:
 - [[Tính đơn giá nhập kho khi hóa đơn tách thuế GTGT]]
+## [2026-12-13] update | Bổ sung quy tắc chứng từ nhập hàng
+
+Cập nhật quy trình nhập hàng: nhận mọi phiếu theo ngày gửi kể cả hóa đơn chưa phát hành/chưa giao; nhận diện nhà cung cấp bằng địa chỉ hoặc mã số thuế; nếu không có dữ liệu nhận diện thì dùng tên file NCC1, NCC2...; không yêu cầu số hóa đơn khi chủ đã xác nhận không cần; giá nhập bao gồm VAT và phải rà từng dòng/tổng tiền trước khi báo cáo. Đồng bộ quy tắc vào checkpoint của lịch theo dõi. [[Đối chiếu và báo cáo phiếu nhập nhà cung cấp]]
+## [2026-12-13] ingest | Danh sách nhà cung cấp KiotViet
+
+Chuyển workbook người dùng gửi thành source Markdown với 275 dòng nhà cung cấp và các trường mã, tên, địa chỉ, mã số thuế, điện thoại. Tạo trang tra cứu nhà cung cấp, cập nhật wiki index, checkpoint và quy trình lịch 18:30 để đối chiếu theo địa chỉ/mã số thuế; không tự đoán tên khi không có dữ liệu nhận diện. [[Danh sách nhà cung cấp Victory]] [[Danh sách nhà cung cấp KiotViet]]
+

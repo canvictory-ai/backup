@@ -17,3 +17,5 @@
 - [Đính chính tỷ số Xuân – Cẩn và Nhất – Trưởng ngày 11/12/2026](facts/ty-so-xuan-can-nhat-truong-2026-12-11-dinh-chinh.md) - Tỷ số được ghi lại là Nhất – Trưởng thắng Xuân – Cẩn 25–22.
 - [Tỷ số Thành – Tiệp và Nhật – Linh ngày 11/12/2026](facts/ty-so-thanh-tiep-nhat-linh-2026-12-11.md) - Ngày 11/12/2026, Thành – Tiệp thắng Nhật – Linh 25–20.
 - [Xuân – Cẩn thua Thành – Nhất ngày 12/12/2026](facts/tran-xuan-can-thanh-nhat-2026-12-12.md) - Ngày 12/12/2026, Thành – Nhất thắng Xuân – Cẩn; chưa có tỷ số.
+- [Quy ước ghi kết quả cầu lông có hoặc không có tỷ số](facts/quy-uoc-ghi-ket-qua-cau-long-co-khong-co-ty-so.md) - Trận có tỷ số thì ghi tỷ số; trận không có tỷ số thì chỉ ghi thắng hoặc thua.
+- [Tỷ số Cẩn – Tuấn Lan và Nhất – Việt ngày 13/12/2026](facts/ty-so-can-tuan-lan-nhat-viet-2026-12-13.md) - Ngày 13/12/2026, Cẩn – Tuấn Lan thắng Nhất – Việt 25–21.
