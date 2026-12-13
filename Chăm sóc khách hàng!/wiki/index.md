@@ -741,3 +741,6 @@
 - [[Danh mục mã hàng Victory]]
 - [[Cong Ty Co Phan Giai Phap Cong Nghe va Truyen Thong Victory Viet Nam]]
 - [[Công ty Cổ phần Giải pháp công nghệ và Truyền thông Victory Việt Nam]]
+
+## Tự học
+- [[Tính đơn giá nhập kho khi hóa đơn tách thuế GTGT]] - Khi hóa đơn tách đơn giá trước thuế và thuế GTGT, đơn giá ghi trên phiếu nhập kh

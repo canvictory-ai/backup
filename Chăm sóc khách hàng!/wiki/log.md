@@ -97,3 +97,8 @@ Rà catalog và các lượt nghiên cứu gần nhất, chọn hai chủ đề 
 ## [2026-12-12] ingest | Nghiên cứu 30 mục Synology DSM/NAS
 
 Rà Wiki và lượt nghiên cứu ngày 06/12: đã có hướng dẫn NAS và nhóm lỗi cơ bản, bổ sung phần vận hành DSM 7 series còn thiếu theo tài liệu Synology Knowledge Center. Chắt lọc 30 mục lưu trữ/pool, system partition, SMART/scrubbing, Hyper Backup, SMB/LAN, đăng nhập và bảo mật; cập nhật trang nguồn Synology, tạo báo cáo riêng và wiki/index.md. Độ xác minh cao theo tài liệu hãng, chưa thử NAS thực tế; còn thiếu phân biệt theo model DS, phiên bản DSM cụ thể, danh sách ổ tương thích và từng loại đích backup.
+
+## [2026-12-13] ingest | tự học từ chat
+
+Đã tạo:
+- [[Tính đơn giá nhập kho khi hóa đơn tách thuế GTGT]]

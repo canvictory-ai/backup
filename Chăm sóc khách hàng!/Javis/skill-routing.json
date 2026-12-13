@@ -3,7 +3,7 @@
  "skills": {
   "lint-wiki": {
    "learned": [],
-   "shown": 4,
+   "shown": 5,
    "used": 0
   },
   "security-audit": {
@@ -22,6 +22,11 @@
    "used": 0
   },
   "notes": {
+   "learned": [],
+   "shown": 2,
+   "used": 0
+  },
+  "html-to-webcake": {
    "learned": [],
    "shown": 1,
    "used": 0

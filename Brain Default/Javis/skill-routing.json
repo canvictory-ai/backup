@@ -29,7 +29,7 @@
   },
   "notes": {
    "learned": [],
-   "shown": 3,
+   "shown": 5,
    "used": 0
   },
   "html-to-webcake": {
@@ -39,10 +39,15 @@
   },
   "lint-wiki": {
    "learned": [],
-   "shown": 5,
+   "shown": 6,
    "used": 0
   },
   "ingest-source": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "soan-thao-ho-so-victory": {
    "learned": [],
    "shown": 1,
    "used": 0
