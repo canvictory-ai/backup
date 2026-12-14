@@ -3,7 +3,7 @@ type: preference
 provenance: user
 origin: javis-learned
 created: 2026-11-13
-updated: 2026-11-13
-source: chat 2026-11-13 (8296a024)
+updated: 2026-12-14
+source: chat 2026-12-14
 ---
-Khi dùng mẫu biên bản bàn giao, để dòng “Đại diện” của cả bên giao và bên nhận có khoảng trống dài để viết tên người đại diện.
+Trong các biên bản bàn giao, điền sẵn phía Victory: “Đại diện: Ông Vũ Đức Cẩn”, “Chức vụ: Giám đốc”. Phía bên mua điền theo thông tin khách hàng đã có; nếu chưa có, giữ chỗ chấm dài để viết tay. Áp dụng cho tất cả biên bản bàn giao về sau. [[wiki/Mẫu Biên Bản Bàn Giao Nghiệm Thu Hàng Hóa Victory]]

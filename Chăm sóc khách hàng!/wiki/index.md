@@ -744,6 +744,8 @@
 - [[Phạm vi công việc của bot Luna trên Zalo]]
 - [[Danh mục mã hàng Victory]]
 - [[Danh sách nhà cung cấp Victory]]: Danh sách và quy tắc đối chiếu nhà cung cấp.
+- [[Mẫu phiếu trả hàng nhập Victory]]: Mẫu Excel và quy trình tạo file trả hàng nhà cung cấp.
+- [[Hướng dẫn KiotViet tạo phiếu trả hàng nhập]]: Nguồn hãng về import file, giá trả và quy trình trả hàng nhập.
 - [[Cong Ty Co Phan Giai Phap Cong Nghe va Truyen Thong Victory Viet Nam]]
 - [[Công ty Cổ phần Giải pháp công nghệ và Truyền thông Victory Việt Nam]]
 

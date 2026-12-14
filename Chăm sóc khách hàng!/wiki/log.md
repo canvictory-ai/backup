@@ -112,4 +112,13 @@ Chuyển workbook người dùng gửi thành source Markdown với 275 dòng nh
 ## [2026-12-13] ingest | Nghiên cứu 30 mục Eaton 5E Gen 2 UPS
 
 Rà Wiki: UPS đã có hướng dẫn tổng quát và nhóm APC, chưa có lượt riêng Eaton 5E Gen 2. Đối chiếu 30 trạng thái, cảnh báo, thao tác vận hành/lắp đặt/nghiệm thu theo Advanced User Guide Eaton; tạo nguồn chính hãng, trang model và báo cáo nghiên cứu, cập nhật wiki/index.md. Xác minh cao theo manual đúng phạm vi model ghi rõ, chưa thử UPS thực tế. Bảng lỗi có điểm gộp quá tải/lỗi pin; để lại xác minh theo LCD/model trước kết luận. Chuyển lượt sau sang camera/đầu ghi hoặc model máy tính còn mỏng.
+## [2026-12-14] update | Chỉ dùng ảnh và file đính kèm khi đọc phiếu nhập
+
+Theo yêu cầu của người dùng, cập nhật quy trình để chỉ trích xuất dữ liệu từ ảnh/file gửi trong nhóm Nhập hàng VICTORY, bỏ qua tin nhắn trao đổi dạng chữ trong nhóm. Dùng thời điểm gửi tệp làm ngày phân loại; dữ kiện mờ/cắt/thiếu phải đánh dấu chưa xác minh, không suy đoán. Đồng bộ checkpoint cho lịch tự động. [[Đối chiếu và báo cáo phiếu nhập nhà cung cấp]]
+## [2026-12-14] ingest | Mẫu file trả hàng nhập nhà cung cấp
+
+Đã thay workbook do AI tạo bằng mẫu Excel người dùng gửi, giữ nguyên tám cột mẫu; chuyển cấu trúc thành source Markdown và tạo trang hướng dẫn. Cập nhật quy trình cuối ngày: nếu có chứng từ trả hàng trong ảnh/file, tạo workbook riêng theo nhà cung cấp từ mẫu, dùng cùng quy tắc đối chiếu nhà cung cấp/mã hàng/VAT, cập nhật sản phẩm mới vào master và file sản phẩm ngày, báo cáo tiền trả tách khỏi tiền nhập. [[Mẫu phiếu trả hàng nhập Victory]] [[MauFileTraHangNhap]]
+## [2026-12-14] update | Giá trả lại lấy theo ảnh phiếu trong nhóm
+
+Theo yêu cầu của người dùng, cột Giá trả lại trong workbook trả hàng phải theo đúng giá trên ảnh/file phiếu gửi nhóm, không thay bằng giá phiếu nhập gốc. Cột Giá nhập chỉ lấy từ chứng từ trả nếu ghi; nếu thiếu thì tra phiếu nhập gốc khi có. Quy tắc VAT đã thống nhất vẫn áp dụng nếu ảnh tách thuế. Đồng bộ checkpoint. [[Mẫu phiếu trả hàng nhập Victory]]
 

@@ -32,3 +32,6 @@
 - [Hàng đã nhập vẫn tổng hợp khi hóa đơn chưa phát hành](facts/hoa-don-chua-phat-hanh-van-tong-hop-nhap-kho.md) - Mặc định đưa hàng đã nhập kho vào file tổng hợp gửi nhóm, kể cả khi hóa đơn chưa phát hành.
 - [Phiếu Minh Tâm không bắt buộc có số hóa đơn](facts/minh-tam-khong-can-so-hoa-don.md) - Có thể tổng hợp phiếu của Minh Tâm dù thiếu số hóa đơn.
 - [CD850 và LCD850 là cùng một mặt hàng](facts/cd850-va-lcd850-cung-mat-hang.md) - Đối chiếu CD850 với mặt hàng KiotViet LCD850, mã SP019074.
+- [Chỉ dùng ảnh và file trong nhóm nhập hàng](facts/chi-dung-anh-va-file-trong-nhom-nhap-hang.md) - Khi xử lý phiếu từ nhóm nhập hàng, chỉ căn cứ vào ảnh và file đính kèm; không dùng nội dung trao đổi dạng chữ.
+- [Quy trình lập file trả hàng nhà cung cấp](facts/quy-trinh-tra-hang-nha-cung-cap.md) - Phiếu trả hàng dùng mẫu riêng; áp dụng quy tắc đối chiếu hàng hóa và mã hàng như phiếu nhập.
+- [Giá ghi nhận trên phiếu trả hàng](facts/gia-tren-anh-phieu-tra-hang.md) - Giá của phiếu trả hàng lấy theo giá thể hiện trên ảnh phiếu trong nhóm Nhập hàng Victory.

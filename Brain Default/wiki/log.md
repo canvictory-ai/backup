@@ -1028,3 +1028,25 @@ Tạo [[Mã hộp mực thay thế cho 100 model máy in laser]] với 100 model
 - Lập biên bản bàn giao Word theo HĐKT/2026-02/VIC-KHV của Công ty Cổ phần Phát triển Dịch vụ Thương mại Khánh Vy, sử dụng danh sách 8 dòng hàng hóa và số lượng trong hợp đồng theo hóa đơn thay thế 1C26TMS số 00000033. Ngày lập để trống theo quy tắc hiện hành; địa điểm lập theo địa chỉ bên mua trong hợp đồng. [[hop-dong/Hop dong kinh te HĐKT-2026-02-VIC-KHV Khanh Vy hoa don 00000033]] [[bien-ban/Bien ban ban giao BBBGNT 2026-75 VIC-KHV Khanh Vy HD00000033]]
 ## [2026-12-14] update | In đậm tên bên nhận trong mẫu bàn giao
 - Cập nhật mẫu Word biên bản bàn giao: dòng BÊN NHẬN (BÊN MUA) và tên khách hàng in đậm đồng nhất với dòng BÊN GIAO (BÊN BÁN). Đồng bộ định dạng trên biên bản Khánh Vy BBBGNT/2026-75/VIC-KHV và hướng dẫn mẫu. [[bien-ban/Mau bien ban ban giao nghiem thu hang hoa Victory.docx]] [[wiki/Mẫu Biên Bản Bàn Giao Nghiệm Thu Hàng Hóa Victory]] [[bien-ban/Bien ban ban giao BBBGNT 2026-75 VIC-KHV Khanh Vy HD00000033]]
+## [2026-12-14] create | Báo giá VIC-149-2026 - Công ty Đường Mía
+- Lập báo giá cho CÔNG TY TNHH ĐƯỜNG MÍA VIỆT NAM - ĐÀI LOAN theo mẫu Victory, không chèn ảnh. Ghi 4 hộp mực in có mực CBT-Q2612A, đơn giá 135.000 đồng, thành tiền 540.000 đồng, VAT 8% là 43.200 đồng, tổng cộng 583.200 đồng. Dùng thông tin địa chỉ và email từ danh sách khách hàng. [[bao-gia/bao-gia-CONG-TY-TNHH-DUONG-MIA-VIET-NAM-DAI-LOAN-VIC-149-2026]] [[Danh Mục Hàng Hóa Dịch Vụ]] [[Danh sach khach hang Victory]]
+## [2026-12-14] create | Phiếu xuất kho Yuechang 020 và 021
+- Lập hai phiếu xuất kho Word theo mẫu đã duyệt cho CÔNG TY TNHH DỆT YUECHANG (MIỀN BẮC) VIỆT NAM; địa chỉ theo danh sách khách hàng. Phiếu 020 theo hóa đơn 1C26TAA/00000893 ngày 01/10/2026 gồm 8 dòng hàng, tổng thành tiền trước VAT 21.060.000 đồng. Phiếu 021 theo hóa đơn 1C26TAA/00001118 ngày 30/11/2026 gồm 2 dòng hàng, tổng thành tiền trước VAT 2.225.000 đồng. Ngày lập phiếu 14/12/2026; mã hàng lấy từ model/ký hiệu trong tên hàng; tình trạng ghi “Mới 100%”. [[bien-ban/Phieu xuat kho PXK-VIC-2026-020 Yuechang HD00000893]] [[bien-ban/Phieu xuat kho PXK-VIC-2026-021 Yuechang HD00001118]] [[Sổ Theo Dõi Số Văn Bản Victory]] [[Danh sach khach hang Victory]]
+
+
+## [2026-12-14] update | Điền sẵn đại diện Victory trên mẫu biên bản bàn giao
+
+- Cập nhật mẫu Word mặc định: phía Victory ghi sẵn “Đại diện: Ông Vũ Đức Cẩn”, “Chức vụ: Giám đốc”; bên mua vẫn điền theo thông tin khách hàng, nếu chưa có thì giữ chỗ chấm dài.
+- Đồng bộ hướng dẫn mẫu, chỉ mục Wiki và facts; thay quy tắc cũ yêu cầu để trống đại diện cả hai bên. [[bien-ban/Mau bien ban ban giao nghiem thu hang hoa Victory.docx]] [[Mẫu Biên Bản Bàn Giao Nghiệm Thu Hàng Hóa Victory]] [[memory/facts/de-dong-dai-phan-dien-tren-bien-ban-ban-giao]] [[memory/facts/quy-cach-dinh-dang-bien-ban-ban-giao]]
+
+
+## [2026-12-14] hồ sơ | Hai biên bản bàn giao Hải Vinh
+
+- Lập hai biên bản Word theo hai hóa đơn riêng, ngày lập trên biên bản để trống. BBBGNT/2026-76/VIC-HAV gồm dây mạng Golden Japan SFTP Cat 6E (150 cuộn), thiết bị mạng GWN7660E (2 chiếc) và giá treo TV >50 Inch (2 đơn vị C), theo hóa đơn HD041859. BBBGNT/2026-77/VIC-HAV gồm mực in HP 45 hộp đôi Black Original Ink Cartridges (CC625AA), số lượng 4 hộp.
+- Dùng địa chỉ hiện hành trong danh mục khách hàng; điền sẵn đại diện Victory là Ông Vũ Đức Cẩn, Giám đốc. Cập nhật [[Sổ Theo Dõi Số Văn Bản Victory]]. [[bien-ban/Bien ban ban giao BBBGNT 2026-76 VIC-HAV Hai Vinh VN GWN7660E TV]] [[bien-ban/Bien ban ban giao BBBGNT 2026-77 VIC-HAV Hai Vinh VN HP45 CC625AA]]
+
+
+## [2026-12-14] hồ sơ | Hợp đồng và bàn giao từ Trần Vỹ Plus
+
+- Lập [[hop-dong/Hop dong kinh te HĐKT-2026-25-VIC-TVP Tran Vy Plus HD00594]] và [[bien-ban/Bien ban ban giao BBBGNT 2026-78 VIC-TVP Tran Vy Plus HD00594]] theo hóa đơn GTGT 1C26TYY số 00000594 ngày 14/12/2026. Victory là Bên Mua/Bên Nhận; Trần Vỹ Plus là Bên Bán/Bên Giao.
+- Ba mặt hàng: màn hình photocopy Sharp MX-M5051 (1 cái), màn hình photocopy Ricoh 4054 (1 cái), ADF photocopy Ricoh 4054 (1 bộ). Tiền hàng 10.462.963 đồng, VAT 8% là 837.037 đồng, tổng thanh toán 11.300.000 đồng. Hợp đồng ghi ngày 14/12/2026; ngày biên bản để trống. Thông tin đại diện bên bán chưa có trên hóa đơn, để `...`; Victory ghi sẵn đại diện Ông Vũ Đức Cẩn, Giám đốc. Cập nhật sổ số văn bản và sổ theo dõi hợp đồng. [[Sổ Theo Dõi Số Văn Bản Victory]] [[So theo doi hop dong Victory]]

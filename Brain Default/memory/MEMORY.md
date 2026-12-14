@@ -215,7 +215,7 @@
 - [Không tự ý đổi tên brain](facts/khong-tu-y-doi-ten-brain.md) - Chỉ kiểm tra tác động khi được hỏi; việc đổi tên brain do người dùng tự thực hiện.
 - [Thông tin gia đình Cẩn](facts/gia-dinh-can-phuong.md) - Gia đình Cẩn có bốn người; dùng làm ngữ cảnh hỗ trợ theo dõi sức khỏe gia đình.
 - [Khách thanh toán vào tài khoản công ty](facts/thanh-toan-vao-tai-khoan-cong-ty.md) - Khi khách hỏi chuyển khoản, gửi tên chủ tài khoản, số tài khoản, ngân hàng và ảnh QR Victory đã cung cấp.
-- [Để dòng đại diện dài trên biên bản bàn giao](facts/de-dong-dai-phan-dien-tren-bien-ban-ban-giao.md) - Trên biên bản bàn giao, để chỗ trống dài cho đại diện hai bên viết tên.
+- [Đại diện Victory trên biên bản bàn giao](facts/de-dong-dai-phan-dien-tren-bien-ban-ban-giao.md) - Điền sẵn đại diện Victory là Ông Vũ Đức Cẩn, Giám đốc; thông tin bên mua điền nếu có, nếu thiếu thì để chỗ chấm dài.
 - [Đơn xuất 5 hộp mực HP 12A](facts/don-xuat-hang-5-hop-muc-hp-12a.md) - Người dùng yêu cầu gửi 5 hộp mực HP 12A vào chiều 14/11/2026.
 - [Báo giá Shirts Bảo Minh VIC-99-2026](facts/bao-gia-shirts-bao-minh-vic-99-2026.md) - Báo giá Dahua LM24-A221Y lập ngày 14/11/2026 cho Shirts Bảo Minh.
 - [Giá camera Dahua DH-HAC-T2A21P trong báo giá VIC-101-2026](facts/gia-camera-dahua-dh-hac-t2a21p-vic-101-2026.md) - Giá camera Dahua DH-HAC-T2A21P trong báo giá VIC-101-2026 là 595.000 đồng.
@@ -274,7 +274,7 @@
 - [Giá SSD Kingmax trong báo giá Viet Glory VIC-135-2026](facts/gia-ssd-kingmax-viet-glory-vic-135-2026.md) - Giá người dùng cung cấp cho hai ổ SSD Kingmax trong báo giá Viet Glory ngày 07/12/2026.
 - [Tra danh mục nhà cung cấp khi lập hồ sơ](facts/tra-danh-muc-nha-cung-cap-khi-lap-ho-so.md) - Khi lập hồ sơ có nhà cung cấp, tra danh mục đã lưu; không suy diễn ô trống và ưu tiên chứng từ giao dịch hiện tại nếu có khác biệt.
 - [Địa điểm ký hồ sơ Victory](facts/diem-ky-ho-so-victory.md) - Hợp đồng, nghiệm thu, bàn giao và hồ sơ giao dịch có chữ ký mặc định ký tại văn phòng bên mua; thiếu địa chỉ thì ghi `...`.
-- [Giao dịch mua hàng Trần Vỹ Plus ngày 03/12/2026](facts/giao-dich-mua-hang-tran-vy-plus-2026-12-03.md) - Giao dịch mua hàng gần nhất được ghi nhận với Trần Vỹ Plus theo hóa đơn ngày 03/12/2026.
+- [Giao dịch mua hàng Trần Vỹ Plus ngày 03/12/2026](facts/giao-dich-mua-hang-tran-vy-plus-2026-12-03.md) - Giao dịch ngày 03/12/2026 với Trần Vỹ Plus, tổng thanh toán 35.450.000 đồng; xem sổ để biết giao dịch mới hơn.
 - [Hai biên bản bàn giao Artiverse Apparel ngày 08/12/2026](facts/ban-giao-artiverse-apparel-2026-12-08-dot-1.md) - Hai biên bản bàn giao cho Công ty TNHH Artiverse Apparel: máy khoan CD-910 và SSD Kingston A400 480GB.
 - [Giá hộp mực plotter H51CC615A cho Artiverse Apparel](facts/gia-hop-muc-plotter-h51cc615a-artiverse-vic-138-2026.md) - Giá người dùng cung cấp cho báo giá VIC-138-2026.
 - [Giá HPE 2.4TB SAS trong báo giá Hải Vinh](facts/gia-hpe-2-4tb-sas-hai-vinh-vic-140-2026.md) - Tra cứu giá đã cung cấp cho mặt hàng HPE trong báo giá Hải Vinh VIC-140-2026.
@@ -292,3 +292,5 @@
 - [Giá Bkav trong yêu cầu báo giá Đường Mía](facts/bao-gia-bkav-duong-mia-4-ban.md) - Ghi nhận số lượng, đơn giá và yêu cầu thuế cho báo giá Bkav của Công ty Đường Mía.
 - [Giá dịch vụ trong yêu cầu báo giá Trường Tiểu học Đông A](facts/bao-gia-dich-vu-dong-a-21060k.md) - Ghi nhận nội dung dịch vụ và giá người dùng cung cấp cho báo giá Đông A.
 - [Giá TOA A-2120 H trong báo giá Hải Vinh VIC-148-2026](facts/gia-toa-a-2120h-hai-vinh-vic-148-2026.md) - Báo giá Hải Vinh chi nhánh Ninh Bình VIC-148-2026 dùng giá người dùng cung cấp cho tăng âm TOA A-2120 H.
+- [In đậm dòng bên nhận trong mẫu biên bản bàn giao](facts/ben-nhan-ben-mua-in-dam-trong-mau-ban-giao.md) - Trong mẫu biên bản bàn giao Victory, in đậm toàn bộ dòng “Bên nhận (bên mua): tên khách hàng”, đồng nhất với dòng bên bán.
+- [Báo giá ASUS X1404VA cho Novel VIC-151-2026](facts/bao-gia-asus-x1404va-novel-vic-151-2026.md) - Giá và yêu cầu ảnh do người dùng cung cấp cho báo giá Novel.
