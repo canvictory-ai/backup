@@ -126,3 +126,7 @@ Theo yêu cầu của người dùng, cột Giá trả lại trong workbook tr�
 ## [2026-12-14] update | Xác minh ảnh/file còn truy cập trước khi lập phiếu
 
 Theo yêu cầu người dùng, trước khi đưa từng ảnh/file vào workbook, xác minh lại có thể truy xuất từ Zalo hiện tại. Không dùng riêng lịch sử/cache đã lưu làm bằng chứng ảnh còn hoạt động; ảnh không truy xuất lại được thì loại khỏi file và tổng tiền, ghi nhận mã tin để đối soát. Đồng bộ vào checkpoint theo dõi. [[Đối chiếu và báo cáo phiếu nhập nhà cung cấp]] [[attachments/nhap-hang-victory/checkpoint.json]]
+
+## [2026-12-14] ingest | Nghiên cứu 30 thông báo lỗi Brother MFC-L5915DW
+
+Rà trang model: trước lượt này chỉ có ghi chú cảnh báo chung và liên kết nội dung nhóm, chưa có bảng chi tiết 30 thông báo. Đối chiếu bảng Error and Maintenance Messages cùng hướng dẫn kẹt giấy chính hãng áp dụng MFC-L5915DW; tạo trang nguồn, tổng hợp 30 mục, cập nhật trang model và wiki index. Xác minh cao theo guide đúng model/family, chưa thử nghiệm máy thực tế. Giữ nguyên dấu ##, chưa giải mã mã service; thao tác cụm sấy cần chú ý bề mặt nóng. Lượt sau chuyển sang model máy tính hoặc camera còn mỏng. [[Brother MFC-L5915DW - tra cứu lỗi theo model]] [[Nguồn Brother MFC-L5915DW - User Guide lỗi và kẹt giấy]] [[Nghiên cứu Brother MFC-L5915DW - 30 thông báo lỗi và xử lý - 2026-12-14]]

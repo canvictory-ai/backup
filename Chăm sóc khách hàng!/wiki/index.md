@@ -737,6 +737,10 @@
 - [[Nghiên cứu thiết bị công nghệ - 30 mục Eaton 5E UPS - 2026-12-13]]: Báo cáo 30 mục đã rà theo model.
 - [[Nguồn Eaton 5E Gen 2 - Advanced User Guide]]: Tài liệu chính hãng Eaton cho Eaton 5E Gen 2.
 
+- [[Brother MFC-L5915DW - tra cứu lỗi theo model]]: Tra cứu lỗi, hướng dẫn hoặc nguồn tham khảo theo thiết bị.
+- [[Nguồn Brother MFC-L5915DW - User Guide lỗi và kẹt giấy]]: Bảng thông báo lỗi và hướng dẫn chính hãng cho nhóm có MFC-L5915DW.
+- [[Nghiên cứu Brother MFC-L5915DW - 30 thông báo lỗi và xử lý - 2026-12-14]]: 30 thông báo lỗi, nguyên nhân và xử lý theo tài liệu Brother.
+
 ## Thông tin và vận hành
 
 - [[Báo giá bán buôn - chờ duyệt]]
