@@ -14,6 +14,7 @@ Khi báo cáo và gửi gói file nén trong ngày, liệt kê từng nhà cung 
 ## Quy tắc xử lý chứng từ và nhà cung cấp
 
 - Khi đọc nhóm Nhập hàng VICTORY, chỉ lấy dữ liệu nghiệp vụ từ ảnh và file đính kèm; bỏ qua nội dung trao đổi dạng tin nhắn chữ trong nhóm. Dùng thời điểm gửi ảnh/file để xếp ngày. Nếu ảnh/file mờ, bị cắt hoặc thiếu dữ kiện thì đánh dấu chưa xác minh, không suy đoán. [[Danh sách nhà cung cấp Victory]]
+- Trước khi đưa ảnh/file vào workbook, phải xác minh có thể truy xuất lại từ Zalo tại thời điểm tổng hợp. Lịch sử hoặc cache đã lưu có thể còn giữ ảnh sau khi thu hồi, nên bản ghi lịch sử không đủ để chứng minh ảnh còn hiệu lực. Nếu không truy xuất lại được, loại khỏi file và tổng tiền, ghi nhận mã tin là ảnh đã thu hồi/không còn truy cập được. [[attachments/nhap-hang-victory/checkpoint.json]]
 - Mọi phiếu được gửi vào nhóm Nhập hàng VICTORY đều được đưa vào file nhập của ngày gửi tin, kể cả hóa đơn chưa phát hành, hàng chưa giao hoặc chứng từ có nguyên nhân chưa hoàn tất khác. Không loại phiếu chỉ vì trạng thái phát hành/giao hàng. [[Danh mục mã hàng Victory]]
 - Nhận diện nhà cung cấp bằng thông tin trên chứng từ. Nếu địa chỉ hoặc mã số thuế khớp với danh sách nhà cung cấp đã biết, chủ động gán chứng từ cho nhà cung cấp đó. [[Danh mục mã hàng Victory]]
 - Nếu chứng từ không có thông tin nào đủ để nhận diện nhà cung cấp, vẫn tạo file riêng trong ngày với tên NCC1, NCC2, NCC3... theo thứ tự phát hiện; không bỏ phiếu và không tự đoán tên. [[Danh mục mã hàng Victory]]

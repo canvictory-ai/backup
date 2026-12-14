@@ -122,3 +122,7 @@ Theo yêu cầu của người dùng, cập nhật quy trình để chỉ trích
 
 Theo yêu cầu của người dùng, cột Giá trả lại trong workbook trả hàng phải theo đúng giá trên ảnh/file phiếu gửi nhóm, không thay bằng giá phiếu nhập gốc. Cột Giá nhập chỉ lấy từ chứng từ trả nếu ghi; nếu thiếu thì tra phiếu nhập gốc khi có. Quy tắc VAT đã thống nhất vẫn áp dụng nếu ảnh tách thuế. Đồng bộ checkpoint. [[Mẫu phiếu trả hàng nhập Victory]]
 
+
+## [2026-12-14] update | Xác minh ảnh/file còn truy cập trước khi lập phiếu
+
+Theo yêu cầu người dùng, trước khi đưa từng ảnh/file vào workbook, xác minh lại có thể truy xuất từ Zalo hiện tại. Không dùng riêng lịch sử/cache đã lưu làm bằng chứng ảnh còn hoạt động; ảnh không truy xuất lại được thì loại khỏi file và tổng tiền, ghi nhận mã tin để đối soát. Đồng bộ vào checkpoint theo dõi. [[Đối chiếu và báo cáo phiếu nhập nhà cung cấp]] [[attachments/nhap-hang-victory/checkpoint.json]]
