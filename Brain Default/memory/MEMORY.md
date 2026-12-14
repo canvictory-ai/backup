@@ -291,3 +291,4 @@
 - [Chỉ đọc và cảnh báo khi theo dõi công nợ](facts/theo-doi-cong-no-chi-doc-va-canh-bao.md) - Khi theo dõi tình trạng khách được nợ, chỉ đọc dữ liệu, báo tình trạng và cảnh báo; không tự ghi nhận hay thay đổi dữ liệu.
 - [Giá Bkav trong yêu cầu báo giá Đường Mía](facts/bao-gia-bkav-duong-mia-4-ban.md) - Ghi nhận số lượng, đơn giá và yêu cầu thuế cho báo giá Bkav của Công ty Đường Mía.
 - [Giá dịch vụ trong yêu cầu báo giá Trường Tiểu học Đông A](facts/bao-gia-dich-vu-dong-a-21060k.md) - Ghi nhận nội dung dịch vụ và giá người dùng cung cấp cho báo giá Đông A.
+- [Giá TOA A-2120 H trong báo giá Hải Vinh VIC-148-2026](facts/gia-toa-a-2120h-hai-vinh-vic-148-2026.md) - Báo giá Hải Vinh chi nhánh Ninh Bình VIC-148-2026 dùng giá người dùng cung cấp cho tăng âm TOA A-2120 H.

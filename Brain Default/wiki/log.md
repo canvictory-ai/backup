@@ -1016,3 +1016,15 @@ Tạo [[Mã hộp mực thay thế cho 100 model máy in laser]] với 100 model
 ## [2026-12-13] sổ hợp đồng | Bổ sung hai hợp đồng Đông A
 
 - Bổ sung HĐKT/2026-22/VIC-DOA và HĐKT/2026-23/VIC-DOA vào [sổ chi tiết hợp đồng](../hop-dong/So%20theo%20doi%20hop%20dong%20Victory.xlsx). Sau cập nhật, sổ có 29 hợp đồng: 24 HĐKT, 4 HĐNT và 1 HĐBT.
+
+## [2026-12-14] hồ sơ | Hợp đồng và bàn giao Avanta, hóa đơn 00000031
+
+- Tạo [HĐKT/2026-24/VIC-AVA](../hop-dong/Hop%20dong%20kinh%20te%20HĐKT-2026-24-VIC-AVA%20Avanta%20HD00000031.docx) và [BBBGNT/2026-74/VIC-AVA](../bien-ban/Bien%20ban%20ban%20giao%20BBBGNT%202026-74%20VIC-AVA%20Avanta%20HD00000031.docx) theo hóa đơn 1C26TYY/00000031. Tiền hàng 15.092.593 đồng, thuế GTGT 1.207.407 đồng, tổng 16.300.000 đồng. Ngày biên bản để trống.
+## [2026-12-14] create | Báo giá VIC-148-2026 - Hải Vinh chi nhánh Ninh Bình
+- Tạo báo giá cho CÔNG TY TNHH HẢI VINH VN - CHI NHÁNH NINH BÌNH theo mẫu Victory. Một chiếc tăng âm liền Mixer 120W TOA A-2120 H (Indonesia), đơn giá 5.450.000 đồng, VAT 8% là 436.000 đồng, tổng cộng 5.886.000 đồng.
+- Ảnh sản phẩm nhúng vào HTML lấy từ trang sản phẩm TOA Electronics Singapore: https://toa.com.sg/product/a-2120-h-a-2120-mixer-power-amplifier-h-version (truy cập 2026-12-14).
+- Tệp: [[bao-gia/bao-gia-CONG-TY-TNHH-HAI-VINH-VN-CHI-NHANH-NINH-BINH-VIC-148-2026]].
+## [2026-12-14] create | Biên bản bàn giao BBBGNT/2026-75/VIC-KHV
+- Lập biên bản bàn giao Word theo HĐKT/2026-02/VIC-KHV của Công ty Cổ phần Phát triển Dịch vụ Thương mại Khánh Vy, sử dụng danh sách 8 dòng hàng hóa và số lượng trong hợp đồng theo hóa đơn thay thế 1C26TMS số 00000033. Ngày lập để trống theo quy tắc hiện hành; địa điểm lập theo địa chỉ bên mua trong hợp đồng. [[hop-dong/Hop dong kinh te HĐKT-2026-02-VIC-KHV Khanh Vy hoa don 00000033]] [[bien-ban/Bien ban ban giao BBBGNT 2026-75 VIC-KHV Khanh Vy HD00000033]]
+## [2026-12-14] update | In đậm tên bên nhận trong mẫu bàn giao
+- Cập nhật mẫu Word biên bản bàn giao: dòng BÊN NHẬN (BÊN MUA) và tên khách hàng in đậm đồng nhất với dòng BÊN GIAO (BÊN BÁN). Đồng bộ định dạng trên biên bản Khánh Vy BBBGNT/2026-75/VIC-KHV và hướng dẫn mẫu. [[bien-ban/Mau bien ban ban giao nghiem thu hang hoa Victory.docx]] [[wiki/Mẫu Biên Bản Bàn Giao Nghiệm Thu Hàng Hóa Victory]] [[bien-ban/Bien ban ban giao BBBGNT 2026-75 VIC-KHV Khanh Vy HD00000033]]
