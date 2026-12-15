@@ -1,0 +1,63 @@
+{
+ "version": 1,
+ "job": "reminder:r_1d38e0123b",
+ "task_sha": "a32a2f044f5326f23171bd24",
+ "mode": "full",
+ "skeleton": "[{\"args\": {\"lastMsgId\": \"8597891664119\", \"limit\": 100, \"threadId\": \"7285020172824046792\", \"threadType\": 1}, \"tool\": \"zalo__zalo_get_history\"}, {\"args\": {\"limit\": 100, \"since\": \"{{d0}}T12:18:32Z\", \"threadId\": \"7285020172824046792\", \"threadType\": 1}, \"tool\": \"zalo__zalo_get_history\"}, {\"args\": {\"currentItem\": 0, \"pageSize\": 100}, \"tool\": \"kiotviet__kiotviet_products_list\"}, {\"args\": {\"currentItem\": 0, \"includeInventory\": false, \"lastModifiedFrom\": \"{{d1}}T00:00:00\", \"pageSize\": 100}, \"tool\": \"kiotviet__kiotviet_products_list\"}, {\"args\": {\"limit\": 20, \"since\": \"{{d2}}T10:11:00Z\", \"threadId\": \"7285020172824046792\", \"threadType\": 1}, \"tool\": \"zalo__zalo_get_history\"}]",
+ "slots": [
+  [
+   [
+    "literal",
+    "2026-12-14"
+   ],
+   [
+    "day",
+    -1
+   ],
+   [
+    "week_start",
+    0
+   ],
+   [
+    "prev_business_day",
+    0
+   ]
+  ],
+  [
+   [
+    "literal",
+    "2026-12-14"
+   ],
+   [
+    "day",
+    -1
+   ],
+   [
+    "week_start",
+    0
+   ],
+   [
+    "prev_business_day",
+    0
+   ]
+  ],
+  [
+   [
+    "literal",
+    "2026-12-15"
+   ],
+   [
+    "day",
+    0
+   ]
+  ]
+ ],
+ "days": [
+  "2026-12-15"
+ ],
+ "observations": 1,
+ "replays": 0,
+ "fails": 0,
+ "recorded_at": 1797334777,
+ "note": "Read calls Javis repeats for this recurring job before the model starts. Delete this file to forget it."
+}
