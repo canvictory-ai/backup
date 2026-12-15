@@ -754,4 +754,7 @@
 - [[Công ty Cổ phần Giải pháp công nghệ và Truyền thông Victory Việt Nam]]
 
 ## Tự học
-- [[Tính đơn giá nhập kho khi hóa đơn tách thuế GTGT]] - Khi hóa đơn tách đơn giá trước thuế và thuế GTGT, đơn giá ghi trên phiếu nhập kh
+- [[Tính đơn giá nhập kho khi hóa đơn tách thuế GTGT]] - Khi hóa đơn tách đơn giá trước thuế và thuế GTGT, đơn giá ghi trên phiếu nhập kho phải gồm thuế.
+- [[Epson ET-3850 - chẩn đoán 30 triệu chứng và thao tác]]: 30 triệu chứng và bước xử lý theo tài liệu Epson đúng model.
+- [[Nguồn Epson ET-3850 User's Guide]]: User's Guide, trang trạng thái LCD và hỗ trợ nạp giấy chính hãng.
+- [[Nghiên cứu thiết bị công nghệ - 30 mục Epson ET-3850 - 2026-12-15]]: Báo cáo độ phủ 30 mục Epson ET-3850.

@@ -130,3 +130,7 @@ Theo yêu cầu người dùng, trước khi đưa từng ảnh/file vào workbo
 ## [2026-12-14] ingest | Nghiên cứu 30 thông báo lỗi Brother MFC-L5915DW
 
 Rà trang model: trước lượt này chỉ có ghi chú cảnh báo chung và liên kết nội dung nhóm, chưa có bảng chi tiết 30 thông báo. Đối chiếu bảng Error and Maintenance Messages cùng hướng dẫn kẹt giấy chính hãng áp dụng MFC-L5915DW; tạo trang nguồn, tổng hợp 30 mục, cập nhật trang model và wiki index. Xác minh cao theo guide đúng model/family, chưa thử nghiệm máy thực tế. Giữ nguyên dấu ##, chưa giải mã mã service; thao tác cụm sấy cần chú ý bề mặt nóng. Lượt sau chuyển sang model máy tính hoặc camera còn mỏng. [[Brother MFC-L5915DW - tra cứu lỗi theo model]] [[Nguồn Brother MFC-L5915DW - User Guide lỗi và kẹt giấy]] [[Nghiên cứu Brother MFC-L5915DW - 30 thông báo lỗi và xử lý - 2026-12-14]]
+
+## [2026-12-15] ingest | Nghiên cứu 30 triệu chứng Epson ET-3850
+
+Rà Wiki: chưa có trang ET-3850 riêng, các Epson khác dùng guide riêng nên không suy rộng. Đối chiếu User's Guide/FAQ Epson đúng model, tạo trang nguồn và 30 mục về mạng, nạp giấy/ADF, in/chất lượng, copy/scan và LCD/firmware; cập nhật trang model và wiki index. Xác minh cao theo hướng dẫn hãng, chưa kiểm tra máy thực tế; chưa có mã service nội bộ và firmware/khu vực cụ thể. Đánh dấu đủ độ phủ cho bộ 30 triệu chứng cơ bản theo nguồn hiện có; lượt kế tiếp chuyển sang camera hoặc máy tính còn mỏng. [[Epson ET-3850 - chẩn đoán 30 triệu chứng và thao tác]] [[Nguồn Epson ET-3850 User's Guide]] [[Nghiên cứu thiết bị công nghệ - 30 mục Epson ET-3850 - 2026-12-15]]
