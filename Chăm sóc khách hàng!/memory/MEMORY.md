@@ -35,3 +35,4 @@
 - [Chỉ dùng ảnh và file trong nhóm nhập hàng](facts/chi-dung-anh-va-file-trong-nhom-nhap-hang.md) - Khi xử lý phiếu từ nhóm nhập hàng, chỉ căn cứ vào ảnh và file đính kèm; không dùng nội dung trao đổi dạng chữ.
 - [Quy trình lập file trả hàng nhà cung cấp](facts/quy-trinh-tra-hang-nha-cung-cap.md) - Phiếu trả hàng dùng mẫu riêng; áp dụng quy tắc đối chiếu hàng hóa và mã hàng như phiếu nhập.
 - [Giá ghi nhận trên phiếu trả hàng](facts/gia-tren-anh-phieu-tra-hang.md) - Giá của phiếu trả hàng lấy theo giá thể hiện trên ảnh phiếu trong nhóm Nhập hàng Victory.
+- [Xác minh lại ảnh Zalo trước khi tổng hợp](facts/xac-minh-lai-anh-zalo-truoc-khi-tong-hop.md) - Trước khi đưa ảnh hoặc file từ Zalo vào bảng, cần thử truy xuất lại trực tiếp.
