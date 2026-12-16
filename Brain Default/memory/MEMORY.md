@@ -296,3 +296,4 @@
 - [Báo giá ASUS X1404VA cho Novel VIC-151-2026](facts/bao-gia-asus-x1404va-novel-vic-151-2026.md) - Giá và yêu cầu ảnh do người dùng cung cấp cho báo giá Novel.
 - [Báo giá ASUS X1404VA cho Novel VIC-152-2026](facts/bao-gia-asus-x1404va-novel-vic-152-2026.md) - Giá người dùng cung cấp cho ASUS X1404VA-EB2313W trong báo giá Novel VIC-152-2026.
 - [Chỉ gửi file khi người dùng yêu cầu](facts/chi-gui-file-khi-nguoi-dung-yeu-cau.md) - Quy tắc chỉ áp dụng cho việc gửi file, cần yêu cầu rõ trong lần đó; các việc khác và trả lời tin Zalo vẫn bình thường.
+- [Chỉ gửi file khi người dùng yêu cầu](facts/chi-gui-file-khi-nguoi-dung-yeu-cau-pham-vi.md) - Chỉ gửi file khi có yêu cầu trong lần đó; các việc khác vẫn xử lý bình thường.
