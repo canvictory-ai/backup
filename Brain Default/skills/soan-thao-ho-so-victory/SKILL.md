@@ -44,7 +44,7 @@ Dùng khi cần soạn mới, điền, chỉnh sửa hoặc rà soát hợp đ�
 ## Bẫy
 - Không bịa bên ký, sự kiện, thỏa thuận, mã hàng, số lượng, giá, ngày hiệu lực hoặc căn cứ pháp luật.
 - Không âm thầm hợp nhất dữ liệu mâu thuẫn; nêu rõ điểm khác nhau và hỏi người dùng.
-- Không tự ký, đóng dấu, nộp, gửi ra ngoài hoặc ghi dữ liệu vào hệ thống khi chưa được yêu cầu rõ và chưa có công cụ phù hợp.
+- Quy tắc gửi ra ngoài chỉ áp dụng cho file: chỉ gửi qua Zalo hoặc kênh bên ngoài khi người dùng yêu cầu rõ trong lần đó; yêu cầu tạo hồ sơ hoặc một lần gửi trước không cho phép tự gửi ở lần sau. Quy tắc này không ảnh hưởng việc xử lý, trả lời tin Zalo hoặc các công việc khác. Không tự ký, đóng dấu, nộp hồ sơ hoặc ghi dữ liệu vào hệ thống khi chưa được yêu cầu rõ và chưa có công cụ phù hợp.
 - Bản dự thảo không phải xác nhận của các bên hay ý kiến pháp lý cuối cùng.
 
 ## Kiểm chứng
