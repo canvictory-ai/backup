@@ -1050,3 +1050,8 @@ Tạo [[Mã hộp mực thay thế cho 100 model máy in laser]] với 100 model
 
 - Lập [[hop-dong/Hop dong kinh te HĐKT-2026-25-VIC-TVP Tran Vy Plus HD00594]] và [[bien-ban/Bien ban ban giao BBBGNT 2026-78 VIC-TVP Tran Vy Plus HD00594]] theo hóa đơn GTGT 1C26TYY số 00000594 ngày 14/12/2026. Victory là Bên Mua/Bên Nhận; Trần Vỹ Plus là Bên Bán/Bên Giao.
 - Ba mặt hàng: màn hình photocopy Sharp MX-M5051 (1 cái), màn hình photocopy Ricoh 4054 (1 cái), ADF photocopy Ricoh 4054 (1 bộ). Tiền hàng 10.462.963 đồng, VAT 8% là 837.037 đồng, tổng thanh toán 11.300.000 đồng. Hợp đồng ghi ngày 14/12/2026; ngày biên bản để trống. Thông tin đại diện bên bán chưa có trên hóa đơn, để `...`; Victory ghi sẵn đại diện Ông Vũ Đức Cẩn, Giám đốc. Cập nhật sổ số văn bản và sổ theo dõi hợp đồng. [[Sổ Theo Dõi Số Văn Bản Victory]] [[So theo doi hop dong Victory]]
+
+
+## [2026-12-16] hồ sơ | Bàn giao Smart Shirts Bảo Minh
+
+- Lập biên bản bàn giao Word `BBBGNT/2026-79/VIC-SSB` cho CÔNG TY TNHH SMART SHIRTS GARMENTS MANUFACTURING BẢO MINH theo hóa đơn ngày 30/11/2026. Bảng gồm 4 dòng: hộp mực CBT-CE505A (6 hộp), mực chai M402 Mitsuco-80G (15 chai), mực chai HP Premium TECH(140g) (5 chai), bao lụa HP RM1-3007- FILM (OEM) (CET0042) (2 cái). Ngày biên bản để trống; địa điểm theo địa chỉ khách hàng trong danh mục. Đại diện Victory điền sẵn; thông tin đại diện bên mua chưa có nên để dòng chấm. Cập nhật [[Sổ Theo Dõi Số Văn Bản Victory]]. [[bien-ban/Bien ban ban giao BBBGNT 2026-79 VIC-SSB Smart Shirts Bao Minh hoa don 30-11-2026]] [[Danh sach khach hang Victory]]

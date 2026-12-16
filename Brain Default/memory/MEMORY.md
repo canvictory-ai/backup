@@ -294,3 +294,4 @@
 - [Giá TOA A-2120 H trong báo giá Hải Vinh VIC-148-2026](facts/gia-toa-a-2120h-hai-vinh-vic-148-2026.md) - Báo giá Hải Vinh chi nhánh Ninh Bình VIC-148-2026 dùng giá người dùng cung cấp cho tăng âm TOA A-2120 H.
 - [In đậm dòng bên nhận trong mẫu biên bản bàn giao](facts/ben-nhan-ben-mua-in-dam-trong-mau-ban-giao.md) - Trong mẫu biên bản bàn giao Victory, in đậm toàn bộ dòng “Bên nhận (bên mua): tên khách hàng”, đồng nhất với dòng bên bán.
 - [Báo giá ASUS X1404VA cho Novel VIC-151-2026](facts/bao-gia-asus-x1404va-novel-vic-151-2026.md) - Giá và yêu cầu ảnh do người dùng cung cấp cho báo giá Novel.
+- [Báo giá ASUS X1404VA cho Novel VIC-152-2026](facts/bao-gia-asus-x1404va-novel-vic-152-2026.md) - Giá người dùng cung cấp cho ASUS X1404VA-EB2313W trong báo giá Novel VIC-152-2026.
