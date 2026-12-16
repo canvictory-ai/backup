@@ -84,6 +84,7 @@
 - [[Nghiên cứu thiết bị công nghệ - 30 mục - 2026-12-10]]: Trang kiến thức, hướng dẫn hoặc nguồn tham khảo.
 - [[Nghiên cứu thiết bị công nghệ - 30 mục - 2026-12-11]]: Trang kiến thức, hướng dẫn hoặc nguồn tham khảo.
 - [[Nghiên cứu thiết bị công nghệ - 30 mục Synology DSM-NAS - 2026-12-12]]: Trang kiến thức, hướng dẫn hoặc nguồn tham khảo.
+- [[Nghiên cứu thiết bị công nghệ - Hikvision NVR - 30 mục - 2026-12-16]]: 30 mục chẩn đoán và thao tác theo manual hãng Hikvision NVR V5.04.000.
 - [[Nghiên cứu thiết bị công nghệ - Zebra ZT411 ZT421 - 30 mục - 2026-12-07]]: Trang kiến thức, hướng dẫn hoặc nguồn tham khảo.
 - [[Nguồn Apple - khởi động macOS và Recovery]]: Trang kiến thức, hướng dẫn hoặc nguồn tham khảo.
 - [[Nguồn Brother DCP-7090DW - bảng lỗi cho đợt 100 mã]]: Trang kiến thức, hướng dẫn hoặc nguồn tham khảo.
@@ -166,6 +167,7 @@
 - [[Nguồn HP Smart Tank 6000 7000 7300 - mã lỗi]]: Trang kiến thức, hướng dẫn hoặc nguồn tham khảo.
 - [[Nguồn Hikvision - đầu ghi kêu bíp sau khi khởi động]]: Trang kiến thức, hướng dẫn hoặc nguồn tham khảo.
 - [[Nguồn Hikvision Reolink - chẩn đoán camera]]: Trang kiến thức, hướng dẫn hoặc nguồn tham khảo.
+- [[Nguồn hãng Hikvision NVR - User Manual V5.04.000]]: Manual hãng và phạm vi xác minh cho NVR Hikvision.
 - [[Nguồn Lenovo ThinkPad T14 Gen 4 P14s Gen 4 - lỗi và chẩn đoán]]: Trang kiến thức, hướng dẫn hoặc nguồn tham khảo.
 - [[Nguồn Lenovo ThinkPad X13 Detachable Gen 1 - mã đèn]]: Trang kiến thức, hướng dẫn hoặc nguồn tham khảo.
 - [[Nguồn Lexmark MX521 - Service Manual mã lỗi 121 128 133]]: Trang kiến thức, hướng dẫn hoặc nguồn tham khảo.

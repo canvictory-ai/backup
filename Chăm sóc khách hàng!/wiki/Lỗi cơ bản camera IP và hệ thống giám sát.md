@@ -43,3 +43,7 @@ Hỏi thiếu bản ghi ở một camera hay toàn hệ thống, khoảng thời
 ## Giới hạn
 
 Phân loại trên chủ yếu áp dụng cho camera mạng và VMS. Camera analog, camera hành trình, web camera và hệ thống khác có cấu trúc, mã báo lỗi khác; không áp mã của một hãng sang hãng khác. [[Tài liệu hãng về lỗi cơ bản camera IP]]
+
+## Đầu ghi mạng Hikvision
+
+Các bước sâu hơn về luồng phụ, thêm camera, PTZ, lịch ghi, sự kiện và lưu trữ theo manual NVR hãng nằm tại [[Nghiên cứu thiết bị công nghệ - Hikvision NVR - 30 mục - 2026-12-16]]. Phải đối chiếu model và firmware trước thao tác vì trang nghiên cứu dựa trên manual tổng quát, không gắn một model duy nhất. [[Nguồn hãng Hikvision NVR - User Manual V5.04.000]]

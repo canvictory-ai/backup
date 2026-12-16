@@ -134,3 +134,7 @@ Rà trang model: trước lượt này chỉ có ghi chú cảnh báo chung và 
 ## [2026-12-15] ingest | Nghiên cứu 30 triệu chứng Epson ET-3850
 
 Rà Wiki: chưa có trang ET-3850 riêng, các Epson khác dùng guide riêng nên không suy rộng. Đối chiếu User's Guide/FAQ Epson đúng model, tạo trang nguồn và 30 mục về mạng, nạp giấy/ADF, in/chất lượng, copy/scan và LCD/firmware; cập nhật trang model và wiki index. Xác minh cao theo hướng dẫn hãng, chưa kiểm tra máy thực tế; chưa có mã service nội bộ và firmware/khu vực cụ thể. Đánh dấu đủ độ phủ cho bộ 30 triệu chứng cơ bản theo nguồn hiện có; lượt kế tiếp chuyển sang camera hoặc máy tính còn mỏng. [[Epson ET-3850 - chẩn đoán 30 triệu chứng và thao tác]] [[Nguồn Epson ET-3850 User's Guide]] [[Nghiên cứu thiết bị công nghệ - 30 mục Epson ET-3850 - 2026-12-15]]
+
+## [2026-12-16] ingest | Nghiên cứu 30 mục Hikvision NVR
+
+Rà Wiki, loại trừ bốn nhánh DVR/NVR cơ bản đã có; đối chiếu manual Hikvision NVR V5.04.000 (UD39811B-A, 2025) và hai bài hỗ trợ chính hãng. Chắt lọc 30 mục về luồng camera, mạng, PTZ, âm thanh, ghi hình/phát lại, sự kiện và lưu trữ. Tạo trang nguồn và báo cáo, cập nhật wiki/index.md. Chưa xác minh trên thiết bị thực; chưa gán độ phủ đủ cho model NVR cụ thể vì manual không nêu model duy nhất.
