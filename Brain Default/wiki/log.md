@@ -1055,3 +1055,19 @@ Tạo [[Mã hộp mực thay thế cho 100 model máy in laser]] với 100 model
 ## [2026-12-16] hồ sơ | Bàn giao Smart Shirts Bảo Minh
 
 - Lập biên bản bàn giao Word `BBBGNT/2026-79/VIC-SSB` cho CÔNG TY TNHH SMART SHIRTS GARMENTS MANUFACTURING BẢO MINH theo hóa đơn ngày 30/11/2026. Bảng gồm 4 dòng: hộp mực CBT-CE505A (6 hộp), mực chai M402 Mitsuco-80G (15 chai), mực chai HP Premium TECH(140g) (5 chai), bao lụa HP RM1-3007- FILM (OEM) (CET0042) (2 cái). Ngày biên bản để trống; địa điểm theo địa chỉ khách hàng trong danh mục. Đại diện Victory điền sẵn; thông tin đại diện bên mua chưa có nên để dòng chấm. Cập nhật [[Sổ Theo Dõi Số Văn Bản Victory]]. [[bien-ban/Bien ban ban giao BBBGNT 2026-79 VIC-SSB Smart Shirts Bao Minh hoa don 30-11-2026]] [[Danh sach khach hang Victory]]
+
+
+## [2026-12-17] hồ sơ | Bàn giao IN Artiverse theo PO 66220461
+
+- Lập biên bản Word `BBBGNT/2026-80/VIC-IAR` cho CÔNG TY TNHH IN ARTIVERSE theo hóa đơn HD041904 ngày 17/12/2026 và PO 66220461. Hàng hóa: bộ nhớ trong RAM Kingmax tản nhiệt 8GB DDR4 bus 3200 BLADE X GBOG43F KM-LD4A-3200-08GSBB16, số lượng 1 cái. Ngày lập để trống; địa điểm theo địa chỉ khách hàng. Victory điền sẵn đại diện Ông Vũ Đức Cẩn, Giám đốc. [[Sổ Theo Dõi Số Văn Bản Victory]] [[bien-ban/Bien ban ban giao BBBGNT 2026-80 VIC-IAR IN Artiverse PO 66220461]]
+
+
+## [2026-12-17] hồ sơ | Hai biên bản bàn giao Hải Vinh và Artiverse Knit
+
+- Lập biên bản Word `BBBGNT/2026-81/VIC-HAV` cho CÔNG TY TNHH HẢI VINH VN - CHI NHÁNH NINH BÌNH, gồm âm ly Mixer 120W TOA A-2120 H (1 chiếc) và hộp mực StarInk 30A (1 hộp). MST, địa chỉ theo danh mục khách hàng. Ngày lập để trống. [[bien-ban/Bien ban ban giao BBBGNT 2026-81 VIC-HAV Hai Vinh VN chi nhanh Ninh Binh am ly StarInk 30A]]
+- Lập biên bản Word `BBBGNT/2026-82/VIC-ARK` cho CÔNG TY TNHH ARTIVERSE KNIT theo hóa đơn HD041906 ngày 17/12/2026, gồm thiết bị GWN7660E (2 chiếc) và máy quét mã vạch Zebra DS2278 (1 chiếc). MST, địa chỉ theo danh mục khách hàng. Ngày lập để trống. Sổ số văn bản cập nhật số kế tiếp `BBBGNT/2026-83/VIC-ABC`. [[bien-ban/Bien ban ban giao BBBGNT 2026-82 VIC-ARK Artiverse Knit GWN7660E Zebra DS2278 HD041906]] [[Sổ Theo Dõi Số Văn Bản Victory]]
+
+
+## [2026-12-17] hồ sơ | Bàn giao Hải Vinh, máy kiểm kho Zebra TC22
+
+- Lập biên bản Word `BBBGNT/2026-83/VIC-HAV` cho CÔNG TY TNHH HẢI VINH VN, máy kiểm kho Zebra TC22, số lượng 1 cái. MST và địa chỉ theo danh mục khách hàng; ngày lập để trống. [[bien-ban/Bien ban ban giao BBBGNT 2026-83 VIC-HAV Hai Vinh VN Zebra TC22]] [[Sổ Theo Dõi Số Văn Bản Victory]]
