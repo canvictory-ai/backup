@@ -297,3 +297,5 @@
 - [Báo giá ASUS X1404VA cho Novel VIC-152-2026](facts/bao-gia-asus-x1404va-novel-vic-152-2026.md) - Giá người dùng cung cấp cho ASUS X1404VA-EB2313W trong báo giá Novel VIC-152-2026.
 - [Chỉ gửi file khi người dùng yêu cầu](facts/chi-gui-file-khi-nguoi-dung-yeu-cau.md) - Quy tắc chỉ áp dụng cho việc gửi file, cần yêu cầu rõ trong lần đó; các việc khác và trả lời tin Zalo vẫn bình thường.
 - [Chỉ gửi file khi người dùng yêu cầu](facts/chi-gui-file-khi-nguoi-dung-yeu-cau-pham-vi.md) - Chỉ gửi file khi có yêu cầu trong lần đó; các việc khác vẫn xử lý bình thường.
+- [Giữ bảng kê báo giá ngắn gọn theo nguồn](facts/giu-nguyen-do-ngan-gon-theo-bang-ke-nguon.md) - Khi bảng kê người dùng gửi ngắn gọn, giữ cách ghi đó và không tự thêm diễn giải.
+- [Giá máy giặt sấy LG FB1209D5M](facts/gia-may-giat-say-lg-fb1209d5m-2026-12-17.md) - Người dùng cung cấp giá 10.550.000 đồng cho máy giặt sấy LG FB1209D5M khi lập báo giá.

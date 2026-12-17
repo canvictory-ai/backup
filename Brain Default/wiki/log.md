@@ -1071,3 +1071,18 @@ Tạo [[Mã hộp mực thay thế cho 100 model máy in laser]] với 100 model
 ## [2026-12-17] hồ sơ | Bàn giao Hải Vinh, máy kiểm kho Zebra TC22
 
 - Lập biên bản Word `BBBGNT/2026-83/VIC-HAV` cho CÔNG TY TNHH HẢI VINH VN, máy kiểm kho Zebra TC22, số lượng 1 cái. MST và địa chỉ theo danh mục khách hàng; ngày lập để trống. [[bien-ban/Bien ban ban giao BBBGNT 2026-83 VIC-HAV Hai Vinh VN Zebra TC22]] [[Sổ Theo Dõi Số Văn Bản Victory]]
+
+
+## [2026-12-17] hồ sơ | Bàn giao Artiverse Apparel, Honeywell 1472GHD
+
+- Lập biên bản Word `BBBGNT/2026-84/VIC-AAP` cho CÔNG TY TNHH ARTIVERSE APPAREL, máy quét mã vạch 2D Honeywell 1472GHD (Không Dây), mã 66221274, số lượng 1 cái. MST và địa chỉ theo danh mục khách hàng; ngày lập để trống. Cập nhật sổ, số kế tiếp `BBBGNT/2026-85/VIC-ABC`. [[bien-ban/Bien ban ban giao BBBGNT 2026-84 VIC-AAP Artiverse Apparel Honeywell 1472GHD]] [[Sổ Theo Dõi Số Văn Bản Victory]]
+
+
+## [2026-12-17] hồ sơ | Bàn giao cáp Ugreen cho Artiverse Apparel
+
+- Lập biên bản Word `BBBGNT/2026-85/VIC-AAP` cho CÔNG TY TNHH ARTIVERSE APPAREL: cáp chuyển USB 3.0 to LAN Ugreen (20255 - 20256), số lượng 1 cái. Ngày lập để trống; sổ cập nhật số kế tiếp `BBBGNT/2026-86/VIC-ABC`. [[bien-ban/Bien ban ban giao BBBGNT 2026-85 VIC-AAP Artiverse Apparel Ugreen 20255 20256]] [[Sổ Theo Dõi Số Văn Bản Victory]]
+
+
+## [2026-12-17] hồ sơ | Bàn giao Xingyu, mực StarInk 30A
+
+- Lập biên bản Word `BBBGNT/2026-86/VIC-XYU` cho CÔNG TY TNHH CÔNG NGHỆ AN TOÀN XINGYU VIỆT NAM, 20 hộp mực StarInk 30A. Dùng địa chỉ trên ảnh; MST và đại diện chưa có dữ liệu nên để chỗ trống. Ngày lập để trống; sổ cập nhật số kế tiếp `BBBGNT/2026-87/VIC-ABC`. [[bien-ban/Bien ban ban giao BBBGNT 2026-86 VIC-XYU Xingyu StarInk 30A]] [[Sổ Theo Dõi Số Văn Bản Victory]]
