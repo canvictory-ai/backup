@@ -17,3 +17,4 @@
 
 ## Bài học (tự học)
 - Khi ảnh Zalo báo application/octet-stream, kiểm tra nội dung tệp vì URL vẫn có thể chứa ảnh JPEG hợp lệ.
+- when: tài liệu hãng khác nhau về thông số theo model hoặc revision | do: ghi riêng từng giá trị theo đúng trang và revision, giữ mâu thuẫn mở cho đến khi xác minh được | evidence: FAQ RLC-811A nêu microSD tối đa 256GB, còn trang thông số hãng nêu 512GB

@@ -757,6 +757,9 @@
 
 ## Tự học
 - [[Tính đơn giá nhập kho khi hóa đơn tách thuế GTGT]] - Khi hóa đơn tách đơn giá trước thuế và thuế GTGT, đơn giá ghi trên phiếu nhập kho phải gồm thuế.
+- [[Reolink RLC-811A - chẩn đoán 30 triệu chứng và thao tác]]: 30 tình huống cài đặt, lỗi và xử lý an toàn theo model Reolink RLC-811A.
+- [[Nguồn hãng Reolink RLC-811A - hướng dẫn và sự cố]]: Hub hỗ trợ model, FAQ, thông số và bài xử lý chính hãng.
+- [[Nghiên cứu thiết bị công nghệ - 30 mục Reolink RLC-811A - 2026-12-17]]: Báo cáo rà độ phủ và lựa chọn model cho lượt nghiên cứu.
 - [[Epson ET-3850 - chẩn đoán 30 triệu chứng và thao tác]]: 30 triệu chứng và bước xử lý theo tài liệu Epson đúng model.
 - [[Nguồn Epson ET-3850 User's Guide]]: User's Guide, trang trạng thái LCD và hỗ trợ nạp giấy chính hãng.
 - [[Nghiên cứu thiết bị công nghệ - 30 mục Epson ET-3850 - 2026-12-15]]: Báo cáo độ phủ 30 mục Epson ET-3850.

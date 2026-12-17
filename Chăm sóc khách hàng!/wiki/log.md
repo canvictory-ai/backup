@@ -2,6 +2,7 @@
 
 Nhật ký thời gian (append-only). Mỗi entry: `## [YYYY-MM-DD] loại | tiêu đề` (loại: init/ingest/update/query/lint/migrate).
 
+
 ## [2026-12-06] migrate | Chuyển tri thức kỹ thuật và Victory cho Luna
 
 Sao chép các trang Wiki, nguồn tham chiếu, ghi nhớ thanh toán công ty và ảnh QR liên quan trực tiếp đến phạm vi hỗ trợ của Luna từ Brain Default. Giữ nguyên hồ sơ Luna hiện tại của brain đích và cập nhật liên kết trang phạm vi cài đặt sang slug hiện hành.
@@ -138,3 +139,7 @@ Rà Wiki: chưa có trang ET-3850 riêng, các Epson khác dùng guide riêng n�
 ## [2026-12-16] ingest | Nghiên cứu 30 mục Hikvision NVR
 
 Rà Wiki, loại trừ bốn nhánh DVR/NVR cơ bản đã có; đối chiếu manual Hikvision NVR V5.04.000 (UD39811B-A, 2025) và hai bài hỗ trợ chính hãng. Chắt lọc 30 mục về luồng camera, mạng, PTZ, âm thanh, ghi hình/phát lại, sự kiện và lưu trữ. Tạo trang nguồn và báo cáo, cập nhật wiki/index.md. Chưa xác minh trên thiết bị thực; chưa gán độ phủ đủ cho model NVR cụ thể vì manual không nêu model duy nhất.
+
+## [2026-12-17] ingest | Nghiên cứu 30 mục Reolink RLC-811A
+
+Rà độ phủ camera trong Wiki: đã có tri thức chung camera IP, Reolink và Hikvision NVR nhưng chưa có trang chuyên model RLC-811A. Đối chiếu hub hỗ trợ/FAQ và tài liệu hãng đúng model, tạo 30 mục theo nguồn/lắp đặt, ảnh/zoom/ban đêm, phát hiện/thông báo, ghi hình/tích hợp và firmware. Tạo trang nguồn, trang chẩn đoán model, báo cáo nghiên cứu; cập nhật trang camera tổng quát và wiki/index.md. Ghi rõ hai hardware version và khác biệt dung lượng microSD 256GB/512GB giữa FAQ và spec; chưa xác minh trực tiếp trên thiết bị. Chuyển lượt kế tiếp sang ThinkPad X13 Detachable Gen 1.
