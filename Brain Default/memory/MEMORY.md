@@ -299,3 +299,5 @@
 - [Chỉ gửi file khi người dùng yêu cầu](facts/chi-gui-file-khi-nguoi-dung-yeu-cau-pham-vi.md) - Chỉ gửi file khi có yêu cầu trong lần đó; các việc khác vẫn xử lý bình thường.
 - [Giữ bảng kê báo giá ngắn gọn theo nguồn](facts/giu-nguyen-do-ngan-gon-theo-bang-ke-nguon.md) - Khi bảng kê người dùng gửi ngắn gọn, giữ cách ghi đó và không tự thêm diễn giải.
 - [Giá máy giặt sấy LG FB1209D5M](facts/gia-may-giat-say-lg-fb1209d5m-2026-12-17.md) - Người dùng cung cấp giá 10.550.000 đồng cho máy giặt sấy LG FB1209D5M khi lập báo giá.
+- [Bàn giao Xingyu: 20 hộp mực StarInk 30A](facts/ban-giao-xingyu-starink-30a-2026-12-17.md) - Javis báo đã lập biên bản bàn giao số BBBGNT/2026-86/VIC-XYU cho Xingyu.
+- [Bàn giao May Artiverse: mực StarInk](facts/ban-giao-artiverse-starink-2026-12-17.md) - Javis báo đã lập biên bản bàn giao số BBBGNT/2026-87/VIC-MAY cho May Artiverse.

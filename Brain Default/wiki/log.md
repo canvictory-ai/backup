@@ -1086,3 +1086,8 @@ Tạo [[Mã hộp mực thay thế cho 100 model máy in laser]] với 100 model
 ## [2026-12-17] hồ sơ | Bàn giao Xingyu, mực StarInk 30A
 
 - Lập biên bản Word `BBBGNT/2026-86/VIC-XYU` cho CÔNG TY TNHH CÔNG NGHỆ AN TOÀN XINGYU VIỆT NAM, 20 hộp mực StarInk 30A. Dùng địa chỉ trên ảnh; MST và đại diện chưa có dữ liệu nên để chỗ trống. Ngày lập để trống; sổ cập nhật số kế tiếp `BBBGNT/2026-87/VIC-ABC`. [[bien-ban/Bien ban ban giao BBBGNT 2026-86 VIC-XYU Xingyu StarInk 30A]] [[Sổ Theo Dõi Số Văn Bản Victory]]
+
+
+## [2026-12-17] hồ sơ | Bàn giao May Artiverse
+
+- Lập biên bản Word `BBBGNT/2026-87/VIC-MAY` cho CÔNG TY TNHH MAY ARTIVERSE: hộp mực StarInk 337/83A (4 hộp) và StarInk 26A (2 hộp). Ghi chú theo ảnh về đổi/trả hộp mực; ngày lập để trống. [[bien-ban/Bien ban ban giao BBBGNT 2026-87 VIC-MAY May Artiverse muc StarInk]] [[Sổ Theo Dõi Số Văn Bản Victory]]

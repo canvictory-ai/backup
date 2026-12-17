@@ -27,7 +27,7 @@
       "id": "r_1d38e0123b",
       "text": "Lúc 18:30 hằng ngày, xử lý chứng từ mới trong nhóm Zalo Nhập hàng VICTORY (thread_id 7285020172824046792), từ checkpoint đã lưu. Trước khi xử lý, đọc sources/Danh sách nhà cung cấp KiotViet.md và wiki/Danh sách nhà cung cấp Victory.md để nhận diện nhà cung cấp. Mẫu trả hàng chính thức là attachments/nhap-hang-victory/MauFileTraHangNhap.xlsx; hướng dẫn ở wiki/Mẫu phiếu trả hàng nhập Victory.md.\n\nNGUỒN\n- Trong nhóm chỉ lấy dữ liệu nghiệp vụ từ ảnh và file đính kèm (ảnh chụp phiếu, hóa đơn, PDF, bảng tính, chứng từ); bỏ qua tin nhắn chữ/trao đổi trong nhóm.\n- Xếp ngày theo thời điểm gửi ảnh/file vào nhóm, không theo ngày ghi trên chứng từ.\n- Xác nhận/correction do chủ gửi riêng trong chat với Javis được áp dụng. Nếu ảnh/file mờ, bị cắt hoặc thiếu trường, đánh dấu chưa xác minh; không suy đoán.\n\nNHẬP HÀNG\n- Mọi phiếu nhập thể hiện trong ảnh/file đều được tính vào ngày gửi, kể cả hóa đơn chưa phát hành, hàng chưa giao hoặc trạng thái chưa hoàn tất khác.\n- Mỗi phiếu trùng cùng nhà cung cấp và số phiếu chỉ tính một lần. Với số mặc định/placeholder như 00000000, dùng ngày chứng từ và các mặt hàng để phân biệt chứng từ riêng.\n- Đọc bên bán, MST, địa chỉ và đối chiếu nguồn NCC. Gán NCC nếu MST hoặc địa chỉ khớp. Nếu không có thông tin đủ nhận diện, vẫn tạo file riêng NCC1, NCC2... theo thứ tự phát hiện, không đoán tên. Thiếu số hóa đơn không làm loại phiếu.\n- Đồng bộ danh mục KiotViet qua API trước khi chọn mã và cập nhật master. Đối chiếu tên, mã vạch, hãng, model/part number và thuộc tính; cùng mặt hàng dùng mã/tên KiotViet; không khớp dùng mã nhà cung cấp; nếu không có mã NCC thì cấp HH.AI.<số tăng dần> sau khi xác nhận chưa có hàng khớp. Áp dụng alias chủ đã xác nhận.\n- File nhập riêng mỗi NCC, chỉ điền mã hàng, tên hàng, đơn vị tính, đơn giá, số lượng. Giá gồm VAT nếu chứng từ tách thuế; đối chiếu tổng thanh toán, không cộng thuế hai lần. Rà mọi dòng với ảnh/file, phép nhân và tổng tiền.\n- Master tích lũy. Danh sách sản phẩm ngày chỉ gồm sản phẩm mới chưa có trong KiotViet/master; mặc định Loại hàng Hàng hóa, Nhóm hàng Vật tư, Giá bán 0, Tồn kho 0.\n\nTRẢ HÀNG NHÀ CUNG CẤP\n- Cuối ngày phân loại ảnh/file có phiếu trả hàng nhập nhà cung cấp và tạo workbook trả riêng theo NCC, tách file nhập, bằng cách sao chép đúng attachments/nhap-hang-victory/MauFileTraHangNhap.xlsx. Giữ nguyên tám cột/thứ tự: Mã hàng, Tên hàng, Đơn vị tính, Số lượng, Giá nhập, Giá trả lại, Giảm giá trả lại, Giảm giá trả lại (%).\n- Nhận diện NCC bằng MST/địa chỉ và danh sách đã lưu; nếu không có thông tin nhận diện, tên file NCC1, NCC2... theo thứ tự ảnh/file. Xếp ngày theo lúc gửi ảnh/file. Thiếu số phiếu không làm loại phiếu.\n- Áp dụng cùng quy tắc đối chiếu mã KiotViet, mã NCC, HH.AI và alias. Mặt hàng/mã chưa có phải thêm vào master và danh sách sản phẩm ngày.\n- Cột Giá trả lại phải dùng đúng mức giá trên ảnh/file phiếu trả gửi trong nhóm, không thay bằng giá của phiếu nhập gốc. Cột Giá nhập lấy từ ảnh/file phiếu trả nếu có; nếu không, chỉ tra phiếu nhập gốc khi cần và có chứng từ. Nếu ảnh tách tiền hàng và VAT, áp dụng quy tắc giá gồm VAT đã thống nhất, không cộng thuế hai lần. Chỉ điền giảm giá khi chứng từ ghi rõ. Rà mã, tên, đơn vị, số lượng và giá.\n- Báo cáo tiền trả riêng theo NCC và tổng tiền trả; không gộp/khấu trừ vào tổng nhập.\n\nĐÓNG GÓI VÀ BÁO CÁO\n- Nếu có phiếu nhập hoặc trả hàng, tạo NhapHang_Victory_YYYY-MM-DD.zip chỉ gồm workbook NCC phát sinh (nhập/trả) và danh sách sản phẩm mới của ngày; gửi vào nhóm và báo đủ NCC, chứng từ/dòng, tổng tiền nhập theo bên và tổng nhập, tổng tiền trả theo bên và tổng trả, các điểm chưa xác minh.\n- Nếu không có ảnh/file phiếu mới thì không tạo ZIP/gửi gì.\n- Lưu checkpoint ID ảnh/file, khóa chống trùng, mã HH.AI tiếp theo, ngoại lệ, trạng thái gửi.",
       "mode": "task",
-      "due_at": 1797507000.0,
+      "due_at": 1797593400.0,
       "chat_id": "web:a9f81312d5df4ff1b00fb9deebbced3e",
       "repeat_min": 0,
       "cron": "30 18 * * *",
@@ -40,12 +40,12 @@
       "call": false,
       "created_by": "javis_schedule",
       "created_at": 1796782369.935374,
-      "fired_at": 1797421253.1710687,
-      "result": "Đã gửi ZIP và báo cáo ngày 16/12 vào nhóm. Tổng nhập **24.533.200đ** từ 5 chứng từ, 9 dòng hàng; không có phiếu trả. Đã đồng bộ SP019174 vào master và thêm HH.AI.0009 vào danh sách hàng mới.\n\nChưa xác minh được thông tin nhà cung cấp của NCC1 và NCC2; phiếu Quang Hà không ghi đơn vị tính. Phiếu CP9 trùng chứng từ đã xử lý nên không tính lại.\n\n[ZIP Nhập Hàng Victory 16/12/2026](/brains/Chăm sóc khách hàng!/attachments/nhap-hang-victory/NhapHang_Victory_2026-12-16.zip)",
+      "fired_at": 1797508437.0587108,
+      "result": "[SILENT]",
       "error": "",
       "agent": "luna-vu---ho-tro-ky-thuat-zalo",
-      "last_slot": 1797420600.0
+      "last_slot": 1797508406.2349067
     }
   ],
-  "updated": 1797440762.4939358
+  "updated": 1797508437.0595644
 }
