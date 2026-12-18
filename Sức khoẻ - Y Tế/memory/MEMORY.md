@@ -4,3 +4,4 @@
 > Nội dung file này được nạp vào đầu mỗi câu hỏi để Javis nhớ ngữ cảnh.
 
 - [Thành viên gia đình](facts/thanh-vien-gia-dinh.md) - Gia đình có bốn người, gồm Cẩn, Phương và hai con gái.
+- [Hồ sơ sức khỏe bố của Cẩn](facts/ho-so-suc-khoe-bo-cua-can.md) - Hồ sơ đính kèm ghi nhận tiền sử Crohn đại tràng và các kết quả khám tháng 12/2026 của bố Cẩn.

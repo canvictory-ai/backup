@@ -1091,3 +1091,8 @@ Tạo [[Mã hộp mực thay thế cho 100 model máy in laser]] với 100 model
 ## [2026-12-17] hồ sơ | Bàn giao May Artiverse
 
 - Lập biên bản Word `BBBGNT/2026-87/VIC-MAY` cho CÔNG TY TNHH MAY ARTIVERSE: hộp mực StarInk 337/83A (4 hộp) và StarInk 26A (2 hộp). Ghi chú theo ảnh về đổi/trả hộp mực; ngày lập để trống. [[bien-ban/Bien ban ban giao BBBGNT 2026-87 VIC-MAY May Artiverse muc StarInk]] [[Sổ Theo Dõi Số Văn Bản Victory]]
+
+
+## [2026-12-18] hồ sơ | Bàn giao Artiverse Apparel PO 66217856
+
+- Lập biên bản Word `BBBGNT/2026-88/VIC-AAP` theo hóa đơn 1C26MMS ngày 18/12/2026: Dell Optiplex 7020 Tower (1 chiếc), màn hình Samsung LS24D300GAEXXV (1 chiếc), tổng thanh toán 39.787.200 đồng. Ngày lập biên bản để trống. Sổ cập nhật số kế tiếp `BBBGNT/2026-89/VIC-ABC`. [[bien-ban/Bien ban ban giao BBBGNT 2026-88 VIC-AAP Artiverse Apparel PO 66217856]] [[Sổ Theo Dõi Số Văn Bản Victory]]

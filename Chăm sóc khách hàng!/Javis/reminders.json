@@ -20,7 +20,7 @@
       "fired_at": 1797527012.9895217,
       "result": "Đã hoàn thiện **30 mục** cho [[Reolink RLC-811A]], cập nhật Wiki, chỉ mục và nhật ký. Còn thiếu mã lỗi service và tương thích NVR theo revision; tài liệu hãng cũng khác nhau về dung lượng SD tối đa (256GB/512GB). Đã chuyển lượt sau sang ThinkPad X13 Detachable Gen 1.",
       "error": "",
-      "agent": "luna-vu---ho-tro-ky-thuat-zalo",
+      "agent": "cskh",
       "last_slot": 1797526800.0
     },
     {
@@ -47,5 +47,5 @@
       "last_slot": 1797508406.2349067
     }
   ],
-  "updated": 1797527012.991754
+  "updated": 1797579732.1823559
 }
