@@ -9,7 +9,7 @@
      "at": 1796527385.7277818
     }
    ],
-   "shown": 11,
+   "shown": 12,
    "used": 0
   },
   "security-audit": {
@@ -34,7 +34,7 @@
   },
   "html-to-webcake": {
    "learned": [],
-   "shown": 4,
+   "shown": 5,
    "used": 0
   },
   "lint-wiki": {
