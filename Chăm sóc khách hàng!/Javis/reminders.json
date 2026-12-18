@@ -4,7 +4,7 @@
       "id": "r_6101683c31",
       "text": "Mỗi ngày nghiên cứu và chắt lọc 30 mục về mã lỗi/triệu chứng hoặc cách cài đặt, cấu hình, chẩn đoán của máy in, máy tính, camera, thiết bị mạng và thiết bị công nghệ khác. Trước tiên rà Wiki để đánh giá độ phủ theo đúng hãng/model/phiên bản. Ưu tiên học sâu các mã/model còn thiếu sót: thiếu nguồn hãng, chưa rõ biến thể, thiếu nguyên nhân có căn cứ, bước xử lý hoặc kiểm chứng nghiệm thu. Khi một mã/model đã tương đối đầy đủ và có nguồn phù hợp, đánh dấu đủ độ phủ và chuyển sang mã/model mới chưa có hoặc còn mỏng; không lặp lại nội dung đã đủ. Luân phiên các nhóm thiết bị để mở rộng kiến thức. Ưu tiên tài liệu chính hãng đúng model/phiên bản; không bịa mã lỗi hay hướng dẫn, ghi rõ phần chưa xác minh. Với từng mục, lưu tên thiết bị/model, mã lỗi hoặc thao tác, dấu hiệu/nguyên nhân, bước xử lý an toàn, mức độ xác minh và nguồn chính hãng. Cập nhật hoặc tạo trang Wiki phù hợp, thêm citation [[Nguồn]] trong thân bài, cập nhật wiki/index.md và append wiki/log.md theo schema vault. Trước khi sửa, kiểm tra trang và nguồn đã có để tránh trùng lặp; hợp nhất kiến thức mới vào trang liên quan. Báo cáo ngắn số mục đã hoàn thiện, mục còn thiếu và các mã/model mới đã chuyển sang.",
       "mode": "task",
-      "due_at": 1797613200.0,
+      "due_at": 1797699600.0,
       "chat_id": "web:a9f81312d5df4ff1b00fb9deebbced3e",
       "repeat_min": 0,
       "cron": "0 0 * * *",
@@ -17,11 +17,11 @@
       "call": false,
       "created_by": "javis_schedule",
       "created_at": 1796542052.8772876,
-      "fired_at": 1797527012.9895217,
-      "result": "Đã hoàn thiện **30 mục** cho [[Reolink RLC-811A]], cập nhật Wiki, chỉ mục và nhật ký. Còn thiếu mã lỗi service và tương thích NVR theo revision; tài liệu hãng cũng khác nhau về dung lượng SD tối đa (256GB/512GB). Đã chuyển lượt sau sang ThinkPad X13 Detachable Gen 1.",
+      "fired_at": 1797613257.778169,
+      "result": "[SILENT]",
       "error": "",
       "agent": "cskh",
-      "last_slot": 1797526800.0
+      "last_slot": 1797613200.0
     },
     {
       "id": "r_1d38e0123b",
@@ -47,5 +47,5 @@
       "last_slot": 1797593400.0
     }
   ],
-  "updated": 1797593444.3546672
+  "updated": 1797613257.7799335
 }

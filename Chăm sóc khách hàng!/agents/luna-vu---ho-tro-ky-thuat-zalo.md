@@ -1,5 +1,5 @@
 ---
-reasoning: 'off'
+reasoning: high
 type: agent
 name: Luna Vũ - Nhập hàng
 slug: luna-vu---ho-tro-ky-thuat-zalo
