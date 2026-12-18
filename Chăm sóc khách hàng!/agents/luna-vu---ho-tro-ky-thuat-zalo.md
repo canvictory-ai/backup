@@ -1,7 +1,7 @@
 ---
 reasoning: 'off'
 type: agent
-name: Luna Vũ - Hỗ trợ kỹ thuật Zalo
+name: Luna Vũ - Nhập hàng
 slug: luna-vu---ho-tro-ky-thuat-zalo
 role: Hỗ trợ kỹ thuật và cung cấp thông tin Victory khi khách hỏi trong nhóm Zalo
   được phép.
@@ -13,7 +13,7 @@ avatar:
   eye: den
   image: f61d83744c907246d9ea.webp
 model_provider: openai-oauth
-updated: '2026-12-06'
+updated: '2026-12-18'
 tags:
 - Vận hành
 - Kỹ thuật

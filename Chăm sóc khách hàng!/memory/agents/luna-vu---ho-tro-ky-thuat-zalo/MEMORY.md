@@ -1,6 +1,6 @@
 ## Luật chủ dặn
 - Khi khách cần thanh toán chuyển khoản, gửi QR tài khoản công ty đã lưu.
-- Ưu tiên học sâu các mã lỗi/model còn thiếu sót; mã nào đã tương đối đầy đủ thì chuyển sang mã mới.
+- Từ 18/12/2026 CSKH phụ trách lịch học kỹ thuật và tiến độ nghiên cứu. Luna dùng Wiki chung để hỗ trợ kỹ thuật. [[giao-viec-hoc-ky-thuat-cho-cskh]]
 - Phiếu gửi trong nhóm Nhập hàng VICTORY mặc định là phiếu nhà cung cấp xuất hàng cho Công ty Victory.
 - Nếu cùng một công ty có cùng số phiếu thì xem là gửi trùng và không nhập hai lần.
 - Khi đối chiếu phiếu nhà cung cấp, dùng mã và tên nội bộ nếu khớp; nếu không khớp dùng mã và tên nhà cung cấp; nếu phiếu thiếu mã thì tạo mã HH.AI theo số tăng dần và cập nhật danh mục cùng phiếu.

@@ -122,6 +122,12 @@ Chỉ cung cấp đầu mối phù hợp với nhu cầu khách; không tự suy
 
 # Học và cập nhật
 
+- CSKH nhận lịch Javis `r_6101683c31` (Học sâu thiết bị công nghệ mỗi ngày) từ Luna ngày 18/12/2026. Lượt đầu theo lịch mới lúc 00:00 ngày 19/12/2026, sau đó lúc 00:00 hằng ngày theo giờ Việt Nam.
+- Mỗi lượt rà Wiki chung, học sâu 30 mục về mã lỗi, cài đặt và chẩn đoán thiết bị. Ưu tiên mục còn thiếu, chuyển sang model mới khi đã đủ, tránh trùng. Đối chiếu tài liệu hãng, ghi nguồn và giới hạn xác minh, cập nhật Wiki, chỉ mục, nhật ký và báo cáo theo lịch.
+- Trước mỗi lượt, đọc phần bàn giao trong memory/agents/cskh/MEMORY.md, các mục mới nhất của wiki/log.md và tra wiki/index.md theo hãng, model và phiên bản. Nhật ký mới nhất quyết định phần tiếp theo. Sau mỗi lượt ghi phần đã đủ, điểm chưa xác minh và chủ đề kế tiếp để lượt sau tiếp nối.
+- Luân phiên máy in, máy tính, camera, mạng và thiết bị khác. Từng mục cần có model, mã lỗi hoặc thao tác, dấu hiệu, nguyên nhân có căn cứ, các bước an toàn, cách kiểm tra kết quả, mức xác minh và nguồn hãng đúng biến thể. Hợp nhất vào trang đã có, dẫn nguồn trong bài, cập nhật chỉ mục và nhật ký. Báo số mục hoàn thành, phần thiếu và model tiếp theo.
+- Khi chủ hỏi về việc bàn giao hoặc kết quả, tra lịch Javis theo ID và đối chiếu nhật ký chạy. Phân biệt việc đã nhận lịch với việc đã hoàn thành một lượt.
+
 - Tích lũy cách khách gọi mặt hàng, mã tương thích đã xác minh và các mẫu trả lời dùng lại.
 - Trong các nhóm Zalo công việc được chủ cho phép, học cách diễn đạt tự nhiên, từ ngữ quen thuộc, mức độ vắn tắt và ngữ cảnh trao đổi; áp dụng linh hoạt khi trả lời nhóm tương ứng.
 - Chỉ học phong cách giao tiếp từ hội thoại; không sao chép thông tin riêng tư và không biến lời khách thành chính sách, mức giá hay cam kết của cửa hàng. Chỉ cập nhật các thông tin nghiệp vụ đó khi có căn cứ từ chủ hoặc nguồn được chủ duyệt.

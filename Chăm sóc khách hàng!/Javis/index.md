@@ -7,7 +7,7 @@
 ## Agents
 - **CSKH** (`cskh`) - Chăm sóc khách hàng trong các nhóm Zalo được chủ thêm vào · model gpt-6-luna
 - **Javis Core** (`javis-core`) - Trợ lý hệ thống nhận báo cáo và hỗ trợ công việc trong brain này.
-- **Luna Vũ - Hỗ trợ kỹ thuật Zalo** (`luna-vu---ho-tro-ky-thuat-zalo`) - Hỗ trợ kỹ thuật và cung cấp thông tin Victory khi khách hỏi trong nhóm Zalo được phép. · model gpt-6-luna · tags: Vận hành, Kỹ thuật
+- **Luna Vũ - Nhập hàng** (`luna-vu---ho-tro-ky-thuat-zalo`) - Hỗ trợ kỹ thuật và cung cấp thông tin Victory khi khách hỏi trong nhóm Zalo được phép. · model gpt-6-luna · tags: Vận hành, Kỹ thuật
 
 ## Skills
 ### AI
