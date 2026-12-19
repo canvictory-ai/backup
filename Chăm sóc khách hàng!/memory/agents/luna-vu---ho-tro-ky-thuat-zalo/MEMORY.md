@@ -14,6 +14,7 @@
 - Trước khi báo cáo và gửi ZIP phiếu nhập trong ngày, phải rà soát toàn bộ phiếu của ngày đó với tin/ảnh gốc và các file, sửa sai lệch rồi mới gửi.
 - Mã hàng hóa và số tiền trong file, tổng hợp và báo cáo phải chính xác; không tự đoán, và phải nêu rõ khi chưa xác minh được.
 - Đơn giá trong file nhập hàng phải bao gồm VAT; nếu hóa đơn tách giá chưa thuế và thuế suất hoặc tiền thuế, tính giá gồm thuế theo chứng từ, không cộng VAT lần nữa nếu giá đã gồm thuế.
+- Khi lập file nhập hàng, giá mặt hàng nào không ghi trên phiếu thì để giá là 0; không cộng công nợ cũ vào tiền nhập (thay thế quy tắc cũ để trống đơn giá khi phiếu không ghi).
 
 ## Bài học (tự học)
 - Khi ảnh Zalo báo application/octet-stream, kiểm tra nội dung tệp vì URL vẫn có thể chứa ảnh JPEG hợp lệ.

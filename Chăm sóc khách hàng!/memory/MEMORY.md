@@ -38,3 +38,5 @@
 - [Xác minh lại ảnh Zalo trước khi tổng hợp](facts/xac-minh-lai-anh-zalo-truoc-khi-tong-hop.md) - Trước khi đưa ảnh hoặc file từ Zalo vào bảng, cần thử truy xuất lại trực tiếp.
 - [Ảnh và file trong nhóm mặc định là chứng từ nhập hoặc trả hàng](facts/mac-dinh-anh-file-nhom-la-chung-tu-nhap-tra.md) - Mặc định phân loại ảnh và file gửi trong nhóm Nhập hàng Victory là phiếu nhập hàng hoặc phiếu trả hàng.
 - [Giao việc học kỹ thuật cho cộng sự CSKH](facts/giao-viec-hoc-ky-thuat-cho-cskh.md) - Người dùng muốn chuyển toàn bộ việc học kỹ thuật sang cộng sự CSKH.
+- [Chọn ChatGPT mức High cho Luna Vũ - Nhập hàng](facts/chon-chatgpt-high-cho-luna-nhap-hang.md) - Người dùng yêu cầu chuyển cấu hình Luna Vũ - Nhập hàng sang ChatGPT mức High.
+- [Quy tắc ghi giá và tính tiền nhập mới](facts/quy-tac-ghi-gia-va-tinh-tien-nhap-moi.md) - Giá mặt hàng không ghi trên phiếu được ghi là 0; không cộng công nợ cũ vào tiền nhập.
