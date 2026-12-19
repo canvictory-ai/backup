@@ -1096,3 +1096,8 @@ Tạo [[Mã hộp mực thay thế cho 100 model máy in laser]] với 100 model
 ## [2026-12-18] hồ sơ | Bàn giao Artiverse Apparel PO 66217856
 
 - Lập biên bản Word `BBBGNT/2026-88/VIC-AAP` theo hóa đơn 1C26MMS ngày 18/12/2026: Dell Optiplex 7020 Tower (1 chiếc), màn hình Samsung LS24D300GAEXXV (1 chiếc), tổng thanh toán 39.787.200 đồng. Ngày lập biên bản để trống. Sổ cập nhật số kế tiếp `BBBGNT/2026-89/VIC-ABC`. [[bien-ban/Bien ban ban giao BBBGNT 2026-88 VIC-AAP Artiverse Apparel PO 66217856]] [[Sổ Theo Dõi Số Văn Bản Victory]]
+
+
+## [2026-12-19] vận hành | Chuyển dữ liệu nhập hàng Luna sang Brain Default
+
+- Sao chép bộ attachments nhập hàng gồm master, các workbook ngày, mẫu, sổ lịch sử giá và checkpoint; sao chép script kiểm tra, hồ sơ Luna, bộ nhớ quy tắc và Wiki quy trình. Giữ nguyên danh mục NCC cũ trong Wiki; thêm bản nguồn 275 dòng riêng từ brain Chăm sóc khách hàng. Lịch 18:30 và 22:00 vẫn đang thuộc brain nguồn vì công cụ lịch trong phiên không hỗ trợ chuyển lịch sang brain khác.

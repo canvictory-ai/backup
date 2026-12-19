@@ -267,7 +267,7 @@
 - [Phạm vi thông tin vận chuyển hàng hóa Victory](facts/pham-vi-thong-tin-van-chuyen-hang-hoa-victory.md) - Thông tin nhà xe Đắc Hùng là dành cho nhà cung cấp gửi hàng về Victory, không phải hướng dẫn giao hàng cho khách.
 - [Quy trình CSKH đã được duyệt](facts/quy-trinh-cskh-da-duoc-duyet.md) - Áp dụng quy trình CSKH đã được người dùng duyệt; thanh toán theo chính sách hiện hành của công ty và gộp hoặc xóa quy tắc cũ trùng lặp.
 - [Theo dõi rủi ro và cơ hội công nghệ cho Victory](facts/theo-doi-rui-ro-co-hoi-cong-nghe-cho-victory.md) - Người dùng muốn Javis theo dõi diễn biến công nghệ để cảnh báo tác động đến công ty.
-- [Luna Vũ đã chuyển sang brain Chăm sóc khách hàng](facts/luna-vu-da-chuyen-sang-brain-cham-soc-khach-hang.md) - Người dùng xác nhận đã chuyển cộng sự Luna Vũ sang brain Chăm sóc khách hàng.
+- [Luna Vũ - Nhập hàng thuộc Brain Default](facts/luna-vu-da-chuyen-sang-brain-cham-soc-khach-hang.md) - Xác nhận mới nhất: Luna Vũ - Nhập hàng làm việc trong Brain Default; ghi nhận chuyển sang Chăm sóc khách hàng không áp dụng cho cộng sự này.
 - [Giá camera Dahua trong báo giá VIC-133-2026](facts/bao-gia-vic-133-2026-duong-mia.md) - Báo giá VIC-133-2026 cho Công ty Đường Mía dùng giá camera Dahua 880.000 đồng/cái sau khi người dùng điều chỉnh.
 - [Điều chỉnh giá báo giá VIC-133-2026](facts/bao-gia-vic-133-2026-dieu-chinh-gia-2026-12-07.md) - Người dùng chốt lại đơn giá bốn dòng trong báo giá VIC-133-2026 ngày 07/12/2026.
 - [Giá máy đục lỗ CD-910 trong báo giá VIC-134-2026](facts/bao-gia-vic-134-2026-may-duc-lo-cd-910.md) - Người dùng cung cấp giá máy đục lỗ giấy CD-910 cho báo giá Artiverse Apparel.

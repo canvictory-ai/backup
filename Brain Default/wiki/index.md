@@ -120,3 +120,10 @@ Catalogue of Wiki files (reconstructed from the current directory listing). Desc
 - [[Mã hộp mực thay thế cho 100 model máy in laser]] - Danh sách đúng 100 model laser, mã thay thế G&G, mã OEM cầu nối và quy tắc vùng/chip/CSKH. [[Nguồn xác minh hộp mực G&G và mã OEM cho roster laser]]
 - [[Nguồn xác minh hộp mực G&G và mã OEM cho roster laser]] - URL G&G, tài liệu hãng máy và nhà phân phối Việt Nam, truy cập 2026-12-04.
 
+
+## Nhập hàng và trả hàng Victory
+
+- [[Danh mục mã hàng Victory]] - Quy tắc master, mã hàng và sản phẩm mới.
+- [[Đối chiếu và báo cáo phiếu nhập nhà cung cấp]] - Quy trình nhận diện NCC, kiểm tra chứng từ, VAT, chống trùng và báo cáo.
+- [[Danh sách nhà cung cấp Victory]] - Tra cứu nhà cung cấp theo MST và địa chỉ.
+- [[Danh sách nhà cung cấp KiotViet]] - Bản nguồn danh sách NCC cập nhật dùng cho quy trình.

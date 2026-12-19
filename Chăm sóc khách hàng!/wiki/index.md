@@ -170,6 +170,7 @@
 - [[Nguồn hãng Hikvision NVR - User Manual V5.04.000]]: Manual hãng và phạm vi xác minh cho NVR Hikvision.
 - [[Nguồn Lenovo ThinkPad T14 Gen 4 P14s Gen 4 - lỗi và chẩn đoán]]: Trang kiến thức, hướng dẫn hoặc nguồn tham khảo.
 - [[Nguồn Lenovo ThinkPad X13 Detachable Gen 1 - mã đèn]]: Trang kiến thức, hướng dẫn hoặc nguồn tham khảo.
+- [[Nguồn Lenovo ThinkPad X13 Detachable Gen 1 - HMM chẩn đoán phần cứng]]: Mã POST, triệu chứng chẩn đoán và giới hạn sửa chữa theo manual Lenovo đúng model.
 - [[Nguồn Lexmark MX521 - Service Manual mã lỗi 121 128 133]]: Trang kiến thức, hướng dẫn hoặc nguồn tham khảo.
 - [[Nguồn Microsoft - khởi động và phục hồi Windows]]: Trang kiến thức, hướng dẫn hoặc nguồn tham khảo.
 - [[Nguồn Microsoft - mã lỗi Windows upgrade]]: Trang kiến thức, hướng dẫn hoặc nguồn tham khảo.
@@ -201,6 +202,7 @@
 - [[TD-W9970 - tra cứu cấu hình]]: Trang kiến thức, hướng dẫn hoặc nguồn tham khảo.
 - [[TL-WR846N - tra cứu cấu hình]]: Trang kiến thức, hướng dẫn hoặc nguồn tham khảo.
 - [[ThinkPad T14 Gen 4 P14s Gen 4 - mã lỗi và chẩn đoán]]: Trang kiến thức, hướng dẫn hoặc nguồn tham khảo.
+- [[ThinkPad X13 Detachable Gen 1 - 30 mã lỗi và chẩn đoán]]: 30 mã POST, mã LED và triệu chứng theo HMM Lenovo đúng model.
 - [[Tài liệu hãng - Google Home và Matter]]: Trang kiến thức, hướng dẫn hoặc nguồn tham khảo.
 - [[Tài liệu hãng - Windows và Microsoft 365]]: Trang kiến thức, hướng dẫn hoặc nguồn tham khảo.
 - [[Tài liệu hãng - cài đặt NAS và sao lưu]]: Trang kiến thức, hướng dẫn hoặc nguồn tham khảo.
@@ -760,6 +762,7 @@
 - [[Reolink RLC-811A - chẩn đoán 30 triệu chứng và thao tác]]: 30 tình huống cài đặt, lỗi và xử lý an toàn theo model Reolink RLC-811A.
 - [[Nguồn hãng Reolink RLC-811A - hướng dẫn và sự cố]]: Hub hỗ trợ model, FAQ, thông số và bài xử lý chính hãng.
 - [[Nghiên cứu thiết bị công nghệ - 30 mục Reolink RLC-811A - 2026-12-17]]: Báo cáo rà độ phủ và lựa chọn model cho lượt nghiên cứu.
+- [[Nghiên cứu thiết bị công nghệ - ThinkPad X13 Detachable Gen 1 - 30 mục - 2026-12-19]]: Báo cáo rà 30 mã POST, mã đèn và triệu chứng theo Lenovo HMM.
 - [[Epson ET-3850 - chẩn đoán 30 triệu chứng và thao tác]]: 30 triệu chứng và bước xử lý theo tài liệu Epson đúng model.
 - [[Nguồn Epson ET-3850 User's Guide]]: User's Guide, trang trạng thái LCD và hỗ trợ nạp giấy chính hãng.
 - [[Nghiên cứu thiết bị công nghệ - 30 mục Epson ET-3850 - 2026-12-15]]: Báo cáo độ phủ 30 mục Epson ET-3850.

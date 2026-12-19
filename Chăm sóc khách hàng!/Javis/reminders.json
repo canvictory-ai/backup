@@ -4,7 +4,7 @@
       "id": "r_6101683c31",
       "text": "Mỗi ngày nghiên cứu và chắt lọc 30 mục về mã lỗi/triệu chứng hoặc cách cài đặt, cấu hình, chẩn đoán của máy in, máy tính, camera, thiết bị mạng và thiết bị công nghệ khác. Trước tiên rà Wiki để đánh giá độ phủ theo đúng hãng/model/phiên bản. Ưu tiên học sâu các mã/model còn thiếu sót: thiếu nguồn hãng, chưa rõ biến thể, thiếu nguyên nhân có căn cứ, bước xử lý hoặc kiểm chứng nghiệm thu. Khi một mã/model đã tương đối đầy đủ và có nguồn phù hợp, đánh dấu đủ độ phủ và chuyển sang mã/model mới chưa có hoặc còn mỏng; không lặp lại nội dung đã đủ. Luân phiên các nhóm thiết bị để mở rộng kiến thức. Ưu tiên tài liệu chính hãng đúng model/phiên bản; không bịa mã lỗi hay hướng dẫn, ghi rõ phần chưa xác minh. Với từng mục, lưu tên thiết bị/model, mã lỗi hoặc thao tác, dấu hiệu/nguyên nhân, bước xử lý an toàn, mức độ xác minh và nguồn chính hãng. Cập nhật hoặc tạo trang Wiki phù hợp, thêm citation [[Nguồn]] trong thân bài, cập nhật wiki/index.md và append wiki/log.md theo schema vault. Trước khi sửa, kiểm tra trang và nguồn đã có để tránh trùng lặp; hợp nhất kiến thức mới vào trang liên quan. Báo cáo ngắn số mục đã hoàn thiện, mục còn thiếu và các mã/model mới đã chuyển sang.",
       "mode": "task",
-      "due_at": 1797699600.0,
+      "due_at": 1797786000.0,
       "chat_id": "web:a9f81312d5df4ff1b00fb9deebbced3e",
       "repeat_min": 0,
       "cron": "0 0 * * *",
@@ -17,11 +17,11 @@
       "call": false,
       "created_by": "javis_schedule",
       "created_at": 1796542052.8772876,
-      "fired_at": 1797613257.778169,
-      "result": "[SILENT]",
+      "fired_at": 1797699846.4188843,
+      "result": "Đã hoàn thiện [[ThinkPad X13 Detachable Gen 1 - 30 mã lỗi và chẩn đoán]]: 19 mã POST, 3 mã đèn mới và 8 triệu chứng, không lặp 8 mã đèn đã học trước. Đã cập nhật nguồn Lenovo, wiki/index.md và wiki/log.md. Nội dung theo HMM đúng model, chưa kiểm tra trên máy thực tế; thao tác tháo/thay linh kiện dành cho kỹ thuật viên. Lượt kế tiếp dự kiến chuyển sang máy in HP Color LaserJet Pro M255dw.",
       "error": "",
       "agent": "cskh",
-      "last_slot": 1797613200.0
+      "last_slot": 1797699600.0
     },
     {
       "id": "r_1d38e0123b",
@@ -70,5 +70,5 @@
       "agent": "luna-vu---ho-tro-ky-thuat-zalo"
     }
   ],
-  "updated": 1797695298.8068523
+  "updated": 1797699846.4202206
 }
