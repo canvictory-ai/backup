@@ -143,3 +143,7 @@ Rà Wiki, loại trừ bốn nhánh DVR/NVR cơ bản đã có; đối chiếu m
 ## [2026-12-17] ingest | Nghiên cứu 30 mục Reolink RLC-811A
 
 Rà độ phủ camera trong Wiki: đã có tri thức chung camera IP, Reolink và Hikvision NVR nhưng chưa có trang chuyên model RLC-811A. Đối chiếu hub hỗ trợ/FAQ và tài liệu hãng đúng model, tạo 30 mục theo nguồn/lắp đặt, ảnh/zoom/ban đêm, phát hiện/thông báo, ghi hình/tích hợp và firmware. Tạo trang nguồn, trang chẩn đoán model, báo cáo nghiên cứu; cập nhật trang camera tổng quát và wiki/index.md. Ghi rõ hai hardware version và khác biệt dung lượng microSD 256GB/512GB giữa FAQ và spec; chưa xác minh trực tiếp trên thiết bị. Chuyển lượt kế tiếp sang ThinkPad X13 Detachable Gen 1.
+
+## [2026-12-19] update | Cập nhật quy tắc nhập hàng và trạng thái chuyển giao CSKH
+
+Cập nhật [[Đối chiếu và báo cáo phiếu nhập nhà cung cấp]] (giá không ghi trên phiếu để `0`, không cộng nợ cũ; chống trùng cả trong ngày lẫn liên ngày kể cả Đơn đặt hàng vs Phiếu xuất kho), [[Danh mục mã hàng Victory]] (chỉ tạo `DanhSachSanPham` khi có sản phẩm mới), [[Phạm vi công việc của bot Luna trên Zalo]] và `wiki/index.md`. Đã ghi rõ thực tế tính đến 22:06 ngày 19/12/2026: việc sửa 2 file hồ sơ `agents/cskh.md`, `agents/luna-vu---ho-tro-ky-thuat-zalo.md` (do `javis_improve` chặn ở phiên cộng sự) và phân luồng nhóm Zalo còn chờ chủ áp dụng. Đã đính chính gói nhập hàng 19/12 (loại phiếu trùng ITH `DB-2026-0222` 12.096.000đ, tổng còn 5.460.000đ).

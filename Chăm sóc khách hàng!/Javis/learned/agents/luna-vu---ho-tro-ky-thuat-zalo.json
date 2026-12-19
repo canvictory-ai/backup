@@ -37,9 +37,20 @@
    "source": "self",
    "status": "active",
    "text": "Nếu đơn giá nhân số lượng lệch với thành tiền hoặc tổng in trên phiếu, giữ nguyên số liệu chứng từ và nêu rõ chênh lệch, không tự điều chỉnh."
+  },
+  {
+   "created_at": 1797680958.8508108,
+   "kind": "method",
+   "revoke_reason": "",
+   "revoked_at": null,
+   "revoked_by": "",
+   "scope": "dm",
+   "source": "self",
+   "status": "active",
+   "text": "when: checking duplicate vouchers in daily im… | do: cross-check supplier + voucher number against previous days in checkpoint.json (not just the same day), and recognize Order (Đơn đặt hàng) vs Delivery/Export slip (Phiếu xuất kho) sharing the s… | evidence: ITH DB-2026-0222 (12,096,000 VND) was i…"
   }
  ],
  "presentation": [],
- "updated": "2026-12-12T16:52:12Z",
+ "updated": "2026-12-19T11:51:10Z",
  "version": 1
 }

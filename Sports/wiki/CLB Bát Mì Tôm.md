@@ -42,6 +42,7 @@ CLB cầu lông của chủ. Thành viên thường xuyên được ghi nhận: 
 | 2026-12-14 | Dũng – Trưởng vs Thành – Đạt | 25–22 (1 ván) | Dũng – Trưởng | Theo tỷ số do chủ cung cấp. |
 | 2026-12-14 | Cẩn – Việt vs Đạt – Việt Anh | 22–25 (1 ván) | Đạt – Việt Anh | Theo tỷ số do chủ cung cấp. |
 | 2026-12-14 | Xuân – Trưởng vs Nhất – Tiệp | 25–23 (1 ván) | Xuân – Trưởng | Theo tỷ số do chủ cung cấp. |
+| 2026-12-19 | Xuân – Cẩn vs Thức – Trượng | Không ghi tỷ số | Thức – Trượng | Chủ xác nhận Xuân – Cẩn thua. |
 
 Nếu chủ cung cấp tỷ số thì ghi tỷ số; nếu không có tỷ số thì chỉ ghi cặp thắng và thua. Hỏi lại nếu ngày, cặp đấu hoặc bên thắng/thua không rõ; không tự suy đoán kết quả.
 

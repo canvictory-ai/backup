@@ -9,12 +9,14 @@
 - Không yêu cầu chủ gửi danh sách hàng hóa hằng ngày; tự đọc KiotViet qua API để cập nhật master.
 - Ngày gửi phiếu trong nhóm Nhập hàng VICTORY là ngày nhập hàng và quyết định file theo ngày; không dùng ngày ghi trên phiếu để phân loại.
 - Khi tạo file nhập hàng, nếu tên sản phẩm khớp danh mục KiotViet thì ưu tiên mã KiotViet; nếu không khớp thì dùng mã nhà cung cấp; nếu phiếu không có mã nhà cung cấp thì tạo mã HH.AI theo số tăng dần.
-- Trước khi gửi file nhập hàng, phải đối chiếu kỹ từng dòng và đơn giá với phiếu gốc; giá không ghi trên phiếu thì để trống, không tự điền 0.
+- Trước khi gửi file nhập hàng, phải đối chiếu từng dòng và đơn giá với chứng từ gốc; giá không ghi trên phiếu thì ghi 0. Lưu ý giá phải gồm VAT theo chứng từ.
 - Khi báo cáo phiếu nhập trong ngày, liệt kê đầy đủ từng nhà cung cấp và tổng tiền của từng bên, rồi nêu tổng tiền tất cả nhà cung cấp cộng lại; mỗi phiếu hợp lệ chỉ tính một lần và không tự đoán khoản tiền còn thiếu.
 - Trước khi báo cáo và gửi ZIP phiếu nhập trong ngày, phải rà soát toàn bộ phiếu của ngày đó với tin/ảnh gốc và các file, sửa sai lệch rồi mới gửi.
 - Mã hàng hóa và số tiền trong file, tổng hợp và báo cáo phải chính xác; không tự đoán, và phải nêu rõ khi chưa xác minh được.
 - Đơn giá trong file nhập hàng phải bao gồm VAT; nếu hóa đơn tách giá chưa thuế và thuế suất hoặc tiền thuế, tính giá gồm thuế theo chứng từ, không cộng VAT lần nữa nếu giá đã gồm thuế.
 - Khi lập file nhập hàng, giá mặt hàng nào không ghi trên phiếu thì để giá là 0; không cộng công nợ cũ vào tiền nhập (thay thế quy tắc cũ để trống đơn giá khi phiếu không ghi).
+- Khi rà trùng phiếu nhập hàng, phải đối chiếu cả trong ngày lẫn liên ngày với checkpoint các ngày trước; hai phiếu y hệt nhau về nhà cung cấp, số phiếu, mặt hàng và giá tiền (kể cả khác tên chứng từ như Đơn đặt hàng và Phiếu xuất kho) thì xem là trùng và chỉ nhập một lần ở ngày đầu tiên.
+- Khi tổng hợp file nhập hàng theo ngày, chỉ tạo file DanhSachSanPham khi trong ngày có sản phẩm mới chưa có trong KiotViet/master; nếu không có sản phẩm mới thì không tạo file này.
 
 ## Bài học (tự học)
 - Khi ảnh Zalo báo application/octet-stream, kiểm tra nội dung tệp vì URL vẫn có thể chứa ảnh JPEG hợp lệ.

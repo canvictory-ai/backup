@@ -302,3 +302,4 @@
 - [Bàn giao Xingyu: 20 hộp mực StarInk 30A](facts/ban-giao-xingyu-starink-30a-2026-12-17.md) - Javis báo đã lập biên bản bàn giao số BBBGNT/2026-86/VIC-XYU cho Xingyu.
 - [Bàn giao May Artiverse: mực StarInk](facts/ban-giao-artiverse-starink-2026-12-17.md) - Javis báo đã lập biên bản bàn giao số BBBGNT/2026-87/VIC-MAY cho May Artiverse.
 - [Xuất PDF báo giá trực tiếp từ HTML và kiểm tra nội dung](facts/xuat-pdf-bao-gia-tu-html-va-kiem-tra.md) - Khi xuất PDF báo giá, dùng HTML gốc và kiểm tra nội dung trước khi gửi.
+- [Quy tắc đánh số báo giá năm 2027](facts/quy-tac-danh-so-bao-gia-2027.md) - Khi sang năm 2027, dùng dãy số báo giá mới và kiểm tra sổ theo dõi trước khi cấp số.

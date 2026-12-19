@@ -25,9 +25,9 @@
     },
     {
       "id": "r_1d38e0123b",
-      "text": "Lúc 18:30 hằng ngày, xử lý chứng từ mới trong nhóm Zalo Nhập hàng VICTORY (thread_id 7285020172824046792), từ checkpoint đã lưu. Trước khi xử lý, đọc sources/Danh sách nhà cung cấp KiotViet.md và wiki/Danh sách nhà cung cấp Victory.md để nhận diện nhà cung cấp. Mẫu trả hàng chính thức là attachments/nhap-hang-victory/MauFileTraHangNhap.xlsx; hướng dẫn ở wiki/Mẫu phiếu trả hàng nhập Victory.md.\n\nNGUỒN\n- Trong nhóm chỉ lấy dữ liệu nghiệp vụ từ ảnh và file đính kèm (ảnh chụp phiếu, hóa đơn, PDF, bảng tính, chứng từ); bỏ qua tin nhắn chữ/trao đổi trong nhóm.\n- Xếp ngày theo thời điểm gửi ảnh/file vào nhóm, không theo ngày ghi trên chứng từ.\n- Xác nhận/correction do chủ gửi riêng trong chat với Javis được áp dụng. Nếu ảnh/file mờ, bị cắt hoặc thiếu trường, đánh dấu chưa xác minh; không suy đoán.\n\nNHẬP HÀNG\n- Mọi phiếu nhập thể hiện trong ảnh/file đều được tính vào ngày gửi, kể cả hóa đơn chưa phát hành, hàng chưa giao hoặc trạng thái chưa hoàn tất khác.\n- Mỗi phiếu trùng cùng nhà cung cấp và số phiếu chỉ tính một lần. Với số mặc định/placeholder như 00000000, dùng ngày chứng từ và các mặt hàng để phân biệt chứng từ riêng.\n- Đọc bên bán, MST, địa chỉ và đối chiếu nguồn NCC. Gán NCC nếu MST hoặc địa chỉ khớp. Nếu không có thông tin đủ nhận diện, vẫn tạo file riêng NCC1, NCC2... theo thứ tự phát hiện, không đoán tên. Thiếu số hóa đơn không làm loại phiếu.\n- Đồng bộ danh mục KiotViet qua API trước khi chọn mã và cập nhật master. Đối chiếu tên, mã vạch, hãng, model/part number và thuộc tính; cùng mặt hàng dùng mã/tên KiotViet; không khớp dùng mã nhà cung cấp; nếu không có mã NCC thì cấp HH.AI.<số tăng dần> sau khi xác nhận chưa có hàng khớp. Áp dụng alias chủ đã xác nhận.\n- File nhập riêng mỗi NCC, chỉ điền mã hàng, tên hàng, đơn vị tính, đơn giá, số lượng. Giá gồm VAT nếu chứng từ tách thuế; đối chiếu tổng thanh toán, không cộng thuế hai lần. Giá mặt hàng nào không ghi trên phiếu thì để giá là 0. Không cộng công nợ cũ vào tiền nhập. Rà mọi dòng với ảnh/file, phép nhân và tổng tiền.\n- Master tích lũy. Danh sách sản phẩm ngày chỉ gồm sản phẩm mới chưa có trong KiotViet/master; mặc định Loại hàng Hàng hóa, Nhóm hàng Vật tư, Giá bán 0, Tồn kho 0.\n\nTRẢ HÀNG NHÀ CUNG CẤP\n- Cuối ngày phân loại ảnh/file có phiếu trả hàng nhập nhà cung cấp và tạo workbook trả riêng theo NCC, tách file nhập, bằng cách sao chép đúng attachments/nhap-hang-victory/MauFileTraHangNhap.xlsx. Giữ nguyên tám cột/thứ tự: Mã hàng, Tên hàng, Đơn vị tính, Số lượng, Giá nhập, Giá trả lại, Giảm giá trả lại, Giảm giá trả lại (%).\n- Nhận diện NCC bằng MST/địa chỉ và danh sách đã lưu; nếu không có thông tin nhận diện, tên file NCC1, NCC2... theo thứ tự ảnh/file. Xếp ngày theo lúc gửi ảnh/file. Thiếu số phiếu không làm loại phiếu.\n- Áp dụng cùng quy tắc đối chiếu mã KiotViet, mã NCC, HH.AI và alias. Mặt hàng/mã chưa có phải thêm vào master và danh sách sản phẩm ngày.\n- Cột Giá trả lại phải dùng đúng mức giá trên ảnh/file phiếu trả gửi trong nhóm, không thay bằng giá của phiếu nhập gốc. Cột Giá nhập lấy từ ảnh/file phiếu trả nếu có; nếu không, chỉ tra phiếu nhập gốc khi cần và có chứng từ. Nếu ảnh tách tiền hàng và VAT, áp dụng quy tắc giá gồm VAT đã thống nhất, không cộng thuế hai lần. Chỉ điền giảm giá khi chứng từ ghi rõ. Rà mã, tên, đơn vị, số lượng và giá.\n- Báo cáo tiền trả riêng theo NCC và tổng tiền trả; không gộp/khấu trừ vào tổng nhập.\n\nĐÓNG GÓI VÀ BÁO CÁO\n- Nếu có phiếu nhập hoặc trả hàng, tạo NhapHang_Victory_YYYY-MM-DD.zip chỉ gồm workbook NCC phát sinh (nhập/trả) và danh sách sản phẩm mới của ngày; gửi vào nhóm và báo đủ NCC, chứng từ/dòng, tổng tiền nhập theo bên và tổng nhập, tổng tiền trả theo bên và tổng trả, các điểm chưa xác minh.\n- Nếu không có ảnh/file phiếu mới thì không tạo ZIP/gửi gì.\n- Lưu checkpoint ID ảnh/file, khóa chống trùng, mã HH.AI tiếp theo, ngoại lệ, trạng thái gửi.",
+      "text": "18:30 HẰNG NGÀY, thực hiện lượt tổng hợp chính phiếu nhập và trả hàng nhập trong nhóm Zalo Nhập hàng VICTORY. Đọc ảnh/tệp đính kèm, xác minh còn truy cập được, đọc bản gốc; ngày gửi quyết định ngày nhập. Mọi ảnh/tệp trong nhóm mặc định là chứng từ nhập/trả. Đồng bộ KiotViet vào master; đối chiếu NCC theo MST/địa chỉ, chưa rõ thì NCC1/NCC2... Chống trùng cùng ngày và liên ngày. Ưu tiên mã KiotViet nếu khớp, rồi mã NCC, thiếu mã mới cấp HH.AI tuần tự. Đơn giá gồm VAT; giá không ghi thì 0; không cộng công nợ cũ. Tạo file riêng theo NCC và ngày, chỉ tạo DanhSachSanPham khi có hàng mới. TRƯỚC KHI GỬI, bắt buộc chạy script bằng công cụ thực thi lệnh: python /brains/Chăm sóc khách hàng!/Javis/scripts/validate_import_workbooks.py \"/brains/Chăm sóc khách hàng!/attachments/nhap-hang-victory/NhapHang_Victory_YYYY-MM-DD\". Nếu script báo lỗi, sửa workbook rồi chạy lại đến khi đạt. Sau đó đối chiếu từng dòng và tổng với chứng từ gốc. Cập nhật sổ /brains/Chăm sóc khách hàng!/attachments/nhap-hang-victory/SoLichSuGiaNhap.xlsx; cảnh báo biến động giá từ 10% so lần nhập gần nhất khi đủ căn cứ. Đóng ZIP và gửi vào nhóm kèm tổng từng NCC và tổng ngày. Không có phiếu mới hợp lệ thì không tạo/gửi ZIP.",
       "mode": "task",
-      "due_at": 1797679800.0,
+      "due_at": 1797766200.0,
       "chat_id": "web:a9f81312d5df4ff1b00fb9deebbced3e",
       "repeat_min": 0,
       "cron": "30 18 * * *",
@@ -40,12 +40,35 @@
       "call": false,
       "created_by": "javis_schedule",
       "created_at": 1796782369.935374,
-      "fired_at": 1797593444.352428,
-      "result": "Ngày 18/12 đã có gói nhập hàng gửi vào nhóm: 5 nhà cung cấp, 8 chứng từ, 12 dòng, tổng nhập **54.066.000đ**. Không có phiếu trả hàng. Gói 18:30 không có thay đổi so với lượt xử lý sớm; hiện chưa tạo được bản cập nhật hay xác nhận trạng thái gửi mới vì tệp checkpoint báo lỗi không tìm thấy tại đường dẫn dự kiến.",
+      "fired_at": 1797680495.2295704,
+      "result": "Đã gửi ZIP và báo cáo vào nhóm Nhập hàng VICTORY. Có 5 phiếu hợp lệ, 6 dòng, tổng nhập **17.556.000đ**; không có phiếu trả hàng và không phát sinh sản phẩm mới trong ngày.\n\nZIP: [NhapHang_Victory_2026-12-19.zip](/brains/Chăm sóc khách hàng!/attachments/nhap-hang-victory/NhapHang_Victory_2026-12-19.zip)\n\nCần đối chiếu NCC1 (Laptop Trường An) và khoản lệch **1.250.000đ** trên tổng phải trả của phiếu Nam Trường BH27524. Đã lưu checkpoint và mã tin gửi.",
       "error": "",
       "agent": "luna-vu---ho-tro-ky-thuat-zalo",
-      "last_slot": 1797593400.0
+      "last_slot": 1797679800.0
+    },
+    {
+      "id": "r_2e61e02ec6",
+      "text": "22:00 HẰNG NGÀY, chỉ rà bổ sung ảnh/tệp mới gửi vào nhóm Zalo Nhập hàng VICTORY sau lượt chính 18:30 cùng ngày. Xác minh còn truy cập được, đối chiếu checkpoint và loại trùng. Không có chứng từ mới chưa xử lý thì kết thúc, không tạo file/ZIP hoặc gửi báo cáo. Nếu có phiếu mới, cập nhật đúng workbook ngày, theo quy trình mã hàng, NCC và VAT; chỉ tạo DanhSachSanPham nếu có sản phẩm mới. TRƯỚC KHI GỬI BỔ SUNG, bắt buộc chạy script bằng công cụ thực thi lệnh: python /brains/Chăm sóc khách hàng!/Javis/scripts/validate_import_workbooks.py \"/brains/Chăm sóc khách hàng!/attachments/nhap-hang-victory/NhapHang_Victory_YYYY-MM-DD\". Nếu script báo lỗi, sửa workbook rồi chạy lại đến khi đạt. Đối chiếu kết quả với chứng từ gốc, cập nhật sổ giá /brains/Chăm sóc khách hàng!/attachments/nhap-hang-victory/SoLichSuGiaNhap.xlsx, cảnh báo biến động từ 10% khi đủ căn cứ. Tạo ZIP cập nhật chỉ có dữ liệu ngày đó, gửi vào nhóm và báo rõ đây là bổ sung sau lượt 18:30.",
+      "mode": "task",
+      "due_at": 1797778800.0,
+      "chat_id": "web:a9f81312d5df4ff1b00fb9deebbced3e",
+      "repeat_min": 0,
+      "cron": "0 22 * * *",
+      "script": "",
+      "label": "Rà phiếu nhập bổ sung cuối ngày",
+      "status": "pending",
+      "muc_quyen": "full",
+      "remember_last": false,
+      "speak": false,
+      "call": false,
+      "created_by": "javis_schedule",
+      "created_at": 1797694825.507412,
+      "fired_at": 0.0,
+      "result": "",
+      "error": "",
+      "origin_chat": "web:a9f81312d5df4ff1b00fb9deebbced3e",
+      "agent": "luna-vu---ho-tro-ky-thuat-zalo"
     }
   ],
-  "updated": 1797651209.1608324
+  "updated": 1797695298.8068523
 }

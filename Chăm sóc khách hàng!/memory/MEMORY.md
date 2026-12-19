@@ -24,7 +24,7 @@
 - [Ghi nhớ các nhóm Zalo dùng cho việc sau](facts/ghi-nho-96-nhom-zalo-chung.md) - Người dùng muốn Javis ghi nhớ danh sách 96 nhóm Zalo chung để tra cứu khi giao việc liên quan.
 - [Báo phiếu nhập thiếu thông tin vào nhóm Nhập hàng Victory](facts/xu-ly-phieu-nhap-thieu-thong-tin.md) - Khi phiếu nhập thiếu tên nhà cung cấp hoặc số phiếu, gửi chi tiết tình trạng thiếu vào nhóm Nhập hàng Victory để người dùng nắm.
 - [Thứ tự ưu tiên mã hàng trên phiếu nhập](facts/thu-tu-uu-tien-ma-hang-phieu-nhap.md) - Chọn mã KiotViet khi tên và thuộc tính khớp; nếu không, dùng mã nhà cung cấp, rồi mới tạo mã HH.AI.
-- [Đối chiếu từng dòng phiếu nhập trước khi gửi](facts/doi-chieu-tung-dong-phieu-nhap-truoc-khi-gui.md) - Rà từng mặt hàng và đơn giá với phiếu gốc, để trống giá nếu phiếu không ghi, rồi kiểm tra file trước khi gửi.
+- [Đối chiếu từng dòng phiếu nhập trước khi gửi](facts/doi-chieu-tung-dong-phieu-nhap-truoc-khi-gui.md) - So từng dòng với chứng từ, giá thiếu ghi 0, đơn giá gồm VAT và kiểm lại file trước khi gửi.
 - [Báo cáo tổng tiền phiếu nhập theo nhà cung cấp](facts/bao-cao-tong-tien-phieu-nhap-theo-nha-cung-cap.md) - Khi báo cáo và gửi gói file nén vào nhóm Nhập hàng Victory, liệt kê từng nhà cung cấp trong ngày, số tiền từng bên và tổng cộng trong ngày.
 - [Đơn giá nhập kho phải gồm thuế GTGT](facts/gia-nhap-kho-hoa-don-gom-vat.md) - Khi hóa đơn tách đơn giá và thuế GTGT, đơn giá nhập kho phải cộng phần thuế tương ứng.
 - [Nguyên tắc rà soát hóa đơn GTGT đầu ra](facts/nguyen-tac-ra-soat-hoa-don-gtgt-dau-ra.md) - Hóa đơn GTGT đầu ra cần được kế toán kiểm tra trước khi phát hành.
@@ -40,3 +40,4 @@
 - [Giao việc học kỹ thuật cho cộng sự CSKH](facts/giao-viec-hoc-ky-thuat-cho-cskh.md) - Người dùng muốn chuyển toàn bộ việc học kỹ thuật sang cộng sự CSKH.
 - [Chọn ChatGPT mức High cho Luna Vũ - Nhập hàng](facts/chon-chatgpt-high-cho-luna-nhap-hang.md) - Người dùng yêu cầu chuyển cấu hình Luna Vũ - Nhập hàng sang ChatGPT mức High.
 - [Quy tắc ghi giá và tính tiền nhập mới](facts/quy-tac-ghi-gia-va-tinh-tien-nhap-moi.md) - Giá mặt hàng không ghi trên phiếu được ghi là 0; không cộng công nợ cũ vào tiền nhập.
+- [Phiếu nhập y hệt nhau chỉ tổng hợp một lần](facts/khong-nhap-trung-phieu-y-het-nhau.md) - Nếu hai phiếu nhập y hệt nhau thì xem là trùng, kể cả khi gửi ở các ngày khác nhau.

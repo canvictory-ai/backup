@@ -196,7 +196,7 @@
 - [[Nguồn hãng về tương thích hộp mực]]: Trang kiến thức, hướng dẫn hoặc nguồn tham khảo.
 - [[Nguồn xác minh hộp mực G&G và mã OEM cho roster laser]]: Trang kiến thức, hướng dẫn hoặc nguồn tham khảo.
 - [[Nguồn đối chiếu bên thứ ba cho cartridge máy in bán buôn]]: Trang kiến thức, hướng dẫn hoặc nguồn tham khảo.
-- [[Phạm vi công việc của bot Luna trên Zalo]]: Trang kiến thức, hướng dẫn hoặc nguồn tham khảo.
+- [[Phạm vi công việc của bot Luna trên Zalo]]: Phân công hiện hành của Luna Vũ - Nhập hàng và trạng thái chuyển giao hỗ trợ kỹ thuật/thông tin Victory sang CSKH.
 - [[TD-W9960 - tra cứu cấu hình]]: Trang kiến thức, hướng dẫn hoặc nguồn tham khảo.
 - [[TD-W9970 - tra cứu cấu hình]]: Trang kiến thức, hướng dẫn hoặc nguồn tham khảo.
 - [[TL-WR846N - tra cứu cấu hình]]: Trang kiến thức, hướng dẫn hoặc nguồn tham khảo.
