@@ -6,8 +6,8 @@
 
 ## Agents
 - **Javis Core** (`javis-core`) - Trợ lý hệ thống nhận báo cáo và hỗ trợ công việc trong brain này.
-- **Luna Vũ - Nhập hàng** (`luna-vu---ho-tro-ky-thuat-zalo`) - Tổng hợp file nhập hàng và trả hàng nhập. · model gpt-6-luna · tags: Vận hành
 - **Lập Báo Giá** (`nhan-vien-sales-bao-gia`) - Lập, chỉnh sửa, kiểm tra và gửi báo giá Victory theo hồ sơ, bảng giá YSS và mẫu chuẩn đã lưu. · model gpt-6-luna · skills: lap-bao-gia-victory · tags: Bán hàng
+- **Nhập hàng** (`nhap-hang`) - Tổng hợp file nhập hàng và trả hàng nhập. · model gpt-6.3-astra · tags: Vận hành
 - **Phân tích - Dự báo** (`phan-tich---du-bao`) - Phân tích tình hình công nghệ,  thị trường công nghệ, dự báo và đưa ra tư vấn về thị trường công nghệ! · model gpt-6-luna
 - **Phương sai vặt** (`phuong-sai-vat`) - Trợ lý tổng hợp, cảnh báo và rà soát công việc của chủ. · tags: Điều phối
 - **Pháp lý - Luật** (`tro-ly-phap-ly-viet-nam`) - Hỗ trợ tra cứu, giải thích và hệ thống hóa pháp luật Việt Nam dựa trên nguồn có thể kiểm chứng. · tags: Pháp lý
@@ -74,4 +74,4 @@ _(chưa có)_
 - **Theo dõi cơ hội bán hàng** (`theo-doi-co-hoi-ban-hang`) - vault/chạy · tools: sales_opportunity · Tạo, xem, cập nhật giai đoạn và lưu trữ cơ hội bán hàng ngay trong Javis.
 
 ## Cờ sức khoẻ
-- Agent chưa workflow nào dùng: javis-core, luna-vu---ho-tro-ky-thuat-zalo, nhan-vien-sales-bao-gia, phan-tich---du-bao, phuong-sai-vat, tro-ly-phap-ly-viet-nam, tro-ly-soan-thao-ho-so
+- Agent chưa workflow nào dùng: javis-core, nhan-vien-sales-bao-gia, nhap-hang, phan-tich---du-bao, phuong-sai-vat, tro-ly-phap-ly-viet-nam, tro-ly-soan-thao-ho-so

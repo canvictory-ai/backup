@@ -73,3 +73,5 @@ Questions the wiki cannot fully answer yet. One per line:
 - [ ] (2026-12-04) [[Tương thích máy in và vật tư trong Bảng giá bán buôn]]: đề xuất bổ sung từ chat 2026-12-04 (dedup) - status: open
 
 - [ ] (2026-12-05) [[Mã hộp mực thay thế cho 100 model máy in laser]]: đề xuất bổ sung từ chat 2026-12-05 (dedup) - status: open
+
+- [ ] (2026-12-20) [[Đối chiếu và báo cáo phiếu nhập nhà cung cấp]]: đề xuất bổ sung từ chat 2026-12-20 (dedup) - status: open

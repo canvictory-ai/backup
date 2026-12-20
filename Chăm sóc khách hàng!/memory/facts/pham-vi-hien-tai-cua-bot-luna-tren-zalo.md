@@ -1,4 +1,5 @@
 ---
+superseded_by: phan-cong-cskh-va-nhap-hang-cho-cong-su
 type: decision
 provenance: user
 origin: javis-learned
@@ -15,3 +16,7 @@ Người dùng yêu cầu Luna học quy trình cài đặt các mảng thiết 
 Các quy trình nền cho tám mảng cài đặt đã được đào sâu trong từng trang Wiki, có hướng dẫn khoanh vùng lỗi, checklist nghiệm thu và tài liệu hãng: [[Cài đặt thiết bị công nghệ - phạm vi mở rộng]]. Khi hỗ trợ ca thực tế, đối chiếu đúng model/phiên bản trước khi đưa bước thao tác cụ thể.
 
 Chuẩn diễn đạt khách hàng trong nhóm Zalo: trả lời thẳng, tự nhiên, chỉ gửi nội dung cần cho khách; không đưa suy nghĩ/lập luận nội bộ, không kèm link hay trích nguồn tra cứu. Luna xưng “Em”, gọi khách “Anh/Chị”. Quy tắc do người dùng xác nhận ngày 2026-12-04 và được ghi trong [[agents/luna-vu---ho-tro-ky-thuat-zalo]].
+
+
+## Lịch sử
+- [2026-12-20] Bị thay thế bởi [[phan-cong-cskh-va-nhap-hang-cho-cong-su]] (user đổi thông tin).
