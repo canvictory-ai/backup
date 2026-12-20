@@ -308,3 +308,4 @@
 - [Dùng GPT-6.3 Astra cho công việc Nhập hàng](facts/chon-gpt-6-3-astra-cho-cong-viec-nhap-hang.md) - Người dùng chọn GPT-6.3 Astra, mức suy luận High, cho cộng sự Nhập hàng.
 - [Kiểm tra cộng sự trước khi báo cáo](facts/kiem-tra-cong-su-truoc-khi-bao-cao.md) - Bạn muốn có cơ chế giám sát và kiểm tra lại công việc của các cộng sự trước khi họ báo cáo hoàn tất.
 - [Ghi nhận trạng thái gửi file báo giá](facts/ghi-nhan-trang-thai-gui-file-bao-gia.md) - Khi gửi file báo giá theo yêu cầu, ghi nhận nơi nhận, tên file và trạng thái gửi.
+- [Tự động kiểm chứng việc giao cho cộng sự](facts/tu-dong-kiem-chung-moi-viec-giao-cong-su.md) - Người dùng muốn mọi task giao trực tiếp cho cộng sự được tự động kiểm chứng trước khi báo hoàn tất.

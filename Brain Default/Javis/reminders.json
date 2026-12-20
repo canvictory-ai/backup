@@ -319,7 +319,7 @@
       "id": "r_397162dad3",
       "text": "Chạy lượt tổng hợp nhập hàng chính trong nhóm Zalo Nhập hàng VICTORY. Chỉ đọc ảnh/tệp mới trong nhóm, xác minh tệp còn truy cập được từ Zalo và đọc bản gốc đủ rõ; ngày gửi trong nhóm là ngày hạch toán. Lấy KiotViet làm nguồn chỉ đọc, đồng bộ dữ liệu từ KiotViet vào master, không sửa KiotViet. Đối chiếu nhà cung cấp theo MST/địa chỉ (nếu chưa xác định thì NCC1, NCC2 theo thứ tự) và mã hàng (ưu tiên mã KiotViet khi khớp, nếu không mã NCC, thiếu mã thì HH.AI tuần tự). Chống trùng cùng ngày và liên ngày theo nhà cung cấp, số phiếu, mặt hàng, giá trị, kể cả khác loại chứng từ; phiếu trùng chỉ tính ở ngày đầu tiên. Lập file nhập/trả riêng theo ngày và nhà cung cấp; giá theo chứng từ gồm VAT, không ghi giá thì 0, không cộng công nợ cũ; chỉ tạo DanhSachSanPham khi có mặt hàng mới. Chạy Javis/scripts/validate_import_workbooks.py trên thư mục ngày, rà từng dòng và tổng với chứng từ gốc, cập nhật attachments/nhap-hang-victory/SoLichSuGiaNhap.xlsx và cảnh báo biến động từ 10% khi đủ dữ liệu. Nếu có chứng từ hợp lệ mới, gửi ZIP cùng báo cáo tổng từng nhà cung cấp và tổng chung về chat này. Nếu không có chứng từ mới, không gửi ZIP; báo ngắn trong chat rằng không có chứng từ mới. Không gửi vào nhóm Zalo nào.",
       "mode": "task",
-      "due_at": 1797766200.0,
+      "due_at": 1797852600.0,
       "chat_id": "web:49c8c7ae81e946a9b845a6a025ee7571",
       "repeat_min": 0,
       "cron": "30 18 * * *",
@@ -332,17 +332,18 @@
       "call": false,
       "created_by": "javis_schedule",
       "created_at": 1797725518.251144,
-      "fired_at": 0.0,
-      "result": "",
+      "fired_at": 1797766485.9850805,
+      "result": "**Nhập hàng ngày 20/12/2026**\n\n- Việt COM: 810.000đ, theo số sửa tay 6 hộp.\n- Trường An: 15.570.000đ chờ xác minh đơn vị tính Surface LAP5.\n\n**Tổng đã chốt: 810.000đ.** Không có hàng trả.\n\nĐã kiểm tra đạt, thêm 1 mã mới. Chưa đủ lịch sử so sánh giá. Sổ giá chờ xác nhận gửi thành công.\n\n📦 [Tải ZIP nhập hàng 20/12](attachments/nhap-hang-victory/NhapHang_Victory_2026-12-20.zip)",
       "error": "",
       "origin_chat": "web:49c8c7ae81e946a9b845a6a025ee7571",
-      "agent": "nhap-hang"
+      "agent": "nhap-hang",
+      "last_slot": 1797766200.0
     },
     {
       "id": "r_deb63e54b5",
       "text": "Rà chứng từ mới phát sinh sau lượt chính 18:30 trong nhóm Zalo Nhập hàng VICTORY. Chỉ đọc ảnh/tệp mới, xác minh còn truy cập được và đọc bản gốc; ngày gửi là ngày hạch toán. Lấy KiotViet làm nguồn chỉ đọc và đồng bộ dữ liệu vào master, không sửa KiotViet. Đối chiếu nhà cung cấp, mã hàng và chống trùng với lượt chính cùng checkpoint ngày trước. Nếu có chứng từ mới hợp lệ, lập file nhập/trả bổ sung theo ngày và nhà cung cấp, lấy giá gồm VAT theo chứng từ (giá không ghi thì 0, không cộng công nợ cũ), chỉ tạo DanhSachSanPham nếu có hàng mới. Chạy Javis/scripts/validate_import_workbooks.py, rà lại từng dòng và tổng với chứng từ gốc, cập nhật sổ lịch sử giá nhập và cảnh báo biến động từ 10% khi đủ dữ liệu; gửi gói ZIP bổ sung và báo cáo về chat này. Nếu không có chứng từ mới sau lượt 18:30 thì không gửi gì. Không gửi vào nhóm Zalo nào.",
       "mode": "task",
-      "due_at": 1797778800.0,
+      "due_at": 1797865200.0,
       "chat_id": "web:49c8c7ae81e946a9b845a6a025ee7571",
       "repeat_min": 0,
       "cron": "0 22 * * *",
@@ -355,11 +356,12 @@
       "call": false,
       "created_by": "javis_schedule",
       "created_at": 1797725528.0505247,
-      "fired_at": 0.0,
-      "result": "",
+      "fired_at": 1797778990.4574206,
+      "result": "[SILENT]",
       "error": "",
       "origin_chat": "web:49c8c7ae81e946a9b845a6a025ee7571",
-      "agent": "nhap-hang"
+      "agent": "nhap-hang",
+      "last_slot": 1797778800.0
     },
     {
       "id": "r_4e26e22e7f",
@@ -385,5 +387,5 @@
       "agent": "nhap-hang"
     }
   ],
-  "updated": 1797754339.7934666
+  "updated": 1797778990.458153
 }

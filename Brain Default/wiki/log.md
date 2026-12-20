@@ -1106,3 +1106,6 @@ Tạo [[Mã hộp mực thay thế cho 100 model máy in laser]] với 100 model
 - Cập nhật [[Sổ Theo Dõi Số Văn Bản Victory]]: dãy báo giá năm 2027 theo dạng `VIC-NNN-2027`, bắt đầu `VIC-001-2027`; đây là quy tắc chuẩn bị, chưa phải số đã phát hành.
 - Bổ sung [[skills/lap-bao-gia-victory/SKILL]] checklist kiểm tra trước khi gửi và quy trình render PDF trực tiếp bằng Chromium/Playwright, đọc lại PDF và chỉ gửi sau khi xác minh đúng file/đích. [[memory/facts/quy-tac-danh-so-bao-gia-2027]] [[memory/facts/xuat-pdf-bao-gia-tu-html-va-kiem-tra]]
 
+
+## [2026-12-20] hồ sơ | Hợp đồng và bàn giao VIC-163-2026
+- Lập HĐKT/2026-28/VIC-NTR và BBBGNT/2026-91/VIC-NTR cho CÔNG TY TNHH CÔNG NGHỆ NAM TRƯỜNG theo báo giá VIC-163-2026. Tổng thanh toán 1.036.800 đồng. [[Sổ Theo Dõi Số Văn Bản Victory]]

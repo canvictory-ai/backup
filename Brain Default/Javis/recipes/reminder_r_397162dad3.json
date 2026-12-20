@@ -1,0 +1,111 @@
+{
+ "version": 1,
+ "job": "reminder:r_397162dad3",
+ "task_sha": "a14ecb7ead54c891df4e8f6b",
+ "mode": "full",
+ "skeleton": "[{\"args\": {\"limit\": 100, \"since\": \"{{d0}}T11:39:36Z\", \"threadId\": \"7285020172824046792\", \"threadType\": 1, \"until\": \"{{d1}}T11:30:18Z\"}, \"tool\": \"zalo__zalo_get_history\"}, {\"args\": {\"currentItem\": 0, \"lastModifiedFrom\": \"{{d2}}T18:10:04.4130000+07:00\", \"orderBy\": \"modifiedDate\", \"orderDirection\": \"ASC\", \"pageSize\": 100}, \"tool\": \"kiotviet__kiotviet_products_list\"}, {\"args\": {\"currentItem\": 0, \"orderBy\": \"id\", \"orderDirection\": \"DESC\", \"pageSize\": 100}, \"tool\": \"kiotviet__kiotviet_products_list\"}, {\"args\": {\"currentItem\": 0, \"orderBy\": \"id\", \"orderDirection\": \"DESC\", \"pageSize\": 1}, \"tool\": \"kiotviet__kiotviet_products_list\"}, {\"args\": {\"limit\": 100, \"since\": \"{{d3}}T00:00:00+07:00\", \"threadId\": \"7285020172824046792\", \"threadType\": 1, \"until\": \"{{d4}}T18:30:18+07:00\"}, \"tool\": \"zalo__zalo_get_history\"}, {\"args\": {\"limit\": 100, \"since\": \"{{d5}}T00:00:00+07:00\", \"threadId\": \"7285020172824046792\", \"threadType\": 1, \"until\": \"{{d6}}T11:34:06Z\"}, \"tool\": \"zalo__zalo_get_history\"}]",
+ "slots": [
+  [
+   [
+    "literal",
+    "2026-12-19"
+   ],
+   [
+    "day",
+    -1
+   ]
+  ],
+  [
+   [
+    "literal",
+    "2026-12-20"
+   ],
+   [
+    "day",
+    0
+   ],
+   [
+    "week_end",
+    0
+   ]
+  ],
+  [
+   [
+    "literal",
+    "2026-12-18"
+   ],
+   [
+    "day",
+    -2
+   ],
+   [
+    "prev_business_day",
+    0
+   ]
+  ],
+  [
+   [
+    "literal",
+    "2026-12-20"
+   ],
+   [
+    "day",
+    0
+   ],
+   [
+    "week_end",
+    0
+   ]
+  ],
+  [
+   [
+    "literal",
+    "2026-12-20"
+   ],
+   [
+    "day",
+    0
+   ],
+   [
+    "week_end",
+    0
+   ]
+  ],
+  [
+   [
+    "literal",
+    "2026-12-20"
+   ],
+   [
+    "day",
+    0
+   ],
+   [
+    "week_end",
+    0
+   ]
+  ],
+  [
+   [
+    "literal",
+    "2026-12-20"
+   ],
+   [
+    "day",
+    0
+   ],
+   [
+    "week_end",
+    0
+   ]
+  ]
+ ],
+ "days": [
+  "2026-12-20"
+ ],
+ "observations": 1,
+ "replays": 0,
+ "fails": 0,
+ "recorded_at": 1797766485,
+ "note": "Read calls Javis repeats for this recurring job before the model starts. Delete this file to forget it."
+}

@@ -22,3 +22,11 @@
 - [Tỷ số Dũng – Trưởng và Thành – Đạt ngày 14/12/2026](facts/ty-so-dung-truong-thanh-dat-2026-12-14.md) - Ngày 14/12/2026, Dũng – Trưởng thắng Thành – Đạt 25–22.
 - [Tỷ số Đạt – Việt Anh và Cẩn – Việt ngày 14/12/2026](facts/ty-so-dat-viet-anh-va-can-viet-2026-12-14.md) - Ngày 14/12/2026, Đạt – Việt Anh thắng Cẩn – Việt 25–22.
 - [Tỷ số Xuân – Trưởng và Nhất – Tiệp ngày 14/12/2026](facts/ty-so-xuan-truong-va-nhat-tiep-2026-12-14.md) - Ngày 14/12/2026, Xuân – Trưởng thắng Nhất – Tiệp 25–23.
+- [Thức – Tiệp thắng Xuân – Thành ngày 20/12/2026](facts/tran-thuc-tiep-thang-xuan-thanh-2026-12-20.md) - Ngày 20/12/2026, Thức – Tiệp thắng Xuân – Thành, không có tỷ số.
+- [Thức – Trượng thắng Xuân – Cẩn ngày 19/12/2026](facts/tran-thuc-truong-thang-xuan-can-2026-12-19.md) - Ngày 19/12/2026, Thức – Trượng thắng Xuân – Cẩn, không có tỷ số.
+- [Nhật – Trưởng thắng Xuân – Cẩn ngày 20/12/2026](facts/tran-nhat-truong-thang-xuan-can-2026-12-20.md) - Ngày 20/12/2026, Nhật – Trưởng thắng Xuân – Cẩn, không có tỷ số.
+- [Xuân – Cẩn thắng Thành – bạn Anh Thành ngày 20/12/2026](facts/tran-xuan-can-thang-thanh-ban-anh-thanh-2026-12-20.md) - Ngày 20/12/2026, Xuân – Cẩn thắng Thành – bạn Anh Thành, không có tỷ số.
+- [Trưởng – Thức thắng Tiệp – Nhật ngày 20/12/2026](facts/tran-truong-thuc-thang-tiep-nhat-2026-12-20.md) - Ngày 20/12/2026, Trưởng – Thức thắng Tiệp – Nhật, không có tỷ số.
+- [Xuân – Thành thắng Thức – Tiệp ngày 20/12/2026](facts/tran-xuan-thanh-thang-thuc-tiep-2026-12-20.md) - Ngày 20/12/2026, Xuân – Thành thắng Thức – Tiệp, không có tỷ số.
+- [Tiệp – Cẩn thắng Thức – Trưởng ngày 20/12/2026](facts/tran-tiep-can-thang-thuc-truong-2026-12-20.md) - Ngày 20/12/2026, Tiệp – Cẩn thắng Thức – Trưởng 25–20.
+- [Xuân – Thành thắng Tiệp – Thức ngày 20/12/2026](facts/tran-xuan-thanh-thang-tiep-thuc-2026-12-20.md) - Ngày 20/12/2026, Xuân – Thành thắng Tiệp – Thức 25–23.
