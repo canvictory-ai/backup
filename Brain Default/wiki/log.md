@@ -1101,3 +1101,8 @@ Tạo [[Mã hộp mực thay thế cho 100 model máy in laser]] với 100 model
 ## [2026-12-19] vận hành | Chuyển dữ liệu nhập hàng Luna sang Brain Default
 
 - Sao chép bộ attachments nhập hàng gồm master, các workbook ngày, mẫu, sổ lịch sử giá và checkpoint; sao chép script kiểm tra, hồ sơ Luna, bộ nhớ quy tắc và Wiki quy trình. Giữ nguyên danh mục NCC cũ trong Wiki; thêm bản nguồn 275 dòng riêng từ brain Chăm sóc khách hàng. Lịch 18:30 và 22:00 vẫn đang thuộc brain nguồn vì công cụ lịch trong phiên không hỗ trợ chuyển lịch sang brain khác.
+## [2026-12-20] vận hành | Quy tắc đánh số báo giá 2027 và kiểm tra PDF
+
+- Cập nhật [[Sổ Theo Dõi Số Văn Bản Victory]]: dãy báo giá năm 2027 theo dạng `VIC-NNN-2027`, bắt đầu `VIC-001-2027`; đây là quy tắc chuẩn bị, chưa phải số đã phát hành.
+- Bổ sung [[skills/lap-bao-gia-victory/SKILL]] checklist kiểm tra trước khi gửi và quy trình render PDF trực tiếp bằng Chromium/Playwright, đọc lại PDF và chỉ gửi sau khi xác minh đúng file/đích. [[memory/facts/quy-tac-danh-so-bao-gia-2027]] [[memory/facts/xuat-pdf-bao-gia-tu-html-va-kiem-tra]]
+

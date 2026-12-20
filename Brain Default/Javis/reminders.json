@@ -360,7 +360,30 @@
       "error": "",
       "origin_chat": "web:49c8c7ae81e946a9b845a6a025ee7571",
       "agent": "nhap-hang"
+    },
+    {
+      "id": "r_4e26e22e7f",
+      "text": "Chạy dưới vai Nhập hàng (nhap-hang), giờ Việt Nam. Đọc agents/nhap-hang.md và Javis/scripts/HuongDanNhapHang.md trước khi xử lý nhóm Zalo Nhập hàng VICTORY, chỉ dùng ảnh và tệp gốc còn truy cập được. Lúc 07:30 hằng ngày, rà tất cả tệp từ 22:00 đến trước 00:00 của hôm qua, rà bù từ lần quét thành công cuối nếu gián đoạn, đối chiếu toàn ngày hôm qua, tra lại phiếu chờ và phiếu sót cả các ngày trước. Giữ nguyên ngày gửi thực tế, gói bổ sung riêng từng ngày. Chỉ gửi khi có phát sinh mới, thay đổi trạng thái hoặc lỗi mới cần chủ xử lý. Không có gì mới thì im lặng. KiotViet chỉ đọc, đồng bộ master, tra mã đã xác nhận. Rà trùng cả liên ngày, kiểm từng dòng và VAT. Lập ChungTu.json từ nguồn, chạy python Javis/scripts/validate_import_workbooks.py trên thư mục ngày khi có phiếu hợp lệ, dừng gửi ZIP nếu lỗi hoặc chưa so với bản gốc. Chỉ báo cho chủ tại chat này, tách nhập/trả và tổng theo NCC, giá 10%, 30/90 ngày, khoản chờ. Sau gửi thành công lưu --record, checkpoint và sổ giá một lần. Tự rà cuối lượt, ghi bài học có bằng chứng, xử lý lỗi chưa báo. Không gửi lại phiếu đã gửi.",
+      "mode": "task",
+      "due_at": 1797813000.0,
+      "chat_id": "web:40e0120e00ce4549ad218bcdb5788590",
+      "repeat_min": 0,
+      "cron": "30 7 * * *",
+      "script": "",
+      "label": "Nhập hàng VICTORY - rà sót ngày trước 07:30",
+      "status": "pending",
+      "muc_quyen": "full",
+      "remember_last": false,
+      "speak": false,
+      "call": false,
+      "created_by": "javis_schedule",
+      "created_at": 1797754339.7928004,
+      "fired_at": 0.0,
+      "result": "",
+      "error": "",
+      "origin_chat": "web:40e0120e00ce4549ad218bcdb5788590",
+      "agent": "nhap-hang"
     }
   ],
-  "updated": 1797728536.9580839
+  "updated": 1797754339.7934666
 }

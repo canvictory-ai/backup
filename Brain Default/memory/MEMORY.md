@@ -303,6 +303,8 @@
 - [Bàn giao May Artiverse: mực StarInk](facts/ban-giao-artiverse-starink-2026-12-17.md) - Javis báo đã lập biên bản bàn giao số BBBGNT/2026-87/VIC-MAY cho May Artiverse.
 - [Xuất PDF báo giá trực tiếp từ HTML và kiểm tra nội dung](facts/xuat-pdf-bao-gia-tu-html-va-kiem-tra.md) - Khi xuất PDF báo giá, dùng HTML gốc và kiểm tra nội dung trước khi gửi.
 - [Quy tắc đánh số báo giá năm 2027](facts/quy-tac-danh-so-bao-gia-2027.md) - Khi sang năm 2027, dùng dãy số báo giá mới và kiểm tra sổ theo dõi trước khi cấp số.
-- [Quy trình nhập hàng VICTORY](facts/quy-trinh-nhap-hang-victory.md) - Áp dụng lượt chính lúc 18:30 và rà bổ sung lúc 22:00.
+- [Quy trình nhập hàng VICTORY](facts/quy-trinh-nhap-hang-victory.md) - Lượt chính 18:30, bổ sung 22:00, rà sót 07:30 hôm sau và sáu cải tiến kiểm soát nhập hàng.
 - [Mã định danh cộng sự Nhập hàng](facts/ma-dinh-danh-nhap-hang.md) - Dùng slug `nhap-hang` cho hồ sơ, bộ nhớ và lịch tự động.
 - [Dùng GPT-6.3 Astra cho công việc Nhập hàng](facts/chon-gpt-6-3-astra-cho-cong-viec-nhap-hang.md) - Người dùng chọn GPT-6.3 Astra, mức suy luận High, cho cộng sự Nhập hàng.
+- [Kiểm tra cộng sự trước khi báo cáo](facts/kiem-tra-cong-su-truoc-khi-bao-cao.md) - Bạn muốn có cơ chế giám sát và kiểm tra lại công việc của các cộng sự trước khi họ báo cáo hoàn tất.
+- [Ghi nhận trạng thái gửi file báo giá](facts/ghi-nhan-trang-thai-gui-file-bao-gia.md) - Khi gửi file báo giá theo yêu cầu, ghi nhận nơi nhận, tên file và trạng thái gửi.

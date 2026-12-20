@@ -3,7 +3,8 @@ type: agent
 name: Javis Core
 slug: javis-core
 role: Trợ lý hệ thống nhận báo cáo và hỗ trợ công việc trong brain này.
-skills: []
+skills:
+- kiem-tra-truoc-khi-bao-cao
 system: true
 seed_sha: 4ab46ea509eb3276
 updated: '2026-11-20'

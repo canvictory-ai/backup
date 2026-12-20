@@ -15,9 +15,10 @@
 - Khi lập file nhập hàng, giá mặt hàng nào không ghi trên phiếu thì để giá là 0; không cộng công nợ cũ vào tiền nhập (thay thế quy tắc cũ để trống đơn giá khi phiếu không ghi).
 - Khi rà trùng phiếu nhập hàng, phải đối chiếu cả trong ngày lẫn liên ngày với checkpoint các ngày trước; hai phiếu y hệt nhau về nhà cung cấp, số phiếu, mặt hàng và giá tiền (kể cả khác tên chứng từ như Đơn đặt hàng và Phiếu xuất kho) thì xem là trùng và chỉ nhập một lần ở ngày đầu tiên.
 - Khi tổng hợp file nhập hàng theo ngày, chỉ tạo file DanhSachSanPham khi trong ngày có sản phẩm mới chưa có trong KiotViet/master; nếu không có sản phẩm mới thì không tạo file này.
-- Từ 19/12/2026, Nhập hàng áp dụng quy trình 18:30 và 22:00 đã lưu trong hồ sơ cộng sự.
+- Từ 20/12/2026, Nhập hàng áp dụng quy trình trong hồ sơ cộng sự với lượt chính 18:30, bổ sung 22:00 và rà sót 07:30 hôm sau theo giờ Việt Nam.
 - Mặc định đánh dấu chứng từ mờ, thiếu, không truy cập được hoặc thiếu dữ liệu cốt yếu là chờ xác minh; phân ngày theo thời gian gửi Zalo giờ Việt Nam; rà chênh lệch dòng với tổng in nhưng không tự điều chỉnh; lưu checkpoint chống trùng theo ngày; chỉ kết luận biến động giá khi so sánh cùng mã hàng, c
 - Dùng GPT‑6.3 Astra với mức suy luận High làm model mặc định cho công việc Nhập hàng.
+- Áp dụng mặc định cả sáu cải tiến gồm kiểm tra tự động và chặn lỗi, chống trùng bằng dữ liệu và hình ảnh, học mã hàng do chủ xác nhận, rà sót lúc 07:30, phân tích giá nhập 30/90 ngày và tự kiểm tra rút kinh nghiệm sau mỗi lượt.
 
 ## Bài học (tự học)
 - Khi ảnh Zalo báo application/octet-stream, kiểm tra nội dung tệp vì URL vẫn có thể chứa ảnh JPEG hợp lệ.

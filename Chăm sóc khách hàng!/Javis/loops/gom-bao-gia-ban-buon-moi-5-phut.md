@@ -1,6 +1,6 @@
 ---
 type: loop
-name: Gom báo giá BÁN BUÔN mỗi 5 phút
+name: Gom báo giá BÁN BUÔN
 slug: gom-bao-gia-ban-buon-moi-5-phut
 enabled: true
 goal: custom
@@ -12,7 +12,7 @@ quiet_hours: ''
 max_runs_per_day: 0
 owner_chat: web:d1f5e50a26c14619bda7e05aed356023
 notify: false
-updated: '2026-12-09'
+updated: '2026-12-20'
 agent: cskh
 ---
 

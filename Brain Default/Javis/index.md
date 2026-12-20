@@ -2,21 +2,23 @@
 
 > Tự sinh từ file - ĐỪNG sửa tay. Chỉ mục mọi năng lực của Javis trong brain này để bất kỳ AI/engine đọc 1 chỗ là hiểu Javis làm được gì. Song song `wiki/index.md` (tri thức).
 
-**Tổng quan:** 7 agents · 9 skills · 0 workflows (0 bật) · 0 loops (0 bật) · 36 plugins (35 chạy)
+**Tổng quan:** 8 agents · 10 skills · 1 workflows (1 bật) · 0 loops (0 bật) · 36 plugins (35 chạy)
 
 ## Agents
-- **Javis Core** (`javis-core`) - Trợ lý hệ thống nhận báo cáo và hỗ trợ công việc trong brain này.
-- **Lập Báo Giá** (`nhan-vien-sales-bao-gia`) - Lập, chỉnh sửa, kiểm tra và gửi báo giá Victory theo hồ sơ, bảng giá YSS và mẫu chuẩn đã lưu. · model gpt-6-luna · skills: lap-bao-gia-victory · tags: Bán hàng
-- **Nhập hàng** (`nhap-hang`) - Tổng hợp file nhập hàng và trả hàng nhập. · model gpt-6.3-astra · tags: Vận hành
-- **Phân tích - Dự báo** (`phan-tich---du-bao`) - Phân tích tình hình công nghệ,  thị trường công nghệ, dự báo và đưa ra tư vấn về thị trường công nghệ! · model gpt-6-luna
-- **Phương sai vặt** (`phuong-sai-vat`) - Trợ lý tổng hợp, cảnh báo và rà soát công việc của chủ. · tags: Điều phối
-- **Pháp lý - Luật** (`tro-ly-phap-ly-viet-nam`) - Hỗ trợ tra cứu, giải thích và hệ thống hóa pháp luật Việt Nam dựa trên nguồn có thể kiểm chứng. · tags: Pháp lý
-- **Hồ sơ - Hợp đồng** (`tro-ly-soan-thao-ho-so`) - Soạn thảo và rà soát hợp đồng, biên bản, phiếu xuất kho và hồ sơ hành chính Victory theo mẫu đã duyệt. · skills: soan-thao-ho-so-victory · tags: Văn bản, Vận hành
+- **Javis Core** (`javis-core`) - Trợ lý hệ thống nhận báo cáo và hỗ trợ công việc trong brain này. · skills: kiem-tra-truoc-khi-bao-cao
+- **Kiểm chứng công việc** (`kiem-chung-cong-viec`) - Rà soát độc lập đầu ra của cộng sự trước khi báo cáo cho người dùng. · skills: kiem-tra-truoc-khi-bao-cao · tags: AI, Vận hành
+- **Lập Báo Giá** (`nhan-vien-sales-bao-gia`) - Lập, chỉnh sửa, kiểm tra và gửi báo giá Victory theo hồ sơ, bảng giá YSS và mẫu chuẩn đã lưu. · model gpt-6-luna · skills: lap-bao-gia-victory, kiem-tra-truoc-khi-bao-cao · tags: Bán hàng
+- **Nhập hàng** (`nhap-hang`) - Tổng hợp file nhập hàng và trả hàng nhập. · model gpt-6.3-astra · skills: kiem-tra-truoc-khi-bao-cao · tags: Vận hành
+- **Phân tích - Dự báo** (`phan-tich---du-bao`) - Phân tích tình hình công nghệ,  thị trường công nghệ, dự báo và đưa ra tư vấn về thị trường công nghệ! · model gpt-6-luna · skills: kiem-tra-truoc-khi-bao-cao
+- **Phương sai vặt** (`phuong-sai-vat`) - Trợ lý tổng hợp, cảnh báo và rà soát công việc của chủ. · skills: kiem-tra-truoc-khi-bao-cao · tags: Điều phối
+- **Pháp lý - Luật** (`tro-ly-phap-ly-viet-nam`) - Hỗ trợ tra cứu, giải thích và hệ thống hóa pháp luật Việt Nam dựa trên nguồn có thể kiểm chứng. · skills: kiem-tra-truoc-khi-bao-cao · tags: Pháp lý
+- **Hồ sơ - Hợp đồng** (`tro-ly-soan-thao-ho-so`) - Soạn thảo và rà soát hợp đồng, biên bản, phiếu xuất kho và hồ sơ hành chính Victory theo mẫu đã duyệt. · skills: soan-thao-ho-so-victory, kiem-tra-truoc-khi-bao-cao · tags: Văn bản, Vận hành
 
 ## Skills
 ### AI
 - **Ingest Source** (`ingest-source`) - Tiêu hoá một source thô vào Second Brain, chưng cất thành tri thức wiki tích luỹ.
 - **Javis Builder** (`javis-builder`) - Tạo hoặc sửa năng lực của Javis: agent, skill, workflow, loop, plugin. Kèm mẫu file chuẩn và luật chống trùng.
+- **Kiểm tra trước khi báo cáo** (`kiem-tra-truoc-khi-bao-cao`) - Tự kiểm tra dữ kiện, phép tính, tệp và kết quả công việc trước khi báo cáo hoàn tất. Dùng trước mọi câu trả lời hoặc báo cáo công việc của cộng sự.
 - **Lint Wiki** (`lint-wiki`) - Rà soát sức khoẻ wiki của Second Brain, trả về danh sách vấn đề. Không tự sửa hàng loạt.
 - **Notes** (`notes`) - Lưu tin nhắn hiện tại nguyên văn vào sources/ (kèm ảnh), tự chưng cất lên wiki nếu note đáng.
 - **Query Wiki** (`query-wiki`) - Khai thác tri thức trong Second Brain: tổng hợp, so sánh, giả thuyết. Trả lời có trích dẫn.
@@ -30,7 +32,7 @@
 - **Soạn thảo hồ sơ Victory** (`soan-thao-ho-so-victory`) - Soạn và rà soát hợp đồng, biên bản, phiếu xuất kho và hồ sơ hành chính Victory theo mẫu đã duyệt.
 
 ## Workflows
-_(chưa có)_
+- **Xử lý và kiểm chứng trước khi báo cáo** (`xu-ly-va-kiem-chung-truoc-bao-cao`) - active · 1 bước [javis-core] · Thực hiện yêu cầu qua Javis Core, sau đó để cộng sự kiểm chứng độc lập trước khi trả kết quả. Dùng khi cần kiểm chứng trước báo cáo.
 
 ## Loops
 _(chưa có)_
@@ -74,4 +76,4 @@ _(chưa có)_
 - **Theo dõi cơ hội bán hàng** (`theo-doi-co-hoi-ban-hang`) - vault/chạy · tools: sales_opportunity · Tạo, xem, cập nhật giai đoạn và lưu trữ cơ hội bán hàng ngay trong Javis.
 
 ## Cờ sức khoẻ
-- Agent chưa workflow nào dùng: javis-core, nhan-vien-sales-bao-gia, nhap-hang, phan-tich---du-bao, phuong-sai-vat, tro-ly-phap-ly-viet-nam, tro-ly-soan-thao-ho-so
+- Agent chưa workflow nào dùng: kiem-chung-cong-viec, nhan-vien-sales-bao-gia, nhap-hang, phan-tich---du-bao, phuong-sai-vat, tro-ly-phap-ly-viet-nam, tro-ly-soan-thao-ho-so

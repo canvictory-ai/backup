@@ -5,7 +5,8 @@ name: Phân tích - Dự báo
 slug: phan-tich---du-bao
 role: Phân tích tình hình công nghệ,  thị trường công nghệ, dự báo và đưa ra tư vấn
   về thị trường công nghệ!
-skills: []
+skills:
+- kiem-tra-truoc-khi-bao-cao
 model: gpt-6-luna
 avatar:
   shape: star

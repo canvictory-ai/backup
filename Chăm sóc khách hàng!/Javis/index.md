@@ -24,7 +24,7 @@
 _(chưa có)_
 
 ## Loops
-- **Gom báo giá BÁN BUÔN mỗi 5 phút** (`gom-bao-gia-ban-buon-moi-5-phut`) - ⚠ tự tạm dừng · custom/auto · mỗi 60 phút
+- **Gom báo giá BÁN BUÔN** (`gom-bao-gia-ban-buon-moi-5-phut`) - ⚠ tự tạm dừng · custom/auto · mỗi 60 phút
 
 ## Plugins (tool/hook native cho mọi engine)
 - **Thời gian & ngày** (`datetime-vn`) - bundled/chạy · tools: javis_now, javis_date_add · Xem ngày giờ hiện tại theo múi giờ chọn ở Cài đặt và tính ngày tương đối (mai, mốt, N ngày nữa, tuần trước). Thuần stdlib, chỉ đọc, không cần mạng.

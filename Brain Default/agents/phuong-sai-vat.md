@@ -5,7 +5,8 @@ slug: phuong-sai-vat
 role: Trợ lý tổng hợp, cảnh báo và rà soát công việc của chủ.
 tags:
 - Điều phối
-skills: []
+skills:
+- kiem-tra-truoc-khi-bao-cao
 model: ''
 avatar:
   shape: triangle

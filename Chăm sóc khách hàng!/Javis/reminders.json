@@ -2,7 +2,7 @@
   "reminders": [
     {
       "id": "r_6101683c31",
-      "text": "Mỗi ngày nghiên cứu và chắt lọc 30 mục về mã lỗi/triệu chứng hoặc cách cài đặt, cấu hình, chẩn đoán của máy in, máy tính, camera, thiết bị mạng và thiết bị công nghệ khác. Trước tiên rà Wiki để đánh giá độ phủ theo đúng hãng/model/phiên bản. Ưu tiên học sâu các mã/model còn thiếu sót: thiếu nguồn hãng, chưa rõ biến thể, thiếu nguyên nhân có căn cứ, bước xử lý hoặc kiểm chứng nghiệm thu. Khi một mã/model đã tương đối đầy đủ và có nguồn phù hợp, đánh dấu đủ độ phủ và chuyển sang mã/model mới chưa có hoặc còn mỏng; không lặp lại nội dung đã đủ. Luân phiên các nhóm thiết bị để mở rộng kiến thức. Ưu tiên tài liệu chính hãng đúng model/phiên bản; không bịa mã lỗi hay hướng dẫn, ghi rõ phần chưa xác minh. Với từng mục, lưu tên thiết bị/model, mã lỗi hoặc thao tác, dấu hiệu/nguyên nhân, bước xử lý an toàn, mức độ xác minh và nguồn chính hãng. Cập nhật hoặc tạo trang Wiki phù hợp, thêm citation [[Nguồn]] trong thân bài, cập nhật wiki/index.md và append wiki/log.md theo schema vault. Trước khi sửa, kiểm tra trang và nguồn đã có để tránh trùng lặp; hợp nhất kiến thức mới vào trang liên quan. Báo cáo ngắn số mục đã hoàn thiện, mục còn thiếu và các mã/model mới đã chuyển sang.",
+      "text": "Mỗi ngày lúc 00:00 giờ Việt Nam, tiếp tục lượt học sâu thiết bị công nghệ từ phần bàn giao mới nhất trong memory/agents/cskh/MEMORY.md và wiki/log.md. Đọc 30 mục mới, cập nhật wiki, index, log; cuối lượt gửi báo cáo ngắn trong chat này gồm số mục hoàn thành, phần chưa xác minh và chủ đề kế tiếp. Nếu nguồn hoặc công cụ không đủ, báo rõ điều còn thiếu thay vì im lặng.",
       "mode": "task",
       "due_at": 1797786000.0,
       "chat_id": "web:a9f81312d5df4ff1b00fb9deebbced3e",
@@ -45,30 +45,7 @@
       "error": "",
       "agent": "luna-vu---ho-tro-ky-thuat-zalo",
       "last_slot": 1797679800.0
-    },
-    {
-      "id": "r_2e61e02ec6",
-      "text": "22:00 HẰNG NGÀY, chỉ rà bổ sung ảnh/tệp mới gửi vào nhóm Zalo Nhập hàng VICTORY sau lượt chính 18:30 cùng ngày. Xác minh còn truy cập được, đối chiếu checkpoint và loại trùng. Không có chứng từ mới chưa xử lý thì kết thúc, không tạo file/ZIP hoặc gửi báo cáo. Nếu có phiếu mới, cập nhật đúng workbook ngày, theo quy trình mã hàng, NCC và VAT; chỉ tạo DanhSachSanPham nếu có sản phẩm mới. TRƯỚC KHI GỬI BỔ SUNG, bắt buộc chạy script bằng công cụ thực thi lệnh: python /brains/Chăm sóc khách hàng!/Javis/scripts/validate_import_workbooks.py \"/brains/Chăm sóc khách hàng!/attachments/nhap-hang-victory/NhapHang_Victory_YYYY-MM-DD\". Nếu script báo lỗi, sửa workbook rồi chạy lại đến khi đạt. Đối chiếu kết quả với chứng từ gốc, cập nhật sổ giá /brains/Chăm sóc khách hàng!/attachments/nhap-hang-victory/SoLichSuGiaNhap.xlsx, cảnh báo biến động từ 10% khi đủ căn cứ. Tạo ZIP cập nhật chỉ có dữ liệu ngày đó, gửi vào nhóm và báo rõ đây là bổ sung sau lượt 18:30.",
-      "mode": "task",
-      "due_at": 1797778800.0,
-      "chat_id": "web:a9f81312d5df4ff1b00fb9deebbced3e",
-      "repeat_min": 0,
-      "cron": "0 22 * * *",
-      "script": "",
-      "label": "Rà phiếu nhập bổ sung cuối ngày",
-      "status": "pending",
-      "muc_quyen": "full",
-      "remember_last": false,
-      "speak": false,
-      "call": false,
-      "created_by": "javis_schedule",
-      "created_at": 1797694825.507412,
-      "fired_at": 0.0,
-      "result": "",
-      "error": "",
-      "origin_chat": "web:a9f81312d5df4ff1b00fb9deebbced3e",
-      "agent": "luna-vu---ho-tro-ky-thuat-zalo"
     }
   ],
-  "updated": 1797699846.4202206
+  "updated": 1797754517.0153399
 }

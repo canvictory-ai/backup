@@ -66,9 +66,9 @@ Dùng khi người dùng yêu cầu lập mới, chỉnh sửa, kiểm tra hoặ
 - Không tự đổi nhãn hoặc cách nhóm thuế theo suy đoán; đối chiếu mẫu lưu và yêu cầu hiện tại, rồi kiểm tra cả nhóm hàng lẫn phần tổng hợp sau khi sửa.
 
 ## Kiểm chứng
+- Checklist trước khi gửi: khách hàng và thông tin định danh; từng tên hàng/model, số lượng, đơn giá và thành tiền; nhóm thuế/VAT/tổng và số tiền bằng chữ; ảnh, bố cục, file đầu ra mở được và là bản cuối; đúng người nhận/nhóm. Nếu có PDF, render HTML cuối bằng Chromium/Playwright, khổ A4, bật nền in; đối chiếu PDF với HTML, kiểm tra nội dung, số trang và ảnh. Không dựng PDF bằng cách trích văn bản. Chỉ gửi một lần và chỉ xác nhận gửi khi kênh trả thành công.
 - Mở lại tệp đích sau khi lưu và kiểm tra các trường được yêu cầu.
 - Đối chiếu mô tả và cấu hình hàng hóa với tài liệu nguồn, bảo đảm đủ chi tiết và đúng nội dung.
-- Đối chiếu số tiền bằng chữ với tổng tiền bằng số, gồm cả bản dịch nếu được yêu cầu.
 - Xác nhận các điều khoản cần sửa đã hiện diện và các mục cần bỏ không còn trong báo giá.
 - Xác nhận file cuối cùng tồn tại tại đúng đường dẫn, rồi gửi ngay link sau khi các kiểm tra trên đạt; không chờ kiểm định độc lập.
 - Xác nhận phần tổng hợp thuế nằm ngay sau bảng hàng, không có nhãn VAT/thuế trên từng dòng hàng, các mức thuế được tách tại phần tổng hợp và các dòng tiền cộng lại khớp tổng thanh toán.
