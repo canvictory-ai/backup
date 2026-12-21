@@ -314,3 +314,7 @@
 - [Danh mục đại diện đối tác từ hợp đồng](facts/danh-muc-dai-dien-doi-tac-tu-hop-dong.md) - Tra cứu thông tin đại diện/chức vụ đã ghi trong hợp đồng, xác minh lại nếu có dữ liệu mới.
 - [Thông tin đại diện Trần Vỹ Plus trong hợp đồng 2026-25](facts/dai-dien-tran-vy-plus-hop-dong-2026-25.md) - Hợp đồng HĐKT/2026-25/VIC-TVP để trống người đại diện và chức vụ của Trần Vỹ Plus.
 - [Đại diện Trần Vỹ Plus](facts/dai-dien-tran-vy-plus.md) - Người dùng xác nhận Ông Trần Vỹ, Giám đốc, ngày 21/12/2026.
+- [Trình tự hợp đồng, giao hàng và xuất hóa đơn](facts/trinh-tu-hop-dong-giao-hang-xuat-hoa-don.md) - Khi lập hồ sơ giao dịch, dùng hóa đơn làm nguồn lấy dữ liệu, không để hóa đơn làm đảo trình tự nghiệp vụ.
+- [Yêu cầu báo giá Canon 243dw cho Khánh Toàn](facts/bao-gia-khanh-toan-canon-243dw-2026-12-21.md) - Ghi nhận giá người dùng cung cấp cho yêu cầu báo giá Canon 243dw của Khánh Toàn.
+- [Bàn giao trục lăn Zebra cho Artiverse Apparel](facts/ban-giao-artiverse-apparel-truc-lan-zebra-zt410-2026-12-21.md) - Ghi nhận yêu cầu bàn giao 1 bộ trục lăn giấy Zebra cho Artiverse Apparel ngày 21/12/2026.
+- [Báo giá hộp mực Đường Mía VIC-166-2026](facts/bao-gia-hop-muc-duong-mia-vic-166-2026.md) - Ghi nhận hai mặt hàng và mức giá người dùng yêu cầu trong báo giá cho Công ty Đường Mía.

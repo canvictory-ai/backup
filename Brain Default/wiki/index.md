@@ -129,3 +129,4 @@ Catalogue of Wiki files (reconstructed from the current directory listing). Desc
 - [[Đối chiếu và báo cáo phiếu nhập nhà cung cấp]] - Quy trình nhận diện NCC, kiểm tra chứng từ, VAT, chống trùng và báo cáo.
 - [[Danh sách nhà cung cấp Victory]] - Tra cứu nhà cung cấp theo MST và địa chỉ.
 - [[Danh sách nhà cung cấp KiotViet]] - Bản nguồn danh sách NCC cập nhật dùng cho quy trình.
+- [[Trình tự lập hợp đồng, giao hàng và xuất hóa đơn]] - Khi hồ sơ có hóa đơn nhưng hợp đồng cần lập trước giao dịch, hóa đơn có thể được

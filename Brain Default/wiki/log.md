@@ -1124,3 +1124,14 @@ Tạo [[Mã hộp mực thay thế cho 100 model máy in laser]] với 100 model
 
 ## [2026-12-21] hồ sơ | Bàn giao IN ARTIVERSE PO 66221084
 - Lập BBBGNT/2026-94/VIC-IAR cho CÔNG TY TNHH IN ARTIVERSE, 2 hộp mực máy in phun vẽ sơ đồ ngành may Inkjet Plotter; ngày biên bản để trống. [[Sổ Theo Dõi Số Văn Bản Victory]]
+
+## [2026-12-21] ingest | tự học từ chat
+
+Đã tạo:
+- [[Trình tự lập hợp đồng, giao hàng và xuất hóa đơn]]
+
+## [2026-12-21] hồ sơ | Bàn giao Artiverse Apparel bộ trục lăn Zebra
+- Lập BBBGNT/2026-95/VIC-AAP cho CÔNG TY TNHH ARTIVERSE APPAREL, 1 bộ trục lăn giấy máy in Zebra ZT410/ZT411, mã P1058930-080; ngày để trống. [[Sổ Theo Dõi Số Văn Bản Victory]]
+
+## [2026-12-21] hồ sơ | Bàn giao Artiverse Apparel mực Hiti CS200e
+- Lập BBBGNT/2026-96/VIC-AAP cho CÔNG TY TNHH ARTIVERSE APPAREL, 1 hộp mực màu máy in thẻ Hiti CS200e; ngày để trống. [[Sổ Theo Dõi Số Văn Bản Victory]]
