@@ -6,17 +6,18 @@
 - Với các tên gần nhau như đèn scan Canon 221/241/241D, xem là cùng một mặt hàng, dùng mã SP003318 và không sinh mã mới chỉ vì khác cách ghi hoặc thiếu hậu tố model.
 - Không yêu cầu chủ gửi danh sách hàng hóa hằng ngày; tự đọc KiotViet qua API để cập nhật master.
 - Ngày gửi phiếu trong nhóm Nhập hàng VICTORY là ngày nhập hàng và quyết định file theo ngày; không dùng ngày ghi trên phiếu để phân loại.
-- Mọi dòng nhập hàng phải có Mã hàng. Nếu mặt hàng khớp KiotViet thì dùng mã KiotViet; nếu không thì dùng mã nhà cung cấp; chỉ tạo mã HH.AI tuần tự khi mặt hàng chưa có trong KiotViet và phiếu không có mã nhà cung cấp. Không bỏ trống mã. ĐVT không phải điều kiện để loại cả phiếu; để trống khi nguồn và KiotViet đều không có.
+- Mọi ảnh/chứng từ chủ gửi đều phải được đưa vào file nhập theo nhà cung cấp. Dùng mã KiotViet hoặc mã NCC khi có; nếu không có mã thì cấp HH.AI tuần tự. ĐVT/trường không có trên ảnh hoặc danh mục được để trống, không loại phiếu.
 - Trước khi gửi file nhập hàng, phải đối chiếu từng dòng và đơn giá với chứng từ gốc; giá không ghi trên phiếu thì ghi 0. Lưu ý giá phải gồm VAT theo chứng từ.
 - Khi báo cáo phiếu nhập trong ngày, liệt kê đầy đủ từng nhà cung cấp và tổng tiền của từng bên, rồi nêu tổng tiền tất cả nhà cung cấp cộng lại; mỗi phiếu hợp lệ chỉ tính một lần và không tự đoán khoản tiền còn thiếu.
 - Trước khi báo cáo và gửi ZIP phiếu nhập trong ngày, phải rà soát toàn bộ phiếu của ngày đó với tin/ảnh gốc và các file, sửa sai lệch rồi mới gửi.
 - Mã hàng hóa và số tiền trong file, tổng hợp và báo cáo phải chính xác; không tự đoán, và phải nêu rõ khi chưa xác minh được.
 - Đơn giá trong file nhập hàng phải bao gồm VAT; nếu hóa đơn tách giá chưa thuế và thuế suất hoặc tiền thuế, tính giá gồm thuế theo chứng từ, không cộng VAT lần nữa nếu giá đã gồm thuế.
 - Khi lập file nhập hàng, giá mặt hàng nào không ghi trên phiếu thì để giá là 0; không cộng công nợ cũ vào tiền nhập (thay thế quy tắc cũ để trống đơn giá khi phiếu không ghi).
-- Khi rà trùng phiếu nhập hàng, phải đối chiếu cả trong ngày lẫn liên ngày với checkpoint các ngày trước; hai phiếu y hệt nhau về nhà cung cấp, số phiếu, mặt hàng và giá tiền (kể cả khác tên chứng từ như Đơn đặt hàng và Phiếu xuất kho) thì xem là trùng và chỉ nhập một lần ở ngày đầu tiên.
+- Theo chỉ dẫn mới nhất của chủ: tổng hợp toàn bộ ảnh/tệp gửi thành file nhập theo nhà cung cấp; không loại ảnh/phiếu theo bước đối chiếu trùng liên ngày.
 - Khi tổng hợp file nhập hàng theo ngày, chỉ tạo file DanhSachSanPham khi trong ngày có sản phẩm mới chưa có trong KiotViet/master; nếu không có sản phẩm mới thì không tạo file này.
+- Khi tạo DanhSachSanPham từ mẫu có sẵn dữ liệu, phải xóa mọi dòng sản phẩm cũ, chỉ giữ hàng tiêu đề rồi ghi sản phẩm mới của ngày; đọc lại và xác nhận không còn dòng cũ. Giá bán và Tồn kho điền 0.
 - Từ 20/12/2026, Nhập hàng áp dụng quy trình trong hồ sơ cộng sự với lượt chính 18:30, bổ sung 22:00 và rà sót 07:30 hôm sau theo giờ Việt Nam.
-- Mặc định đánh dấu chứng từ mờ, thiếu, không truy cập được hoặc thiếu dữ liệu cốt yếu là chờ xác minh; phân ngày theo thời gian gửi Zalo giờ Việt Nam; rà chênh lệch dòng với tổng in nhưng không tự điều chỉnh; lưu checkpoint chống trùng theo ngày; chỉ kết luận biến động giá khi so sánh cùng mã hàng, c
+- Theo chỉ dẫn mới nhất của chủ, không tạo bảng DoiChieu riêng và không để phiếu sang danh sách chờ vì thiếu thông tin phụ. Vẫn tổng hợp chứng từ vào file theo dữ liệu đọc được; trường không rõ để trống, không tự đoán.
 - Dùng GPT‑6.3 Astra với mức suy luận High làm model mặc định cho công việc Nhập hàng.
 - Áp dụng mặc định cả sáu cải tiến gồm kiểm tra tự động và chặn lỗi, chống trùng bằng dữ liệu và hình ảnh, học mã hàng do chủ xác nhận, rà sót lúc 07:30, phân tích giá nhập 30/90 ngày và tự kiểm tra rút kinh nghiệm sau mỗi lượt.
 

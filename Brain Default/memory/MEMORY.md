@@ -318,3 +318,4 @@
 - [Bàn giao trục lăn Zebra cho Artiverse Apparel](facts/ban-giao-artiverse-apparel-truc-lan-zebra-zt410-2026-12-21.md) - Ghi nhận yêu cầu bàn giao 1 bộ trục lăn giấy Zebra cho Artiverse Apparel ngày 21/12/2026.
 - [Báo giá hộp mực Đường Mía VIC-166-2026](facts/bao-gia-hop-muc-duong-mia-vic-166-2026.md) - Ghi nhận hai mặt hàng và mức giá người dùng yêu cầu trong báo giá cho Công ty Đường Mía.
 - [Quy tắc đánh số chứng từ Victory bổ sung](facts/quy-tac-danh-so-chung-tu-victory-cap-nhat-2026-12-21.md) - Bổ sung mã biên bản thanh lý hợp đồng vào quy tắc đánh số chứng từ Victory.
+- [DanhSachSanPham chỉ chứa mặt hàng mới sau khi cập nhật master](facts/danh-sach-san-pham-chi-chua-hang-moi-sau-khi-cap-nhat-master.md) - Khi nhập hàng, chỉ tạo DanhSachSanPham cho mặt hàng chưa có trong master sau khi đồng bộ KiotViet; xóa dữ liệu mẫu cũ trước khi điền.

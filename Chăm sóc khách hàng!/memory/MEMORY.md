@@ -42,3 +42,4 @@
 - [Quy tắc ghi giá và tính tiền nhập mới](facts/quy-tac-ghi-gia-va-tinh-tien-nhap-moi.md) - Giá mặt hàng không ghi trên phiếu được ghi là 0; không cộng công nợ cũ vào tiền nhập.
 - [Phiếu nhập y hệt nhau chỉ tổng hợp một lần](facts/khong-nhap-trung-phieu-y-het-nhau.md) - Nếu hai phiếu nhập y hệt nhau thì xem là trùng, kể cả khi gửi ở các ngày khác nhau.
 - [Phân công CSKH và nhập hàng cho cộng sự](facts/phan-cong-cskh-va-nhap-hang-cho-cong-su.md) - CSKH phụ trách hỗ trợ khách hàng, kỹ thuật ban đầu và thông tin Victory; Luna tập trung vào nhập hàng.
+- [Người dùng tự quản trị Javis trên VPS](facts/tu-quan-tri-javis-tren-vps.md) - Người dùng tự làm Javis trên VPS và không có đầu mối hỗ trợ quản trị viên.
