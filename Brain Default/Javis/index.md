@@ -2,7 +2,7 @@
 
 > Tự sinh từ file - ĐỪNG sửa tay. Chỉ mục mọi năng lực của Javis trong brain này để bất kỳ AI/engine đọc 1 chỗ là hiểu Javis làm được gì. Song song `wiki/index.md` (tri thức).
 
-**Tổng quan:** 8 agents · 10 skills · 1 workflows (1 bật) · 0 loops (0 bật) · 36 plugins (35 chạy)
+**Tổng quan:** 8 agents · 10 skills · 7 workflows (7 bật) · 0 loops (0 bật) · 36 plugins (35 chạy)
 
 ## Agents
 - **Javis Core** (`javis-core`) - Trợ lý hệ thống nhận báo cáo và hỗ trợ công việc trong brain này. · skills: kiem-tra-truoc-khi-bao-cao
@@ -32,7 +32,19 @@
 - **Soạn thảo hồ sơ Victory** (`soan-thao-ho-so-victory`) - Soạn và rà soát hợp đồng, biên bản, phiếu xuất kho và hồ sơ hành chính Victory theo mẫu đã duyệt.
 
 ## Workflows
+### AI
+- **Phân tích và dự báo rồi kiểm chứng** (`phan-tich-du-bao-roi-kiem-chung`) - active · 1 bước [phan-tich---du-bao] · Chuyển yêu cầu phân tích, dự báo cho cộng sự chuyên môn, rồi kiểm chứng nguồn và kết luận.
+### Bán hàng
+- **Lập báo giá rồi kiểm chứng** (`lap-bao-gia-roi-kiem-chung`) - active · 1 bước [nhan-vien-sales-bao-gia] · Chuyển yêu cầu báo giá cho Lập Báo Giá, rồi kiểm chứng độc lập trước khi trả kết quả.
+### Pháp lý
+- **Pháp lý rồi kiểm chứng** (`phap-ly-roi-kiem-chung`) - active · 1 bước [tro-ly-phap-ly-viet-nam] · Chuyển yêu cầu pháp lý cho cộng sự Pháp lý - Luật, rồi kiểm chứng nguồn và nội dung.
+### Văn bản
+- **Soạn hồ sơ rồi kiểm chứng** (`soan-ho-so-roi-kiem-chung`) - active · 1 bước [tro-ly-soan-thao-ho-so] · Chuyển yêu cầu hồ sơ cho cộng sự Hồ sơ - Hợp đồng, rồi kiểm chứng đầu ra trước khi trả.
+### Vận hành
+- **Nhập hàng rồi kiểm chứng** (`nhap-hang-roi-kiem-chung`) - active · 1 bước [nhap-hang] · Chuyển yêu cầu nhập hàng cho cộng sự Nhập hàng, rồi kiểm chứng độc lập trước khi trả kết quả.
 - **Xử lý và kiểm chứng trước khi báo cáo** (`xu-ly-va-kiem-chung-truoc-bao-cao`) - active · 1 bước [javis-core] · Thực hiện yêu cầu qua Javis Core, sau đó để cộng sự kiểm chứng độc lập trước khi trả kết quả. Dùng khi cần kiểm chứng trước báo cáo.
+### Điều phối
+- **Điều phối rồi kiểm chứng** (`dieu-phoi-roi-kiem-chung`) - active · 1 bước [phuong-sai-vat] · Chuyển yêu cầu tổng hợp và điều phối cho Phương sai vặt, rồi kiểm chứng trước khi báo cáo.
 
 ## Loops
 _(chưa có)_
@@ -76,4 +88,4 @@ _(chưa có)_
 - **Theo dõi cơ hội bán hàng** (`theo-doi-co-hoi-ban-hang`) - vault/chạy · tools: sales_opportunity · Tạo, xem, cập nhật giai đoạn và lưu trữ cơ hội bán hàng ngay trong Javis.
 
 ## Cờ sức khoẻ
-- Agent chưa workflow nào dùng: kiem-chung-cong-viec, nhan-vien-sales-bao-gia, nhap-hang, phan-tich---du-bao, phuong-sai-vat, tro-ly-phap-ly-viet-nam, tro-ly-soan-thao-ho-so
+- Agent chưa workflow nào dùng: kiem-chung-cong-viec

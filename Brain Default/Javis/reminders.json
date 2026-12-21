@@ -296,7 +296,7 @@
       "id": "r_ef5f8da12b",
       "text": "Mỗi lần chạy, dùng tìm kiếm web để theo dõi tin mới trong 24-72 giờ về thị trường công nghệ Việt Nam và thế giới có thể ảnh hưởng thực tế đến Công ty Cổ phần Giải pháp Công nghệ và Truyền thông Victory Việt Nam. Bối cảnh công ty: kinh doanh máy tính, máy in mới/cũ, hộp mực, vật tư và linh kiện máy in; có bán buôn, khách hàng doanh nghiệp và giao dịch xuất khẩu tại chỗ; cung cấp/kinh doanh một số thiết bị mạng, camera, âm thanh, phụ kiện công nghệ; có hỗ trợ kỹ thuật và bảo hành. Công ty đang dùng KiotViet, MISA AMIS, MISA meInvoice và MISA ASP; đây là công cụ hiện có, không mặc định đề xuất thay thế.\n\nTheo dõi các tín hiệu có ý nghĩa như: giá và nguồn cung PC/laptop, RAM, SSD, CPU, GPU, máy in, mực/vật tư; thay đổi của hãng và nhà phân phối; sản phẩm ngừng hỗ trợ, đổi chuẩn hoặc tương thích; phần mềm, bản quyền, cập nhật và lỗ hổng an ninh; lừa đảo/cybersecurity; AI và tự động hóa có thể giảm chi phí hoặc mở dịch vụ; chính sách nhập khẩu, thuế, dữ liệu, thương mại điện tử và quy định liên quan; nhu cầu khách hàng doanh nghiệp và đối thủ nếu có nguồn đáng tin.\n\nChỉ nêu 2-5 tín hiệu đáng chú ý, ưu tiên cảnh báo sớm có khả năng hành động. Với mỗi tín hiệu, ghi: điều gì đã xảy ra và ngày xảy ra/đăng tin; tác động cụ thể đến Victory (chi phí, tồn kho, giá bán, biên lợi nhuận, nhu cầu, rủi ro vận hành hoặc cơ hội doanh thu); mức độ khẩn (cao/vừa/thấp); thời hạn dự kiến; đề xuất bước kiểm tra hoặc hành động. Đưa liên kết nguồn trực tiếp gần từng nhận định. Tách rõ sự kiện đã xác nhận, dự báo và tin chưa kiểm chứng; ghi mức tin cậy. Không suy diễn từ giá toàn cầu thành giá bán tại Việt Nam nếu chưa có dữ liệu trong nước. Nếu không có tín hiệu mới đủ quan trọng, nói rõ không có cảnh báo đáng kể hôm nay thay vì lặp lại tin cũ. Trả bằng tiếng Việt, ngắn gọn, kết quả ngay trong cuộc trò chuyện này.",
       "mode": "task",
-      "due_at": 1797811200.0,
+      "due_at": 1797897600.0,
       "chat_id": "web:e9bb65818b0149a8af26a749ec95da89",
       "repeat_min": 0,
       "cron": "0 7 * * *",
@@ -309,11 +309,11 @@
       "call": false,
       "created_by": "javis_schedule",
       "created_at": 1796519689.0435495,
-      "fired_at": 1797724867.109349,
-      "result": "Có 2 tín hiệu đáng chú ý:\n\n- **Cảnh báo bảo mật IIS/ASP.NET, mức khẩn cao.** Microsoft cập nhật ngày 15/12 rằng sâu máy tính đang tự lan qua lỗ hổng NemesIIS trên máy chủ IIS chạy ASP.NET; Bkav cũng ghi nhận có khai thác thực tế. Với Victory, rủi ro là gián đoạn dịch vụ hoặc lộ dữ liệu nếu công ty hay khách hàng dùng máy chủ bị ảnh hưởng. **Thời hạn:** kiểm tra ngay. Rà máy chủ IIS, cài bản vá và kiểm tra dấu hiệu xâm nhập; vá thôi có thể chưa đủ nếu máy đã bị khai thác. **Tin cậy: cao.** [Microsoft](https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-Microsoft-defender-guidance/), [Bkav](https://www.bkav.com/huong-dan-khac-phuc-lo-hong-nemesiis)\n\n- **Tín hiệu sớm về giá RAM và SSD toàn cầu, chưa xác nhận ở Việt Nam.** Tin ngày 18/12 nêu giá giao ngay DDR5 và NAND đang giảm; một số thông tin dựa trên nguồn ngành chưa kiểm chứng độc lập. Giá giao ngay không đồng nghĩa giá hợp đồng hay giá nhà phân phối trong nước sẽ giảm ngay. **Tác động dự kiến:** có thể giảm áp lực giá vốn về sau, nhưng chưa đủ căn cứ để điều chỉnh giá bán hoặc tồn kho tại Victory. **Thời hạn:** theo dõi báo giá nhà phân phối trong vài tuần tới. **Mức khẩn: thấp; tin cậy: thấp đến vừa.** [TechRadar](https://www.techradar.com/computing/memory/there-are-tentative-signs-of-ram-and-ssd-prices-dropping-and-these-encouraging-hints-are-very-welcome-even-if-its-still-early-days)",
+      "fired_at": 1797811276.8930318,
+      "result": "Có 2 tín hiệu đáng chú ý trong 24–72 giờ qua:\n\n- **RAM/SSD có dấu hiệu hạ nhiệt ở thị trường giao ngay** (tin đăng 18/12). Một số giá chip giao ngay giảm, nhưng giá hợp đồng và giá bán lẻ không giảm tương ứng; nhu cầu mua cũng yếu. **Tác động:** có thể mở cơ hội mua linh kiện tốt hơn trong vài tháng tới, nhưng chưa đủ căn cứ để giảm giá bán hay tăng tồn kho tại Việt Nam. **Khẩn: vừa | Thời hạn: 1–3 tháng | Tin cậy: trung bình.** Theo dõi báo giá nhà phân phối trong nước, tách riêng giá giao ngay, giá hợp đồng và báo giá thực nhận. [Tom’s Guide](https://www.tomsguide.com/computing/memory/ramageddon-relief-in-sight-falling-ddr5-ram-and-enterprise-ssd-prices-hint-that-the-memory-crisis-could-start-easing-in-2027)\n\n- **Báo cáo mới ghi nhận hơn 11.600 máy chủ ASP.NET tại Việt Nam chưa vá lỗi NemesIIS**; Bkav nêu số liệu tính đến 17/12, còn tin được đăng ngày 18/12. Lỗ hổng đã bị khai thác. **Tác động:** rủi ro cho Victory hoặc khách hàng nếu có máy chủ Windows chạy IIS/ASP.NET; cũng là dịp kiểm tra nhu cầu hỗ trợ kỹ thuật. **Khẩn: cao nếu có máy chủ thuộc diện ảnh hưởng, nếu không thì thấp | Thời hạn: kiểm tra ngay | Tin cậy: cao về số liệu được báo cáo, chưa xác định mức phơi nhiễm của Victory.** Rà máy chủ nội bộ và khách hàng đang hỗ trợ; xác nhận đã cài bản vá và kiểm tra dấu hiệu xâm nhập. [Bkav](https://www.bkav.com/en/top-new/-/view-content/2594268/11-627-vietnamese-servers-remain-unpatched-against-the-nemesiis-super-vulnerability-bkav-provides-testing-and-remediation-tools), [VnEconomy](https://en.vneconomy.vn/business.htm?trang=4)",
       "error": "",
       "agent": "phan-tich---du-bao",
-      "last_slot": 1797724800.0
+      "last_slot": 1797811200.0
     },
     {
       "id": "r_397162dad3",
@@ -367,7 +367,7 @@
       "id": "r_4e26e22e7f",
       "text": "Chạy dưới vai Nhập hàng (nhap-hang), giờ Việt Nam. Đọc agents/nhap-hang.md và Javis/scripts/HuongDanNhapHang.md trước khi xử lý nhóm Zalo Nhập hàng VICTORY, chỉ dùng ảnh và tệp gốc còn truy cập được. Lúc 07:30 hằng ngày, rà tất cả tệp từ 22:00 đến trước 00:00 của hôm qua, rà bù từ lần quét thành công cuối nếu gián đoạn, đối chiếu toàn ngày hôm qua, tra lại phiếu chờ và phiếu sót cả các ngày trước. Giữ nguyên ngày gửi thực tế, gói bổ sung riêng từng ngày. Chỉ gửi khi có phát sinh mới, thay đổi trạng thái hoặc lỗi mới cần chủ xử lý. Không có gì mới thì im lặng. KiotViet chỉ đọc, đồng bộ master, tra mã đã xác nhận. Rà trùng cả liên ngày, kiểm từng dòng và VAT. Lập ChungTu.json từ nguồn, chạy python Javis/scripts/validate_import_workbooks.py trên thư mục ngày khi có phiếu hợp lệ, dừng gửi ZIP nếu lỗi hoặc chưa so với bản gốc. Chỉ báo cho chủ tại chat này, tách nhập/trả và tổng theo NCC, giá 10%, 30/90 ngày, khoản chờ. Sau gửi thành công lưu --record, checkpoint và sổ giá một lần. Tự rà cuối lượt, ghi bài học có bằng chứng, xử lý lỗi chưa báo. Không gửi lại phiếu đã gửi.",
       "mode": "task",
-      "due_at": 1797813000.0,
+      "due_at": 1797899400.0,
       "chat_id": "web:40e0120e00ce4549ad218bcdb5788590",
       "repeat_min": 0,
       "cron": "30 7 * * *",
@@ -380,12 +380,13 @@
       "call": false,
       "created_by": "javis_schedule",
       "created_at": 1797754339.7928004,
-      "fired_at": 0.0,
-      "result": "",
+      "fired_at": 1797813547.320891,
+      "result": "⚠️ ZIP Zalo ngày 10/12 có 3 dòng trùng ngày 09/12, tổng **6.940.000đ**. Bản lưu đã loại trùng. Anh kiểm tra KiotViet nếu đã nhập cả hai ZIP.\n\nNgày 20/12 không phát sinh thêm sau 22 giờ.\n- Việt COM đã chốt 810.000đ.\n- Trường An chờ xác minh 15.570.000đ.\n- Trả hàng 0đ.\n\nĐã xác định hai phiếu Văn Minh và An Khang có ngày gửi đầu tiên khác ngày trong sổ. Chưa điều chỉnh sổ, không gửi lại ZIP.\n\n[Xem báo cáo đối chiếu](attachments/nhap-hang-victory/NhapHang_Victory_2026-12-20/DoiChieu_2026-12-21_0730.md)",
       "error": "",
       "origin_chat": "web:40e0120e00ce4549ad218bcdb5788590",
-      "agent": "nhap-hang"
+      "agent": "nhap-hang",
+      "last_slot": 1797813000.0
     }
   ],
-  "updated": 1797778990.458153
+  "updated": 1797813547.3215256
 }

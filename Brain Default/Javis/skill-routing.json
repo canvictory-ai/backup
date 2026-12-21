@@ -9,7 +9,7 @@
      "at": 1796527385.7277818
     }
    ],
-   "shown": 13,
+   "shown": 14,
    "used": 0
   },
   "security-audit": {
@@ -29,7 +29,7 @@
   },
   "notes": {
    "learned": [],
-   "shown": 6,
+   "shown": 7,
    "used": 0
   },
   "html-to-webcake": {
@@ -39,7 +39,7 @@
   },
   "lint-wiki": {
    "learned": [],
-   "shown": 7,
+   "shown": 8,
    "used": 0
   },
   "ingest-source": {
@@ -50,6 +50,11 @@
   "soan-thao-ho-so-victory": {
    "learned": [],
    "shown": 2,
+   "used": 0
+  },
+  "kiem-tra-truoc-khi-bao-cao": {
+   "learned": [],
+   "shown": 1,
    "used": 0
   }
  }

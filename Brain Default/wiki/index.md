@@ -2,6 +2,8 @@
 
 ## Hồ sơ giao dịch Victory
 
+- [[Người đại diện và chức vụ đối tác Victory]] - Danh mục thông tin đại diện trích từ hợp đồng đã lập, có liên kết tới hồ sơ căn cứ.
+
 - [[Địa điểm ký hồ sơ Victory]] - Hợp đồng, nghiệm thu, bàn giao và hồ sơ giao dịch mặc định ký tại văn phòng bên mua.
 - [[Mẫu Biên Bản Bàn Giao Nghiệm Thu Hàng Hóa Victory]] - Mẫu Word mặc định; điền sẵn đại diện Victory là Ông Vũ Đức Cẩn, Giám đốc.
 

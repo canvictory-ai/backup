@@ -309,3 +309,8 @@
 - [Kiểm tra cộng sự trước khi báo cáo](facts/kiem-tra-cong-su-truoc-khi-bao-cao.md) - Bạn muốn có cơ chế giám sát và kiểm tra lại công việc của các cộng sự trước khi họ báo cáo hoàn tất.
 - [Ghi nhận trạng thái gửi file báo giá](facts/ghi-nhan-trang-thai-gui-file-bao-gia.md) - Khi gửi file báo giá theo yêu cầu, ghi nhận nơi nhận, tên file và trạng thái gửi.
 - [Tự động kiểm chứng việc giao cho cộng sự](facts/tu-dong-kiem-chung-moi-viec-giao-cong-su.md) - Người dùng muốn mọi task giao trực tiếp cho cộng sự được tự động kiểm chứng trước khi báo hoàn tất.
+- [Công việc nhập hàng hoàn tất đến ngày 20/12/2026](facts/nhap-hang-hoan-tat-den-2026-12-20.md) - Người dùng xác nhận công việc nhập hàng đến hết ngày 20/12/2026 đã hoàn tất.
+- [Báo giá Phi Dũng: Canon 2900](facts/bao-gia-phi-dung-canon-2900-2026-12-21.md) - Tham chiếu báo giá Canon 2900 cho Phi Dũng ngày 21/12/2026.
+- [Danh mục đại diện đối tác từ hợp đồng](facts/danh-muc-dai-dien-doi-tac-tu-hop-dong.md) - Tra cứu thông tin đại diện/chức vụ đã ghi trong hợp đồng, xác minh lại nếu có dữ liệu mới.
+- [Thông tin đại diện Trần Vỹ Plus trong hợp đồng 2026-25](facts/dai-dien-tran-vy-plus-hop-dong-2026-25.md) - Hợp đồng HĐKT/2026-25/VIC-TVP để trống người đại diện và chức vụ của Trần Vỹ Plus.
+- [Đại diện Trần Vỹ Plus](facts/dai-dien-tran-vy-plus.md) - Người dùng xác nhận Ông Trần Vỹ, Giám đốc, ngày 21/12/2026.

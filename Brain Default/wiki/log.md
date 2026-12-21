@@ -1109,3 +1109,18 @@ Tạo [[Mã hộp mực thay thế cho 100 model máy in laser]] với 100 model
 
 ## [2026-12-20] hồ sơ | Hợp đồng và bàn giao VIC-163-2026
 - Lập HĐKT/2026-28/VIC-NTR và BBBGNT/2026-91/VIC-NTR cho CÔNG TY TNHH CÔNG NGHỆ NAM TRƯỜNG theo báo giá VIC-163-2026. Tổng thanh toán 1.036.800 đồng. [[Sổ Theo Dõi Số Văn Bản Victory]]
+
+## [2026-12-21] hồ sơ | Hợp đồng và bàn giao VIC-164-2026
+- Lập HĐKT/2026-29/VIC-PDU và BBBGNT/2026-92/VIC-PDU cho CÔNG TY TNHH ĐIỆN TỬ - TIN HỌC PHI DŨNG theo báo giá VIC-164-2026. Tổng thanh toán 4.158.000 đồng. [[Sổ Theo Dõi Số Văn Bản Victory]]
+
+## [2026-12-21] tổng hợp | Người đại diện và chức vụ đối tác Victory
+- Rà 49 tệp hợp đồng Word; tạo danh mục 11 đối tác có đại diện/chức vụ được ghi cụ thể, mỗi mục dẫn tới hợp đồng làm căn cứ. [[Người đại diện và chức vụ đối tác Victory]]
+
+## [2026-12-21] cập nhật | Đại diện Trần Vỹ Plus
+- Bổ sung Ông Trần Vỹ, Giám đốc vào danh mục người đại diện theo thông tin người dùng cung cấp. [[Người đại diện và chức vụ đối tác Victory]]
+
+## [2026-12-21] hồ sơ | Hợp đồng và bàn giao hóa đơn 2C26TVC/00000105
+- Lập HĐKT/2026-30/VIC-THA và BBBGNT/2026-93/VIC-THA cho TRƯỜNG TRUNG HỌC CƠ SỞ ĐÔNG A mua từ HỘ KINH DOANH VŨ ĐỨC CẨN. Tổng thanh toán theo hóa đơn 10.728.500 đồng. [[Sổ Theo Dõi Số Văn Bản Victory]]
+
+## [2026-12-21] hồ sơ | Bàn giao IN ARTIVERSE PO 66221084
+- Lập BBBGNT/2026-94/VIC-IAR cho CÔNG TY TNHH IN ARTIVERSE, 2 hộp mực máy in phun vẽ sơ đồ ngành may Inkjet Plotter; ngày biên bản để trống. [[Sổ Theo Dõi Số Văn Bản Victory]]

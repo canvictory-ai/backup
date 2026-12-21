@@ -23,3 +23,4 @@
 ## Bài học (tự học)
 - Khi ảnh Zalo báo application/octet-stream, kiểm tra nội dung tệp vì URL vẫn có thể chứa ảnh JPEG hợp lệ.
 - when: tài liệu hãng khác nhau về thông số theo model hoặc revision | do: ghi riêng từng giá trị theo đúng trang và revision, giữ mâu thuẫn mở cho đến khi xác minh được | evidence: FAQ RLC-811A nêu microSD tối đa 256GB, còn trang thông số hãng nêu 512GB
+- when: ảnh cũ không tìm thấy bằng zalo_read_images | do: tra lịch sử theo ngày, tải lại URL gốc và so SHA-256 với ảnh gửi lại trước khi kết luận phiếu sót | evidence: ảnh An Khang ngày 17/12 không tìm thấy trong 100 tin gần nhất nhưng URL lịch sử tải được và SHA-256 trùng ảnh ngày 18/12
