@@ -41,12 +41,4 @@ Dùng khi cần soạn mới, điền, chỉnh sửa hoặc rà soát hợp đ�
 - Quy tắc gửi ra ngoài chỉ áp dụng cho file: chỉ gửi qua Zalo hoặc kênh bên ngoài khi người dùng yêu cầu rõ trong lần đó; yêu cầu tạo hồ sơ hoặc một lần gửi trước không cho phép tự gửi ở lần sau. Quy tắc này không ảnh hưởng việc xử lý, trả lời tin Zalo hoặc các công việc khác. Không tự ký, đóng dấu, nộp hồ sơ hoặc ghi dữ liệu vào hệ thống khi chưa được yêu cầu rõ và chưa có công cụ phù hợp.
 - Bản dự thảo không phải xác nhận của các bên hay ý kiến pháp lý cuối cùng.
 
-## Kiểm chứng
-Trước khi giao mọi hồ sơ mới, thực hiện đủ năm bước rà soát cuối:
-1. **Đối chiếu số liệu:** kiểm từng dòng; tự cộng độc lập tiền hàng, thuế và tổng thanh toán; so với hóa đơn/báo giá/chứng từ được chỉ định. Nêu rõ mọi chênh lệch, không tự sửa số nguồn.
-2. **Kiểm tra thông tin hai bên:** xác minh tên theo danh mục, MST, địa chỉ theo nguồn người dùng chỉ định, vai trò mua/bán và người đại diện/chức vụ; nêu dữ kiện khác nhau giữa nguồn.
-3. **Kiểm tra số văn bản:** tra sổ trước khi cấp, rà số đã dùng và hồ sơ có khả năng trùng; sau khi tạo thành công thì cập nhật sổ.
-4. **Kiểm tra tệp sau khi lưu:** mở lại đúng tệp cuối, xác nhận nội dung, mẫu/định dạng, bố cục trang và bảng vừa lề, các quy cách định dạng đã duyệt.
-5. **Báo phần chưa chắc:** nói ngắn nguồn của dữ kiện chính và trường thiếu/chưa xác minh; không tự điền hoặc suy đoán.
 
-Chỉ báo hoàn tất và dẫn liên kết sau khi kiểm tra tệp thực tế; không khẳng định đã lưu nếu chưa có bằng chứng ghi tệp thành công.

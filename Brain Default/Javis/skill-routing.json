@@ -14,7 +14,7 @@
   },
   "security-audit": {
    "learned": [],
-   "shown": 8,
+   "shown": 11,
    "used": 0
   },
   "lap-bao-gia-victory": {
@@ -39,7 +39,7 @@
   },
   "lint-wiki": {
    "learned": [],
-   "shown": 8,
+   "shown": 9,
    "used": 0
   },
   "ingest-source": {

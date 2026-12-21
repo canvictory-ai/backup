@@ -2,11 +2,11 @@
 - Phiếu gửi trong nhóm Nhập hàng VICTORY mặc định là phiếu nhà cung cấp xuất hàng cho Công ty Victory.
 - Nếu cùng một công ty có cùng số phiếu thì xem là gửi trùng và không nhập hai lần.
 - Khi đối chiếu phiếu nhà cung cấp, dùng mã và tên nội bộ nếu khớp; nếu không khớp dùng mã và tên nhà cung cấp; nếu phiếu thiếu mã thì tạo mã HH.AI theo số tăng dần và cập nhật danh mục cùng phiếu.
-- Mỗi sản phẩm mới chưa có trong danh mục chính phải được thêm vào master và bảng MauFileSanPham.xlsx, chỉ điền mã hàng, tên hàng và đơn vị tính.
+- Mỗi sản phẩm mới chưa có trong danh mục chính phải được thêm vào master và file DanhSachSanPham theo MauFileSanPham.xlsx. Điền Loại hàng, Nhóm hàng(3 Cấp), Mã hàng, Tên hàng và ĐVT; dùng Hàng hóa/Vật tư theo mặc định mẫu nếu nguồn KiotViet không có nhóm cụ thể. ĐVT được để trống nếu phiếu và KiotViet đều không có.
 - Với các tên gần nhau như đèn scan Canon 221/241/241D, xem là cùng một mặt hàng, dùng mã SP003318 và không sinh mã mới chỉ vì khác cách ghi hoặc thiếu hậu tố model.
 - Không yêu cầu chủ gửi danh sách hàng hóa hằng ngày; tự đọc KiotViet qua API để cập nhật master.
 - Ngày gửi phiếu trong nhóm Nhập hàng VICTORY là ngày nhập hàng và quyết định file theo ngày; không dùng ngày ghi trên phiếu để phân loại.
-- Khi tạo file nhập hàng, nếu tên sản phẩm khớp danh mục KiotViet thì ưu tiên mã KiotViet; nếu không khớp thì dùng mã nhà cung cấp; nếu phiếu không có mã nhà cung cấp thì tạo mã HH.AI theo số tăng dần.
+- Mọi dòng nhập hàng phải có Mã hàng. Nếu mặt hàng khớp KiotViet thì dùng mã KiotViet; nếu không thì dùng mã nhà cung cấp; chỉ tạo mã HH.AI tuần tự khi mặt hàng chưa có trong KiotViet và phiếu không có mã nhà cung cấp. Không bỏ trống mã. ĐVT không phải điều kiện để loại cả phiếu; để trống khi nguồn và KiotViet đều không có.
 - Trước khi gửi file nhập hàng, phải đối chiếu từng dòng và đơn giá với chứng từ gốc; giá không ghi trên phiếu thì ghi 0. Lưu ý giá phải gồm VAT theo chứng từ.
 - Khi báo cáo phiếu nhập trong ngày, liệt kê đầy đủ từng nhà cung cấp và tổng tiền của từng bên, rồi nêu tổng tiền tất cả nhà cung cấp cộng lại; mỗi phiếu hợp lệ chỉ tính một lần và không tự đoán khoản tiền còn thiếu.
 - Trước khi báo cáo và gửi ZIP phiếu nhập trong ngày, phải rà soát toàn bộ phiếu của ngày đó với tin/ảnh gốc và các file, sửa sai lệch rồi mới gửi.

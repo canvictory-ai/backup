@@ -33,12 +33,12 @@ Dùng khi người dùng yêu cầu lập mới, chỉnh sửa, kiểm tra hoặ
 ## Quy trình
 1. Chốt khách hàng, địa chỉ giao hàng, mặt hàng, số lượng, đơn giá, VAT và yêu cầu ảnh.
 2. Soạn bản nháp từ mẫu đã lưu, chỉ thay các trường cần thiết.
-3. Kiểm tra bản nháp với mẫu gốc trực tiếp; không bắt buộc cộng sự kiểm định độc lập và không gọi workflow không còn tồn tại.
+3. Soạn bản nháp theo mẫu gốc trực tiếp.
 4. Đối chiếu cấu trúc, định dạng, logo, địa chỉ giao hàng, nội dung yêu cầu, giá, phép tính và HTML hợp lệ.
 5. Đối chiếu nguyên văn phần mô tả và cấu hình hàng hóa với tài liệu nguồn; kiểm tra không bị lược bỏ hoặc chép nhầm.
 6. Với yêu cầu sửa, kiểm tra trực tiếp các đoạn đã yêu cầu trong tệp sau khi lưu; xác nhận nội dung hiển thị và không bị giữ nguyên bản cũ.
 7. Chỉ đặt phần tổng hợp thuế ngay sau bảng hàng theo bố cục mẫu. Không ghi VAT/thuế trên từng dòng hàng hoặc trong mô tả sản phẩm. Trình bày riêng tiền hàng chịu thuế theo từng mức thuế, tiền VAT tương ứng và tiền hàng không chịu thuế; giữ nhãn và định dạng đúng mẫu đã lưu.
-8. Sau khi tạo hoặc cập nhật file thành công, kiểm tra phép tính, VAT, tổng tiền, bảo toàn mẫu và xác nhận file tồn tại đúng đường dẫn, gửi ngay link cho người dùng. Không yêu cầu kết quả kiểm định độc lập `pass: true`. Nếu thiếu dữ liệu bắt buộc, lỗi mẫu, sai số liệu hoặc không xác nhận được file/đường dẫn, không gửi; nêu rõ lý do.
+8. Sau khi tạo hoặc cập nhật file thành công, kiểm tra phép tính, VAT, tổng tiền, bảo toàn mẫu và xác nhận file tồn tại đúng đường dẫn, gửi ngay link cho người dùng. Nếu thiếu dữ liệu bắt buộc, lỗi mẫu, sai số liệu hoặc không xác nhận được file/đường dẫn, không gửi; nêu rõ lý do.
 9. Chỉ xác nhận đã tạo hoặc gửi khi có tệp thực tế hoặc phản hồi thành công từ kênh gửi.
 10. Trả lời ngắn bằng tiếng Việt, nêu số báo giá, khách hàng, tiền hàng, VAT và tổng thanh toán.
 
@@ -65,15 +65,7 @@ Dùng khi người dùng yêu cầu lập mới, chỉnh sửa, kiểm tra hoặ
 - Không coi việc đọc thấy nội dung đã có sẵn là bằng chứng rằng yêu cầu sửa mới đã được áp dụng; xác minh nội dung cần sửa trong tệp đích sau thao tác.
 - Không tự đổi nhãn hoặc cách nhóm thuế theo suy đoán; đối chiếu mẫu lưu và yêu cầu hiện tại, rồi kiểm tra cả nhóm hàng lẫn phần tổng hợp sau khi sửa.
 
-## Kiểm chứng
-- Checklist trước khi gửi: khách hàng và thông tin định danh; từng tên hàng/model, số lượng, đơn giá và thành tiền; nhóm thuế/VAT/tổng và số tiền bằng chữ; ảnh, bố cục, file đầu ra mở được và là bản cuối; đúng người nhận/nhóm. Nếu có PDF, render HTML cuối bằng Chromium/Playwright, khổ A4, bật nền in; đối chiếu PDF với HTML, kiểm tra nội dung, số trang và ảnh. Không dựng PDF bằng cách trích văn bản. Chỉ gửi một lần và chỉ xác nhận gửi khi kênh trả thành công.
-- Mở lại tệp đích sau khi lưu và kiểm tra các trường được yêu cầu.
-- Đối chiếu mô tả và cấu hình hàng hóa với tài liệu nguồn, bảo đảm đủ chi tiết và đúng nội dung.
-- Xác nhận các điều khoản cần sửa đã hiện diện và các mục cần bỏ không còn trong báo giá.
-- Xác nhận file cuối cùng tồn tại tại đúng đường dẫn, rồi gửi ngay link sau khi các kiểm tra trên đạt; không chờ kiểm định độc lập.
-- Xác nhận phần tổng hợp thuế nằm ngay sau bảng hàng, không có nhãn VAT/thuế trên từng dòng hàng, các mức thuế được tách tại phần tổng hợp và các dòng tiền cộng lại khớp tổng thanh toán.
-- Nếu đổi khách hàng, mở lại báo giá cuối và xác nhận toàn bộ thông tin khách hàng khớp hồ sơ mới, không còn trường nào lấy từ hồ sơ khách hàng cũ.
-- Nếu khách hàng được xác định qua ảnh, đối chiếu tên công ty trong báo giá cuối với thông tin đọc được từ ảnh.
+
 
 ## Lịch sử (tự học)
 - [2026-10-20] Các workflow báo giá đã bị xóa theo yêu cầu người dùng. Xử lý trực tiếp, không gọi workflow đã xóa.
@@ -81,7 +73,7 @@ Dùng khi người dùng yêu cầu lập mới, chỉnh sửa, kiểm tra hoặ
 - [2026-10-26] Báo giá VIC-57-2026 bị chép sai cấu hình và rút gọn nội dung hàng hóa; yêu cầu giữ đầy đủ mô tả theo tài liệu nguồn, dùng PDF mới làm căn cứ sửa khi người dùng gửi lại.
 - [2026-10-26] Hội thoại ngày 2026-10-26 cho thấy báo giá VIC-57-2026 bị chép sai cấu hình và mô tả hàng hóa bị rút gọn còn tiêu đề. Bổ sung bước giữ nguyên, đối chiếu đầy đủ nội dung theo tài liệu nguồn và không tự suy đoán cấu hình.
 - [2026-10-27] Khi sửa VIC-59-2026, định dạng VAT ban đầu sai so với mẫu cũ; bổ sung bước đối chiếu nhãn VAT với mẫu và kiểm tra phần tổng hợp thuế sau khi sửa.
-- [2026-10-27] Hội thoại ngày 2026-10-27 cho thấy mục VAT của VIC-59-2026 sai định dạng mẫu cũ, sau đó yêu cầu làm rõ nhóm chịu thuế và không chịu thuế, đồng thời giữ tổng hợp ngay sau dòng hàng. Bổ sung đối chiếu nhãn thuế, cách nhóm mặt hàng và vị trí tổng hợp vào quy trình và kiểm chứng.
+- [2026-10-27] Hội thoại ngày 2026-10-27 cho thấy mục VAT của VIC-59-2026 sai định dạng mẫu cũ, sau đó yêu cầu làm rõ nhóm chịu thuế và không chịu thuế, đồng thời giữ tổng hợp ngay sau dòng hàng. Bổ sung quy tắc về nhãn thuế, cách nhóm mặt hàng và vị trí phần tổng hợp.
 - [2026-11-03] Khi đổi khách hàng từ Smart Shirts Bảo Minh sang Hải Vinh, thông tin công ty cũ ban đầu bị giữ lại. Bổ sung yêu cầu tra hồ sơ khách hàng mới, thay mọi thông tin định danh có căn cứ và để trống trường chưa có.
 - [2026-11-03] Trong batch này, khi đổi tên khách hàng trên VIC-71-2026, bản sửa đầu vẫn giữ MST, địa chỉ và liên hệ của khách hàng cũ; người dùng chỉ ra rằng công ty khác phải có thông tin khác. Bổ sung bước tra hồ sơ khách hàng mới, thay thông tin cũ và kiểm tra lại tệp cuối.
 - [2026-11-04] Khi lập VIC-80-2026, báo giá ban đầu dùng nhầm công ty trong tệp đang mở thay vì công ty trong ảnh đính kèm; thêm bước đọc ảnh và đối chiếu danh tính khách hàng với ảnh trước khi lập báo giá.

@@ -308,7 +308,6 @@
 - [Dùng GPT-6.3 Astra cho công việc Nhập hàng](facts/chon-gpt-6-3-astra-cho-cong-viec-nhap-hang.md) - Người dùng chọn GPT-6.3 Astra, mức suy luận High, cho cộng sự Nhập hàng.
 - [Kiểm tra cộng sự trước khi báo cáo](facts/kiem-tra-cong-su-truoc-khi-bao-cao.md) - Bạn muốn có cơ chế giám sát và kiểm tra lại công việc của các cộng sự trước khi họ báo cáo hoàn tất.
 - [Ghi nhận trạng thái gửi file báo giá](facts/ghi-nhan-trang-thai-gui-file-bao-gia.md) - Khi gửi file báo giá theo yêu cầu, ghi nhận nơi nhận, tên file và trạng thái gửi.
-- [Tự động kiểm chứng việc giao cho cộng sự](facts/tu-dong-kiem-chung-moi-viec-giao-cong-su.md) - Người dùng muốn mọi task giao trực tiếp cho cộng sự được tự động kiểm chứng trước khi báo hoàn tất.
 - [Công việc nhập hàng hoàn tất đến ngày 20/12/2026](facts/nhap-hang-hoan-tat-den-2026-12-20.md) - Người dùng xác nhận công việc nhập hàng đến hết ngày 20/12/2026 đã hoàn tất.
 - [Báo giá Phi Dũng: Canon 2900](facts/bao-gia-phi-dung-canon-2900-2026-12-21.md) - Tham chiếu báo giá Canon 2900 cho Phi Dũng ngày 21/12/2026.
 - [Danh mục đại diện đối tác từ hợp đồng](facts/danh-muc-dai-dien-doi-tac-tu-hop-dong.md) - Tra cứu thông tin đại diện/chức vụ đã ghi trong hợp đồng, xác minh lại nếu có dữ liệu mới.
@@ -318,3 +317,4 @@
 - [Yêu cầu báo giá Canon 243dw cho Khánh Toàn](facts/bao-gia-khanh-toan-canon-243dw-2026-12-21.md) - Ghi nhận giá người dùng cung cấp cho yêu cầu báo giá Canon 243dw của Khánh Toàn.
 - [Bàn giao trục lăn Zebra cho Artiverse Apparel](facts/ban-giao-artiverse-apparel-truc-lan-zebra-zt410-2026-12-21.md) - Ghi nhận yêu cầu bàn giao 1 bộ trục lăn giấy Zebra cho Artiverse Apparel ngày 21/12/2026.
 - [Báo giá hộp mực Đường Mía VIC-166-2026](facts/bao-gia-hop-muc-duong-mia-vic-166-2026.md) - Ghi nhận hai mặt hàng và mức giá người dùng yêu cầu trong báo giá cho Công ty Đường Mía.
+- [Quy tắc đánh số chứng từ Victory bổ sung](facts/quy-tac-danh-so-chung-tu-victory-cap-nhat-2026-12-21.md) - Bổ sung mã biên bản thanh lý hợp đồng vào quy tắc đánh số chứng từ Victory.

@@ -67,15 +67,18 @@ def rows(path, single=False):
 def catalog(path, new=False):
     header, *data = rows(path, new)
     idx = [header.index(h) for h in ('Mã hàng','Tên hàng','ĐVT')]
+    type_i, group_i = header.index('Loại hàng'), header.index('Nhóm hàng(3 Cấp)')
     result = defaultdict(set)
     for i, row in enumerate(data, 2):
         if not any(norm(x) for x in row):
             continue
         c, name, unit = [norm(row[k]) if k < len(row) else '' for k in idx]
         if new:
-            check(c and name and unit and c not in result and
-                  all(not norm(v) for k,v in enumerate(row) if k not in idx),
-                  f'{path.name}:{i} cần đúng mã, tên, ĐVT và không trùng mã')
+            check(c and name and norm(row[type_i]) == 'hàng hóa' and
+                  norm(row[group_i]) == 'vật tư' and
+                  c not in result and all(not norm(v) for k,v in enumerate(row)
+                  if k not in (*idx,type_i,group_i)),
+                  f'{path.name}:{i} cần loại hàng, nhóm hàng, mã, tên; ĐVT có thể trống theo nguồn')
         if c:
             result[c].add((name,unit))
     return result
@@ -181,11 +184,12 @@ def workbooks(folder):
 
 def check_line(r, item, kind, master, aliases, where):
     c,name,u = map(norm,r[:3])
-    check(c and name and u and c==norm(item['code']) and u==norm(item['unit'])
+    check(c and name and c==norm(item['code']) and u==norm(item['unit'])
           and norm(item['source_name']), f'{where} sai/thiếu mã, tên gốc hoặc ĐVT')
     choices = master.get(c,set())
-    check((name,u) in choices or ((name,'') in choices and item.get('unit_verified') is True),
-          f'{where} tên/ĐVT không khớp master hoặc thiếu căn cứ ĐVT')
+    check((name,u) in choices or ((name,'') in choices and not u) or
+          ((name,'') in choices and item.get('unit_verified') is True),
+          f'{where} tên/ĐVT không khớp master')
     codes = aliases.get(norm(item['source_name']),set())
     check(not codes or codes=={c}, f'{where} tên từng xác nhận có mã {codes}, cần đối chiếu')
     qty,price,discount,percent = (r[6],r[3],r[4],r[5]) if kind=='nhap' else (r[3],r[5],r[6],r[7])

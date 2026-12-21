@@ -3,7 +3,7 @@
  "job": "reminder:r_1d38e0123b",
  "task_sha": "92b370a668f36261e8122bbe",
  "mode": "full",
- "skeleton": "[{\"args\": {\"limit\": 10, \"query\": \"Nhập hàng VICTORY\", \"type\": \"group\"}, \"tool\": \"zalo__zalo_search_threads\"}, {\"args\": {\"limit\": 100, \"since\": \"{{d0}}\", \"threadId\": \"7285020172824046792\", \"threadType\": 1}, \"tool\": \"zalo__zalo_get_history\"}, {\"args\": {\"currentItem\": 0, \"includeInventory\": false, \"includePricebook\": false, \"lastModifiedFrom\": \"{{d1}}T00:00:00+07:00\", \"orderBy\": \"modifiedDate\", \"orderDirection\": \"ASC\", \"pageSize\": 100}, \"tool\": \"kiotviet__kiotviet_products_list\"}]",
+ "skeleton": "[{\"args\": {\"limit\": 10, \"query\": \"Nhập hàng VICTORY\", \"type\": \"group\"}, \"tool\": \"zalo__zalo_search_threads\"}, {\"args\": {\"limit\": 100, \"since\": \"{{d0}}T11:36:00Z\", \"threadId\": \"7285020172824046792\", \"threadType\": 1}, \"tool\": \"zalo__zalo_get_history\"}, {\"args\": {\"args\": {\"currentItem\": 0, \"pageSize\": 100}, \"describe\": true, \"pages\": 44, \"tool\": \"kiotviet__kiotviet_products_list\"}, \"tool\": \"javis_query\"}, {\"args\": {\"args\": {\"currentItem\": 0, \"pageSize\": 100}, \"describe\": true, \"page_param\": \"currentItem\", \"pages\": 108, \"tool\": \"kiotviet__kiotviet_products_list\"}, \"tool\": \"javis_query\"}, {\"args\": {\"limit\": 200, \"ref\": \"{{ref3}}\", \"sql\": \"SELECT code,name,unit,categoryName FROM records WHERE name LIKE '%Tản nhiệt khí%' OR name LIKE '%Chuột máy tính%' OR name LIKE '%Bàn phím cơ%' OR name LIKE '%XIGMATEK STAR 3F%' OR name LIKE '%X-POWER III 650%' OR name LIKE '%1050 Ti%' OR name LIKE '%NVME 512%' OR name LIKE '%FURY Beast 8GB%' OR name LIKE '%i5 14400F%' OR name LIKE '%B660m-k dr4%' OR name LIKE '%StarInk HP12A%' OR name LIKE '%StarInk HP 35A%' OR name LIKE '%CQ4FOOL2%' OR name LIKE '%DayMang_HIK_Cat5%' OR name LIKE '%H51CC615A%'\"}, \"tool\": \"javis_query\"}]",
  "slots": [
   [
    [
@@ -12,30 +12,20 @@
    ],
    [
     "day",
-    0
+    -1
    ],
    [
     "week_end",
-    0
-   ]
-  ],
-  [
-   [
-    "literal",
-    "2026-12-19"
-   ],
-   [
-    "day",
     -1
    ]
   ]
  ],
  "days": [
-  "2026-12-20"
+  "2026-12-21"
  ],
  "observations": 1,
  "replays": 0,
  "fails": 0,
- "recorded_at": 1797766763,
+ "recorded_at": 1797853585,
  "note": "Read calls Javis repeats for this recurring job before the model starts. Delete this file to forget it."
 }

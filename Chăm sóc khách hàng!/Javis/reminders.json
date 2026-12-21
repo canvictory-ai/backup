@@ -27,7 +27,7 @@
       "id": "r_1d38e0123b",
       "text": "18:30 HẰNG NGÀY, thực hiện lượt tổng hợp chính phiếu nhập và trả hàng nhập trong nhóm Zalo Nhập hàng VICTORY. Đọc ảnh/tệp đính kèm, xác minh còn truy cập được, đọc bản gốc; ngày gửi quyết định ngày nhập. Mọi ảnh/tệp trong nhóm mặc định là chứng từ nhập/trả. Đồng bộ KiotViet vào master; đối chiếu NCC theo MST/địa chỉ, chưa rõ thì NCC1/NCC2... Chống trùng cùng ngày và liên ngày. Ưu tiên mã KiotViet nếu khớp, rồi mã NCC, thiếu mã mới cấp HH.AI tuần tự. Đơn giá gồm VAT; giá không ghi thì 0; không cộng công nợ cũ. Tạo file riêng theo NCC và ngày, chỉ tạo DanhSachSanPham khi có hàng mới. TRƯỚC KHI GỬI, bắt buộc chạy script bằng công cụ thực thi lệnh: python /brains/Chăm sóc khách hàng!/Javis/scripts/validate_import_workbooks.py \"/brains/Chăm sóc khách hàng!/attachments/nhap-hang-victory/NhapHang_Victory_YYYY-MM-DD\". Nếu script báo lỗi, sửa workbook rồi chạy lại đến khi đạt. Sau đó đối chiếu từng dòng và tổng với chứng từ gốc. Cập nhật sổ /brains/Chăm sóc khách hàng!/attachments/nhap-hang-victory/SoLichSuGiaNhap.xlsx; cảnh báo biến động giá từ 10% so lần nhập gần nhất khi đủ căn cứ. Đóng ZIP và gửi vào nhóm kèm tổng từng NCC và tổng ngày. Không có phiếu mới hợp lệ thì không tạo/gửi ZIP.",
       "mode": "task",
-      "due_at": 1797852600.0,
+      "due_at": 1797939000.0,
       "chat_id": "web:a9f81312d5df4ff1b00fb9deebbced3e",
       "repeat_min": 0,
       "cron": "30 18 * * *",
@@ -40,12 +40,12 @@
       "call": false,
       "created_by": "javis_schedule",
       "created_at": 1796782369.935374,
-      "fired_at": 1797766763.5465722,
-      "result": "Đã tổng hợp và gửi ZIP vào nhóm Zalo: **2 NCC, tổng 16.380.000đ**.\n\n- NCC1: 15.570.000đ, phiếu HD060469. Đã loại nợ cũ 45.970.000đ khỏi tổng nhập.\n- Việt COM: 810.000đ, phiếu DH0873410. Dùng số lượng sửa tay là 6.\n- KiotViet không có thay đổi danh mục mới. Đã thêm 2 mặt hàng mới vào danh mục và tạo file danh sách sản phẩm.\n- Script kiểm tra đạt. Còn cảnh báo đơn vị tính của Surface không ghi trên phiếu nên để trống; chưa có giá cũ để kiểm tra biến động từ 10%.\n\n[ZIP phiếu nhập ngày 20/12](attachments/nhap-hang-victory/NhapHang_Victory_2026-12-20.zip)",
+      "fired_at": 1797853585.4635377,
+      "result": "Đã gửi gói [NhapHang_Victory_2026-12-21.zip](attachments/nhap-hang-victory/NhapHang_Victory_2026-12-21.zip) vào nhóm Nhập hàng VICTORY. Gồm 6 phiếu, 19 dòng hàng, tổng **52.544.000đ**; đã cập nhật sổ giá nhập và kiểm tra workbook đạt. Không có cảnh báo biến động giá từ 10%.\n\nPhiếu Máy tính TTP được tạm ghi NCC1 vì thiếu định danh nhà cung cấp và số phiếu. Mình đã nhắn nhóm xin bổ sung; phiếu Ánh Việt thiếu ngày chứng từ nên xếp theo ngày gửi 21/12.",
       "error": "",
       "agent": "luna-vu---ho-tro-ky-thuat-zalo",
-      "last_slot": 1797766200.0
+      "last_slot": 1797852600.0
     }
   ],
-  "updated": 1797786025.3455427
+  "updated": 1797853585.4645126
 }

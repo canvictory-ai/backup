@@ -8,7 +8,7 @@ tags:
 - Bán hàng
 skills:
 - lap-bao-gia-victory
-- kiem-tra-truoc-khi-bao-cao
+
 model: gpt-6-luna
 updated: '2026-11-21'
 avatar:

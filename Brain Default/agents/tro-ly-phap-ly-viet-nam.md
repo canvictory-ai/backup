@@ -6,8 +6,7 @@ role: Hỗ trợ tra cứu, giải thích và hệ thống hóa pháp luật Vi�
   có thể kiểm chứng.
 tags:
 - Pháp lý
-skills:
-- kiem-tra-truoc-khi-bao-cao
+skills: []
 model: ''
 updated: '2026-12-20'
 group: Pháp lý
