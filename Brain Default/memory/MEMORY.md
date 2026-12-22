@@ -1,3 +1,4 @@
+- [Vị trí quy trình nhập hàng](facts/vi-tri-quy-trinh-nhap-hang.md) - Ba file chuẩn của quy trình Nhập hàng Victory nằm ở agents, memory của cộng sự và Javis/scripts.
 # Javis Memory - Index
 - [Bộ mẫu chung và mẫu đặc thù](facts/bo-mau-chung-va-mau-dac-thu.md) - Có mẫu mặc định và biến thể theo khách hàng/quy trình; một bộ việc có thể gồm nhiều loại chứng từ. Đã bổ sung mẫu nghiệm thu dịch vụ, tiếp nhận bảo hành/sửa chữa/đổi trả, đơn đặt hàng/xác nhận đơn hàng và phiếu xác nhận thanh toán theo yêu cầu.
 - [Chuẩn hóa lập hồ sơ Victory](facts/chuan-hoa-lap-ho-so-victory.md) - Tiếp nhận dữ liệu có cấu trúc, đối chiếu nguồn, dùng `...` cho dữ liệu thiếu, theo dõi số và rà soát tệp trước khi gửi.
@@ -12,7 +13,6 @@
 
 - [Thông tin Công ty Victory Việt Nam](facts/thong-tin-cong-ty-victory-viet-nam.md) - Thông tin nhận diện, liên hệ và thanh toán do người dùng cung cấp.
 - [Cách xưng hô tôi/bạn](facts/cach-xung-ho-anh-em.md) - Người dùng muốn xưng hô tôi-bạn, không dùng anh-em.
-- [Dùng mẫu báo giá của công ty](facts/dung-mau-bao-gia-cong-ty.md) - Khi làm báo giá mới, dùng mẫu báo giá công ty đã cung cấp làm mẫu tham chiếu.
 - [Giá đầu in Novexx N102006](facts/gia-dau-in-novexx-n102006.md) - Giá người dùng cung cấp cho đầu in Novexx XLP 604 / XPA 934, 300 dpi.
 - [Quy cách báo giá Victory](facts/quy-cach-bao-gia-victory.md) - Giữ mẫu dùng chung, quy cách song ngữ; không thêm mã hàng nội bộ trong ngoặc vào tên hàng.
 - [Mặc định hiệu lực và người liên hệ trên báo giá](facts/mac-dinh-bao-gia-hieu-luc-va-nguoi-lien-he.md) - Khi lập báo giá mới, đặt hiệu lực 7 ngày và người liên hệ là Phòng mua hàng, trừ khi bạn yêu cầu khác.
@@ -54,10 +54,8 @@
 - [Thông tin đã xác nhận cho hợp đồng Hưng Thịnh](facts/hop-dong-hung-thinh-thong-tin-da-xac-nhan.md) - Hạn mức tín dụng và số điện thoại đã được người dùng xác nhận cho dự thảo hợp đồng với Công ty TNHH Hưng Thịnh.
 - [Dùng Javis trên iPhone bằng Chrome](facts/dung-javis-tren-iphone-bang-chrome.md) - Khi hướng dẫn thao tác trên Javis, ưu tiên chỉ dẫn phù hợp với iPhone và Chrome.
 - [Ưu tiên trả lời bằng gạch đầu dòng](facts/uu-tien-gach-dau-dong.md) - Khi trả lời, ưu tiên trình bày bằng gạch đầu dòng.
-- [Đối chiếu báo giá Sales với form gốc trước khi xuất](facts/kiem-tra-bao-gia-sales-truoc-khi-xuat.md) - Sau khi Sales hoàn tất báo giá, đối chiếu với form gốc rồi mới yêu cầu Sales xuất file.
 - [Hạn mức tín dụng mặc định cho hợp đồng](facts/han-muc-tin-dung-mac-dinh-hop-dong.md) - Khi soạn hợp đồng, mặc định đặt hạn mức tín dụng 200 triệu đồng cho mọi đối tác.
 - [Dữ liệu thiếu dùng dấu chấm](facts/du-lieu-thieu-dung-dau-cham.md) - Trong giấy tờ, trường dữ liệu chưa có/ chưa xác minh ghi `...`; giữ khoảng trống ký và khung cấu trúc theo mẫu.
-- [Đối chiếu báo giá Sales với form gốc trước khi xuất](facts/doi-chieu-bao-gia-sales-voi-form-goc-truoc-khi-xuat.md) - Sau khi Sales hoàn tất báo giá, đối chiếu với form gốc rồi mới yêu cầu Sales xuất file.
 - [Thời hạn công nợ trong hợp đồng Khánh Toàn](facts/thoi-han-cong-no-hop-dong-khanh-toan.md) - Trong dự thảo hợp đồng Khánh Toàn, thời hạn mua nợ tối đa là 90 ngày từ ngày Bên Bán giao hàng.
 - [Chấp nhận một bot Zalo dùng chung](facts/chap-nhan-mot-bot-zalo-cho-nhieu-cong-su.md) - Người dùng chấp nhận dùng một bot Zalo làm đầu mối cho nhiều cộng sự.
 - [Ngừng dùng Trợ lý soát hồ sơ](facts/khong-dung-tro-ly-soat-ho-so.md) - Không gọi Trợ lý soát hồ sơ trong các quy trình báo giá và hồ sơ.
@@ -68,7 +66,7 @@
 - [Dừng báo giá VIC-34-2026](facts/ngung-bao-gia-vic-34-2026.md) - Báo giá VIC-34-2026 đã dừng theo yêu cầu và chưa gửi file vì chưa có kiểm định độc lập đạt yêu cầu.
 - [Thông tin báo giá Maple](facts/bao-gia-maple-galaxy-a07-at156t-3566.md) - Báo giá Maple gồm Galaxy A07 và máy tính bảng công nghiệp AT156T-3566, có VAT 8% và cần ảnh sản phẩm.
 - [Đếm đơn chốt dựa trên nhóm Zalo](facts/dem-don-chot-dua-tren-nhom-zalo.md) - Khi hỏi số đơn chốt, người dùng muốn dựa vào dữ liệu các nhóm Zalo có thể truy cập.
-- [Ưu tiên giá người dùng cung cấp khi lập báo giá](facts/uu-tien-gia-nguoi-dung-cung-cap.md) - Khi lập báo giá, ưu tiên giá bạn nhắn; nếu bạn không nhắn giá thì tra giá trong data.
+- [Ưu tiên giá người dùng cung cấp khi lập báo giá](facts/uu-tien-gia-nguoi-dung-cung-cap.md) - Dùng giá người dùng cung cấp trước; nếu không có thì dùng giá khớp trong bảng giá YSS.
 - [Rà soát tin nhắn nhóm Zalo hằng ngày](facts/ra-soat-zalo-hang-ngay.md) - Mỗi ngày rà soát tin nhắn trong các nhóm Zalo và tổng hợp khi được hỏi.
 - [Cách xưng hô tôi/bạn](facts/xung-ho-toi-ban.md) - Người dùng muốn được xưng hô là tôi/bạn, không dùng anh/em.
 - [Quy cách hợp đồng mua bán Victory](facts/quy-cach-hop-dong-victory-cap-nhat.md) - Khi soạn hợp đồng Victory bán ra, áp dụng các chỉnh sửa đã chốt cho địa điểm, tiêu đề Điều 2 và bảng hàng hóa.
@@ -267,7 +265,7 @@
 - [Phạm vi thông tin vận chuyển hàng hóa Victory](facts/pham-vi-thong-tin-van-chuyen-hang-hoa-victory.md) - Thông tin nhà xe Đắc Hùng là dành cho nhà cung cấp gửi hàng về Victory, không phải hướng dẫn giao hàng cho khách.
 - [Quy trình CSKH đã được duyệt](facts/quy-trinh-cskh-da-duoc-duyet.md) - Áp dụng quy trình CSKH đã được người dùng duyệt; thanh toán theo chính sách hiện hành của công ty và gộp hoặc xóa quy tắc cũ trùng lặp.
 - [Theo dõi rủi ro và cơ hội công nghệ cho Victory](facts/theo-doi-rui-ro-co-hoi-cong-nghe-cho-victory.md) - Người dùng muốn Javis theo dõi diễn biến công nghệ để cảnh báo tác động đến công ty.
-- [Nhập hàng thuộc Brain Default](facts/nhap-hang-thuoc-brain-default.md) - Cộng sự Nhập hàng làm việc trong Brain Default; ghi nhận chuyển sang Chăm sóc khách hàng không áp dụng.
+- [Luna Vũ đã chuyển sang brain Chăm sóc khách hàng](facts/luna-vu-da-chuyen-sang-brain-cham-soc-khach-hang.md) - Người dùng xác nhận đã chuyển cộng sự Luna Vũ sang brain Chăm sóc khách hàng.
 - [Giá camera Dahua trong báo giá VIC-133-2026](facts/bao-gia-vic-133-2026-duong-mia.md) - Báo giá VIC-133-2026 cho Công ty Đường Mía dùng giá camera Dahua 880.000 đồng/cái sau khi người dùng điều chỉnh.
 - [Điều chỉnh giá báo giá VIC-133-2026](facts/bao-gia-vic-133-2026-dieu-chinh-gia-2026-12-07.md) - Người dùng chốt lại đơn giá bốn dòng trong báo giá VIC-133-2026 ngày 07/12/2026.
 - [Giá máy đục lỗ CD-910 trong báo giá VIC-134-2026](facts/bao-gia-vic-134-2026-may-duc-lo-cd-910.md) - Người dùng cung cấp giá máy đục lỗ giấy CD-910 cho báo giá Artiverse Apparel.
@@ -301,24 +299,14 @@
 - [Giá máy giặt sấy LG FB1209D5M](facts/gia-may-giat-say-lg-fb1209d5m-2026-12-17.md) - Người dùng cung cấp giá 10.550.000 đồng cho máy giặt sấy LG FB1209D5M khi lập báo giá.
 - [Bàn giao Xingyu: 20 hộp mực StarInk 30A](facts/ban-giao-xingyu-starink-30a-2026-12-17.md) - Javis báo đã lập biên bản bàn giao số BBBGNT/2026-86/VIC-XYU cho Xingyu.
 - [Bàn giao May Artiverse: mực StarInk](facts/ban-giao-artiverse-starink-2026-12-17.md) - Javis báo đã lập biên bản bàn giao số BBBGNT/2026-87/VIC-MAY cho May Artiverse.
-- [Xuất PDF báo giá trực tiếp từ HTML và kiểm tra nội dung](facts/xuat-pdf-bao-gia-tu-html-va-kiem-tra.md) - Khi xuất PDF báo giá, dùng HTML gốc và kiểm tra nội dung trước khi gửi.
-- [Quy tắc đánh số báo giá năm 2027](facts/quy-tac-danh-so-bao-gia-2027.md) - Khi sang năm 2027, dùng dãy số báo giá mới và kiểm tra sổ theo dõi trước khi cấp số.
+
+- [Nhập hàng thuộc Brain Default](facts/nhap-hang-thuoc-brain-default.md) - Cộng sự Nhập hàng làm việc trong Brain Default; ghi nhận chuyển sang Chăm sóc khách hàng không áp dụng.
 - [Quy trình nhập hàng VICTORY](facts/quy-trinh-nhap-hang-victory.md) - Lượt chính 18:30, bổ sung 22:00, rà sót 07:30 hôm sau và sáu cải tiến kiểm soát nhập hàng.
 - [Mã định danh cộng sự Nhập hàng](facts/ma-dinh-danh-nhap-hang.md) - Dùng slug `nhap-hang` cho hồ sơ, bộ nhớ và lịch tự động.
 - [Dùng GPT-6.3 Astra cho công việc Nhập hàng](facts/chon-gpt-6-3-astra-cho-cong-viec-nhap-hang.md) - Người dùng chọn GPT-6.3 Astra, mức suy luận High, cho cộng sự Nhập hàng.
-- [Kiểm tra cộng sự trước khi báo cáo](facts/kiem-tra-cong-su-truoc-khi-bao-cao.md) - Bạn muốn có cơ chế giám sát và kiểm tra lại công việc của các cộng sự trước khi họ báo cáo hoàn tất.
-- [Ghi nhận trạng thái gửi file báo giá](facts/ghi-nhan-trang-thai-gui-file-bao-gia.md) - Khi gửi file báo giá theo yêu cầu, ghi nhận nơi nhận, tên file và trạng thái gửi.
-- [Công việc nhập hàng hoàn tất đến ngày 20/12/2026](facts/nhap-hang-hoan-tat-den-2026-12-20.md) - Người dùng xác nhận công việc nhập hàng đến hết ngày 20/12/2026 đã hoàn tất.
-- [Báo giá Phi Dũng: Canon 2900](facts/bao-gia-phi-dung-canon-2900-2026-12-21.md) - Tham chiếu báo giá Canon 2900 cho Phi Dũng ngày 21/12/2026.
-- [Danh mục đại diện đối tác từ hợp đồng](facts/danh-muc-dai-dien-doi-tac-tu-hop-dong.md) - Tra cứu thông tin đại diện/chức vụ đã ghi trong hợp đồng, xác minh lại nếu có dữ liệu mới.
-- [Thông tin đại diện Trần Vỹ Plus trong hợp đồng 2026-25](facts/dai-dien-tran-vy-plus-hop-dong-2026-25.md) - Hợp đồng HĐKT/2026-25/VIC-TVP để trống người đại diện và chức vụ của Trần Vỹ Plus.
-- [Đại diện Trần Vỹ Plus](facts/dai-dien-tran-vy-plus.md) - Người dùng xác nhận Ông Trần Vỹ, Giám đốc, ngày 21/12/2026.
-- [Trình tự hợp đồng, giao hàng và xuất hóa đơn](facts/trinh-tu-hop-dong-giao-hang-xuat-hoa-don.md) - Khi lập hồ sơ giao dịch, dùng hóa đơn làm nguồn lấy dữ liệu, không để hóa đơn làm đảo trình tự nghiệp vụ.
-- [Yêu cầu báo giá Canon 243dw cho Khánh Toàn](facts/bao-gia-khanh-toan-canon-243dw-2026-12-21.md) - Ghi nhận giá người dùng cung cấp cho yêu cầu báo giá Canon 243dw của Khánh Toàn.
-- [Bàn giao trục lăn Zebra cho Artiverse Apparel](facts/ban-giao-artiverse-apparel-truc-lan-zebra-zt410-2026-12-21.md) - Ghi nhận yêu cầu bàn giao 1 bộ trục lăn giấy Zebra cho Artiverse Apparel ngày 21/12/2026.
-- [Báo giá hộp mực Đường Mía VIC-166-2026](facts/bao-gia-hop-muc-duong-mia-vic-166-2026.md) - Ghi nhận hai mặt hàng và mức giá người dùng yêu cầu trong báo giá cho Công ty Đường Mía.
-- [Quy tắc đánh số chứng từ Victory bổ sung](facts/quy-tac-danh-so-chung-tu-victory-cap-nhat-2026-12-21.md) - Bổ sung mã biên bản thanh lý hợp đồng vào quy tắc đánh số chứng từ Victory.
 - [DanhSachSanPham chỉ chứa mặt hàng mới sau khi cập nhật master](facts/danh-sach-san-pham-chi-chua-hang-moi-sau-khi-cap-nhat-master.md) - Khi nhập hàng, chỉ tạo DanhSachSanPham cho mặt hàng chưa có trong master sau khi đồng bộ KiotViet; xóa dữ liệu mẫu cũ trước khi điền.
 - [Quy trình lập biên bản bàn giao khi nhập hàng](facts/quy-trinh-bien-ban-ban-giao-khi-nhap-hang.md) - Khi lập biên bản cho các lần nhập hàng, dùng đúng mẫu đã lưu cho từng hóa đơn và đặt yêu cầu bổ sung của khách vào vị trí phù hợp.
 - [Ưu tiên mã KiotViet gần đúng hoặc tương đương](facts/uu-tien-ma-kiotviet-gan-dung-hoac-tuong-duong.md) - Khi lập file nhập hàng, ưu tiên mã KiotViet gần đúng hoặc mã thay thế tương đương.
-- [Hóa đơn thay thế trong hợp đồng Đông A HĐKT/2026-30/VIC-THA](facts/hoa-don-thay-the-hop-dong-dong-a-2026-30.md) - Hóa đơn 00000106 thay thế hóa đơn 00000105 trong giao dịch của Trường THCS Đông A.
+- [Hoàn tất báo giá HTML trước khi phản hồi](facts/lap-bao-gia-den-khi-tao-va-kiem-tra-html.md) - Khi được yêu cầu lập báo giá, chủ động đối chiếu thông tin đã lưu, tạo file HTML và kiểm tra file trước khi báo hoàn tất.
+- [Nhận diện nhà cung cấp khi nhập hàng](facts/nhap-hang-nhan-dien-nha-cung-cap-tu-ghi-chu.md) - Khi phiếu không ghi tên nhà cung cấp, dùng ghi chú kèm ảnh hoặc tên tệp nhập hàng để nhận diện trước khi gán mã tạm.
+- [Xử lý chứng từ nhập hàng thiếu dữ liệu và trùng](facts/xu-ly-chung-tu-nhap-hang-thieu-du-lieu-va-trung.md) - Chứng từ không trùng vẫn được ghi theo dữ liệu đọc được; phiếu trùng chỉ tính một lần.

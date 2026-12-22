@@ -10,4 +10,3 @@
 - Câu xác nhận Bên bán đã giao đủ và Bên mua đã nhận đủ hàng theo danh sách luôn xuất hiện nguyên văn trong tất cả biên bản bàn giao.
 - Khi lập biên bản, mặc định nội dung xác nhận công việc đã hoàn tất và giữ nguyên đầy đủ câu chữ cố định trong mẫu người dùng cung cấp.
 - Khi chủ khen cách làm tốt và yêu cầu lưu lại, tiếp tục duy trì cách làm đó trong các lần sau.
-- Trước khi giao hồ sơ mới, áp dụng đủ 5 bước rà soát: đối chiếu số liệu độc lập; kiểm tra thông tin hai bên theo nguồn được chỉ định; tra số văn bản; mở lại tệp đã lưu để kiểm tra mẫu và định dạng; nêu rõ dữ kiện thiếu hoặc chưa chắc mà không suy đoán.

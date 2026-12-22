@@ -1,8 +1,9 @@
 ---
 type: preference
 provenance: user
-origin: javis-learned
+origin: direct-user-instruction
 created: 2026-10-29
-updated: 2026-10-29
+updated: 2026-12-22
+source: chat 2026-12-22 (b9f7cbfe)
 ---
-Với báo giá VIC-67-2026, VIC-68-2026 và VIC-69-2026, người dùng yêu cầu áp dụng đơn giá đã cung cấp cho các mặt hàng, kể cả khi có thể đối chiếu danh mục.
+Khi lập báo giá, ưu tiên giá người dùng cung cấp cho đúng mặt hàng/biến thể, kể cả khi bảng giá YSS ghi giá khác. Nếu người dùng không cung cấp giá thì dùng giá khớp trong bảng giá YSS; nếu YSS không có giá khớp hoặc chưa rõ biến thể thì hỏi lại, không tự đặt giá.

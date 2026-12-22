@@ -74,8 +74,4 @@ Questions the wiki cannot fully answer yet. One per line:
 
 - [ ] (2026-12-05) [[Mã hộp mực thay thế cho 100 model máy in laser]]: đề xuất bổ sung từ chat 2026-12-05 (dedup) - status: open
 
-- [ ] (2026-12-20) [[Đối chiếu và báo cáo phiếu nhập nhà cung cấp]]: đề xuất bổ sung từ chat 2026-12-20 (dedup) - status: open
-
-- [ ] (2026-12-22) [[Danh mục mã hàng Victory]]: đề xuất bổ sung từ chat 2026-12-22 (dedup) - status: open
-
-- [ ] (2026-12-22) [[Quy tắc đối chiếu mã hàng phiếu nhập]]: model báo trùng với 'Quy tắc đối chiếu mã hàng phiếu nhập' nhưng không tìm thấy trang đó - status: open
+- [ ] (2026-12-22) [[Quy tắc thực hiện báo giá khi đã đủ dữ kiện]]: đề xuất bổ sung từ chat 2026-12-22 (dedup) - status: open

@@ -6,3 +6,5 @@
 - [Thành viên gia đình](facts/thanh-vien-gia-dinh.md) - Gia đình có bốn người, gồm Cẩn, Phương và hai con gái.
 - [Hồ sơ sức khỏe bố của Cẩn](facts/ho-so-suc-khoe-bo-cua-can.md) - Hồ sơ đính kèm ghi nhận tiền sử Crohn đại tràng và các kết quả khám tháng 12/2026 của bố Cẩn.
 - [Bố của Cẩn làm thủ tục ra viện ngày 18/12/2026](facts/bo-can-lam-thu-tuc-ra-vien-2026-12-18.md) - Cẩn cho biết bố vừa làm thủ tục ra viện vào chiều 18/12/2026.
+- [Ngày giỗ âm lịch trong gia đình](facts/ngay-gio-am-lich-gia-dinh.md) - Sổ ngày giỗ gia đình ghi các ngày âm lịch và quan hệ họ hàng đã được Cẩn xác nhận hoặc đính chính.
+- [Ưu tiên theo dõi ngày giỗ bằng Excel](facts/ngay-gio-theo-doi-bang-excel.md) - Cẩn muốn sổ theo dõi ngày giỗ ở định dạng Excel.

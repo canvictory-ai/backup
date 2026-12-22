@@ -2,8 +2,6 @@
 
 ## Hồ sơ giao dịch Victory
 
-- [[Người đại diện và chức vụ đối tác Victory]] - Danh mục thông tin đại diện trích từ hợp đồng đã lập, có liên kết tới hồ sơ căn cứ.
-
 - [[Địa điểm ký hồ sơ Victory]] - Hợp đồng, nghiệm thu, bàn giao và hồ sơ giao dịch mặc định ký tại văn phòng bên mua.
 - [[Mẫu Biên Bản Bàn Giao Nghiệm Thu Hàng Hóa Victory]] - Mẫu Word mặc định; điền sẵn đại diện Victory là Ông Vũ Đức Cẩn, Giám đốc.
 
@@ -123,10 +121,4 @@ Catalogue of Wiki files (reconstructed from the current directory listing). Desc
 - [[Nguồn xác minh hộp mực G&G và mã OEM cho roster laser]] - URL G&G, tài liệu hãng máy và nhà phân phối Việt Nam, truy cập 2026-12-04.
 
 
-## Nhập hàng và trả hàng Victory
-
-- [[Danh mục mã hàng Victory]] - Quy tắc master, mã hàng và sản phẩm mới.
-- [[Đối chiếu và báo cáo phiếu nhập nhà cung cấp]] - Quy trình nhận diện NCC, kiểm tra chứng từ, VAT, chống trùng và báo cáo.
-- [[Danh sách nhà cung cấp Victory]] - Tra cứu nhà cung cấp theo MST và địa chỉ.
-- [[Danh sách nhà cung cấp KiotViet]] - Bản nguồn danh sách NCC cập nhật dùng cho quy trình.
-- [[Trình tự lập hợp đồng, giao hàng và xuất hóa đơn]] - Khi hồ sơ có hóa đơn nhưng hợp đồng cần lập trước giao dịch, hóa đơn có thể được
+- [[Quy tắc thực hiện báo giá khi đã đủ dữ kiện]] - Khi thông tin báo giá đã đủ, thực hiện ngay và chỉ hỏi khi thiếu dữ kiện ảnh hưởng kết quả.

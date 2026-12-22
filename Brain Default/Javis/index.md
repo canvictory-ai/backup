@@ -21,7 +21,7 @@
 - **Notes** (`notes`) - Lưu tin nhắn hiện tại nguyên văn vào sources/ (kèm ảnh), tự chưng cất lên wiki nếu note đáng.
 - **Query Wiki** (`query-wiki`) - Khai thác tri thức trong Second Brain: tổng hợp, so sánh, giả thuyết. Trả lời có trích dẫn.
 ### Bán hàng
-- **Lập báo giá Victory** (`lap-bao-gia-victory`) - Lập, kiểm tra và gửi báo giá Victory theo hồ sơ, bảng giá YSS và mẫu đã lưu.
+- **Lập báo giá Victory** (`lap-bao-gia-victory`) - Lập, kiểm tra và xuất báo giá Victory theo yêu cầu, bảng giá bán buôn và mẫu công ty. Dùng khi người dùng yêu cầu tạo hoặc sửa báo giá.
 ### Marketing
 - **HTML sang Webcake** (`html-to-webcake`) - Chuyển trang HTML thành file .pke mở được trong trình dựng Webcake, giữ đúng màu, cỡ chữ, ảnh và bố cục của bản gốc.
 ### Security

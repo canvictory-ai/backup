@@ -73,10 +73,22 @@
    "at": "2026-11-19"
   },
   {
-   "slug": "tu-dong-kiem-chung-moi-viec-giao-cong-su",
-   "fp": "061d07eecf56c856f9d4",
-   "title": "Tự động kiểm chứng việc giao cho cộng sự",
-   "at": "2026-12-21"
+   "slug": "kiem-tra-bao-gia-sales-truoc-khi-xuat",
+   "fp": "087454931b08a04cbc25",
+   "title": "Đối chiếu báo giá Sales với form gốc trước khi xuất",
+   "at": "2026-12-22"
+  },
+  {
+   "slug": "doi-chieu-bao-gia-sales-voi-form-goc-truoc-khi-xuat",
+   "fp": "5494c23de48bee4754c5",
+   "title": "Đối chiếu báo giá Sales với form gốc trước khi xuất",
+   "at": "2026-12-22"
+  },
+  {
+   "slug": "dung-mau-bao-gia-cong-ty",
+   "fp": "5d4722d6ded56b6f3584",
+   "title": "Dùng mẫu báo giá của công ty",
+   "at": "2026-12-22"
   }
  ]
 }
