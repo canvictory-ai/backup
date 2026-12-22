@@ -23,4 +23,4 @@ Manual phiên bản 1.0 gộp XP-350B/XP-360B/XP-365B và xác nhận các chỉ
 
 Vệ sinh theo mục 9 trang 17: tắt nguồn, chờ đầu in nguội ít nhất một phút, không chạm đầu in hoặc dùng nhíp; hiệu chuẩn lại cảm biến khe sau khi vệ sinh. Dùng kỹ thuật trực tiếp khi lỗi còn sau bước an toàn, có tiếng cơ khí/hư hỏng, hoặc cần tháo máy. Bảng đèn dùng chung theo manual nhóm, không suy diễn khác biệt giữa chế độ nhãn và hóa đơn khi manual không nêu. [[Nguồn Xprinter XP-350B XP-360B XP-365B User Manual]]
 
-Chưa xác minh mã service, mã đèn hay quy trình lỗi tiếp theo dành riêng XP-365B; bài lỗi chung không nêu phạm vi model nên trang này chưa được tính là đã đào sâu lỗi theo model. Trang nguồn truy cập 2026-11-25; chưa xác minh revision/khu vực thiết bị thực tế. [[Lô Xprinter ngày 24-11-2026 - tiến độ đào sâu]]
+Chưa xác minh mã service, mã đèn hay quy trình lỗi tiếp theo dành riêng XP-365B; bài lỗi chung không nêu phạm vi model nên trang này chưa được tính là đã đào sâu lỗi theo model. Trang nguồn truy cập 2026-11-25; chưa xác minh revision/khu vực thiết bị thực tế. 

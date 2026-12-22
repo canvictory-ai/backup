@@ -2,7 +2,7 @@
 type: wiki
 status: active
 tags: [wiki, doanh-nghiep]
-aliases: [Victory Việt Nam, Vic-Tech]
+aliases: [Victory Việt Nam, Vic-Tech, Công ty Cổ phần Giải pháp công nghệ và Truyền thông Victory Việt Nam]
 created: 2026-10-14
 updated: 2026-11-13
 source:
@@ -27,7 +27,7 @@ Trang này lưu hồ sơ thông tin doanh nghiệp do người dùng cung cấp,
 ## Thanh toán và liên hệ
 
 - Thông tin chuyển khoản để gửi khi khách yêu cầu: chủ tài khoản **CT CP GIAI PHAP CONG NGHE VA TRUYEN THONG VICTORY VIET NAM**; số tài khoản **14023303604017**; ngân hàng **Ngân hàng TMCP Kỹ Thương Việt Nam**. Gửi kèm ảnh mã QR đã lưu khi khách cần chuyển khoản. [[memory/facts/thanh-toan-vao-tai-khoan-cong-ty]] [[QR Tai Khoan Ngan Hang Victory]]
-- Ảnh mã QR gốc: ![[QR_Tai_Khoan_Victory.jpeg]] [[QR Tai Khoan Ngan Hang Victory]]
+- Ảnh mã QR gốc: ![[attachments/QR_Tai_Khoan_Victory.jpeg]] [[QR Tai Khoan Ngan Hang Victory]]
 - Hồ sơ công ty ghi tài khoản 14023303604017 tại Ngân hàng TMCP Kỹ thương Việt Nam - Chi nhánh Nam Định. [[sources/Thong Tin Cong Ty Victory Viet Nam]]
 - Email nhận hóa đơn chuẩn theo xác nhận mới nhất của người dùng ngày 01/11/2026: hoadon@vic-tech.com.vn.
 - Website do người dùng cung cấp ngày 16/10/2026: http://maytinhnamdinh.com và http://vic-tech.com.vn.

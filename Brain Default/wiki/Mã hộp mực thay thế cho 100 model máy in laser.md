@@ -123,7 +123,7 @@ Mỗi hàng là một model riêng. Mã OEM chỉ là cầu nối tra cứu nộ
 ## Cách dùng cho CSKH và báo giá
 
 - Trong câu trả lời tư vấn/báo giá cho khách, chỉ nêu **mã thay thế**. Mã OEM ở bảng chỉ dùng nội bộ để tra cứu.
-- Tra giá duy nhất từ [[Bang gia ban buon]]. Không tra hoặc sửa [[Bang Gia San Pham YSS]] và không sửa file Excel bảng giá.
+- Tra giá duy nhất từ danh mục thương mại. Không tra hoặc sửa danh mục giá ngoài phạm vi hỗ trợ kỹ thuật và không sửa file Excel bảng giá.
 - Nếu mã, chip, vùng máy, suffix hoặc giá chưa chắc, ghi nhận nội bộ là cần xác minh; hỏi ảnh tem máy/cartridge hoặc kiểm tra tồn và dòng tương ứng trong Bảng giá bán buôn. Không đoán mã hay giá.
 - Không suy high-yield từ mã chuẩn. Brother TN-2410/TN-2420, TN-243/TN-247, TN-421/TN-423 và TN-229/TN-229XL khác nhau theo vùng, capacity hoặc màu; HP cartridge code thay đổi theo vùng; Canon 057/057H cũng khác yield. Xác nhận đúng variant từ nguồn trước khi đặt. [[Nguồn xác minh hộp mực G&G và mã OEM cho roster laser]]
 

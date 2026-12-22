@@ -87,6 +87,6 @@ Ngày truy cập các trang web: 2026-12-04. Cách kiểm: trang từng sản ph
 - Sunshine Technology Services, giới thiệu Mực G&G do Ninestar sản xuất và tự nêu vai trò phân phối tại Việt Nam, mạng lưới đại lý: https://www.mucchomayin.vn/ (truy cập 2026-12-04).
 - SunshineTS công bố thông tin nhà phân phối độc quyền G&G: https://www.mucchomayin.vn/tin-tuc/sunshinets-chinh-thuc-tro-thanh-nha-pp-doc-quyen-cua-g-g-592 (truy cập 2026-12-04).
 
-Nguồn nhà phân phối chỉ xác nhận thương hiệu có mặt/lưu hành tại Việt Nam; không xác nhận từng mã G&G đang có hàng ở mọi thời điểm. Giá bán phải tra riêng trong [[Bang gia ban buon]].
+Nguồn nhà phân phối chỉ xác nhận thương hiệu có mặt/lưu hành tại Việt Nam; không xác nhận từng mã G&G đang có hàng ở mọi thời điểm. Giá bán phải tra riêng trong danh mục thương mại.
 
 [[Mã hộp mực thay thế cho 100 model máy in laser]]

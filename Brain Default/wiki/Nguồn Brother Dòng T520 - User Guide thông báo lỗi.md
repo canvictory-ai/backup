@@ -15,4 +15,4 @@ url: "https://support.brother.com/g/s/id/htmldoc/mfc/cv_dcp520/ase/html/GUID-84E
 - `Cannot Print XX`, `Cannot Scan XX`, `Cannot Clean XX` là thông báo người dùng trong bảng; nội dung hãng phân loại cơ khí hoặc vật lạ, không cung cấp mapping XX thành mã service/linh kiện.
 - Bảng yêu cầu người dùng kiểm tra giấy, nắp bình mực, mức mực qua cửa sổ; hộp thấm mực gần đầy/đầy phải chuyển Brother hoặc đại lý dịch vụ. Không tự reset để bỏ qua thay thế.
 
-- Tiến độ lô: [[Lô Brother ngày 24-11-2026 - tiến độ đào sâu]].
+- Tiến độ lô: .

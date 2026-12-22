@@ -4,7 +4,7 @@ status: active
 tags: [wiki, nguồn, canon, máy-in]
 created: 2026-11-30
 updated: 2026-11-30
-source: [[Canon G2010 series - An Error Occurs]], [[Canon G2010 series - Message Support Code Appears]], [[Canon G2010 series - Operation Panel]]
+source: [[Canon G2010 series - tài liệu lỗi và thao tác]], [[Canon G2010 series - tài liệu lỗi và thao tác]], [[Canon G2010 series - tài liệu lỗi và thao tác]]
 ---
 
 # Canon G2010 series - tài liệu lỗi và thao tác

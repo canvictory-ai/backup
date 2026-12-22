@@ -17,4 +17,4 @@ url: "https://support.brother.com/g/s/id/htmldoc/mfc/cv_mfcl2750dw/asoce/html/GU
 
 - Bản đối chiếu cùng guide trên khu vực UK: https://support.brother.com/g/s/id/htmldoc/mfc/cv_mfcl2750dw/uke/html/GUID-8FFDB66A-4F2F-4590-95E9-4ABFBD051B2E_331.html (mục Error and Maintenance Messages, truy cập 2026-11-25); HTML, không số trang.
 
-- Tiến độ lô: [[Lô Brother ngày 24-11-2026 - tiến độ đào sâu]].
+- Tiến độ lô: .

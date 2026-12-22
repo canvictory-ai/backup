@@ -17,4 +17,4 @@ Các trang Canon chính hãng được dùng để đối chiếu hộp mực v�
 - Canon Europe, datasheet i-SENSYS LBP240 Series: liệt kê Cartridge 070 cho LBP243dw và LBP246dw. https://canon.a.bigcontent.io/v1/static/i-sensys-lbp243dw_i-sensys-lbp246dw_datasheet_em_final_forweb_a5727847b3d2433fbfcf1b515c191a92 (truy cập 2026-12-04).
 - Canon, User Guide LBP228x/LBP226dw/LBP223dw: danh mục vật tư tiêu hao nêu Cartridge 057. https://oip.manual.canon/USRMA-4388-zz-SSS-220-enUV/contents/devu-mainte-consumables.html (truy cập 2026-12-04).
 
-[[Bảng giá bán buôn]] [[Tương thích máy in và vật tư trong Bảng giá bán buôn]]
+danh mục thương mại [[Tương thích máy in và vật tư trong Bảng giá bán buôn]]

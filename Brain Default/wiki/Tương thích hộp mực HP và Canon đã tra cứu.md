@@ -34,7 +34,7 @@ Danh sách dưới đây là các họ máy chính tương thích với mã hộ
 - `VT00188`: trống in HP12A/303, mô tả tương thích HP 1010/Canon 2900.
 - `VT02882`: gạt mực H1010/2900, mô tả mã 12A/EP303.
 - `VT317`: trục từ HP12A/303/35A, mô tả các model HP1010/LBP2900/3000.
-- `VT612`: mực in 1010 loại 140g, mô tả dùng cho Canon 2900/223dw/226dw. Đây là mực nạp, không phải mã cartridge. [[Danh mục Hàng Hóa Dịch Vụ]]
+- `VT612`: mực in 1010 loại 140g, mô tả dùng cho Canon 2900/223dw/226dw. Đây là mực nạp, không phải mã cartridge. danh mục hàng hóa
 
 Bảng giá bán buôn hiện lưu tên một số linh kiện Canon 2900 nhưng không có mã linh kiện OEM cho chúng. Không suy ra mã OEM chỉ từ tên linh kiện.
 

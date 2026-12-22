@@ -18,7 +18,7 @@ Tra cứu ngày 2026-11-25. Danh mục tải xác nhận model được liệt k
 - [Xprinter XP-D463B/XP-D463E: đặc tính và cảm biến](https://www.xprintertech.com/xp-d463b)
 - [Danh mục tải theo model Label](https://www.xprintertech.com/download/1554153095870025728.html)
 
-Ngày truy cập các URL trên: 2026-11-25. Đã mở trang danh mục ở vùng quốc tế tiếng Anh; chưa xác minh khác biệt theo khu vực bán hàng hoặc revision phần cứng. Trang XP-365B tải xác nhận có mục User Manual nhưng phần nội dung không có tệp hiển thị; trang XP-410B, D463B/E và danh mục model đang mở nêu Programming Manual chung. Danh mục liệt kê 20 model lô ngày 24/11 ở [[Lô Xprinter ngày 24-11-2026 - tiến độ đào sâu]].
+Ngày truy cập các URL trên: 2026-11-25. Đã mở trang danh mục ở vùng quốc tế tiếng Anh; chưa xác minh khác biệt theo khu vực bán hàng hoặc revision phần cứng. Trang XP-365B tải xác nhận có mục User Manual nhưng phần nội dung không có tệp hiển thị; trang XP-410B, D463B/E và danh mục model đang mở nêu Programming Manual chung. Danh mục liệt kê 20 model lô ngày 24/11 ở .
 
 ## Vị trí đã đối chiếu
 

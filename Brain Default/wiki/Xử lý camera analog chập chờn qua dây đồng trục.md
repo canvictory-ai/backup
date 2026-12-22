@@ -5,7 +5,7 @@ tags: [wiki]
 origin: javis-learned
 created: 2026-10-29
 updated: 2026-11-24
-source: [[conversations/2026-10-29]], [[Nguồn hãng - khắc phục sự cố camera IP và analog]]
+source: , [[Nguồn hãng - khắc phục sự cố camera IP và analog]]
 ---
 Khi hình camera analog lúc có lúc mất hoặc mất hẳn, hỏi camera nào, kênh nào, nguồn dùng chung hay riêng, loại tín hiệu camera/đầu ghi, chiều dài tuyến cáp và có vừa thi công/di chuyển không. Trước tiên quan sát đèn nguồn, kiểm tra đầu BNC ở hai đầu và dây có gập/dập/ẩm hay lỏng không; không chạm đầu dây trần đang cấp điện. Nguồn thiếu áp, đầu nối lỏng, tuyến cáp dài hoặc chuẩn camera không được đầu ghi hỗ trợ đều có thể gây mất/chập chờn hình. [[Nguồn hãng - khắc phục sự cố camera IP và analog]]
 

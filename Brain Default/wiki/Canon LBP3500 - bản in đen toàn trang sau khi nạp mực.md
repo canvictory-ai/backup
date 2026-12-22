@@ -1,14 +1,12 @@
 ---
 type: wiki
 status: active
-tags: [wiki]
-origin: javis-learned
+tags: [wiki, máy-in, canon, xử-lý-sự-cố]
 created: 2026-10-24
-updated: 2026-10-28
-source: [[conversations/2026-10-24]]
+updated: 2026-12-06
+source: [[sources/Canon LBP3500 User Guide - troubleshooting and maintenance]]
 ---
-Khi Canon LBP3500 in đen toàn trang sau khi nạp mực, dù đã thay trống, trục từ và trục cao su, có thể đối chứng bằng một cartridge 309 đã biết là tốt trước khi thay thêm linh kiện. [[Canon LBP3500 Operation Guide]]
 
-Nếu cartridge tốt vẫn cho bản in đen, cần kiểm tra tiếp điểm điện áp cao trong máy; hướng dẫn Canon khuyến nghị kiểm tra hoặc thay cartridge khi trang in đen hoàn toàn. [[Canon LBP3500 Operation Guide]]
+# Canon LBP3500 - bản in đen toàn trang sau khi nạp mực
 
-Trong trao đổi nhóm TESTBOT ngày 28/10/2026, người dùng báo đã thử hộp mực khác và máy in bình thường, còn hộp vừa nạp cho nền đen toàn trang. Đây là kết quả do người dùng kể lại, chưa phải kiểm định độc lập; triệu chứng được ghi nhận phù hợp với khả năng lỗi nằm ở hộp mực vừa nạp, cần kiểm tra trực tiếp hộp mực trước khi kết luận. [[Zalo TESTBOT 2026-10-28 - triệu chứng kỹ thuật]]
+Nếu máy in đen toàn trang sau khi nạp mực, có thể đối chứng bằng một cartridge đúng model đã biết là tốt trước khi thay thêm linh kiện. Nếu vẫn đen với cartridge tốt, dừng tháo máy và chuyển kỹ thuật kiểm tra; User's Guide của Canon khuyên người dùng không tự sửa các linh kiện bên trong máy. [[sources/Canon LBP3500 User Guide - troubleshooting and maintenance]]

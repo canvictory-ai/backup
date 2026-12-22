@@ -1,29 +1,16 @@
 ---
 type: wiki
 status: active
-tags: [wiki, danh-muc, nha-cung-cap]
-created: 2026-12-07
-updated: 2026-12-07
-source: [[Danh sach nha cung cap Victory 2026-12-07]]
+tags: [wiki, Victory, suppliers]
+created: 2026-12-13
+updated: 2026-12-13
+source: [[Danh sách nhà cung cấp KiotViet]]
 ---
+
 # Danh sách nhà cung cấp Victory
 
-Danh mục tra cứu nhà cung cấp được chuyển từ bảng Excel do người dùng cung cấp. Bản nguồn lưu đủ **273 bản ghi** cùng các cột mã nhà cung cấp, tên, địa chỉ, công nợ, mã số thuế và điện thoại. Ô để trống trong bảng nguồn tiếp tục để trống; không được hiểu là số 0 hay thông tin đã xác nhận. [[Danh sach nha cung cap Victory 2026-12-07]]
+Nguồn người dùng gửi ngày 13/12/2026 có 275 dòng nhà cung cấp có tên; mỗi dòng giữ mã nhà cung cấp, tên, địa chỉ, mã số thuế và điện thoại như trong file gốc. Dùng danh sách này để đối chiếu địa chỉ hoặc mã số thuế trên chứng từ khi phân loại phiếu nhập. [[Danh sách nhà cung cấp KiotViet]]
 
-## Trần Vỹ Plus
+Trong lịch 18:30, đọc danh sách nguồn này trước khi gán nhà cung cấp. Nếu mã số thuế hoặc địa chỉ khớp một nhà cung cấp, dùng tên/mã nhà cung cấp trong danh sách. Nếu không có dữ liệu nào đủ nhận diện, tạo workbook riêng theo tên NCC1, NCC2, NCC3... theo thứ tự phát hiện trong ngày, không tự đoán tên. [[Đối chiếu và báo cáo phiếu nhập nhà cung cấp]]
 
-Nhà cung cấp này đã có trong danh sách, nên không thêm bản ghi trùng:
-
-- **Mã nhà cung cấp:** NCC000204
-- **Tên:** Công ty TNHH Thương Mại Dịch Vụ Và Phát Triển Trần Vỹ Plus
-- **Địa chỉ:** Số 3 Ngách 403/13 Phố Bạch Mai, Phường Bạch Mai, Thành Phố Hà Nội, Việt Nam
-- **Mã số thuế:** 0109970133
-- **Công nợ / điện thoại:** để trống trong danh sách nguồn
-
-Các thông tin trên được chép từ bản ghi Trần Vỹ Plus trong danh sách người dùng cung cấp. [[Danh sach nha cung cap Victory 2026-12-07]]
-
-## Cách tra cứu và cập nhật
-
-- Tra theo mã nhà cung cấp, tên pháp lý hoặc mã số thuế trong [[Danh sach nha cung cap Victory 2026-12-07]].
-- Khi lập hồ sơ, ưu tiên tên, địa chỉ và mã số thuế theo danh mục này; nếu phát hiện khác với hóa đơn hoặc chứng từ mới, dùng thông tin trên chứng từ giao dịch hiện tại và báo rõ điểm khác biệt.
-- Chỉ cập nhật dữ liệu danh mục khi có thông tin mới được người dùng xác nhận; không tự điền các ô trống.
+Đây là bản chụp danh sách tại thời điểm người dùng xuất file, không tự cập nhật từ KiotViet. Khi người dùng gửi danh sách mới, cập nhật nguồn và rà soát trang này. [[Danh sách nhà cung cấp KiotViet]]

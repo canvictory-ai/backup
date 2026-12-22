@@ -2,9 +2,10 @@
 
 > Tự sinh từ file - ĐỪNG sửa tay. Chỉ mục mọi năng lực của Javis trong brain này để bất kỳ AI/engine đọc 1 chỗ là hiểu Javis làm được gì. Song song `wiki/index.md` (tri thức).
 
-**Tổng quan:** 7 agents · 9 skills · 0 workflows (0 bật) · 0 loops (0 bật) · 36 plugins (35 chạy)
+**Tổng quan:** 8 agents · 9 skills · 0 workflows (0 bật) · 1 loops (1 bật) · 37 plugins (36 chạy)
 
 ## Agents
+- **CSKH** (`cskh`) - Chăm sóc khách hàng trong các nhóm Zalo được chủ thêm vào · model gpt-6-luna
 - **Javis Core** (`javis-core`) - Trợ lý hệ thống nhận báo cáo và hỗ trợ công việc trong brain này.
 - **Lập Báo Giá** (`nhan-vien-sales-bao-gia`) - Lập, chỉnh sửa, kiểm tra và gửi báo giá Victory theo hồ sơ, bảng giá YSS và mẫu chuẩn đã lưu. · model gpt-6-luna · skills: lap-bao-gia-victory · tags: Bán hàng
 - **Nhập hàng** (`nhap-hang`) - Tổng hợp file nhập hàng và trả hàng nhập. · model gpt-6.3-astra · tags: Vận hành
@@ -33,7 +34,7 @@
 _(chưa có)_
 
 ## Loops
-_(chưa có)_
+- **Gom báo giá BÁN BUÔN** (`gom-bao-gia-ban-buon-moi-5-phut`) - ⚠ tự tạm dừng · custom/auto · mỗi 60 phút
 
 ## Plugins (tool/hook native cho mọi engine)
 - **Thời gian & ngày** (`datetime-vn`) - bundled/chạy · tools: javis_now, javis_date_add · Xem ngày giờ hiện tại theo múi giờ chọn ở Cài đặt và tính ngày tương đối (mai, mốt, N ngày nữa, tuần trước). Thuần stdlib, chỉ đọc, không cần mạng.
@@ -70,8 +71,10 @@ _(chưa có)_
 - **Zalo nhóm - tag người, ghi chú, nhắc hẹn, poll** (`zalo-group`) - pack/chạy · tools: zalo_group_members, zalo_send_mention, zalo_create_note, zalo_create_reminder, zalo_create_poll · Tag ĐÚNG người trong nhóm Zalo (nói tên, Javis tự tìm ID Zalo thật), liệt kê thành viên, tạo ghi chú nhóm, tạo nhắc hẹn và tạo poll, bằng chính tài khoản đã quét QR ở trang Kết nối. Bù đúng chỗ MCP chuẩn của zalo-agent-cli còn thiếu - nó chỉ có bảy tool và tool gửi tin chỉ nhận chữ.
 - **Gửi ảnh & file qua Zalo** (`zalo-image`) - pack/chạy · tools: zalo_send_image · Gửi ẢNH hoặc FILE qua Zalo kèm lời nhắn, bằng chính tài khoản đã quét QR ở trang Kết nối. Bù đúng chỗ MCP chuẩn của zalo-agent-cli còn thiếu - tool zalo_send_message của nó chỉ nhận chữ.
 - **Đọc ảnh trong nhóm Zalo** (`zalo-read-images`) - pack/chạy · tools: zalo_read_images · Lấy ẢNH người ta gửi trong nhóm Zalo về brain (attachments/zalo/) rồi cho bộ não xem được nội dung ảnh, bằng chính tài khoản đã quét QR ở trang Kết nối. Engine tự xem được ảnh (Claude Code, Codex) mở thẳng file; engine khác nhận lời tả của ChatGPT trên gói đang đăng nhập. Bù đúng chỗ MCP chuẩn của zalo-agent-cli còn thiếu - nó chỉ trả link ảnh và giữ tin 2 giờ.
+- **Phiếu nhập hàng Victory** (`nhap-hang-victory`) - user/chạy · tools: nhap_hang_victory_docs, nhap_hang_victory_excel · Tải ảnh phiếu nhập hàng và đọc chữ theo ngày cho cộng sự Nhập hàng.
 - **Danh bạ Zalo** (`zalo-contactbook`) - user/chạy · tools: zalo_contactbook · Lưu và tra cứu danh bạ dùng chung, phân loại thành viên Zalo là người công ty hoặc đối tác.
 - **Theo dõi cơ hội bán hàng** (`theo-doi-co-hoi-ban-hang`) - vault/chạy · tools: sales_opportunity · Tạo, xem, cập nhật giai đoạn và lưu trữ cơ hội bán hàng ngay trong Javis.
 
 ## Cờ sức khoẻ
-- Agent chưa workflow nào dùng: javis-core, nhan-vien-sales-bao-gia, nhap-hang, phan-tich---du-bao, phuong-sai-vat, tro-ly-phap-ly-viet-nam, tro-ly-soan-thao-ho-so
+- Agent chưa workflow nào dùng: cskh, javis-core, nhan-vien-sales-bao-gia, nhap-hang, phan-tich---du-bao, phuong-sai-vat, tro-ly-phap-ly-viet-nam, tro-ly-soan-thao-ho-so
+- Loop tự tạm dừng (cần xem): gom-bao-gia-ban-buon-moi-5-phut

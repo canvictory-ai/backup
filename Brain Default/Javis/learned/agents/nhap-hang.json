@@ -15,9 +15,20 @@
    "source": "self",
    "status": "active",
    "text": "when: kiểm tra danh sách sản phẩm mới trước khi gửi | do: đối chiếu từng mã trong ZIP thực tế với KiotViet và danh sách sản phẩm mới, kiểm tra vùng bảng Excel bao phủ dòng cuối | evidence: ZIP Zalo ngày 21/12 thiếu 3 mã, 4 dòng dùng mã nhà cung cấp thay mã nội bộ và bảng Minh Đạt chỉ phủ đến dòng 4…"
+  },
+  {
+   "created_at": 1797946752.8141994,
+   "kind": "method",
+   "revoke_reason": "",
+   "revoked_at": null,
+   "revoked_by": "",
+   "scope": "dm",
+   "source": "self",
+   "status": "active",
+   "text": "when: API KiotViet lấy chi tiết hàng theo mã trả HTTP 400 | do: thử danh sách tăng dần từ mốc đồng bộ đã xác minh, lưu trang và ghi rõ mã nào vẫn chưa xác minh; không coi đó là kết quả tra cứu theo mã | evidence: 15 yêu cầu get_by_code đều lỗi HTTP 400, còn danh sách tăng dần trả đủ 14 mặt hàng."
   }
  ],
  "presentation": [],
- "updated": "2026-12-21T16:00:30Z",
+ "updated": "2026-12-22T13:44:13Z",
  "version": 1
 }

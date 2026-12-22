@@ -4,459 +4,10 @@
   "orchestration": "auto",
   "tasks": [
     {
-      "id": "t_ddb9b8668c49",
-      "brain_root": "/brains/Brain Default",
-      "title": "Lập báo giá đầu in Zebra ZT620 cho Maple",
-      "intent": "Tra cứu hồ sơ Công ty Maple và mẫu báo giá Victory, xác định số báo giá tiếp theo, kiểm tra ảnh sản phẩm đúng model Zebra ZT620 300 dpi mã P1083320-016, rồi tạo báo giá gồm 1 cái, đơn giá 18.860.000 đồng, VAT 0%. Gửi file báo giá hoàn chỉnh vào chat Telegram của người yêu cầu.",
-      "route": "wf:chuyen-bao-gia-cho-sales",
-      "capability": "external-write",
-      "execution_mode": "full",
-      "priority": 2,
-      "status": "archived",
-      "needs_approval": false,
-      "block_kind": "",
-      "block_reason": "",
-      "created_by": "chat",
-      "chat_id": "5431740655",
-      "idempotency_key": "",
-      "attempts": 2,
-      "max_attempts": 3,
-      "claimed_by": "",
-      "claim_expires_at": 0.0,
-      "not_before": 0.0,
-      "last_heartbeat_at": 1792375783.70326,
-      "current_run_id": "",
-      "result": "Not logged in · Please run /login",
-      "created_at": 1792375194.2166579,
-      "updated_at": 1792634987.3618183,
-      "lane": "",
-      "team_id": "",
-      "team_seq": 0,
-      "team_prio": null,
-      "team_rev": 0,
-      "assignee_key": "",
-      "coordinator_key": "",
-      "source_ref": "",
-      "acceptance_ready": 0,
-      "acceptance_revision": 0,
-      "acceptance_contract_version": 0,
-      "metadata": {
-        "route": "wf:chuyen-bao-gia-cho-sales",
-        "capability": "external-write",
-        "acceptance_check": "unverified"
-      },
-      "artifacts": [],
-      "deps": [],
-      "log": [
-        {
-          "ts": "2026-10-19 01:59",
-          "msg": "created by chat"
-        },
-        {
-          "ts": "2026-10-19 02:06",
-          "msg": "claimed by worker:7:54fcc490"
-        },
-        {
-          "ts": "2026-10-19 02:06",
-          "msg": "capability=external-write"
-        },
-        {
-          "ts": "2026-10-19 02:08",
-          "msg": "claimed by worker:7:79ef7b28"
-        },
-        {
-          "ts": "2026-10-19 02:08",
-          "msg": "Chưa đạt điều kiện hoàn thành: Chưa đạt: file Maple VIC-14-2026 có giá 29.000.000 đồng và VAT 8%, không khớp yêu cầu; không có báo giá mới kế tiếp và báo cáo worker cho biết chưa đăng nhập nên chưa gửi file vào Telegram."
-        },
-        {
-          "ts": "2026-10-19 02:09",
-          "msg": "blocked -> ready: operator retry"
-        },
-        {
-          "ts": "2026-10-19 02:09",
-          "msg": "claimed by worker:7:eeb75059"
-        },
-        {
-          "ts": "2026-10-19 02:09",
-          "msg": "done"
-        },
-        {
-          "ts": "2026-10-22 02:09",
-          "msg": "done -> archived: đã kết thúc quá 3 ngày"
-        }
-      ]
-    },
-    {
-      "id": "t_6a3be4374e58",
-      "brain_root": "/brains/Brain Default",
-      "title": "Sửa và gửi lại báo giá ARTIVERSE KNIT VIC-32-2026",
-      "intent": "Sửa file /brains/Brain Default/bao-gia/bao-gia-CONG-TY-TNHH-ARTIVERSE-KNIT-VIC-32-2026.html bằng cách chỉ xóa hai dòng cảnh báo nằm trước <!doctype html>, giữ nguyên nội dung báo giá, kiểm tra HTML còn nguyên và file bắt đầu bằng <!doctype html>. Sau đó gửi file đã sửa cho người yêu cầu qua kênh hiện tại nếu gateway cho phép; nếu không, trả lỗi chính xác và cung cấp file để tải.",
-      "route": "wf:chuyen-bao-gia-cho-sales",
-      "capability": "external-write",
-      "execution_mode": "full",
-      "priority": 2,
-      "status": "archived",
-      "needs_approval": false,
-      "block_kind": "",
-      "block_reason": "",
-      "created_by": "chat",
-      "chat_id": "web:mverl9uczniuxcxx",
-      "idempotency_key": "",
-      "attempts": 1,
-      "max_attempts": 3,
-      "claimed_by": "",
-      "claim_expires_at": 0.0,
-      "not_before": 0.0,
-      "last_heartbeat_at": 1792384823.8431644,
-      "current_run_id": "",
-      "result": "Not logged in · Please run /login",
-      "created_at": 1792384805.5918558,
-      "updated_at": 1792644023.9844136,
-      "lane": "",
-      "team_id": "",
-      "team_seq": 0,
-      "team_prio": null,
-      "team_rev": 0,
-      "assignee_key": "",
-      "coordinator_key": "",
-      "source_ref": "",
-      "acceptance_ready": 0,
-      "acceptance_revision": 0,
-      "acceptance_contract_version": 0,
-      "metadata": {
-        "route": "wf:chuyen-bao-gia-cho-sales",
-        "capability": "external-write",
-        "acceptance_check": "unverified"
-      },
-      "artifacts": [],
-      "deps": [],
-      "log": [
-        {
-          "ts": "2026-10-19 04:40",
-          "msg": "created by chat"
-        },
-        {
-          "ts": "2026-10-19 04:40",
-          "msg": "claimed by worker:7:263c71d1"
-        },
-        {
-          "ts": "2026-10-19 04:40",
-          "msg": "capability=external-write"
-        },
-        {
-          "ts": "2026-10-19 04:40",
-          "msg": "claimed by worker:7:27de973f"
-        },
-        {
-          "ts": "2026-10-19 04:40",
-          "msg": "done"
-        },
-        {
-          "ts": "2026-10-22 04:40",
-          "msg": "done -> archived: đã kết thúc quá 3 ngày"
-        }
-      ]
-    },
-    {
-      "id": "t_b0f39515342c",
-      "brain_root": "/brains/Brain Default",
-      "title": "Rà soát và gợi ý bổ sung hợp đồng Khánh Toàn",
-      "intent": "Rà soát file /brains/Brain Default/hop-dong/Du thao HDNTMB Khanh Toan 20102026.html về các điều khoản cần làm rõ hoặc bổ sung trong hợp đồng nguyên tắc mua bán với Công ty TNHH Khánh Toàn; nêu rủi ro và căn cứ pháp lý hiện hành khi phù hợp. Chỉ trả danh sách đề xuất để người dùng quyết định, không sửa hợp đồng.",
-      "route": "wf:chuyen-yeu-cau-cho-phap-ly",
-      "capability": "research",
-      "execution_mode": "suggest",
-      "priority": 2,
-      "status": "archived",
-      "needs_approval": false,
-      "block_kind": "",
-      "block_reason": "",
-      "created_by": "chat",
-      "chat_id": "web:8296a024e2ab4611b79b4628cf9e7a84",
-      "idempotency_key": "",
-      "attempts": 2,
-      "max_attempts": 3,
-      "claimed_by": "",
-      "claim_expires_at": 0.0,
-      "not_before": 0.0,
-      "last_heartbeat_at": 1792463805.3542256,
-      "current_run_id": "",
-      "result": "Not logged in · Please run /login",
-      "created_at": 1792462441.820394,
-      "updated_at": 1792723007.785848,
-      "lane": "",
-      "team_id": "",
-      "team_seq": 0,
-      "team_prio": null,
-      "team_rev": 0,
-      "assignee_key": "",
-      "coordinator_key": "",
-      "source_ref": "",
-      "acceptance_ready": 0,
-      "acceptance_revision": 0,
-      "acceptance_contract_version": 0,
-      "metadata": {
-        "route": "wf:chuyen-yeu-cau-cho-phap-ly",
-        "capability": "research",
-        "acceptance_check": "unverified"
-      },
-      "artifacts": [],
-      "deps": [],
-      "log": [
-        {
-          "ts": "2026-10-20 02:14",
-          "msg": "created by chat"
-        },
-        {
-          "ts": "2026-10-20 02:14",
-          "msg": "claimed by worker:8:b113c849"
-        },
-        {
-          "ts": "2026-10-20 02:14",
-          "msg": "capability=research"
-        },
-        {
-          "ts": "2026-10-20 02:14",
-          "msg": "claimed by worker:8:449a29d1"
-        },
-        {
-          "ts": "2026-10-20 02:14",
-          "msg": "Chưa đạt điều kiện hoàn thành: Worker chưa đăng nhập nên không có báo cáo rà soát; chưa xác minh nội dung hợp đồng, đề xuất rủi ro hoặc căn cứ pháp lý."
-        },
-        {
-          "ts": "2026-10-20 02:36",
-          "msg": "blocked -> ready: operator retry"
-        },
-        {
-          "ts": "2026-10-20 02:36",
-          "msg": "claimed by worker:8:02f7080a"
-        },
-        {
-          "ts": "2026-10-20 02:36",
-          "msg": "done"
-        },
-        {
-          "ts": "2026-10-23 02:36",
-          "msg": "done -> archived: đã kết thúc quá 3 ngày"
-        }
-      ]
-    },
-    {
-      "id": "t_626d2ee25a1f",
-      "brain_root": "/brains/Brain Default",
-      "title": "Lập báo giá Artiverse Apparel VIC-33-2026",
-      "intent": "Tạo báo giá VIC-33-2026 cho CÔNG TY TNHH ARTIVERSE APPAREL từ mẫu bao-gia/mau-bao-gia-victory.html, điền hai mặt hàng, thông tin khách hàng, ngày và điều khoản đã nêu; không thêm ảnh sản phẩm. Kiểm tra độc lập các phép tính và nội dung, chỉ gửi đúng file đã đạt pass=true đến Telegram chat_id 5431740655.",
-      "route": "wf:chuyen-bao-gia-cho-sales",
-      "capability": "external-write",
-      "execution_mode": "full",
-      "priority": 2,
-      "status": "archived",
-      "needs_approval": false,
-      "block_kind": "",
-      "block_reason": "",
-      "created_by": "chat",
-      "chat_id": "5431740655",
-      "idempotency_key": "",
-      "attempts": 8,
-      "max_attempts": 3,
-      "claimed_by": "",
-      "claim_expires_at": 0.0,
-      "not_before": 0.0,
-      "last_heartbeat_at": 1792466995.1357632,
-      "current_run_id": "",
-      "result": "Not logged in · Please run /login",
-      "created_at": 1792466482.8308477,
-      "updated_at": 1792470098.9976568,
-      "lane": "",
-      "team_id": "",
-      "team_seq": 0,
-      "team_prio": null,
-      "team_rev": 0,
-      "assignee_key": "",
-      "coordinator_key": "",
-      "source_ref": "",
-      "acceptance_ready": 0,
-      "acceptance_revision": 0,
-      "acceptance_contract_version": 0,
-      "metadata": {
-        "acceptance": [
-          "Có file báo giá VIC-33-2026 theo mẫu, ghi đúng khách hàng, MST, địa chỉ, liên hệ, ngày 20/10/2026, hạn 27/10/2026, hai mặt hàng và đơn giá đã cung cấp; không có ảnh sản phẩm.",
-          "Báo giá ghi VAT 8%, tiền hàng 1.345.000 VND, VAT 107.600 VND, tổng 1.452.600 VND và số tiền bằng chữ Việt/Anh đúng như yêu cầu; có đủ điều khoản đã xác nhận, không thêm cam kết chưa xác nhận.",
-          "Kiểm định độc lập trả pass=true trước khi gửi; đúng file đã đạt kiểm định được gửi đến Telegram chat_id 5431740655."
-        ],
-        "specifier": "ai"
-      },
-      "artifacts": [],
-      "deps": [],
-      "log": [
-        {
-          "ts": "2026-10-20 03:21",
-          "msg": "Bước 1 (Nhân viên Sales Báo Giá) chưa qua kiểm chứng sau 2 lượt: Agent kiểm chứng không trả kết luận đọc được (cần JSON có trường pass).. Quy trình dừng ở đây, không chạy tiếp các bước sau."
-        },
-        {
-          "ts": "2026-10-20 03:22",
-          "msg": "blocked -> ready: operator retry"
-        },
-        {
-          "ts": "2026-10-20 03:22",
-          "msg": "claimed by worker:8:f9905cef"
-        },
-        {
-          "ts": "2026-10-20 03:22",
-          "msg": "Bước 1 (Nhân viên Sales Báo Giá) chưa qua kiểm chứng sau 2 lượt: Agent kiểm chứng không trả kết luận đọc được (cần JSON có trường pass).. Quy trình dừng ở đây, không chạy tiếp các bước sau."
-        },
-        {
-          "ts": "2026-10-20 03:22",
-          "msg": "blocked -> ready: incident retry by Javis Core"
-        },
-        {
-          "ts": "2026-10-20 03:22",
-          "msg": "claimed by worker:8:bc9109f5"
-        },
-        {
-          "ts": "2026-10-20 03:22",
-          "msg": "Bước 1 (Nhân viên Sales Báo Giá) chưa qua kiểm chứng sau 2 lượt: Agent kiểm chứng không trả kết luận đọc được (cần JSON có trường pass).. Quy trình dừng ở đây, không chạy tiếp các bước sau."
-        },
-        {
-          "ts": "2026-10-20 03:25",
-          "msg": "blocked -> ready: operator retry"
-        },
-        {
-          "ts": "2026-10-20 03:25",
-          "msg": "claimed by worker:8:ffaf108b"
-        },
-        {
-          "ts": "2026-10-20 03:25",
-          "msg": "Bước 1 (Nhân viên Sales Báo Giá) chưa qua kiểm chứng sau 2 lượt: Agent kiểm chứng không trả kết luận đọc được (cần JSON có trường pass).. Quy trình dừng ở đây, không chạy tiếp các bước sau."
-        },
-        {
-          "ts": "2026-10-20 03:25",
-          "msg": "blocked -> ready: incident retry by Javis Core"
-        },
-        {
-          "ts": "2026-10-20 03:25",
-          "msg": "claimed by worker:8:e79834a5"
-        },
-        {
-          "ts": "2026-10-20 03:25",
-          "msg": "Bước 1 (Nhân viên Sales Báo Giá) chưa qua kiểm chứng sau 2 lượt: Agent kiểm chứng không trả kết luận đọc được (cần JSON có trường pass).. Quy trình dừng ở đây, không chạy tiếp các bước sau."
-        },
-        {
-          "ts": "2026-10-20 03:28",
-          "msg": "blocked -> ready: operator retry"
-        },
-        {
-          "ts": "2026-10-20 03:28",
-          "msg": "claimed by worker:8:03c385c2"
-        },
-        {
-          "ts": "2026-10-20 03:29",
-          "msg": "Chưa đạt điều kiện hoàn thành: Không có file báo giá VIC-33-2026 trong brain để kiểm nội dung hay phép tính; báo cáo worker dừng ở yêu cầu đăng nhập, nên chưa có kiểm định pass=true hoặc bằng chứng gửi đúng file đến Telegram chat_i"
-        },
-        {
-          "ts": "2026-10-20 03:29",
-          "msg": "blocked -> ready: operator retry"
-        },
-        {
-          "ts": "2026-10-20 03:29",
-          "msg": "claimed by worker:8:9f12dc14"
-        },
-        {
-          "ts": "2026-10-20 03:29",
-          "msg": "Chưa đạt điều kiện hoàn thành: Chưa có file báo giá VIC-33-2026 để đối chiếu; worker báo chưa đăng nhập nên cũng chưa có kiểm định pass=true hoặc gửi file đến Telegram chat_id 5431740655."
-        },
-        {
-          "ts": "2026-10-20 04:21",
-          "msg": "blocked -> archived: operator archive"
-        }
-      ]
-    },
-    {
-      "id": "t_675f4e218fca",
-      "brain_root": "/brains/Brain Default",
-      "title": "Hỏi trợ lý pháp lý về danh sách chủ sở hữu hưởng lợi",
-      "intent": "Để Trợ lý Pháp lý Việt Nam tra cứu nguồn chính thức, giải thích ngắn gọn danh sách chủ sở hữu hưởng lợi của doanh nghiệp và phân biệt với file PDF hóa đơn GTGT người dùng đã gửi; cung cấp liên kết hoặc mẫu hiện hành Mẫu số 10 theo Thông tư 121/2026/TT-BTC, đối chiếu tiêu chí sau Nghị định 296/2026/NĐ-CP, nêu trường hợp cần kê khai và lưu ý quan trọng, rồi gửi kết quả về đúng Telegram của người yêu cầu.",
-      "route": "auto",
-      "capability": "research",
-      "execution_mode": "full",
-      "priority": 2,
-      "status": "archived",
-      "needs_approval": false,
-      "block_kind": "",
-      "block_reason": "",
-      "created_by": "chat",
-      "chat_id": "5431740655",
-      "idempotency_key": "",
-      "attempts": 1,
-      "max_attempts": 3,
-      "claimed_by": "",
-      "claim_expires_at": 0.0,
-      "not_before": 0.0,
-      "last_heartbeat_at": 1792551161.6542423,
-      "current_run_id": "",
-      "result": "Not logged in · Please run /login",
-      "created_at": 1792551146.8506413,
-      "updated_at": 1792769479.9345894,
-      "lane": "",
-      "team_id": "",
-      "team_seq": 0,
-      "team_prio": null,
-      "team_rev": 0,
-      "assignee_key": "",
-      "coordinator_key": "",
-      "source_ref": "",
-      "acceptance_ready": 0,
-      "acceptance_revision": 0,
-      "acceptance_contract_version": 0,
-      "metadata": {
-        "acceptance": [
-          "Câu trả lời ngắn gọn, nêu rõ danh sách chủ sở hữu hưởng lợi là gì và khác gì với hóa đơn GTGT đã gửi.",
-          "Có nguồn chính thức và liên kết hoặc tệp Mẫu số 10 hiện hành; nội dung được đối chiếu với tiêu chí sau Nghị định 296/2026/NĐ-CP.",
-          "Nêu trường hợp doanh nghiệp cần kê khai và các lưu ý quan trọng.",
-          "Kết quả được gửi về đúng Telegram của người yêu cầu."
-        ],
-        "specifier": "ai",
-        "qa": [
-          {
-            "q": "Chưa đạt điều kiện hoàn thành: Worker chưa đăng nhập nên không có kết quả để đối chiếu nguồn chính thức, Mẫu số 10, tiêu chí và trường hợp kê khai; cũng chưa gửi được kết quả về Telegram.",
-            "asked_at": 1792551161.6542134,
-            "progress": "Not logged in · Please run /login"
-          }
-        ]
-      },
-      "artifacts": [],
-      "deps": [],
-      "log": [
-        {
-          "ts": "2026-10-21 02:52",
-          "msg": "created by chat"
-        },
-        {
-          "ts": "2026-10-21 02:52",
-          "msg": "claimed by worker:7:6b55e421"
-        },
-        {
-          "ts": "2026-10-21 02:52",
-          "msg": "capability=research"
-        },
-        {
-          "ts": "2026-10-21 02:52",
-          "msg": "claimed by worker:7:86e2b32e"
-        },
-        {
-          "ts": "2026-10-21 02:52",
-          "msg": "Chưa đạt điều kiện hoàn thành: Worker chưa đăng nhập nên không có kết quả để đối chiếu nguồn chính thức, Mẫu số 10, tiêu chí và trường hợp kê khai; cũng chưa gửi được kết quả về Telegram."
-        },
-        {
-          "ts": "2026-10-23 15:31",
-          "msg": "-> archived: xoá tất cả"
-        }
-      ]
-    },
-    {
-      "id": "t_e39d7ceaa6d5",
-      "brain_root": "/brains/Brain Default",
-      "title": "Học 100 model máy in Canon và lưu Wiki",
-      "intent": "Thực hiện đợt học thủ công ngay cho 100 model máy in Canon chưa có mục tương đương trong Wiki Brain Default. Đọc AGENTS.md và wiki/index.md. Ưu tiên model Victory hay gặp; chọn thêm model có tài liệu hãng đủ căn cứ. Tra nguồn chính hãng, xác nhận model và hậu tố xuất hiện trong phạm vi nguồn. Lưu từng model ngay sau khi hoàn tất, có mục tra cứu riêng, 3–5 lỗi/cảnh báo khi đủ căn cứ, dấu hiệu, bước kiểm tra an toàn, hướng bước tiếp theo theo kết quả và dấu hiệu cần kỹ thuật trực tiếp. Dẫn về bảng dùng chung chỉ khi hãng xác nhận, ghi khác biệt biến thể khi có nguồn. Ghi trang nguồn gồm URL, mục/số trang và ngày truy cập; cập nhật index và append log, đọc lại và xác minh wikilinks. Xử lý theo nhóm nhỏ để tiến tới đủ 100; thay mã thiếu tài liệu bằng mã được hãng xác nhận, báo số thực tế. Không đổi lịch định kỳ.",
+      "id": "t_8db227da579c",
+      "brain_root": "/brains/Chăm sóc khách hàng!",
+      "title": "Chạy ngay một lượt học sâu 30 mục kỹ thuật",
+      "intent": "Thực hiện ngay MỘT lượt theo đúng lịch học hằng ngày của Luna, không tạo hoặc đổi lịch định kỳ: nghiên cứu 30 mục riêng biệt về mã lỗi/triệu chứng hoặc cách cài đặt, cấu hình, chẩn đoán của máy in, máy tính, camera, thiết bị mạng và thiết bị công nghệ khác. Rà Wiki trước để đánh giá độ phủ theo hãng/model/phiên bản. Ưu tiên học sâu các mã/model còn thiếu nguồn hãng, chưa rõ biến thể, thiếu nguyên nhân có căn cứ, bước xử lý hoặc kiểm chứng; khi đã tương đối đầy đủ thì chuyển sang mã/model mới chưa có hoặc còn mỏng, không lặp nội dung đủ. Luân phiên nhóm thiết bị. Dùng tài liệu hãng đúng model/phiên bản, không bịa; ghi rõ phần chưa xác minh. Với mỗi mục lưu thiết bị/model, mã hoặc thao tác, dấu hiệu/nguyên nhân, xử lý an toàn, mức xác minh và nguồn. Cập nhật/hợp nhất vào Wiki, citation [[Nguồn]] trong thân bài, cập nhật wiki/index.md và append wiki/log.md theo schema; kiểm tra tránh trùng lặp. Báo kết quả ngắn trong khung chat này, nêu số mục đã hoàn thiện, mục còn thiếu và model/mã mới đã chuyển sang.",
       "route": "auto",
       "capability": "research",
       "execution_mode": "auto",
@@ -466,18 +17,18 @@
       "block_kind": "",
       "block_reason": "",
       "created_by": "chat",
-      "chat_id": "web:cab401edd33448ddb7ebdfb6d29d11d3",
+      "chat_id": "web:a9f81312d5df4ff1b00fb9deebbced3e",
       "idempotency_key": "",
       "attempts": 1,
       "max_attempts": 3,
       "claimed_by": "",
       "claim_expires_at": 0.0,
       "not_before": 0.0,
-      "last_heartbeat_at": 1795509709.3964121,
+      "last_heartbeat_at": 1796543687.2543805,
       "current_run_id": "",
-      "result": "Chỉ mục cho thấy đã có một số trang theo dòng, trong đó TS series liệt kê 20 biến thể cụ thể. Mình sẽ không tính các biến thể đó là model mới; mỗi trang mới sẽ ghi rõ phạm vi series được Canon nêu và hướng kiểm tra triệu chứng ở mức người dùng, không suy diễn mã linh kiện từ mã lỗi.\nĐã hoàn tất **100 model Canon mới với Wiki**: 96 trang bổ sung trong lượt này và 4 trang từ lượt trước. Lượt bổ sung gồm 92 model PIXMA và 4 model LBP6030, LBP6030B, LBP6030w, LBP6230dw; nhóm LBP được ưu tiên vì phù hợp hơn với nhu cầu Victory.\n\nĐã tạo trang tra cứu riêng, trang nguồn Canon, cập nhật [[wiki/index]], [[wiki/Danh mục model máy in đã tra cứu]] và ghi nhật ký trong [[wiki/log]]. Các trang nêu phạm vi model hãng xác nhận, triệu chứng, kiểm tra an toàn, hướng xử lý tiếp theo và dấu hiệu cần kỹ thuật trực tiếp. Nguồn ghi URL, mục tra cứu và ngày truy cập; với tài liệu HTML, ghi rõ không phân trang.\n\nĐã đọc lại các mục: có đủ 96 trang lượt này, liên kết khớp với danh mục, các wikilink trong phạm vi mới đều trỏ tới file có thật. Lịch định kỳ không thay đổi.",
-      "created_at": 1795508474.2627099,
-      "updated_at": 1795768909.9466324,
+      "result": "Wiki hiện có 693 trang và phủ rất dày Brother, Epson, Canon, Xprinter, Pantum cùng nhiều router TP-Link. Tôi đang chuyển lượt này sang các lỗ hổng cụ thể hơn: mã báo cáo mạng Epson, chẩn đoán Dell/Windows, camera/NVR, NAS Synology và cảnh báo UPS, đồng thời bổ sung vài nhánh cấu hình mạng chưa được ghi sâu.\nĐã hoàn thiện **30 mục** và cập nhật Wiki, chỉ mục cùng nhật ký. Nội dung được chia đều giữa Epson, Dell/Windows, camera, mạng, NAS và UPS; các hướng dẫn có citation trong thân bài và ghi rõ phạm vi model, mức xác minh cùng giới hạn.\n\nTrang tổng hợp: [wiki/Nghiên cứu thiết bị công nghệ - 30 mục - 2026-12-06](/brains/Ch%C4%83m%20s%C3%B3c%20kh%C3%A1ch%20h%C3%A0ng!/wiki/Nghi%C3%AAn%20c%E1%BB%A9u%20thi%E1%BA%BFt%20b%E1%BB%8B%20c%C3%B4ng%20ngh%E1%BB%87%20-%2030%20m%E1%BB%A5c%20-%202026-12-06.md)\n\nCác mã/model mới đã nghiên cứu gồm Epson L3250/L3251 E-5 đến E-11; Dell ePSA 2000-0141, 0142, 0146, 0151; Hikvision DVR/NVR, Reolink camera; TP-Link Archer AX55 và lỗi WAN; Synology DSM/storage; APC Back-UPS và Smart-UPS. Đã bổ sung mã mạng Epson vào trang model và ghi tài liệu Rev 4 US cùng giới hạn revision trong trang Archer AX55.\n\nCác điểm còn thiếu là xác minh trên thiết bị thực tế và xác nhận revision/firmware đúng của máy khách. Các mục phụ thuộc biến thể đã được đánh dấu, không suy rộng thành kết luận chắc chắn.\n\nĐã kiểm tra đủ 30 mục đánh số, 6 trang nguồn đều tồn tại, liên kết trong trang tổng hợp hợp lệ; `wiki/index.md` và `wiki/log.md` đã cập nhật. Chỉ mục hiện ghi 701 trang Wiki.",
+      "created_at": 1796543166.425244,
+      "updated_at": 1796802889.0165098,
       "lane": "",
       "team_id": "",
       "team_seq": 0,
@@ -491,14 +42,16 @@
       "acceptance_contract_version": 0,
       "metadata": {
         "acceptance_fixed": [
-          "Đủ 100 model Canon khác nhau và mới với Wiki, thống kê chính xác.",
-          "Mỗi model có mục tra cứu và liên kết nguồn hãng áp dụng, có điều kiện xử lý tiếp.",
-          "Đã lưu Wiki, cập nhật index và log, đọc lại các mục và liên kết."
+          "Đã rà Wiki hiện có và ưu tiên các mục/model còn thiếu độ phủ, không lặp mục đã tương đối đầy đủ.",
+          "Đã nghiên cứu đủ 30 mục riêng biệt bằng nguồn chính hãng phù hợp; các mục không xác minh được được ghi rõ, không suy đoán thành sự thật.",
+          "Đã cập nhật hoặc hợp nhất nội dung vào Wiki với citation trong thân bài, cập nhật wiki/index.md và append wiki/log.md.",
+          "Đã trả báo cáo kết quả vào đúng khung chat này."
         ],
         "acceptance": [
-          "Đủ 100 model Canon khác nhau và mới với Wiki, thống kê chính xác.",
-          "Mỗi model có mục tra cứu và liên kết nguồn hãng áp dụng, có điều kiện xử lý tiếp.",
-          "Đã lưu Wiki, cập nhật index và log, đọc lại các mục và liên kết."
+          "Đã rà Wiki hiện có và ưu tiên các mục/model còn thiếu độ phủ, không lặp mục đã tương đối đầy đủ.",
+          "Đã nghiên cứu đủ 30 mục riêng biệt bằng nguồn chính hãng phù hợp; các mục không xác minh được được ghi rõ, không suy đoán thành sự thật.",
+          "Đã cập nhật hoặc hợp nhất nội dung vào Wiki với citation trong thân bài, cập nhật wiki/index.md và append wiki/log.md.",
+          "Đã trả báo cáo kết quả vào đúng khung chat này."
         ],
         "specifier": "ai",
         "route": "auto",
@@ -507,842 +60,23 @@
         "tool_calls": [
           "command_execution",
           "command_execution",
+          "javis_wiki",
           "command_execution",
           "command_execution",
           "command_execution",
           "command_execution",
           "command_execution",
           "command_execution",
+          "javis_wiki",
           "command_execution",
           "command_execution",
           "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution"
+          "javis_wiki"
         ],
         "provider": "openai-oauth",
-        "run_seconds": 760,
-        "acceptance_from": "done",
-        "qa": [
-          {
-            "kind": "acceptance_fix",
-            "q": "Mới hoàn tất 4 model, chưa đạt 100; báo cáo không nêu trở ngại ngoài khả năng của worker.",
-            "a": "Mới hoàn tất 4 model, chưa đạt 100; báo cáo không nêu trở ngại ngoài khả năng của worker.",
-            "by": "checker",
-            "asked_at": 1795508949.1556332,
-            "answered_at": 1795508949.155634,
-            "progress": "Đã lưu **4 model Canon mới** vào Wiki: LBP611Cn, LBP613Cdw, LBP653Cdw và LBP654Cx, kèm mục tra cứu theo model, hướng kiểm tra an toàn và dấu hiệu cần gọi kỹ thuật. Nguồn là User Guide chính hãng Canon, có ghi phạm vi model, khác biệt biến thể, mục tra cứu và số trang.\n\nĐã cập nhật [wiki/index.md](/brains/Brain%20Default/wiki/index.md) và append [wiki/log.md](/brains/Brain%20Default/wiki/log.md). Đã đọc lại các trang và kiểm tra wikilink; các liên kết giữa trang model và trang nguồn đều trỏ tới file có thật.\n\n**Chưa đạt mục tiêu 100 model:** lượt này hoàn tất 4 model. Lịch định kỳ không thay đổi."
-          }
-        ],
-        "acceptance_fixes": 1,
-        "acceptance_check": "ai"
-      },
-      "artifacts": [],
-      "deps": [],
-      "log": [
-        {
-          "ts": "2026-11-24 08:21",
-          "msg": "created by chat"
-        },
-        {
-          "ts": "2026-11-24 08:22",
-          "msg": "claimed by worker:7:7d17327a"
-        },
-        {
-          "ts": "2026-11-24 08:22",
-          "msg": "capability=research"
-        },
-        {
-          "ts": "2026-11-24 08:22",
-          "msg": "claimed by worker:7:df7accf4"
-        },
-        {
-          "ts": "2026-11-24 08:29",
-          "msg": "Mới hoàn tất 4 model, chưa đạt 100; báo cáo không nêu trở ngại ngoài khả năng của worker."
-        },
-        {
-          "ts": "2026-11-24 08:29",
-          "msg": "claimed by worker:7:d3293dae"
-        },
-        {
-          "ts": "2026-11-24 08:41",
-          "msg": "done"
-        },
-        {
-          "ts": "2026-11-27 08:41",
-          "msg": "done -> archived: đã kết thúc quá 3 ngày"
-        }
-      ]
-    },
-    {
-      "id": "t_d60a33e82244",
-      "brain_root": "/brains/Brain Default",
-      "title": "Học 100 model máy in HP và lưu Wiki",
-      "intent": "Thực hiện đợt học thủ công ngay cho 100 model máy in HP chưa có mục tương đương trong Wiki Brain Default. Đọc AGENTS.md và wiki/index.md. Ưu tiên model Victory hay gặp; chọn thêm model có tài liệu hãng đủ căn cứ. Tra nguồn chính hãng, xác nhận model và hậu tố xuất hiện trong phạm vi nguồn. Lưu từng model ngay sau khi hoàn tất, có mục tra cứu riêng, 3–5 lỗi/cảnh báo khi đủ căn cứ, dấu hiệu, bước kiểm tra an toàn, hướng bước tiếp theo theo kết quả và dấu hiệu cần kỹ thuật trực tiếp. Dẫn về bảng dùng chung chỉ khi hãng xác nhận, ghi khác biệt biến thể khi có nguồn. Ghi trang nguồn gồm URL, mục/số trang và ngày truy cập; cập nhật index và append log, đọc lại và xác minh wikilinks. Xử lý theo nhóm nhỏ để tiến tới đủ 100; thay mã thiếu tài liệu bằng mã được hãng xác nhận, báo số thực tế. Không đổi lịch định kỳ.",
-      "route": "auto",
-      "capability": "research",
-      "execution_mode": "auto",
-      "priority": 2,
-      "status": "archived",
-      "needs_approval": false,
-      "block_kind": "",
-      "block_reason": "",
-      "created_by": "chat",
-      "chat_id": "web:cab401edd33448ddb7ebdfb6d29d11d3",
-      "idempotency_key": "",
-      "attempts": 1,
-      "max_attempts": 3,
-      "claimed_by": "",
-      "claim_expires_at": 0.0,
-      "not_before": 0.0,
-      "last_heartbeat_at": 1795510303.6997712,
-      "current_run_id": "",
-      "result": "Hoàn tất đợt học **100 model máy in HP khác nhau**, đều có trang tra cứu riêng và nguồn hỗ trợ chính hãng. Đã ưu tiên các dòng HP có ghi nhận trong danh mục Victory, gồm M402, M404, MFP 137fnw và các model P1000/P1100; những model còn lại được chọn theo phạm vi tài liệu HP xác nhận.\n\nĐã tạo 100 trang model và 17 trang nguồn, cập nhật [wiki/index.md](/brains/Brain%20Default/wiki/index.md), [Danh mục model máy in đã tra cứu](/brains/Brain%20Default/wiki/Danh%20mục%20model%20máy%20in%20đã%20tra%20cứu.md) và append [wiki/log.md](/brains/Brain%20Default/wiki/log.md). Đã đọc lại và kiểm tra đủ 100 mục trong chỉ mục, danh mục; các wikilink nguồn đều trỏ tới trang hiện có. Lịch định kỳ được giữ nguyên.",
-      "created_at": 1795508474.3478036,
-      "updated_at": 1795769506.2354312,
-      "lane": "",
-      "team_id": "",
-      "team_seq": 0,
-      "team_prio": null,
-      "team_rev": 0,
-      "assignee_key": "",
-      "coordinator_key": "",
-      "source_ref": "",
-      "acceptance_ready": 0,
-      "acceptance_revision": 0,
-      "acceptance_contract_version": 0,
-      "metadata": {
-        "acceptance_fixed": [
-          "Đủ 100 model HP khác nhau và mới với Wiki, thống kê chính xác.",
-          "Mỗi model có mục tra cứu và liên kết nguồn hãng áp dụng, có điều kiện xử lý tiếp.",
-          "Đã lưu Wiki, cập nhật index và log, đọc lại các mục và liên kết."
-        ],
-        "acceptance": [
-          "Đủ 100 model HP khác nhau và mới với Wiki, thống kê chính xác.",
-          "Mỗi model có mục tra cứu và liên kết nguồn hãng áp dụng, có điều kiện xử lý tiếp.",
-          "Đã lưu Wiki, cập nhật index và log, đọc lại các mục và liên kết."
-        ],
-        "specifier": "ai",
-        "route": "auto",
-        "capability": "research",
-        "execution_mode": "auto",
-        "tool_calls": [
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution"
-        ],
-        "provider": "openai-oauth",
+        "model": "gpt-6-luna",
         "acceptance_check": "ai",
-        "run_seconds": 583
-      },
-      "artifacts": [],
-      "deps": [
-        "t_e39d7ceaa6d5"
-      ],
-      "log": [
-        {
-          "ts": "2026-11-24 08:21",
-          "msg": "created by chat"
-        },
-        {
-          "ts": "2026-11-24 08:22",
-          "msg": "todo -> ready: operator run"
-        },
-        {
-          "ts": "2026-11-24 08:22",
-          "msg": "unfinished dependency"
-        },
-        {
-          "ts": "2026-11-24 08:22",
-          "msg": "todo -> ready: operator run"
-        },
-        {
-          "ts": "2026-11-24 08:22",
-          "msg": "unfinished dependency"
-        },
-        {
-          "ts": "2026-11-24 08:22",
-          "msg": "todo -> ready: operator run"
-        },
-        {
-          "ts": "2026-11-24 08:22",
-          "msg": "unfinished dependency"
-        },
-        {
-          "ts": "2026-11-24 08:41",
-          "msg": "all dependencies completed"
-        },
-        {
-          "ts": "2026-11-24 08:41",
-          "msg": "claimed by worker:7:24885426"
-        },
-        {
-          "ts": "2026-11-24 08:42",
-          "msg": "capability=research"
-        },
-        {
-          "ts": "2026-11-24 08:42",
-          "msg": "claimed by worker:7:cf3a2a1e"
-        },
-        {
-          "ts": "2026-11-24 08:51",
-          "msg": "done"
-        },
-        {
-          "ts": "2026-11-27 08:51",
-          "msg": "done -> archived: đã kết thúc quá 3 ngày"
-        }
-      ]
-    },
-    {
-      "id": "t_d94c67840ebc",
-      "brain_root": "/brains/Brain Default",
-      "title": "Học 100 model máy in Epson và lưu Wiki",
-      "intent": "Thực hiện đợt học thủ công ngay cho 100 model máy in Epson chưa có mục tương đương trong Wiki Brain Default. Đọc AGENTS.md và wiki/index.md. Ưu tiên model Victory hay gặp; chọn thêm model có tài liệu hãng đủ căn cứ. Tra nguồn chính hãng, xác nhận model và hậu tố xuất hiện trong phạm vi nguồn. Lưu từng model ngay sau khi hoàn tất, có mục tra cứu riêng, 3–5 lỗi/cảnh báo khi đủ căn cứ, dấu hiệu, bước kiểm tra an toàn, hướng bước tiếp theo theo kết quả và dấu hiệu cần kỹ thuật trực tiếp. Dẫn về bảng dùng chung chỉ khi hãng xác nhận, ghi khác biệt biến thể khi có nguồn. Ghi trang nguồn gồm URL, mục/số trang và ngày truy cập; cập nhật index và append log, đọc lại và xác minh wikilinks. Xử lý theo nhóm nhỏ để tiến tới đủ 100; thay mã thiếu tài liệu bằng mã được hãng xác nhận, báo số thực tế. Không đổi lịch định kỳ.",
-      "route": "auto",
-      "capability": "research",
-      "execution_mode": "auto",
-      "priority": 2,
-      "status": "archived",
-      "needs_approval": false,
-      "block_kind": "cancelled",
-      "block_reason": "worker cancelled (chat): Chủ giảm phạm vi từ 100 xuống 50 model Epson; thay bằng việc 50 và tính phần đã lưu hợp lệ.",
-      "created_by": "chat",
-      "chat_id": "web:cab401edd33448ddb7ebdfb6d29d11d3",
-      "idempotency_key": "",
-      "attempts": 1,
-      "max_attempts": 3,
-      "claimed_by": "",
-      "claim_expires_at": 0.0,
-      "not_before": 0.0,
-      "last_heartbeat_at": 1795511352.607917,
-      "current_run_id": "",
-      "result": "[[NEEDS_INPUT]] Tôi chưa thể xác nhận đủ 100 model Epson mới từ các nguồn hãng đã tra cứu trong lượt này; anh muốn tôi tiếp tục theo các model phổ biến có User Guide Epson xác nhận, dù tài liệu có thể chỉ bao phủ lỗi cơ bản thay vì mã lỗi riêng từng model không?",
-      "created_at": 1795508474.3847933,
-      "updated_at": 1795770568.472815,
-      "lane": "",
-      "team_id": "",
-      "team_seq": 0,
-      "team_prio": null,
-      "team_rev": 0,
-      "assignee_key": "",
-      "coordinator_key": "",
-      "source_ref": "",
-      "acceptance_ready": 0,
-      "acceptance_revision": 0,
-      "acceptance_contract_version": 0,
-      "metadata": {
-        "acceptance_fixed": [
-          "Đủ 100 model Epson khác nhau và mới với Wiki, thống kê chính xác.",
-          "Mỗi model có mục tra cứu và liên kết nguồn hãng áp dụng, có điều kiện xử lý tiếp.",
-          "Đã lưu Wiki, cập nhật index và log, đọc lại các mục và liên kết."
-        ],
-        "acceptance": [
-          "Đủ 100 model Epson khác nhau và mới với Wiki, thống kê chính xác.",
-          "Mỗi model có mục tra cứu và liên kết nguồn hãng áp dụng, có điều kiện xử lý tiếp.",
-          "Đã lưu Wiki, cập nhật index và log, đọc lại các mục và liên kết."
-        ],
-        "specifier": "ai",
-        "route": "auto",
-        "capability": "research",
-        "execution_mode": "auto",
-        "tool_calls": [
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution"
-        ],
-        "provider": "openai-oauth",
-        "run_seconds": 257,
-        "acceptance_from": "done",
-        "qa": [
-          {
-            "kind": "acceptance_fix",
-            "q": "Chưa đạt đủ 100 model Epson mới: báo cáo chỉ xác nhận 11, còn thiếu 89; chưa thể xác minh các tệp vì chưa được cung cấp đường dẫn truy cập.",
-            "a": "Chưa đạt đủ 100 model Epson mới: báo cáo chỉ xác nhận 11, còn thiếu 89; chưa thể xác minh các tệp vì chưa được cung cấp đường dẫn truy cập.",
-            "by": "checker",
-            "asked_at": 1795510571.162606,
-            "answered_at": 1795510571.1626065,
-            "progress": "Đợt này đã tạo **11 mục tra cứu cho 11 model Epson mới**, ưu tiên Epson LQ-310. Mỗi mục có nguồn hãng, dấu hiệu cần kiểm tra, bước an toàn và điều kiện chuyển kỹ thuật. Đã ghi URL, phạm vi model, vị trí trong tài liệu và ngày truy cập ở các trang nguồn; cập nhật `wiki/index.md`, danh mục model và `wiki/log.md`. Không đổi lịch định kỳ.\n\nĐã đọc lại và xác minh đủ 11 trang có link nguồn, có mặt trong index và danh mục, đồng thời số đếm trong log khớp. Mục tiêu **100 model chưa đạt**, hiện còn 89. Các trang đã tạo có thể tìm trong `wiki/` với tiền tố `Epson`; danh mục tổng hợp ở [[Danh mục model máy in đã tra cứu]]."
-          },
-          {
-            "q": "Tôi chưa thể xác nhận đủ 100 model Epson mới từ các nguồn hãng đã tra cứu trong lượt này; anh muốn tôi tiếp tục theo các model phổ biến có User Guide Epson xác nhận, dù tài liệu có thể chỉ bao phủ lỗi cơ bản thay vì mã lỗi riêng từng model không?",
-            "asked_at": 1795510732.1520061,
-            "progress": "[[NEEDS_INPUT]] Tôi chưa thể xác nhận đủ 100 model Epson mới từ các nguồn hãng đã tra cứu trong lượt này; anh muốn tôi tiếp tục theo các model phổ biến có User Guide Epson xác nhận, dù tài liệu có thể chỉ bao phủ lỗi cơ bản thay vì mã lỗi riêng từng model không?",
-            "a": "có làm cho tôi",
-            "answered_at": 1795511112.52068,
-            "by": "owner"
-          }
-        ],
-        "acceptance_fixes": 1
-      },
-      "artifacts": [
-        {
-          "type": "file",
-          "path": "wiki/index.md"
-        },
-        {
-          "type": "file",
-          "path": "wiki/log.md"
-        }
-      ],
-      "deps": [
-        "t_d60a33e82244"
-      ],
-      "log": [
-        {
-          "ts": "2026-11-24 08:21",
-          "msg": "created by chat"
-        },
-        {
-          "ts": "2026-11-24 08:22",
-          "msg": "todo -> ready: operator run"
-        },
-        {
-          "ts": "2026-11-24 08:22",
-          "msg": "unfinished dependency"
-        },
-        {
-          "ts": "2026-11-24 08:22",
-          "msg": "todo -> ready: operator run"
-        },
-        {
-          "ts": "2026-11-24 08:22",
-          "msg": "unfinished dependency"
-        },
-        {
-          "ts": "2026-11-24 08:51",
-          "msg": "all dependencies completed"
-        },
-        {
-          "ts": "2026-11-24 08:51",
-          "msg": "claimed by worker:7:b2e9a332"
-        },
-        {
-          "ts": "2026-11-24 08:51",
-          "msg": "capability=research"
-        },
-        {
-          "ts": "2026-11-24 08:51",
-          "msg": "claimed by worker:7:2c4f7990"
-        },
-        {
-          "ts": "2026-11-24 08:56",
-          "msg": "Chưa đạt đủ 100 model Epson mới: báo cáo chỉ xác nhận 11, còn thiếu 89; chưa thể xác minh các tệp vì chưa được cung cấp đường dẫn truy cập."
-        },
-        {
-          "ts": "2026-11-24 08:56",
-          "msg": "claimed by worker:7:04aa4b88"
-        },
-        {
-          "ts": "2026-11-24 08:58",
-          "msg": "Tôi chưa thể xác nhận đủ 100 model Epson mới từ các nguồn hãng đã tra cứu trong lượt này; anh muốn tôi tiếp tục theo các model phổ biến có User Guide Epson xác nhận, dù tài liệu có thể chỉ bao phủ lỗi cơ bản thay vì mã lỗi riêng từng model không?"
-        },
-        {
-          "ts": "2026-11-24 09:05",
-          "msg": "có làm cho tôi"
-        },
-        {
-          "ts": "2026-11-24 09:05",
-          "msg": "claimed by worker:7:43113a57"
-        },
-        {
-          "ts": "2026-11-24 09:09",
-          "msg": "worker cancelled (chat): Chủ giảm phạm vi từ 100 xuống 50 model Epson; thay bằng việc 50 và tính phần đã lưu hợp lệ."
-        },
-        {
-          "ts": "2026-11-27 09:09",
-          "msg": "cancelled -> archived: đã kết thúc quá 3 ngày"
-        }
-      ]
-    },
-    {
-      "id": "t_2c910d72b8ef",
-      "brain_root": "/brains/Brain Default",
-      "title": "Học 50 model máy in Epson và lưu Wiki",
-      "intent": "Mục tiêu tổng cộng 50 model Epson cho đợt bổ sung này. Đọc AGENTS.md, wiki/index.md và wiki/log.md. Kiểm tra kết quả đã lưu hợp lệ của việc Epson t_d94c67840ebc và tính vào 50, sau đó bổ sung phần còn thiếu. Ưu tiên model Victory hay gặp, tránh mã có mục tương đương trước đợt. Mỗi model có mục tra cứu riêng, chính hãng đúng model/hậu tố, lỗi thường gặp có căn cứ, dấu hiệu, bước xử lý an toàn và bước tiếp theo. Lưu nguồn URL, mục và ngày truy cập, cập nhật index và append log, đọc lại liên kết. Báo số thực tế. Dừng bổ sung khi đạt 50, nếu việc cũ đã lưu vượt 50 thì giữ các trang đã lưu và báo con số. Không đổi lịch thường kỳ.",
-      "route": "auto",
-      "capability": "research",
-      "execution_mode": "auto",
-      "priority": 2,
-      "status": "archived",
-      "needs_approval": false,
-      "block_kind": "",
-      "block_reason": "",
-      "created_by": "chat",
-      "chat_id": "web:cab401edd33448ddb7ebdfb6d29d11d3",
-      "idempotency_key": "",
-      "attempts": 1,
-      "max_attempts": 3,
-      "claimed_by": "",
-      "claim_expires_at": 0.0,
-      "not_before": 0.0,
-      "last_heartbeat_at": 1795511632.802724,
-      "current_run_id": "",
-      "result": "Tôi đã tìm được và kiểm tra trực tiếp 27 trang hướng dẫn Epson tương ứng trên máy chủ tài liệu hãng, đồng thời loại L3150 vì trang đó đã có sẵn. Tôi sẽ tạo 27 mục riêng, mỗi mục ghi phạm vi đúng model, triệu chứng được hướng dẫn, cách kiểm tra an toàn và khi nào chuyển kỹ thuật; sau đó cập nhật index và log.\nĐã hoàn tất **50 model Epson**: xác nhận 23 model đã lưu hợp lệ, bổ sung 27 model mới. Mỗi model mới có trang tra cứu riêng, nguồn User Guide Epson kèm URL, phạm vi model, mục đối chiếu và ngày truy cập.\n\nĐã cập nhật [wiki/index.md](/brains/Brain%20Default/wiki/index.md) và append log tại [wiki/log.md](/brains/Brain%20Default/wiki/log.md). Kiểm tra lại thấy đủ 50 trang model, đủ 50 liên kết trong index và không có wikilink nguồn bị hỏng. Không đổi lịch thường kỳ.",
-      "created_at": 1795511365.7002301,
-      "updated_at": 1795770834.3778284,
-      "lane": "",
-      "team_id": "",
-      "team_seq": 0,
-      "team_prio": null,
-      "team_rev": 0,
-      "assignee_key": "",
-      "coordinator_key": "",
-      "source_ref": "",
-      "acceptance_ready": 0,
-      "acceptance_revision": 0,
-      "acceptance_contract_version": 0,
-      "metadata": {
-        "acceptance_fixed": [
-          "Đủ 50 model Epson cho đợt này, tính cả phần việc cũ đã lưu hợp lệ.",
-          "Wiki có nguồn chính hãng và bước xử lý, index và log đã cập nhật."
-        ],
-        "acceptance": [
-          "Đủ 50 model Epson cho đợt này, tính cả phần việc cũ đã lưu hợp lệ.",
-          "Wiki có nguồn chính hãng và bước xử lý, index và log đã cập nhật."
-        ],
-        "specifier": "ai",
-        "route": "auto",
-        "capability": "research",
-        "execution_mode": "auto",
-        "tool_calls": [
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution"
-        ],
-        "provider": "openai-oauth",
-        "acceptance_check": "ai",
-        "run_seconds": 255
-      },
-      "artifacts": [],
-      "deps": [],
-      "log": [
-        {
-          "ts": "2026-11-24 09:09",
-          "msg": "created by chat"
-        },
-        {
-          "ts": "2026-11-24 09:09",
-          "msg": "claimed by worker:7:1327fd61"
-        },
-        {
-          "ts": "2026-11-24 09:09",
-          "msg": "capability=research"
-        },
-        {
-          "ts": "2026-11-24 09:09",
-          "msg": "claimed by worker:7:deb0f9d7"
-        },
-        {
-          "ts": "2026-11-24 09:13",
-          "msg": "done"
-        },
-        {
-          "ts": "2026-11-27 09:13",
-          "msg": "done -> archived: đã kết thúc quá 3 ngày"
-        }
-      ]
-    },
-    {
-      "id": "t_fd865824b3e4",
-      "brain_root": "/brains/Brain Default",
-      "title": "Học lỗi cơ bản của máy tính bàn, laptop và camera",
-      "intent": "Nghiên cứu và cập nhật Wiki Brain Default cho 3 nhóm: máy tính bàn, máy tính xách tay và camera. Đọc AGENTS.md, wiki/index.md và các trang hiện có về máy bàn mất hình, laptop và camera IP/analog. Mỗi nhóm bổ sung các lỗi thường gặp có nguồn hãng, dấu hiệu, câu hỏi khoanh vùng, bước an toàn đầu tiên, nhánh tiếp theo theo kết quả và dấu hiệu cần kỹ thuật kiểm tra trực tiếp. Với máy tính phân biệt mất nguồn, không qua POST, không lên hình, không vào hệ điều hành, nhiệt và ổ lưu trữ; với laptop thêm pin, sạc và màn hình; camera phân biệt nguồn, PoE, mạng, tín hiệu analog, lưu hình và lỗi ảnh. Kiểm tra đúng model trước khi nêu mã đèn, mã bíp hoặc quy trình riêng. Ghi nguồn đúng Wiki, cập nhật index và log khi cần, đọc lại và báo phần đã hoàn thành trong khung chat chủ.",
-      "route": "auto",
-      "capability": "research",
-      "execution_mode": "auto",
-      "priority": 2,
-      "status": "archived",
-      "needs_approval": false,
-      "block_kind": "",
-      "block_reason": "",
-      "created_by": "chat",
-      "chat_id": "web:cab401edd33448ddb7ebdfb6d29d11d3",
-      "idempotency_key": "",
-      "attempts": 1,
-      "max_attempts": 3,
-      "claimed_by": "",
-      "claim_expires_at": 0.0,
-      "not_before": 0.0,
-      "last_heartbeat_at": 1795512787.9962652,
-      "current_run_id": "",
-      "result": "Đã hoàn thành cập nhật Wiki cho cả ba nhóm:\n\n- **Máy bàn:** bổ sung nhánh mất nguồn, không qua POST, không lên hình, không vào Windows, quá nhiệt và lỗi lưu trữ; nhấn mạnh bảo vệ dữ liệu và không mở bộ nguồn.\n- **Laptop:** bổ sung khoanh vùng nguồn, pin/sạc, POST/khởi động, màn hình và nhiệt.\n- **Camera:** bổ sung kiểm tra nguồn/PoE, mạng và live view; phần analog mở rộng kiểm tra BNC, cáp đồng trục, tương thích tín hiệu và đổi chéo kênh. Thêm nhánh lưu trữ, playback và chất lượng ảnh.\n\nĐã thêm ba trang nguồn hãng, cập nhật [[index]] và ghi [[log]]. Đọc lại các trang đã sửa và kiểm tra wikilink mới: không có liên kết thiếu. Mã đèn, mã bíp và thao tác riêng vẫn yêu cầu đối chiếu đúng model.\n\nCác trang: [máy bàn](wiki/Lỗi máy tính để bàn có nguồn nhưng không lên hình.md), [laptop](wiki/Lỗi cơ bản laptop và cách nhận diện.md), [camera IP](wiki/Lỗi cơ bản camera IP và hệ thống giám sát.md), [camera analog](wiki/Xử lý camera analog chập chờn qua dây đồng trục.md).",
-      "created_at": 1795512523.939581,
-      "updated_at": 1795771990.9522643,
-      "lane": "",
-      "team_id": "",
-      "team_seq": 0,
-      "team_prio": null,
-      "team_rev": 0,
-      "assignee_key": "",
-      "coordinator_key": "",
-      "source_ref": "",
-      "acceptance_ready": 0,
-      "acceptance_revision": 0,
-      "acceptance_contract_version": 0,
-      "metadata": {
-        "acceptance_fixed": [
-          "Có nội dung thực hành và nguồn hãng cho cả ba nhóm.",
-          "Tích hợp với bài có sẵn, kiểm tra wikilink và báo rõ nội dung đã bổ sung."
-        ],
-        "acceptance": [
-          "Có nội dung thực hành và nguồn hãng cho cả ba nhóm.",
-          "Tích hợp với bài có sẵn, kiểm tra wikilink và báo rõ nội dung đã bổ sung."
-        ],
-        "specifier": "ai",
-        "route": "auto",
-        "capability": "research",
-        "execution_mode": "auto",
-        "tool_calls": [
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution"
-        ],
-        "provider": "openai-oauth",
-        "acceptance_check": "ai",
-        "run_seconds": 254
-      },
-      "artifacts": [],
-      "deps": [],
-      "log": [
-        {
-          "ts": "2026-11-24 09:28",
-          "msg": "created by chat"
-        },
-        {
-          "ts": "2026-11-24 09:28",
-          "msg": "claimed by worker:7:700c50d4"
-        },
-        {
-          "ts": "2026-11-24 09:28",
-          "msg": "capability=research"
-        },
-        {
-          "ts": "2026-11-24 09:28",
-          "msg": "claimed by worker:7:57552cae"
-        },
-        {
-          "ts": "2026-11-24 09:33",
-          "msg": "done"
-        },
-        {
-          "ts": "2026-11-27 09:33",
-          "msg": "done -> archived: đã kết thúc quá 3 ngày"
-        }
-      ]
-    },
-    {
-      "id": "t_6bb000d306a3",
-      "brain_root": "/brains/Brain Default",
-      "title": "Học cách cấu hình 50 model modem và router phổ thông",
-      "intent": "Nghiên cứu và lưu Wiki Brain Default cách cấu hình 50 model modem, modem router, ONT hoặc router Wi-Fi phổ thông ở Việt Nam. Đọc AGENTS.md và wiki/index.md. Xác nhận độ phổ biến hoặc hiện diện bằng danh mục hãng, nhà mạng hoặc nguồn thị trường hiện hành; đừng tự nhận xếp hạng bán chạy. Ghi đúng model, phiên bản phần cứng và phạm vi firmware/khu vực khi tài liệu nêu. Phân biệt ONT quang, DSL, router Wi-Fi và 4G/5G. Mỗi model cần trang hoặc mục tra cứu riêng kèm hướng dẫn chính hãng: sơ đồ kết nối đơn giản, cách vào giao diện hợp lệ, thiết lập WAN (DHCP, PPPoE hoặc APN khi model hỗ trợ), Wi-Fi và mật khẩu quản trị, kiểm tra Internet và cách khắc phục lỗi thông thường. Thông số VLAN, cấu hình quang và chế độ bridge chỉ ghi khi có nguồn đúng nhà mạng hoặc model; nếu cần quyền hay thông số từ nhà mạng thì ghi rõ. Không lưu mật khẩu thật hay thực hiện cấu hình trên thiết bị đang dùng. Ghi URL, mục và ngày truy cập, cập nhật Wiki index và log, kiểm tra liên kết, báo số thực tế. Xử lý theo lô nhỏ và dừng khi đủ 50 model đã xác minh.",
-      "route": "auto",
-      "capability": "research",
-      "execution_mode": "auto",
-      "priority": 2,
-      "status": "archived",
-      "needs_approval": false,
-      "block_kind": "",
-      "block_reason": "",
-      "created_by": "chat",
-      "chat_id": "web:cab401edd33448ddb7ebdfb6d29d11d3",
-      "idempotency_key": "",
-      "attempts": 1,
-      "max_attempts": 3,
-      "claimed_by": "",
-      "claim_expires_at": 0.0,
-      "not_before": 0.0,
-      "last_heartbeat_at": 1795513316.5943658,
-      "current_run_id": "",
-      "result": "Cả 50 URL hỗ trợ theo model đều phản hồi thành công trên trang TP-Link Việt Nam. Các trang hãng cũng cảnh báo phần cứng và tài liệu khác nhau theo khu vực; mình sẽ ghi rõ địa chỉ hỗ trợ riêng cho từng model, giới hạn phiên bản/region thay vì khẳng định một firmware chung, và thêm hướng dẫn hãng sát loại thiết bị.\nĐã sửa phần chưa đạt và giữ nguyên **50 model**. Mỗi trang tra cứu hiện có URL hỗ trợ TP-Link Việt Nam riêng theo model, loại thiết bị, phạm vi khu vực/phiên bản và hướng dẫn phù hợp cho Ethernet, DSL hoặc SIM. Mình đã kiểm tra cả 50 URL đều phản hồi HTTP 200.\n\nPhân loại: 37 router Wi-Fi Ethernet, 5 modem-router DSL, 7 router SIM 4G và 1 router SIM 5G. Không có ONT quang trong danh sách; không khẳng định model nào bán chạy, không ghi cấu hình nhà mạng khi thiếu căn cứ và không lưu mật khẩu thật.\n\nĐã cập nhật [wiki/index.md](wiki/index.md), [trang nguồn TP-Link](wiki/Ngu%E1%BB%93n%20c%E1%BA%A5u%20h%C3%ACnh%20router%20TP-Link%20-%20h%C6%B0%E1%BB%9Bng%20d%E1%BA%ABn%20ch%C3%ADnh%20h%C3%A3ng.md) và [wiki/log.md](wiki/log.md). Kiểm tra lại thấy đủ 50 trang được liệt kê, **0 wikilink hỏng** trong phần đã rà.",
-      "created_at": 1795512524.067642,
-      "updated_at": 1795772673.0397327,
-      "lane": "",
-      "team_id": "",
-      "team_seq": 0,
-      "team_prio": null,
-      "team_rev": 0,
-      "assignee_key": "",
-      "coordinator_key": "",
-      "source_ref": "",
-      "acceptance_ready": 0,
-      "acceptance_revision": 0,
-      "acceptance_contract_version": 0,
-      "metadata": {
-        "acceptance_fixed": [
-          "Có 50 model khác nhau, mỗi model có mục tra cứu và nguồn chính hãng phù hợp.",
-          "Các bước phân biệt đúng loại thiết bị và trường hợp nhà mạng quản lý.",
-          "Đã ghi Wiki, cập nhật index và log, kiểm tra link, báo kết quả."
-        ],
-        "acceptance": [
-          "Có 50 model khác nhau, mỗi model có mục tra cứu và nguồn chính hãng phù hợp.",
-          "Các bước phân biệt đúng loại thiết bị và trường hợp nhà mạng quản lý.",
-          "Đã ghi Wiki, cập nhật index và log, kiểm tra link, báo kết quả."
-        ],
-        "specifier": "ai",
-        "route": "auto",
-        "capability": "research",
-        "execution_mode": "auto",
-        "tool_calls": [
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution"
-        ],
-        "provider": "openai-oauth",
-        "run_seconds": 339,
-        "qa": [
-          {
-            "kind": "acceptance_fix",
-            "q": "50 trang có tồn tại nhưng chủ yếu dẫn nguồn TP-Link chung, chưa xác minh tài liệu chính hãng phù hợp cho từng model; kiểm tra cũng thấy 6 wikilink trong index bị thiếu.",
-            "a": "50 trang có tồn tại nhưng chủ yếu dẫn nguồn TP-Link chung, chưa xác minh tài liệu chính hãng phù hợp cho từng model; kiểm tra cũng thấy 6 wikilink trong index bị thiếu.",
-            "by": "checker",
-            "asked_at": 1795512977.125997,
-            "answered_at": 1795512977.1259973,
-            "progress": "Danh mục hãng TP-Link tại Việt Nam đang liệt kê nhiều model phổ thông, còn tài liệu Xiaomi/ASUS/NETGEAR xác nhận các bước cấu hình WAN khác nhau theo thiết bị. Tôi sẽ chọn một tập 50 model có trang hỗ trợ hãng tra được, đồng thời ghi rõ thông số phụ thuộc phiên bản/khu vực và không suy VLAN/bridge cho nhà mạng.\nĐã tạo **50 mục tra cứu theo model** trong Wiki Brain Default:\n\n- 37 router Wi-Fi Ethernet\n- 5 modem-router DSL\n- 7 router 4G và 1 router 5G\n\nMỗi model có trang riêng với sơ đồ kết nối, cách vào giao diện, hướng dẫn WAN hoặc APN phù hợp, thiết lập Wi-Fi, kiểm tra Internet và xử lý lỗi thường gặp. Các trang cũng nêu rõ khi cần thông tin từ nhà mạng; không đưa cấu hình VLAN, bridge hay quang nếu nguồn không xác nhận.\n\nĐã tạo trang nguồn hãng, cập nhật [wiki/index.md](/brains/Brain%20Default/wiki/index.md) và ghi nhật ký tại [wiki/log.md](/brains/Brain%20Default/wiki/log.md). Kiểm tra thấy đủ 50 trang được liệt kê và không có wikilink nội bộ nào bị thiếu. Không khẳng định model nào bán chạy."
-          }
-        ],
-        "acceptance_fixes": 1,
-        "acceptance_check": "accepted"
-      },
-      "artifacts": [],
-      "deps": [
-        "t_fd865824b3e4"
-      ],
-      "log": [
-        {
-          "ts": "2026-11-24 09:28",
-          "msg": "created by chat"
-        },
-        {
-          "ts": "2026-11-24 09:29",
-          "msg": "todo -> ready: operator run"
-        },
-        {
-          "ts": "2026-11-24 09:29",
-          "msg": "unfinished dependency"
-        },
-        {
-          "ts": "2026-11-24 09:33",
-          "msg": "all dependencies completed"
-        },
-        {
-          "ts": "2026-11-24 09:33",
-          "msg": "claimed by worker:7:d7cf27bc"
-        },
-        {
-          "ts": "2026-11-24 09:33",
-          "msg": "capability=research"
-        },
-        {
-          "ts": "2026-11-24 09:33",
-          "msg": "claimed by worker:7:28e62541"
-        },
-        {
-          "ts": "2026-11-24 09:36",
-          "msg": "50 trang có tồn tại nhưng chủ yếu dẫn nguồn TP-Link chung, chưa xác minh tài liệu chính hãng phù hợp cho từng model; kiểm tra cũng thấy 6 wikilink trong index bị thiếu."
-        },
-        {
-          "ts": "2026-11-24 09:36",
-          "msg": "claimed by worker:7:af1009cc"
-        },
-        {
-          "ts": "2026-11-24 09:41",
-          "msg": "Đủ 50 trang và index, nhưng các hướng dẫn chưa xác minh model cụ thể từ tài liệu chính hãng: nhiều mục dùng địa chỉ quản trị chung chung, nguồn chỉ dẫn trang tải xuống mà không ghi mục tài liệu đối chiếu, và trang router SIM còn nhầm hướng dẫn Deco; vì vậy chưa đạt yêu cầu tra cứu cấu hình có nguồn phù hợp cho từng model."
-        },
-        {
-          "ts": "2026-11-24 09:44",
-          "msg": "Đủ 50 trang và index, nhưng các hướng dẫn chưa xác minh model cụ thể từ tài liệu chính hãng: nhiều mục dùng địa chỉ quản trị chung chung, nguồn chỉ dẫn trang tải xuống mà không ghi mục tài liệu đối chiếu, và trang router SIM còn nhầm hướng dẫn Deco; vì vậy chưa đạt yêu cầu tra cứu cấu hình có nguồn phù hợp cho từng model."
-        },
-        {
-          "ts": "2026-11-27 09:44",
-          "msg": "done -> archived: đã kết thúc quá 3 ngày"
-        }
-      ]
-    },
-    {
-      "id": "t_cedbf2061eb3",
-      "brain_root": "/brains/Brain Default",
-      "title": "Bổ sung hướng dẫn cấu hình chi tiết cho 50 model TP-Link đã có trong Wiki",
-      "intent": "Bổ sung trực tiếp đúng 50 trang modem/router TP-Link hiện có trong Wiki Brain Default, bắt đầu từ mục Router, modem DSL và router 4G/5G - TP-Link ở wiki/index.md. Đọc AGENTS.md và nguồn tổng hợp hiện có. Với từng model, mở tài liệu User Guide hoặc Quick Installation Guide chính hãng cho model và revision cụ thể từ trang hỗ trợ. Ghi đường dẫn trực tiếp đến tài liệu, tên mục hoặc số trang, khu vực và revision áp dụng. Đừng dùng HTTP 200 hay trang Download làm bằng chứng cho thao tác. Ghi sơ đồ cắm dây hoặc SIM, thiết lập lần đầu, đường dẫn menu đã xác minh, các lựa chọn WAN/DSL/APN phù hợp, Wi-Fi, lưu cấu hình, kiểm tra kết nối và bước tiếp theo nếu lỗi. Không suy rộng giữa revision. Với trường hợp thiếu nguồn chi tiết, nêu cụ thể mục nào thiếu và tách khỏi số model đã xác minh. Các thông số do ISP cung cấp thì ghi điều kiện cần xác nhận; không thay đổi thiết bị thực tế, không thử thông tin đăng nhập. Cập nhật trang nguồn và nhật ký Wiki, kiểm tra liên kết, báo số model đã xác minh và danh sách mục còn thiếu. Lưu theo từng nhóm nhỏ và tiếp tục đến đủ 50 hoặc có trở ngại nguồn cụ thể.",
-      "route": "auto",
-      "capability": "research",
-      "execution_mode": "auto",
-      "priority": 2,
-      "status": "archived",
-      "needs_approval": false,
-      "block_kind": "",
-      "block_reason": "",
-      "created_by": "chat",
-      "chat_id": "web:cab401edd33448ddb7ebdfb6d29d11d3",
-      "idempotency_key": "",
-      "attempts": 1,
-      "max_attempts": 3,
-      "claimed_by": "",
-      "claim_expires_at": 0.0,
-      "not_before": 0.0,
-      "last_heartbeat_at": 1795515664.9762814,
-      "current_run_id": "",
-      "result": "Đã ghi nhận 6 trang có guide được mở ở mức cụ thể, đồng thời xác nhận đủ 50 trang đích và giữ cả 50 ở trạng thái draft. Tôi tiếp tục tra thêm theo nhóm model; hiện chưa có căn cứ để tính trang nào đã xác minh cho thiết bị cụ thể, vì vùng và Hardware Version của máy chưa được biết.\nTôi đã xử lý thêm các tài liệu lớn bằng cách tải PDF chính hãng rồi trích văn bản cục bộ; giới hạn đọc trực tiếp trên trình duyệt không còn chặn được VR400. Hiện các trang mới ghi riêng guide EU/US và revision, cùng mục/trang cụ thể; trạng thái vẫn draft nếu chưa xác nhận được nhãn hoặc vùng của thiết bị.\nĐã mở và đọc thêm các guide cho C86, AX80, AX6000, C1200, C9, C5, TD-W9960, TD-W9970, MR200 và MR400. Với router SIM, tôi ghi riêng hướng dẫn từng revision và đánh dấu APN/thông số SIM là dữ liệu cần nhà mạng xác nhận; hiện tổng cộng 27/50 model có guide trực tiếp được mở, nhưng chưa thể xác nhận model nào khớp một máy thực tế nếu thiếu tem phiên bản/vùng.\nTổng đã lên 40 model có ít nhất một tài liệu hướng dẫn chính hãng được mở, gồm 5 guide mới cho AX90, GX90, AXE75, BE550 và BE800. Tôi đang ghi các bản theo revision riêng; 10 model còn lại là AX12, AX56, BE230, AX11000, C58HP, TL-WR846N, MR100, MR105, MR600 và MR6400, chưa có guide trực tiếp được mở trong các lượt tra cứu này.\nTìm được User Guide chính hãng AX12 EU V1 REV1.0.0 và đã mở nội dung PDF. Với AX56, TP-Link có mở một tài liệu “Product and Installation Guide” cho AX56 1.0, nhưng chưa tìm được bản được gọi rõ là User Guide hoặc Quick Installation Guide; tôi sẽ ghi đúng tên loại tài liệu và không tính nó vào số guide đạt tiêu chí nghiêm ngặt.\nĐã rà đủ **50 trang model** và cập nhật kết quả xác minh cho từng trang. Có **49/50** model đã mở được User Guide hoặc Quick Installation Guide chính hãng; riêng AX56 mới có “Product and Installation Guide”, chưa có đúng loại tài liệu yêu cầu. **0/50** guide được xác nhận khớp thiết bị thực tế vì thiếu Hardware Version và vùng trên tem. Một số guide mới chỉ được đọc một phần; mức thiếu được ghi riêng trên từng trang.\n\nĐã cập nhật trang nguồn [[Nguồn cấu hình router TP-Link - hướng dẫn chính hãng]], `wiki/index.md`, `wiki/log.md` và handoff. Kiểm tra thấy đủ 50 liên kết model có trang đích, không có wikilink hỏng trong các trang đã rà. Không thao tác thiết bị hoặc thử thông tin đăng nhập.\n\nCòn thiếu User Guide/QIG AX56 đúng revision và vùng; tài liệu MR6400 mở được có revision trên bìa khác revision trong tên tệp nên chưa dùng để xác minh thao tác. Handoff vẫn ở trạng thái active cho các phần này.",
-      "created_at": 1795513805.5413036,
-      "updated_at": 1795774916.7964683,
-      "lane": "",
-      "team_id": "",
-      "team_seq": 0,
-      "team_prio": null,
-      "team_rev": 0,
-      "assignee_key": "",
-      "coordinator_key": "",
-      "source_ref": "",
-      "acceptance_ready": 0,
-      "acceptance_revision": 0,
-      "acceptance_contract_version": 0,
-      "metadata": {
-        "acceptance_fixed": [
-          "Đúng 50 trang đã có, có kết quả và mức xác minh theo từng model.",
-          "Các bước cụ thể được chứng minh bằng tài liệu hãng đúng model và revision, có link sâu và mục hoặc trang.",
-          "Wiki, nguồn và nhật ký đã cập nhật, báo rõ mục chưa xác minh."
-        ],
-        "acceptance": [
-          "Đúng 50 trang đã có, có kết quả và mức xác minh theo từng model.",
-          "Các bước cụ thể được chứng minh bằng tài liệu hãng đúng model và revision, có link sâu và mục hoặc trang.",
-          "Wiki, nguồn và nhật ký đã cập nhật, báo rõ mục chưa xác minh."
-        ],
-        "specifier": "ai",
-        "route": "auto",
-        "capability": "research",
-        "execution_mode": "auto",
-        "tool_calls": [
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution"
-        ],
-        "provider": "openai-oauth",
-        "run_seconds": 1730,
-        "qa": [
-          {
-            "kind": "acceptance_fix",
-            "q": "Chưa xác minh thao tác cho model nào bằng User Guide hoặc Quick Installation Guide đúng model, khu vực và revision; nguồn hãng được báo có thể tra cứu nhưng phần lớn chưa được kiểm tra đầy đủ.",
-            "a": "Chưa xác minh thao tác cho model nào bằng User Guide hoặc Quick Installation Guide đúng model, khu vực và revision; nguồn hãng được báo có thể tra cứu nhưng phần lớn chưa được kiểm tra đầy đủ.",
-            "by": "checker",
-            "asked_at": 1795513935.0203888,
-            "answered_at": 1795513935.020389,
-            "progress": "Tôi thấy đủ 50 trang model đã tồn tại, nhưng nội dung hiện tại phần lớn chỉ dẫn tới trang Download và dùng đường dẫn menu chung chung. Đây chưa đáp ứng tiêu chuẩn tài liệu hướng dẫn theo revision; tôi đang kiểm tra xem có thể lấy trực tiếp guide chính hãng qua công cụ tra cứu hay không, rồi sẽ ghi mức xác minh trung thực thay vì coi trang Download là bằng chứng.\nCác tài liệu hãng tìm được cho một số model đang là bản EU/US với revision cụ thể, còn các trang TP-Link VN yêu cầu biết phiên bản phần cứng trên nhãn. Vì chưa có nhãn thiết bị hay guide đúng vùng/revision cho phần lớn danh sách, không thể chứng minh các bước cài đặt theo yêu cầu. Tôi sẽ cập nhật cả 50 trang thành trạng thái xác minh minh bạch, giữ các quy trình chung hiện có khỏi bị hiểu nhầm là đã kiểm chứng, và ghi chính xác nguồn đã tìm được cùng các phần còn thiếu.\nĐã rà soát đủ **50 trang model**, nhưng **0/50 được xác minh đầy đủ** theo yêu cầu guide chính hãng đúng khu vực và Hardware Version.\n\nTôi chuyển cả 50 trang sang `status: draft` và ghi rõ mức xác minh cùng nội dung còn thiếu, để các quy trình chung cũ không bị hiểu nhầm là thao tác đã kiểm chứng. Ghi nhận được tài liệu cho AX10/AX1500, VR400 và Deco X50-4G, nhưng các bản tìm thấy thuộc EU/US và chưa khớp với revision, vùng của thiết bị cụ thể. **46 model** chưa lấy được guide sâu trong lượt này.\n\nĐã cập nhật [[Nguồn cấu hình router TP-Link - hướng dẫn chính hãng]], [[wiki/log|nhật ký Wiki]] và đặt handoff về trạng thái clear. Kiểm tra lại thấy đủ 50 t"
-          }
-        ],
-        "acceptance_fixes": 1,
-        "acceptance_check": "accepted"
+        "run_seconds": 405
       },
       "artifacts": [
         {
@@ -1357,48 +91,36 @@
       "deps": [],
       "log": [
         {
-          "ts": "2026-11-24 09:50",
+          "ts": "2026-12-06 07:46",
           "msg": "created by chat"
         },
         {
-          "ts": "2026-11-24 09:50",
-          "msg": "claimed by worker:7:5851eeeb"
+          "ts": "2026-12-06 07:47",
+          "msg": "claimed by worker:7:3218e7d5"
         },
         {
-          "ts": "2026-11-24 09:50",
+          "ts": "2026-12-06 07:48",
           "msg": "capability=research"
         },
         {
-          "ts": "2026-11-24 09:50",
-          "msg": "claimed by worker:7:786024b5"
+          "ts": "2026-12-06 07:48",
+          "msg": "claimed by worker:7:62c6e9d1"
         },
         {
-          "ts": "2026-11-24 09:52",
-          "msg": "Chưa xác minh thao tác cho model nào bằng User Guide hoặc Quick Installation Guide đúng model, khu vực và revision; nguồn hãng được báo có thể tra cứu nhưng phần lớn chưa được kiểm tra đầy đủ."
+          "ts": "2026-12-06 07:54",
+          "msg": "done"
         },
         {
-          "ts": "2026-11-24 09:52",
-          "msg": "claimed by worker:7:8de69bb4"
-        },
-        {
-          "ts": "2026-11-24 10:21",
-          "msg": "Chưa đạt đủ 50 model có User Guide/QIG đúng model và revision: AX56 chỉ có Product and Installation Guide, còn MR6400 có revision lệch giữa tên PDF và bìa nên không xác minh được; nhiều trang cũng chỉ đọc guide một phần."
-        },
-        {
-          "ts": "2026-11-24 10:21",
-          "msg": "Chưa đạt đủ 50 model có User Guide/QIG đúng model và revision: AX56 chỉ có Product and Installation Guide, còn MR6400 có revision lệch giữa tên PDF và bìa nên không xác minh được; nhiều trang cũng chỉ đọc guide một phần."
-        },
-        {
-          "ts": "2026-11-27 10:21",
+          "ts": "2026-12-09 07:54",
           "msg": "done -> archived: đã kết thúc quá 3 ngày"
         }
       ]
     },
     {
-      "id": "t_95fd0c7224ec",
-      "brain_root": "/brains/Brain Default",
-      "title": "Đào sâu các model máy in Canon đã học ngày 24/11",
-      "intent": "Đào sâu ngay lô Canon ngày 24/11/2026 (~100 model), theo yêu cầu của chủ. Đọc AGENTS.md, wiki/index.md, wiki/log.md và danh mục model để lập danh sách đích theo đúng trang đã lưu, loại trùng và xét các đợt đã đào sâu để tránh lặp. Cập nhật các bài hiện có. Làm theo nhóm nhỏ và lưu tiến độ mỗi nhóm. Ưu tiên máy Victory thường gặp. Tra cứu tài liệu chính hãng theo đúng model, hậu tố và khu vực. Bổ sung thông tin mới có căn cứ: mã/đèn báo chính xác, dấu hiệu nhận biết, nguyên nhân phân biệt theo kết quả kiểm tra, bước đầu an toàn, bước tiếp nếu vẫn lỗi và lúc cần kỹ thuật trực tiếp. Phân biệt thông báo người dùng với mã dịch vụ; với Xprinter không suy bảng nhịp đèn từ model khác. Khi dùng chung hướng dẫn, xác nhận model nằm trong phạm vi tài liệu và chỉ ra khác biệt đã xác minh. Ghi URL, mục/trang, ngày truy cập vào trang nguồn Wiki và gắn link nguồn trong từng nội dung, cập nhật chỉ mục khi cần và append log. Mã thiếu nguồn chi tiết thì liệt kê rõ, không tính là đã đào sâu. Đọc lại các trang đã cập nhật, báo số thực tế và phần còn thiếu. Đây là đợt bổ sung một lần, không sửa lịch học định kỳ.",
+      "id": "t_48ba724b6254",
+      "brain_root": "/brains/Chăm sóc khách hàng!",
+      "title": "Bổ sung 30 mã kỹ thuật khác, tránh trùng lượt hôm nay",
+      "intent": "Thực hiện một lượt nghiên cứu mới để bổ sung 30 mã lỗi/mục kỹ thuật KHÁC các mục đã được kiểm chứng trong ngày. Trước tiên rà Wiki và báo cáo lượt học hôm nay, đặc biệt các nội dung đã nêu: Epson L3250/L3251, Dell/Windows, Hikvision/Reolink, TP-Link Archer AX55, Synology DSM và APC UPS; không chọn lại cùng mã hoặc mục đã đủ độ phủ. Chọn các mã/model mới còn thiếu hoặc mỏng trong máy in, máy tính, camera, thiết bị mạng và thiết bị công nghệ khác. Với mỗi mục, xác minh bằng tài liệu chính hãng đúng model/phiên bản; ghi thiết bị/model, mã hoặc triệu chứng/thao tác, ý nghĩa/nguyên nhân có căn cứ, bước xử lý an toàn, mức xác minh và nguồn. Không bịa; nếu chưa đủ 30 mục có nguồn đáng tin thì ghi rõ số lượng đạt được và lý do, không lấp bằng suy đoán. Cập nhật hoặc hợp nhất vào trang Wiki phù hợp, citation [[Nguồn]] trong thân bài, cập nhật wiki/index.md và append wiki/log.md theo schema. Tránh trang trùng và không sửa sources. Báo kết quả ngắn trong đúng khung chat này, liệt kê nhóm/model đã bổ sung và nêu các mục chưa xác minh.",
       "route": "auto",
       "capability": "research",
       "execution_mode": "auto",
@@ -1408,18 +130,18 @@
       "block_kind": "",
       "block_reason": "",
       "created_by": "chat",
-      "chat_id": "web:cab401edd33448ddb7ebdfb6d29d11d3",
+      "chat_id": "web:a9f81312d5df4ff1b00fb9deebbced3e",
       "idempotency_key": "",
       "attempts": 1,
       "max_attempts": 3,
       "claimed_by": "",
       "claim_expires_at": 0.0,
       "not_before": 0.0,
-      "last_heartbeat_at": 1795570593.8753448,
+      "last_heartbeat_at": 1796612689.9848597,
       "current_run_id": "",
-      "result": "Danh mục xác nhận 96 model mới của lô và 4 LBP có từ trước. Nguồn Canon TS3300 nêu đích danh 15 biến thể; tôi đã mở trang mã 1000, 1300, 1688, 5100, 5200, 5B00, 6000 và B202 để lấy đúng nguyên nhân và bước xử lý, nên sẽ hoàn tất nhóm 15 này trước và không cộng các trang chỉ có mô tả chung.\nĐã đào sâu **15/96 model của lô Canon ngày 24/11**: 15 biến thể TS3300 được Canon nêu đích danh trong danh sách lỗi. Đã đối chiếu trực tiếp 8 mã support code với trang hướng dẫn riêng của Canon và thêm dấu hiệu, bước xử lý an toàn, bước tiếp theo nếu lỗi còn, cùng điểm chuyển kỹ thuật. Nội dung cũng phân biệt support code trên màn hình máy tính với nhịp đèn.\n\nĐã cập nhật 15 trang model, trang nguồn Canon TS3300, danh mục model, `wiki/index.md` và nhật ký `wiki/log.md`. Đã đọc lại các mục và kiểm tra số lượng: lô có 92 PIXMA cùng 4 LBP được thêm trong đợt, tổng **96 model bổ sung**; cộng 4 LBP đã có trước đó là 100 model khác nhau.\n\n**Còn thiếu:** 81/96 model bổ sung chưa được đào sâu trong lượt này. Các trang hiện có và liên kết tới nguồn đã giữ nguyên; 81 model đó chưa được tính là hoàn tất. [[Danh mục model máy in đã tra cứu]] [[Nguồn Canon TS3300 - hướng dẫn và mã lỗi]]",
-      "created_at": 1795570329.5737855,
-      "updated_at": 1795831769.507916,
+      "result": "Đợt học hôm nay đã được ghi ngày **2026-12-06**: 30 mục bao phủ Epson L3250/L3251, Dell/Windows, Hikvision/Reolink, Archer AX55, Synology và APC. Mình sẽ loại toàn bộ các mã và triệu chứng đó, rồi bổ sung các mục khác từ HP Smart Tank, Lenovo ThinkPad, Reolink và UniFi, giữ rõ phạm vi từng tài liệu.\nĐã bổ sung **30 mục mới**, tất cả có trích dẫn Wiki tới nguồn chính hãng và đã được rà để không lặp các mục trong lượt học ngày 2026-12-06:\n\n- HP Smart Tank 6000/7000/7300: 8 mã E1/E2 đến E9.\n- Lenovo ThinkPad X13 Detachable Gen 1: 8 mã đèn.\n- Reolink: 7 triệu chứng về thẻ SD, playback, hình ảnh đêm, kết nối và reset.\n- UniFi: 7 trạng thái đèn thiết bị.\n\nĐã tạo [trang nghiên cứu](wiki/Nghiên cứu thiết bị công nghệ - 30 mục - 2026-12-07.md) và 4 trang nguồn hãng, cập nhật [wiki/index.md](wiki/index.md) và ghi nối tiếp vào [wiki/log.md](wiki/log.md).\n\nKiểm tra hoàn tất: đủ 30 mục được đánh số, mỗi mục có citation Wiki, các liên kết nội bộ mới đều trỏ tới trang tồn tại. **Chưa xác minh trực tiếp trên thiết bị thực tế**; những bước cần mở máy Lenovo hoặc có thể xóa dữ liệu/cấu hình được đánh dấu để làm theo hướng dẫn đúng model hoặc chuyển kỹ thuật viên.",
+      "created_at": 1796612379.1784883,
+      "updated_at": 1796871893.4779842,
       "lane": "",
       "team_id": "",
       "team_seq": 0,
@@ -1433,14 +155,16 @@
       "acceptance_contract_version": 0,
       "metadata": {
         "acceptance_fixed": [
-          "Có danh sách model thuộc đúng lô 24/11 và số đã đào sâu thực tế, tránh đếm các mục cũ nếu chưa có nội dung mới.",
-          "Các trang được bổ sung có bằng chứng chính hãng và hướng xử lý tiếp theo, ghi các phần chưa xác minh.",
-          "Đã lưu Wiki và cập nhật nhật ký, đọc lại các mục và liên kết nguồn."
+          "Đã rà danh mục Wiki và nội dung 30 mục đã học trong ngày, loại trừ mục trùng.",
+          "Đã bổ sung 30 mã/mục kỹ thuật khác bằng tài liệu chính hãng đúng model/phiên bản; nếu không đủ nguồn thì báo đúng số đã xác minh, không suy đoán.",
+          "Đã cập nhật/hợp nhất Wiki có citation trong thân bài, cập nhật wiki/index.md và append wiki/log.md.",
+          "Đã gửi kết quả vào đúng khung chat này."
         ],
         "acceptance": [
-          "Có danh sách model thuộc đúng lô 24/11 và số đã đào sâu thực tế, tránh đếm các mục cũ nếu chưa có nội dung mới.",
-          "Các trang được bổ sung có bằng chứng chính hãng và hướng xử lý tiếp theo, ghi các phần chưa xác minh.",
-          "Đã lưu Wiki và cập nhật nhật ký, đọc lại các mục và liên kết nguồn."
+          "Đã rà danh mục Wiki và nội dung 30 mục đã học trong ngày, loại trừ mục trùng.",
+          "Đã bổ sung 30 mã/mục kỹ thuật khác bằng tài liệu chính hãng đúng model/phiên bản; nếu không đủ nguồn thì báo đúng số đã xác minh, không suy đoán.",
+          "Đã cập nhật/hợp nhất Wiki có citation trong thân bài, cập nhật wiki/index.md và append wiki/log.md.",
+          "Đã gửi kết quả vào đúng khung chat này."
         ],
         "specifier": "ai",
         "route": "auto",
@@ -1454,82 +178,47 @@
           "command_execution",
           "command_execution",
           "command_execution",
-          "command_execution",
-          "command_execution",
           "command_execution"
         ],
         "provider": "openai-oauth",
         "model": "gpt-6-luna",
-        "run_seconds": 160,
-        "qa": [
-          {
-            "kind": "acceptance_fix",
-            "q": "Worker báo đã đào sâu 0 model và chưa hoàn tất các nhóm Canon còn lại, nên thiếu nội dung xử lý có căn cứ cho lô 24/11/2026.",
-            "a": "Worker báo đã đào sâu 0 model và chưa hoàn tất các nhóm Canon còn lại, nên thiếu nội dung xử lý có căn cứ cho lô 24/11/2026.",
-            "by": "checker",
-            "asked_at": 1795570433.6314316,
-            "answered_at": 1795570433.6314325,
-            "progress": "Danh mục xác nhận có 96 model Canon trong lô bổ sung và 4 model LBP đã có trước đó, tổng cộng 100. Tôi đang kiểm tra lại cập nhật nguồn và wikilink; phần tra cứu thực tế hiện mới đủ căn cứ để cập nhật nhóm TS3300, nên sẽ ghi rõ số model được đào sâu thay vì tính cả danh sách như đã hoàn tất.\nĐã rà danh mục: lô 24/11 gồm **96 model Canon bổ sung**; cộng 4 model LBP đã có trước đó thành 100. Trong lượt này, em đã đối chiếu nguồn chính hãng cho nhóm TS3300 và cập nhật trang nguồn, chỉ mục Wiki và nhật ký.\n\n**Số model được đào sâu đầy đủ trong lượt này: 0.** Danh sách Canon TS3300 xác nhận phạm vi 15 model và các support code hiện trên màn hình máy tính, nhưng các trang tra cứu riêng vẫn chưa có mã cụ thể kèm bước xử lý đã xác minh cho từng lỗi. Không tính 15 model đó là đã đào sâu. Những nhóm Canon còn lại trong lô cũng chưa được tra cứu sâu.\n\nĐã lưu tại [Nguồn Canon TS3300 - hướng dẫn và mã lỗi](wiki/Nguồn%20Canon%20TS3300%20-%20hướng%20dẫn%20và%20mã%20lỗi.md), cập nhật [wiki/index.md](wiki/index.md) và append [wiki/log.md](wiki/log.md). Đã đọc lại các thay đổi và xác nhận liên kết tới trang nguồn hiện có trong danh mục model và trang TS3340."
-          }
-        ],
-        "acceptance_fixes": 1,
-        "acceptance_check": "accepted"
+        "acceptance_check": "ai",
+        "run_seconds": 295
       },
-      "artifacts": [
-        {
-          "type": "file",
-          "path": "wiki/index.md"
-        },
-        {
-          "type": "file",
-          "path": "wiki/log.md"
-        }
-      ],
+      "artifacts": [],
       "deps": [],
       "log": [
         {
-          "ts": "2026-11-25 01:32",
+          "ts": "2026-12-07 02:59",
           "msg": "created by chat"
         },
         {
-          "ts": "2026-11-25 01:32",
-          "msg": "claimed by worker:8:fe323a8b"
+          "ts": "2026-12-07 02:59",
+          "msg": "claimed by worker:7:9909f133"
         },
         {
-          "ts": "2026-11-25 01:32",
+          "ts": "2026-12-07 02:59",
           "msg": "capability=research"
         },
         {
-          "ts": "2026-11-25 01:32",
-          "msg": "claimed by worker:8:46441ca3"
+          "ts": "2026-12-07 02:59",
+          "msg": "claimed by worker:7:c8e77246"
         },
         {
-          "ts": "2026-11-25 01:33",
-          "msg": "Worker báo đã đào sâu 0 model và chưa hoàn tất các nhóm Canon còn lại, nên thiếu nội dung xử lý có căn cứ cho lô 24/11/2026."
+          "ts": "2026-12-07 03:04",
+          "msg": "done"
         },
         {
-          "ts": "2026-11-25 01:33",
-          "msg": "claimed by worker:8:1faea618"
-        },
-        {
-          "ts": "2026-11-25 01:36",
-          "msg": "Chỉ có 15/96 model được đào sâu; 81 model còn lại được người yêu cầu giao rõ nhiệm vụ nhưng chưa được làm, nên điều kiện hoàn tất chưa đạt."
-        },
-        {
-          "ts": "2026-11-25 02:09",
-          "msg": "Chỉ có 15/96 model được đào sâu; 81 model còn lại được người yêu cầu giao rõ nhiệm vụ nhưng chưa được làm, nên điều kiện hoàn tất chưa đạt."
-        },
-        {
-          "ts": "2026-11-28 02:09",
+          "ts": "2026-12-10 03:04",
           "msg": "done -> archived: đã kết thúc quá 3 ngày"
         }
       ]
     },
     {
-      "id": "t_1b82f1774598",
-      "brain_root": "/brains/Brain Default",
-      "title": "Đào sâu các model máy in HP đã học ngày 24/11",
-      "intent": "Đào sâu ngay lô HP ngày 24/11/2026 (~100 model), theo yêu cầu của chủ. Đọc AGENTS.md, wiki/index.md, wiki/log.md và danh mục model để lập danh sách đích theo đúng trang đã lưu, loại trùng và xét các đợt đã đào sâu để tránh lặp. Cập nhật các bài hiện có. Làm theo nhóm nhỏ và lưu tiến độ mỗi nhóm. Ưu tiên máy Victory thường gặp. Tra cứu tài liệu chính hãng theo đúng model, hậu tố và khu vực. Bổ sung thông tin mới có căn cứ: mã/đèn báo chính xác, dấu hiệu nhận biết, nguyên nhân phân biệt theo kết quả kiểm tra, bước đầu an toàn, bước tiếp nếu vẫn lỗi và lúc cần kỹ thuật trực tiếp. Phân biệt thông báo người dùng với mã dịch vụ; với Xprinter không suy bảng nhịp đèn từ model khác. Khi dùng chung hướng dẫn, xác nhận model nằm trong phạm vi tài liệu và chỉ ra khác biệt đã xác minh. Ghi URL, mục/trang, ngày truy cập vào trang nguồn Wiki và gắn link nguồn trong từng nội dung, cập nhật chỉ mục khi cần và append log. Mã thiếu nguồn chi tiết thì liệt kê rõ, không tính là đã đào sâu. Đọc lại các trang đã cập nhật, báo số thực tế và phần còn thiếu. Đây là đợt bổ sung một lần, không sửa lịch học định kỳ.",
+      "id": "t_3ea70c911ce5",
+      "brain_root": "/brains/Chăm sóc khách hàng!",
+      "title": "Học tiếp 30 mã kỹ thuật mới",
+      "intent": "Sau khi việc t_48ba724b6254 hoàn tất, thực hiện một lượt nghiên cứu tiếp theo để bổ sung 30 mã lỗi/mục kỹ thuật mới, không trùng với Wiki hiện có, 30 mục đã học trong ngày, hoặc kết quả của việc phụ thuộc. Rà Wiki và kết quả lượt trước để loại trùng; chọn các mã/model còn thiếu hoặc mỏng trong máy in, máy tính, camera, thiết bị mạng và thiết bị công nghệ khác. Với mỗi mục, xác minh bằng tài liệu chính hãng đúng model/phiên bản; ghi thiết bị/model, mã hoặc triệu chứng/thao tác, ý nghĩa/nguyên nhân có căn cứ, bước xử lý an toàn, mức xác minh và nguồn. Không bịa; nếu không đủ 30 mục có nguồn đáng tin thì báo đúng số đã xác minh và lý do. Cập nhật/hợp nhất vào trang Wiki phù hợp, citation [[Nguồn]] trong thân bài, cập nhật wiki/index.md và append wiki/log.md theo schema; tránh tạo trang trùng và không sửa sources. Báo kết quả ngắn trong đúng khung chat này, nêu model/nhóm đã bổ sung và mục chưa xác minh.",
       "route": "auto",
       "capability": "research",
       "execution_mode": "auto",
@@ -1539,18 +228,18 @@
       "block_kind": "",
       "block_reason": "",
       "created_by": "chat",
-      "chat_id": "web:cab401edd33448ddb7ebdfb6d29d11d3",
+      "chat_id": "web:a9f81312d5df4ff1b00fb9deebbced3e",
       "idempotency_key": "",
       "attempts": 1,
       "max_attempts": 3,
       "claimed_by": "",
       "claim_expires_at": 0.0,
       "not_before": 0.0,
-      "last_heartbeat_at": 1795572782.6391573,
+      "last_heartbeat_at": 1796654798.6778111,
       "current_run_id": "",
-      "result": "Danh mục hiện có đúng 100 model HP duy nhất trong đoạn từ tiêu đề “Đợt học HP ngày 24/11/2026” đến ngay trước đợt Epson. Tôi sẽ giữ nguyên nội dung nghiên cứu đã làm, đồng thời tạo một trang lô riêng có danh sách đánh số và trạng thái đào sâu để ranh giới không còn phụ thuộc vào cách đọc đoạn danh mục.\nĐã khắc phục phần thiếu về ranh giới lô: tạo [danh sách riêng 100 model HP ngày 24/11](wiki/Lô HP ngày 24-11-2026 - danh sách model.md), đánh số từ 1 đến 100 và xác định rõ đoạn danh mục dùng để lập danh sách. M404dn không nằm trong lô.\n\nGiữ nguyên **9 model có nội dung đào sâu mới** về trạng thái đèn HP; 91 model còn lại được ghi rõ là chưa tính đào sâu mới trong lượt cập nhật. Cập nhật [[index]], [[Danh mục model máy in đã tra cứu]] và [[log]].\n\nĐọc lại trang mới và kiểm tra thấy 100 mục đều duy nhất, các wikilink trong trang hợp lệ, cả 9 trang model và trang nguồn trạng thái đèn đều tồn tại.",
-      "created_at": 1795570329.7326684,
-      "updated_at": 1795832290.9542654,
+      "result": "Đã bổ sung **30 mã mới, không trùng**, cho nhóm máy in Lexmark MX521 và các model cùng nền tảng: 21 mã bộ sấy, 6 mã cảm biến mật độ mực và 3 mã CTLS của imaging unit. Mỗi mục có ý nghĩa, hướng xử lý an toàn, mức xác minh và citation từ tài liệu hãng.\n\nĐã tạo [[Nghiên cứu Lexmark MX521 - 30 mã chẩn đoán phần cứng - 2026-12-07]] và [[Nguồn Lexmark MX521 - Service Manual mã lỗi 121 128 133]], đồng thời cập nhật `wiki/index.md` và ghi nhật ký `wiki/log.md`. Tự kiểm tra đủ 30 mã riêng biệt và các wikilink đều hợp lệ.\n\n**Chưa xác minh tại máy thực tế** liệu mã có xuất hiện trên màn hình của từng thiết bị hay không. Đây là mã chẩn đoán trong service manual dành cho kỹ thuật viên, nên Wiki hướng dẫn người dùng ghi mã và chuyển kỹ thuật viên, không tự mở máy.",
+      "created_at": 1796654414.6649678,
+      "updated_at": 1796914002.0823593,
       "lane": "",
       "team_id": "",
       "team_seq": 0,
@@ -1564,193 +253,22 @@
       "acceptance_contract_version": 0,
       "metadata": {
         "acceptance_fixed": [
-          "Có danh sách model thuộc đúng lô 24/11 và số đã đào sâu thực tế, tránh đếm các mục cũ nếu chưa có nội dung mới.",
-          "Các trang được bổ sung có bằng chứng chính hãng và hướng xử lý tiếp theo, ghi các phần chưa xác minh.",
-          "Đã lưu Wiki và cập nhật nhật ký, đọc lại các mục và liên kết nguồn."
+          "Đã rà Wiki và kết quả các lượt học trước, bảo đảm 30 mã/mục mới không trùng.",
+          "Đã xác minh các mục bằng nguồn chính hãng đúng model/phiên bản; báo đúng số lượng nếu không đủ căn cứ cho 30.",
+          "Đã cập nhật/hợp nhất Wiki có citation trong thân bài, cập nhật wiki/index.md và append wiki/log.md.",
+          "Đã gửi kết quả vào đúng khung chat này."
         ],
         "acceptance": [
-          "Có danh sách model thuộc đúng lô 24/11 và số đã đào sâu thực tế, tránh đếm các mục cũ nếu chưa có nội dung mới.",
-          "Các trang được bổ sung có bằng chứng chính hãng và hướng xử lý tiếp theo, ghi các phần chưa xác minh.",
-          "Đã lưu Wiki và cập nhật nhật ký, đọc lại các mục và liên kết nguồn."
+          "Đã rà Wiki và kết quả các lượt học trước, bảo đảm 30 mã/mục mới không trùng.",
+          "Đã xác minh các mục bằng nguồn chính hãng đúng model/phiên bản; báo đúng số lượng nếu không đủ căn cứ cho 30.",
+          "Đã cập nhật/hợp nhất Wiki có citation trong thân bài, cập nhật wiki/index.md và append wiki/log.md.",
+          "Đã gửi kết quả vào đúng khung chat này."
         ],
         "specifier": "ai",
         "route": "auto",
         "capability": "research",
         "execution_mode": "auto",
         "tool_calls": [
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution"
-        ],
-        "provider": "openai-oauth",
-        "model": "gpt-6-luna",
-        "run_seconds": 85,
-        "qa": [
-          {
-            "kind": "acceptance_fix",
-            "q": "Mục tiêu yêu cầu danh sách 100 model thuộc lô HP ngày 24/11, nhưng danh mục chỉ ghi tổng số và không chỉ rõ ranh giới lô; 9 trang được cập nhật và nguồn đã đọc lại, song điều kiện xác định đầy đủ danh sách lô chưa đạt.",
-            "a": "Mục tiêu yêu cầu danh sách 100 model thuộc lô HP ngày 24/11, nhưng danh mục chỉ ghi tổng số và không chỉ rõ ranh giới lô; 9 trang được cập nhật và nguồn đã đọc lại, song điều kiện xác định đầy đủ danh sách lô chưa đạt.",
-            "by": "checker",
-            "asked_at": 1795572697.7579374,
-            "answered_at": 1795572697.7579377,
-            "progress": "Danh mục và nhật ký cho thấy lô HP được ghi là 100 model khác nhau, nhưng chưa có một bảng riêng ghi “lô 24/11” ngoài danh mục này; nhiều trang con hiện chỉ có hướng dẫn theo nhóm và chưa đạt tiêu chí đào sâu riêng. Mình đang ưu tiên dòng LaserJet thường dùng tại Victory, loại M404dn đã có nội dung lỗi cũ khỏi số model mới và chỉ tính model khi có thêm chi tiết hãng xác minh.\nTìm được bài hỗ trợ HP chính hãng về trạng thái đèn cho nhóm M12/P1100, trong đó hãng tách rõ bảng điều khiển bản có Wi‑Fi và không Wi‑Fi, cùng dấu hiệu fatal error. Mình sẽ bổ sung phần này cho 9 model đúng phạm vi bài, ghi rõ đây là trạng thái đèn và thông báo người dùng, không phải mã service; các model khác chưa có bằng chứng tương đương sẽ chưa tính là đào sâu.\nĐã đối chiếu lô HP ngày 24/11: danh mục có **100 model riêng biệt**. Trong lượt này, mình bổ sung nội dung có căn cứ HP cho **9 model** thuộc nhóm M12/P1100; **91 model** còn lại chưa được đào sâu mới. M404dn và các mục đã có nội dung trước đó không bị tính lại.\n\nCập nhật 9 trang model, thêm [[Nguồn HP LaserJet Pro M12 P1100 - trạng thái đèn]], cập nhật [[index]] và ghi nhật ký tại [[log]]. Nội dung phân biệt trạng thái đèn với mã service, tách biến thể có và không có Wi‑Fi, và nêu bước kiểm tra cùng điểm chuyển kỹ thuật. Phần chưa xác minh: bài HP này không cung cấp mã service hay chẩn đoán linh kiện. [Bài hỗ trợ chính thức của HP](https://support.hp.com/us-en/document/ish_12627519-12627610-16)\n\nĐã đọc lại các trang cập nhật, kiểm tra danh m"
-          }
-        ],
-        "acceptance_fixes": 1,
-        "acceptance_check": "accepted"
-      },
-      "artifacts": [],
-      "deps": [
-        "t_95fd0c7224ec"
-      ],
-      "log": [
-        {
-          "ts": "2026-11-25 01:32",
-          "msg": "created by chat"
-        },
-        {
-          "ts": "2026-11-25 02:09",
-          "msg": "todo -> ready: operator run"
-        },
-        {
-          "ts": "2026-11-25 02:09",
-          "msg": "unfinished dependency"
-        },
-        {
-          "ts": "2026-11-25 02:09",
-          "msg": "all dependencies completed"
-        },
-        {
-          "ts": "2026-11-25 02:09",
-          "msg": "claimed by worker:8:41c72850"
-        },
-        {
-          "ts": "2026-11-25 02:09",
-          "msg": "capability=research"
-        },
-        {
-          "ts": "2026-11-25 02:09",
-          "msg": "claimed by worker:8:3869bc03"
-        },
-        {
-          "ts": "2026-11-25 02:11",
-          "msg": "Mục tiêu yêu cầu danh sách 100 model thuộc lô HP ngày 24/11, nhưng danh mục chỉ ghi tổng số và không chỉ rõ ranh giới lô; 9 trang được cập nhật và nguồn đã đọc lại, song điều kiện xác định đầy đủ danh sách lô chưa đạt."
-        },
-        {
-          "ts": "2026-11-25 02:11",
-          "msg": "claimed by worker:8:f1c2413a"
-        },
-        {
-          "ts": "2026-11-25 02:13",
-          "msg": "Chỉ 9/100 model được đào sâu mới; 91 model còn lại chưa được làm, nên chưa đáp ứng mục tiêu đào sâu cả lô, dù danh sách, các trang đã cập nhật, nguồn và nhật ký đã được ghi."
-        },
-        {
-          "ts": "2026-11-25 02:18",
-          "msg": "Chỉ 9/100 model được đào sâu mới; 91 model còn lại chưa được làm, nên chưa đáp ứng mục tiêu đào sâu cả lô, dù danh sách, các trang đã cập nhật, nguồn và nhật ký đã được ghi."
-        },
-        {
-          "ts": "2026-11-28 02:18",
-          "msg": "done -> archived: đã kết thúc quá 3 ngày"
-        }
-      ]
-    },
-    {
-      "id": "t_a77e88b8c8fc",
-      "brain_root": "/brains/Brain Default",
-      "title": "Đào sâu các model máy in Epson đã học ngày 24/11",
-      "intent": "Đào sâu ngay lô Epson ngày 24/11/2026 (~50 model), theo yêu cầu của chủ. Đọc AGENTS.md, wiki/index.md, wiki/log.md và danh mục model để lập danh sách đích theo đúng trang đã lưu, loại trùng và xét các đợt đã đào sâu để tránh lặp. Cập nhật các bài hiện có. Làm theo nhóm nhỏ và lưu tiến độ mỗi nhóm. Ưu tiên máy Victory thường gặp. Tra cứu tài liệu chính hãng theo đúng model, hậu tố và khu vực. Bổ sung thông tin mới có căn cứ: mã/đèn báo chính xác, dấu hiệu nhận biết, nguyên nhân phân biệt theo kết quả kiểm tra, bước đầu an toàn, bước tiếp nếu vẫn lỗi và lúc cần kỹ thuật trực tiếp. Phân biệt thông báo người dùng với mã dịch vụ; với Xprinter không suy bảng nhịp đèn từ model khác. Khi dùng chung hướng dẫn, xác nhận model nằm trong phạm vi tài liệu và chỉ ra khác biệt đã xác minh. Ghi URL, mục/trang, ngày truy cập vào trang nguồn Wiki và gắn link nguồn trong từng nội dung, cập nhật chỉ mục khi cần và append log. Mã thiếu nguồn chi tiết thì liệt kê rõ, không tính là đã đào sâu. Đọc lại các trang đã cập nhật, báo số thực tế và phần còn thiếu. Đây là đợt bổ sung một lần, không sửa lịch học định kỳ.",
-      "route": "auto",
-      "capability": "research",
-      "execution_mode": "auto",
-      "priority": 2,
-      "status": "archived",
-      "needs_approval": false,
-      "block_kind": "",
-      "block_reason": "",
-      "created_by": "chat",
-      "chat_id": "web:cab401edd33448ddb7ebdfb6d29d11d3",
-      "idempotency_key": "",
-      "attempts": 1,
-      "max_attempts": 3,
-      "claimed_by": "",
-      "claim_expires_at": 0.0,
-      "not_before": 0.0,
-      "last_heartbeat_at": 1795574703.9695537,
-      "current_run_id": "",
-      "result": "Danh mục và nhật ký cho thấy lô 24/11 gồm đúng **50 model khác nhau** (11 + 9 + 3 + 27), không phải một danh sách Epson riêng có tên khác. Tôi đang ưu tiên các model Victory có căn cứ trong danh mục như LQ-310, L3110, L3210 và L805; các lượt trước mới dựng khung theo User Guide, chưa tính là đào sâu ở lượt này.\nĐã đào sâu thêm **3 model: L550, L555 và L6570**. Tổng cộng lô Epson có **48/50 model** được tính là đào sâu mới; **L200 và L405** chưa tính vì chưa xác minh được chính xác tổ hợp đèn từ phần tài liệu hãng hiện truy xuất được. Không suy trạng thái đèn từ model khác.\n\nĐã cập nhật các bài model, trang nguồn, chỉ mục và nhật ký. L555 dùng chung guide L550 vì trang hỗ trợ Epson của L555 liên kết trực tiếp tới PDF đó. Đã đọc lại các trang cập nhật và kiểm tra 48 dòng tiến độ cùng liên kết Wiki.\n\nTiến độ và phần còn thiếu: [wiki/Lô Epson ngày 24-11-2026 - tiến độ đào sâu](wiki/Lô Epson ngày 24-11-2026 - tiến độ đào sâu.md). Nhật ký: [wiki/log.md](wiki/log.md). Không thay đổi lịch học định kỳ.",
-      "created_at": 1795570329.799069,
-      "updated_at": 1795833905.1458328,
-      "lane": "",
-      "team_id": "",
-      "team_seq": 0,
-      "team_prio": null,
-      "team_rev": 0,
-      "assignee_key": "",
-      "coordinator_key": "",
-      "source_ref": "",
-      "acceptance_ready": 0,
-      "acceptance_revision": 0,
-      "acceptance_contract_version": 0,
-      "metadata": {
-        "acceptance_fixed": [
-          "Có danh sách model thuộc đúng lô 24/11 và số đã đào sâu thực tế, tránh đếm các mục cũ nếu chưa có nội dung mới.",
-          "Các trang được bổ sung có bằng chứng chính hãng và hướng xử lý tiếp theo, ghi các phần chưa xác minh.",
-          "Đã lưu Wiki và cập nhật nhật ký, đọc lại các mục và liên kết nguồn."
-        ],
-        "acceptance": [
-          "Có danh sách model thuộc đúng lô 24/11 và số đã đào sâu thực tế, tránh đếm các mục cũ nếu chưa có nội dung mới.",
-          "Các trang được bổ sung có bằng chứng chính hãng và hướng xử lý tiếp theo, ghi các phần chưa xác minh.",
-          "Đã lưu Wiki và cập nhật nhật ký, đọc lại các mục và liên kết nguồn."
-        ],
-        "specifier": "ai",
-        "route": "auto",
-        "capability": "research",
-        "execution_mode": "auto",
-        "tool_calls": [
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
           "command_execution",
           "command_execution",
           "command_execution",
@@ -1767,378 +285,7 @@
         "provider": "openai-oauth",
         "model": "gpt-6-luna",
         "acceptance_check": "ai",
-        "run_seconds": 1603
-      },
-      "artifacts": [],
-      "deps": [
-        "t_1b82f1774598"
-      ],
-      "log": [
-        {
-          "ts": "2026-11-25 01:32",
-          "msg": "created by chat"
-        },
-        {
-          "ts": "2026-11-25 02:09",
-          "msg": "todo -> ready: operator run"
-        },
-        {
-          "ts": "2026-11-25 02:09",
-          "msg": "unfinished dependency"
-        },
-        {
-          "ts": "2026-11-25 02:18",
-          "msg": "all dependencies completed"
-        },
-        {
-          "ts": "2026-11-25 02:18",
-          "msg": "claimed by worker:8:20032fb5"
-        },
-        {
-          "ts": "2026-11-25 02:18",
-          "msg": "capability=research"
-        },
-        {
-          "ts": "2026-11-25 02:18",
-          "msg": "claimed by worker:8:94a2f571"
-        },
-        {
-          "ts": "2026-11-25 02:45",
-          "msg": "done"
-        },
-        {
-          "ts": "2026-11-28 02:45",
-          "msg": "done -> archived: đã kết thúc quá 3 ngày"
-        }
-      ]
-    },
-    {
-      "id": "t_873cdf78c56c",
-      "brain_root": "/brains/Brain Default",
-      "title": "Đào sâu các model máy in Brother đã học ngày 24/11",
-      "intent": "Đào sâu ngay lô Brother ngày 24/11/2026 (~130 model), theo yêu cầu của chủ. Đọc AGENTS.md, wiki/index.md, wiki/log.md và danh mục model để lập danh sách đích theo đúng trang đã lưu, loại trùng và xét các đợt đã đào sâu để tránh lặp. Cập nhật các bài hiện có. Làm theo nhóm nhỏ và lưu tiến độ mỗi nhóm. Ưu tiên máy Victory thường gặp. Tra cứu tài liệu chính hãng theo đúng model, hậu tố và khu vực. Bổ sung thông tin mới có căn cứ: mã/đèn báo chính xác, dấu hiệu nhận biết, nguyên nhân phân biệt theo kết quả kiểm tra, bước đầu an toàn, bước tiếp nếu vẫn lỗi và lúc cần kỹ thuật trực tiếp. Phân biệt thông báo người dùng với mã dịch vụ; với Xprinter không suy bảng nhịp đèn từ model khác. Khi dùng chung hướng dẫn, xác nhận model nằm trong phạm vi tài liệu và chỉ ra khác biệt đã xác minh. Ghi URL, mục/trang, ngày truy cập vào trang nguồn Wiki và gắn link nguồn trong từng nội dung, cập nhật chỉ mục khi cần và append log. Mã thiếu nguồn chi tiết thì liệt kê rõ, không tính là đã đào sâu. Đọc lại các trang đã cập nhật, báo số thực tế và phần còn thiếu. Đây là đợt bổ sung một lần, không sửa lịch học định kỳ.",
-      "route": "auto",
-      "capability": "research",
-      "execution_mode": "auto",
-      "priority": 2,
-      "status": "archived",
-      "needs_approval": false,
-      "block_kind": "",
-      "block_reason": "",
-      "created_by": "chat",
-      "chat_id": "web:cab401edd33448ddb7ebdfb6d29d11d3",
-      "idempotency_key": "",
-      "attempts": 1,
-      "max_attempts": 3,
-      "claimed_by": "",
-      "claim_expires_at": 0.0,
-      "not_before": 0.0,
-      "last_heartbeat_at": 1795580577.7278605,
-      "current_run_id": "",
-      "result": "Hồ sơ hiện phân biệt rõ lô 30 model theo log chat với một nhóm 30 khác đã nằm trong danh mục 100. Câu “Ok” ở lượt trước không khóa được hai roster; để tránh đếm nhầm, tôi sẽ tiếp tục phần chắc chắn là lô đầu theo log, dùng các trang nguồn Brother đã lưu và đánh dấu riêng phần nào chưa thể xác minh sâu hơn.\nTôi đã đối chiếu trang “Error and Maintenance Messages” trên Brother cho đủ bốn nhóm đầu: phạm vi model hiển thị ngay trên tài liệu và bảng phân biệt nguyên nhân với thao tác. Tôi đang ghi nguồn/heading/ngày truy cập vào bốn trang nguồn, bổ sung nhánh xử lý vào các trang nhóm, rồi gắn đúng trang nhóm cho 30 model theo phạm vi hãng.\nĐã đào sâu thêm **30/30 model** thuộc bốn nhóm đầu trong log: HL-L2405, HL-L5210, DCP-L5510 và DCP-L2640. Tổng lượt này đạt **51/130 model mục tiêu**, còn 79 model chưa có nội dung mới.\n\nTôi đã cập nhật 30 trang model cùng bốn trang nhóm, ghi phạm vi model, khu vực tài liệu, URL và mục User Guide đã đối chiếu. Các hướng dẫn bổ sung phân biệt thông báo với mã dịch vụ, nêu bước xử lý tiếp và lúc cần chuyển kỹ thuật. HTML không có số trang; các biến thể hướng dẫn tại Việt Nam chưa được xác minh.\n\nĐã cập nhật [wiki/index.md](wiki/index.md), [wiki/log.md](wiki/log.md) và [tiến độ lô Brother](wiki/Lô Brother ngày 24-11-2026 - tiến độ đào sâu). Đọc lại xác nhận đủ 30 trang model có cập nhật và liên kết nguồn hợp lệ. Roster 30 model thứ hai trong hồ sơ vẫn bất nhất; tiến độ giữ rõ điểm này. Không sửa lịch học định kỳ.",
-      "created_at": 1795570329.8643644,
-      "updated_at": 1795839777.775543,
-      "lane": "",
-      "team_id": "",
-      "team_seq": 0,
-      "team_prio": null,
-      "team_rev": 0,
-      "assignee_key": "",
-      "coordinator_key": "",
-      "source_ref": "",
-      "acceptance_ready": 0,
-      "acceptance_revision": 0,
-      "acceptance_contract_version": 0,
-      "metadata": {
-        "acceptance_fixed": [
-          "Có danh sách model thuộc đúng lô 24/11 và số đã đào sâu thực tế, tránh đếm các mục cũ nếu chưa có nội dung mới.",
-          "Các trang được bổ sung có bằng chứng chính hãng và hướng xử lý tiếp theo, ghi các phần chưa xác minh.",
-          "Đã lưu Wiki và cập nhật nhật ký, đọc lại các mục và liên kết nguồn."
-        ],
-        "acceptance": [
-          "Có danh sách model thuộc đúng lô 24/11 và số đã đào sâu thực tế, tránh đếm các mục cũ nếu chưa có nội dung mới.",
-          "Các trang được bổ sung có bằng chứng chính hãng và hướng xử lý tiếp theo, ghi các phần chưa xác minh.",
-          "Đã lưu Wiki và cập nhật nhật ký, đọc lại các mục và liên kết nguồn."
-        ],
-        "specifier": "ai",
-        "qa": [
-          {
-            "q": "Anh xác nhận roster 30 model cần theo là nhóm HL-L2405/HL-L5210/DCP-L5510/DCP-L2640 trong log chat, hay nhóm DCP-L2531/HL-L2390/HL-L2325/DCP-T520 trong Danh mục model?",
-            "asked_at": 1795575163.4718003,
-            "progress": "Đã xác minh được hai bộ User Guide Brother có danh sách model áp dụng rõ ràng, gồm dòng DCP/MFC-L2531 và dòng bình mực DCP-T520. Tài liệu là hướng dẫn HTML nên không có số trang; tôi sẽ ghi tên mục và vị trí phần bảng lỗi, đồng thời giới hạn thao tác theo đúng biến thể được hãng liệt kê.\n[[NEEDS_INPUT]] Anh xác nhận roster 30 model cần theo là nhóm **HL-L2405/HL-L5210/DCP-L5510/DCP-L2640** trong log chat, hay nhóm **DCP-L2531/HL-L2390/HL-L2325/DCP-T520** trong Danh mục model?\n\nĐã bổ sung User Guide Brother cho **21 model**: 13 model dòng L2531 và 8 model dòng T520. Đã tạo hai trang nguồn, cập nhật các trang model, chỉ mục và nhật ký. Đọc lại cả 21 trang, xác nhận có phần cập nhật ngày 25/11 và liên kết đến trang nguồn.\n\nTiến độ và roster tạm nằm tại [[Lô Brother ngày 24-11-2026 - tiến độ đào sâu]]. Hiện còn 109 model chưa có nội dung đào sâu mới theo roster tạm; chỉ mục cũng có thêm một trang DCP-L2605DW vượt số 100 model trong log. Đã ghi các điểm này vào Wiki. Chưa sửa lịch học định kỳ.",
-            "a": "Ok",
-            "answered_at": 1795580244.383346,
-            "by": "owner"
-          }
-        ],
-        "execution_mode": "auto",
-        "tool_calls": [
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution"
-        ],
-        "provider": "openai-oauth",
-        "model": "gpt-6-luna",
-        "route": "auto",
-        "capability": "research",
-        "acceptance_check": "ai",
-        "run_seconds": 333
-      },
-      "artifacts": [],
-      "deps": [
-        "t_a77e88b8c8fc"
-      ],
-      "log": [
-        {
-          "ts": "2026-11-25 01:32",
-          "msg": "created by chat"
-        },
-        {
-          "ts": "2026-11-25 02:09",
-          "msg": "todo -> ready: operator run"
-        },
-        {
-          "ts": "2026-11-25 02:09",
-          "msg": "unfinished dependency"
-        },
-        {
-          "ts": "2026-11-25 02:45",
-          "msg": "all dependencies completed"
-        },
-        {
-          "ts": "2026-11-25 02:45",
-          "msg": "claimed by worker:8:ca9467a7"
-        },
-        {
-          "ts": "2026-11-25 02:45",
-          "msg": "capability=research"
-        },
-        {
-          "ts": "2026-11-25 02:45",
-          "msg": "claimed by worker:8:df2486d8"
-        },
-        {
-          "ts": "2026-11-25 02:52",
-          "msg": "Anh xác nhận roster 30 model cần theo là nhóm HL-L2405/HL-L5210/DCP-L5510/DCP-L2640 trong log chat, hay nhóm DCP-L2531/HL-L2390/HL-L2325/DCP-T520 trong Danh mục model?"
-        },
-        {
-          "ts": "2026-11-25 04:17",
-          "msg": "Ok"
-        },
-        {
-          "ts": "2026-11-25 04:17",
-          "msg": "claimed by worker:8:9acf35f3"
-        },
-        {
-          "ts": "2026-11-25 04:22",
-          "msg": "done"
-        },
-        {
-          "ts": "2026-11-28 04:22",
-          "msg": "done -> archived: đã kết thúc quá 3 ngày"
-        }
-      ]
-    },
-    {
-      "id": "t_a315a02fe237",
-      "brain_root": "/brains/Brain Default",
-      "title": "Đào sâu các model máy in Pantum đã học ngày 24/11",
-      "intent": "Đào sâu ngay lô Pantum ngày 24/11/2026 (~20 model), theo yêu cầu của chủ. Đọc AGENTS.md, wiki/index.md, wiki/log.md và danh mục model để lập danh sách đích theo đúng trang đã lưu, loại trùng và xét các đợt đã đào sâu để tránh lặp. Cập nhật các bài hiện có. Làm theo nhóm nhỏ và lưu tiến độ mỗi nhóm. Ưu tiên máy Victory thường gặp. Tra cứu tài liệu chính hãng theo đúng model, hậu tố và khu vực. Bổ sung thông tin mới có căn cứ: mã/đèn báo chính xác, dấu hiệu nhận biết, nguyên nhân phân biệt theo kết quả kiểm tra, bước đầu an toàn, bước tiếp nếu vẫn lỗi và lúc cần kỹ thuật trực tiếp. Phân biệt thông báo người dùng với mã dịch vụ; với Xprinter không suy bảng nhịp đèn từ model khác. Khi dùng chung hướng dẫn, xác nhận model nằm trong phạm vi tài liệu và chỉ ra khác biệt đã xác minh. Ghi URL, mục/trang, ngày truy cập vào trang nguồn Wiki và gắn link nguồn trong từng nội dung, cập nhật chỉ mục khi cần và append log. Mã thiếu nguồn chi tiết thì liệt kê rõ, không tính là đã đào sâu. Đọc lại các trang đã cập nhật, báo số thực tế và phần còn thiếu. Đây là đợt bổ sung một lần, không sửa lịch học định kỳ.",
-      "route": "auto",
-      "capability": "research",
-      "execution_mode": "auto",
-      "priority": 2,
-      "status": "archived",
-      "needs_approval": false,
-      "block_kind": "",
-      "block_reason": "",
-      "created_by": "chat",
-      "chat_id": "web:cab401edd33448ddb7ebdfb6d29d11d3",
-      "idempotency_key": "",
-      "attempts": 1,
-      "max_attempts": 3,
-      "claimed_by": "",
-      "claim_expires_at": 0.0,
-      "not_before": 0.0,
-      "last_heartbeat_at": 1795580891.962857,
-      "current_run_id": "",
-      "result": "Tôi đã đối chiếu phạm vi tài liệu hãng: P2500 Series bao gồm đủ 7 model P trong lô; tài liệu M tách thành M6500, M6550 và M6600, nên phần M sẽ gắn đúng trang nguồn theo hậu tố. Các bảng LED của P là trạng thái người dùng, không phải mã dịch vụ; nhóm M dùng thông báo LCD và có phân biệt ADF. Tiếp theo tôi ghi tiến độ theo từng nhóm tài liệu và giữ rõ giới hạn ở model nào chưa được nguồn bao phủ.\nĐã đào sâu **20/20 model Pantum** trong lô ngày 24/11: 7 model P2500 Series, 4 model M6500 Series và 9 model M6550/M6600 Series. Nội dung cơ bản ghi ngày 24/11 không bị tính lại.\n\nĐã cập nhật 20 trang theo model, ba trang nguồn và chỉ mục. Các trang ghi trạng thái đèn hoặc thông báo LCD chính xác, bước kiểm tra an toàn, hướng xử lý tiếp và lúc cần chuyển kỹ thuật. Mã dịch vụ chi tiết còn thiếu vì các User Guide đối chiếu không cung cấp mã đó; không tính là đã xác minh. Không sửa lịch học định kỳ.\n\nĐã đọc lại 20 trang và kiểm tra liên kết nguồn Wiki. Tiến độ và giới hạn còn lại: [[Lô Pantum ngày 24-11-2026 - tiến độ đào sâu]]. Nhật ký: [[log]].",
-      "created_at": 1795570329.9300797,
-      "updated_at": 1795840093.5754778,
-      "lane": "",
-      "team_id": "",
-      "team_seq": 0,
-      "team_prio": null,
-      "team_rev": 0,
-      "assignee_key": "",
-      "coordinator_key": "",
-      "source_ref": "",
-      "acceptance_ready": 0,
-      "acceptance_revision": 0,
-      "acceptance_contract_version": 0,
-      "metadata": {
-        "acceptance_fixed": [
-          "Có danh sách model thuộc đúng lô 24/11 và số đã đào sâu thực tế, tránh đếm các mục cũ nếu chưa có nội dung mới.",
-          "Các trang được bổ sung có bằng chứng chính hãng và hướng xử lý tiếp theo, ghi các phần chưa xác minh.",
-          "Đã lưu Wiki và cập nhật nhật ký, đọc lại các mục và liên kết nguồn."
-        ],
-        "acceptance": [
-          "Có danh sách model thuộc đúng lô 24/11 và số đã đào sâu thực tế, tránh đếm các mục cũ nếu chưa có nội dung mới.",
-          "Các trang được bổ sung có bằng chứng chính hãng và hướng xử lý tiếp theo, ghi các phần chưa xác minh.",
-          "Đã lưu Wiki và cập nhật nhật ký, đọc lại các mục và liên kết nguồn."
-        ],
-        "specifier": "ai",
-        "route": "auto",
-        "capability": "research",
-        "execution_mode": "auto",
-        "tool_calls": [
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution"
-        ],
-        "provider": "openai-oauth",
-        "model": "gpt-6-luna",
-        "acceptance_check": "ai",
-        "run_seconds": 303
-      },
-      "artifacts": [],
-      "deps": [
-        "t_873cdf78c56c"
-      ],
-      "log": [
-        {
-          "ts": "2026-11-25 01:32",
-          "msg": "created by chat"
-        },
-        {
-          "ts": "2026-11-25 02:09",
-          "msg": "todo -> ready: operator run"
-        },
-        {
-          "ts": "2026-11-25 02:09",
-          "msg": "unfinished dependency"
-        },
-        {
-          "ts": "2026-11-25 04:22",
-          "msg": "all dependencies completed"
-        },
-        {
-          "ts": "2026-11-25 04:22",
-          "msg": "claimed by worker:8:fd0cfe49"
-        },
-        {
-          "ts": "2026-11-25 04:23",
-          "msg": "capability=research"
-        },
-        {
-          "ts": "2026-11-25 04:23",
-          "msg": "claimed by worker:8:347312e0"
-        },
-        {
-          "ts": "2026-11-25 04:28",
-          "msg": "done"
-        },
-        {
-          "ts": "2026-11-28 04:28",
-          "msg": "done -> archived: đã kết thúc quá 3 ngày"
-        }
-      ]
-    },
-    {
-      "id": "t_1aada7e9ba35",
-      "brain_root": "/brains/Brain Default",
-      "title": "Đào sâu các model máy in Xprinter đã học ngày 24/11",
-      "intent": "Đào sâu ngay lô Xprinter ngày 24/11/2026 (~20 model), theo yêu cầu của chủ. Đọc AGENTS.md, wiki/index.md, wiki/log.md và danh mục model để lập danh sách đích theo đúng trang đã lưu, loại trùng và xét các đợt đã đào sâu để tránh lặp. Cập nhật các bài hiện có. Làm theo nhóm nhỏ và lưu tiến độ mỗi nhóm. Ưu tiên máy Victory thường gặp. Tra cứu tài liệu chính hãng theo đúng model, hậu tố và khu vực. Bổ sung thông tin mới có căn cứ: mã/đèn báo chính xác, dấu hiệu nhận biết, nguyên nhân phân biệt theo kết quả kiểm tra, bước đầu an toàn, bước tiếp nếu vẫn lỗi và lúc cần kỹ thuật trực tiếp. Phân biệt thông báo người dùng với mã dịch vụ; với Xprinter không suy bảng nhịp đèn từ model khác. Khi dùng chung hướng dẫn, xác nhận model nằm trong phạm vi tài liệu và chỉ ra khác biệt đã xác minh. Ghi URL, mục/trang, ngày truy cập vào trang nguồn Wiki và gắn link nguồn trong từng nội dung, cập nhật chỉ mục khi cần và append log. Mã thiếu nguồn chi tiết thì liệt kê rõ, không tính là đã đào sâu. Đọc lại các trang đã cập nhật, báo số thực tế và phần còn thiếu. Đây là đợt bổ sung một lần, không sửa lịch học định kỳ.",
-      "route": "auto",
-      "capability": "research",
-      "execution_mode": "auto",
-      "priority": 2,
-      "status": "archived",
-      "needs_approval": false,
-      "block_kind": "",
-      "block_reason": "",
-      "created_by": "chat",
-      "chat_id": "web:cab401edd33448ddb7ebdfb6d29d11d3",
-      "idempotency_key": "",
-      "attempts": 1,
-      "max_attempts": 3,
-      "claimed_by": "",
-      "claim_expires_at": 0.0,
-      "not_before": 0.0,
-      "last_heartbeat_at": 1795581371.5270746,
-      "current_run_id": "",
-      "result": "Nguồn chính hãng tôi tìm được mới thêm hai bài xử lý lỗi chung, nhưng không ghi model/phạm vi tương thích; một bài còn nêu nhịp đèn và tiếng bíp cho các dòng không xác định. Theo tiêu chí lô, không thể gán các mã đó cho 20 model. Tôi sẽ giữ nguyên phần đặc tính đã có, bổ sung bằng chứng và hướng phân biệt lỗi chỉ ở mức nguồn cho phép, đồng thời ghi rõ số model đủ chuẩn “đào sâu lỗi theo model” vẫn chưa xác minh.\nĐã rà và sửa phần chưa đạt nghiệm thu. **Kết quả đủ chuẩn đào sâu lỗi theo model là 0/20**: nguồn chính hãng hiện tìm được không xác nhận phạm vi cho các mã đèn/tiếng bíp chung và cũng chưa cung cấp quy trình xử lý lỗi tiếp theo đúng model.\n\nTôi giữ lại đặc tính đã có, làm rõ giới hạn của nguồn chung và bổ sung cách ghi nhận dấu hiệu, kiểm tra an toàn, bước sàng lọc và khi nào dừng để chuyển kỹ thuật. Bốn trang XP-410B, XP-365B, XP-D463B và XP-D463E có cập nhật mới nhưng **không tính là đã đào sâu lỗi**. Trang tiến độ liệt kê đủ 20 model và nêu phần còn thiếu.\n\nĐã cập nhật [trang tiến độ](wiki/Lô Xprinter ngày 24-11-2026 - tiến độ đào sâu.md), [trang nguồn hãng](wiki/Nguồn hãng Xprinter tem nhãn - tài liệu tra lỗi.md), bốn trang model, `wiki/index.md` và `wiki/log.md`. Đã đọc lại các trang sửa: roster có 20 model duy nhất, các wikilink trong nội dung cập nhật đều tồn tại. Không sửa lịch học định kỳ.",
-      "created_at": 1795570329.9969046,
-      "updated_at": 1795844274.231837,
-      "lane": "",
-      "team_id": "",
-      "team_seq": 0,
-      "team_prio": null,
-      "team_rev": 0,
-      "assignee_key": "",
-      "coordinator_key": "",
-      "source_ref": "",
-      "acceptance_ready": 0,
-      "acceptance_revision": 0,
-      "acceptance_contract_version": 0,
-      "metadata": {
-        "acceptance_fixed": [
-          "Có danh sách model thuộc đúng lô 24/11 và số đã đào sâu thực tế, tránh đếm các mục cũ nếu chưa có nội dung mới.",
-          "Các trang được bổ sung có bằng chứng chính hãng và hướng xử lý tiếp theo, ghi các phần chưa xác minh.",
-          "Đã lưu Wiki và cập nhật nhật ký, đọc lại các mục và liên kết nguồn."
-        ],
-        "acceptance": [
-          "Có danh sách model thuộc đúng lô 24/11 và số đã đào sâu thực tế, tránh đếm các mục cũ nếu chưa có nội dung mới.",
-          "Các trang được bổ sung có bằng chứng chính hãng và hướng xử lý tiếp theo, ghi các phần chưa xác minh.",
-          "Đã lưu Wiki và cập nhật nhật ký, đọc lại các mục và liên kết nguồn."
-        ],
-        "specifier": "ai",
-        "route": "auto",
-        "capability": "research",
-        "execution_mode": "auto",
-        "tool_calls": [
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution"
-        ],
-        "provider": "openai-oauth",
-        "model": "gpt-6-luna",
-        "run_seconds": 247,
-        "qa": [
-          {
-            "kind": "acceptance_fix",
-            "q": "Bốn model được tính là đã đào sâu chỉ có đặc tính sản phẩm và hướng kiểm tra an toàn, chưa có căn cứ chính hãng cho mã báo lỗi hoặc quy trình xử lý lỗi tiếp theo theo model; vì vậy điều kiện về nội dung xử lý lỗi có căn cứ chưa đạt.",
-            "a": "Bốn model được tính là đã đào sâu chỉ có đặc tính sản phẩm và hướng kiểm tra an toàn, chưa có căn cứ chính hãng cho mã báo lỗi hoặc quy trình xử lý lỗi tiếp theo theo model; vì vậy điều kiện về nội dung xử lý lỗi có căn cứ chưa đạt.",
-            "by": "checker",
-            "asked_at": 1795581124.6912446,
-            "answered_at": 1795581124.691245,
-            "progress": "Nguồn tải chính hãng xác nhận 20 model trong cùng danh mục, nhưng danh mục hiện chỉ cung cấp “Programming Manual” chung cho nhiều model, không phải bảng lỗi hoặc manual thao tác theo model. Mình tìm được trang đặc tính chính hãng cho XP-410B, XP-365B và trang dùng chung XP-D463B/XP-D463E; sẽ chỉ tính các model có nội dung bổ sung kiểm chứng được, không áp nhịp đèn chung cho toàn lô.\nĐã cập nhật lô Xprinter ngày 24/11 và đối chiếu lại các trang cùng wikilink.\n\n- **4/20 model có nội dung mới được xác minh:** XP-410B, XP-365B, XP-D463B và XP-D463E. Trang XP-D463B của hãng ghi rõ phạm vi áp dụng cho cả D463E.\n- **16 model còn thiếu nguồn đào sâu theo model:** XP-420B, XP-470B, XP-D465B, XP-D462B, XP-D362B, XP-4601B, XP-460B, XP-235B, XP-Q302F, XP-370B, XP-350B, XP-D367B, XP-300B, XP-220B, XP-200B và XP-245B.\n- Chưa xác minh được mã dịch vụ hoặc nhịp đèn riêng cho model nào. Mình ghi rõ giới hạn này, các bước kiểm tra an toàn và khi nào chuyển kỹ thuật, không suy mã từ model khác.\n\nĐã cập nhật [trang tiến độ](wiki/Lô Xprinter ngày 24-11-2026 - tiến độ đào sâu.md), [XP-410B](wiki/Xprinter XP-410B - tra cứu lỗi theo model.md), [XP-365B](wiki/Xprinter XP-365B - tra cứu lỗi theo model.md), [XP-D463B](wiki/Xprinter XP-D463B - tra cứu lỗi theo model.md), [XP-D463E](wiki/Xprinter XP-D463E - tra cứu lỗi theo model.md), trang nguồn hãng, `wiki/index.md` và nhật ký. Đã đọc lại; các wikilink trong những trang cập nhật đều tồn tại."
-          }
-        ],
-        "acceptance_fixes": 1,
-        "acceptance_check": "accepted"
+        "run_seconds": 368
       },
       "artifacts": [
         {
@@ -2151,308 +298,39 @@
         }
       ],
       "deps": [
-        "t_a315a02fe237"
+        "t_48ba724b6254"
       ],
       "log": [
         {
-          "ts": "2026-11-25 01:32",
+          "ts": "2026-12-07 14:40",
           "msg": "created by chat"
         },
         {
-          "ts": "2026-11-25 02:09",
-          "msg": "todo -> ready: operator run"
-        },
-        {
-          "ts": "2026-11-25 02:09",
-          "msg": "unfinished dependency"
-        },
-        {
-          "ts": "2026-11-25 04:28",
+          "ts": "2026-12-07 14:40",
           "msg": "all dependencies completed"
         },
         {
-          "ts": "2026-11-25 04:28",
-          "msg": "claimed by worker:8:a177b895"
+          "ts": "2026-12-07 14:40",
+          "msg": "claimed by worker:7:c6adde69"
         },
         {
-          "ts": "2026-11-25 04:28",
+          "ts": "2026-12-07 14:40",
           "msg": "capability=research"
         },
         {
-          "ts": "2026-11-25 04:28",
-          "msg": "claimed by worker:8:254f04f3"
+          "ts": "2026-12-07 14:40",
+          "msg": "claimed by worker:7:c0dc959a"
         },
         {
-          "ts": "2026-11-25 04:32",
-          "msg": "Bốn model được tính là đã đào sâu chỉ có đặc tính sản phẩm và hướng kiểm tra an toàn, chưa có căn cứ chính hãng cho mã báo lỗi hoặc quy trình xử lý lỗi tiếp theo theo model; vì vậy điều kiện về nội dung xử lý lỗi có căn cứ chưa đạt."
-        },
-        {
-          "ts": "2026-11-25 04:32",
-          "msg": "claimed by worker:8:746475a2"
-        },
-        {
-          "ts": "2026-11-25 04:36",
-          "msg": "Chưa có model nào trong lô đủ bằng chứng chính hãng về xử lý lỗi theo model (0/20); báo cáo xác nhận chưa hoàn thành điều kiện đào sâu."
-        },
-        {
-          "ts": "2026-11-25 05:37",
-          "msg": "Chưa có model nào trong lô đủ bằng chứng chính hãng về xử lý lỗi theo model (0/20); báo cáo xác nhận chưa hoàn thành điều kiện đào sâu."
-        },
-        {
-          "ts": "2026-11-28 05:37",
-          "msg": "done -> archived: đã kết thúc quá 3 ngày"
-        }
-      ]
-    },
-    {
-      "id": "t_c1ea54c6821d",
-      "brain_root": "/brains/Brain Default",
-      "title": "Hoàn tất đối chiếu tương thích cho Bảng giá bán buôn",
-      "intent": "Tiếp tục nhiệm vụ người dùng đã giao: tra cứu và tổng hợp TOÀN BỘ quan hệ liên quan của các mặt hàng máy in, hộp mực, vật tư và linh kiện có giá trong Bảng giá bán buôn. Dùng file Excel Bang_gia_ban_buon.xlsx làm danh sách chuẩn, chỉ tập trung bảng giá bán buôn, tuyệt đối không đọc/sửa/làm việc với bảng giá YSS. Ưu tiên nguồn chính hãng (Canon, HP, Epson hoặc tài liệu OEM/service parts chính thức); với mã tương thích thay thế của hãng thứ ba, ghi rõ loại nguồn và không khẳng định như mã OEM. Rà từng model máy in được bán và từng dòng vật tư/linh kiện máy in có giá: cartridge theo máy và vùng thị trường, mã cartridge thay thế; trống, gạt mực, gạt từ, trục từ, trục cao su/PCR, cụm mực/trống, cụm sấy, main và linh kiện máy in có model/mã trong danh sách. Chỉ ghi mapping có nguồn; nếu không xác minh được, ghi cần xác minh và không đoán. Mở rộng trang wiki/Tương thích máy in và vật tư trong Bảng giá bán buôn.md, tạo/cập nhật trang nguồn có URL + ngày truy cập, cập nhật wiki/index.md và append wiki/log.md. Không sửa giá, nguồn Excel, hoặc các trang YSS. Đọc lại các file và xác minh mọi wikilink mới.",
-      "route": "auto",
-      "capability": "research",
-      "execution_mode": "full",
-      "priority": 2,
-      "status": "archived",
-      "needs_approval": false,
-      "block_kind": "",
-      "block_reason": "",
-      "created_by": "chat",
-      "chat_id": "web:8914475cbb74426ebc11210134e782e7",
-      "idempotency_key": "",
-      "attempts": 1,
-      "max_attempts": 3,
-      "claimed_by": "",
-      "claim_expires_at": 0.0,
-      "not_before": 0.0,
-      "last_heartbeat_at": 1796362344.2183166,
-      "current_run_id": "",
-      "result": "Đã rà soát **106 dòng máy in, hộp mực, vật tư và linh kiện** trong 113 dòng giá; mỗi model hoặc dòng hàng hiện có mapping kèm nguồn, hoặc được ghi rõ là cần xác minh. Bảy dòng ngoài phạm vi máy in được loại khỏi phần đối chiếu.\n\n- Mở rộng [[Tương thích máy in và vật tư trong Bảng giá bán buôn]].\n- Tạo [[Nguồn hãng cartridge cho model máy bán buôn]] và [[Nguồn đối chiếu bên thứ ba cho cartridge máy in bán buôn]]. Các mã từ catalog bên thứ ba được phân biệt rõ với xác nhận OEM. Các nguồn có URL và ngày truy cập.\n- Cập nhật [[wiki/index.md]] và append-only [[wiki/log.md]].\n- Đọc lại các trang đã sửa và xác minh wikilink tới nguồn mới. Không sửa Excel, giá hay nội dung YSS.",
-      "created_at": 1796361880.1310475,
-      "updated_at": 1796621545.235175,
-      "lane": "",
-      "team_id": "",
-      "team_seq": 0,
-      "team_prio": null,
-      "team_rev": 0,
-      "assignee_key": "",
-      "coordinator_key": "",
-      "source_ref": "",
-      "acceptance_ready": 0,
-      "acceptance_revision": 0,
-      "acceptance_contract_version": 0,
-      "metadata": {
-        "acceptance_fixed": [
-          "Có rà soát toàn bộ model máy in và các dòng hộp mực/vật tư/linh kiện liên quan trong Bang_gia_ban_buon.xlsx; mỗi dòng/model được gắn mapping có nguồn hoặc trạng thái cần xác minh.",
-          "Mọi mapping cụ thể đều có nguồn liên kết trong thân wiki; vùng/thế hệ/biến thể được phân biệt khi nguồn nêu.",
-          "Đã cập nhật và đọc lại trang wiki tổng hợp, wiki/index.md và append wiki/log.md; wikilink nội bộ tới các nguồn vừa thêm không bị gãy.",
-          "Không thay đổi giá, file Excel nguồn, hoặc bất kỳ nội dung nào của Bảng giá YSS."
-        ],
-        "acceptance": [
-          "Có rà soát toàn bộ model máy in và các dòng hộp mực/vật tư/linh kiện liên quan trong Bang_gia_ban_buon.xlsx; mỗi dòng/model được gắn mapping có nguồn hoặc trạng thái cần xác minh.",
-          "Mọi mapping cụ thể đều có nguồn liên kết trong thân wiki; vùng/thế hệ/biến thể được phân biệt khi nguồn nêu.",
-          "Đã cập nhật và đọc lại trang wiki tổng hợp, wiki/index.md và append wiki/log.md; wikilink nội bộ tới các nguồn vừa thêm không bị gãy.",
-          "Không thay đổi giá, file Excel nguồn, hoặc bất kỳ nội dung nào của Bảng giá YSS."
-        ],
-        "specifier": "ai",
-        "route": "auto",
-        "capability": "research",
-        "execution_mode": "full",
-        "tool_calls": [
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution"
-        ],
-        "provider": "openai-oauth",
-        "model": "gpt-6-luna",
-        "acceptance_check": "ai",
-        "run_seconds": 450
-      },
-      "artifacts": [],
-      "deps": [],
-      "log": [
-        {
-          "ts": "2026-12-04 05:24",
-          "msg": "created by chat"
-        },
-        {
-          "ts": "2026-12-04 05:24",
-          "msg": "claimed by worker:7:8fdb09bd"
-        },
-        {
-          "ts": "2026-12-04 05:24",
-          "msg": "capability=research"
-        },
-        {
-          "ts": "2026-12-04 05:24",
-          "msg": "claimed by worker:7:dff681b9"
-        },
-        {
-          "ts": "2026-12-04 05:32",
+          "ts": "2026-12-07 14:46",
           "msg": "done"
         },
         {
-          "ts": "2026-12-07 05:32",
-          "msg": "done -> archived: đã kết thúc quá 3 ngày"
-        }
-      ]
-    },
-    {
-      "id": "t_9ba74d1a38f0",
-      "brain_root": "/brains/Brain Default",
-      "title": "Tra cứu mã hộp mực thay thế cho 100 model máy in phổ biến tại Việt Nam",
-      "intent": "Người dùng giao nhiệm vụ học và lưu toàn bộ mã hộp mực thay thế tương thích của 100 model máy in phổ biến đang lưu hành tại Việt Nam. Tiếp tục dùng wiki/index.md và các trang tương thích hiện có để tránh trùng. Chọn roster tập trung máy in laser dùng cartridge (vì phạm vi là hộp mực thay thế), ưu tiên model có mặt trong Bảng giá bán buôn và các dòng phổ biến/đang được bán hoặc gặp nhiều ở Việt Nam trên nhiều hãng. Ghi phương pháp chọn roster, tránh tuyên bố xếp hạng doanh số nếu không có dữ liệu. Với mỗi model, tra mã cartridge OEM chỉ để làm cầu nối nội bộ và ít nhất một mã thay thế thực tế dùng tại Việt Nam; chỉ xác nhận mapping khi có tài liệu hãng máy và nguồn chính hãng từ nhà sản xuất cartridge thay thế/catalog kỹ thuật đáng tin cậy. Ghi rõ khác biệt khu vực, chip, hậu tố, high-yield và các trường hợp model cùng tên khác cartridge; nếu không đủ căn cứ, thay model đó bằng model phổ biến khác có nguồn xác minh thay vì đoán. Tạo trang Wiki có bảng đúng 100 model + trang nguồn URL/ngày truy cập, cập nhật wiki/index.md và append wiki/log.md. Quy tắc khách hàng: trong câu trả lời báo giá/tư vấn chỉ nêu mã thay thế, không nêu OEM; báo giá chỉ từ Bảng giá bán buôn và nếu mã/giá chưa chắc thì không đoán. Không thay đổi Excel bảng giá hoặc làm việc với bảng giá YSS. Đọc lại file và kiểm tra link.",
-      "route": "auto",
-      "capability": "research",
-      "execution_mode": "full",
-      "priority": 2,
-      "status": "archived",
-      "needs_approval": false,
-      "block_kind": "",
-      "block_reason": "",
-      "created_by": "chat",
-      "chat_id": "web:8914475cbb74426ebc11210134e782e7",
-      "idempotency_key": "",
-      "attempts": 1,
-      "max_attempts": 3,
-      "claimed_by": "",
-      "claim_expires_at": 0.0,
-      "not_before": 0.0,
-      "last_heartbeat_at": 1796397506.0809348,
-      "current_run_id": "",
-      "result": "Đã thấy trong Wiki có sẵn mapping và cảnh báo quan trọng về mã theo vùng, hậu tố, chip và model rút gọn. G&G có catalog tra từng SKU, trong đó mỗi trang nêu mã thay thế, mã OEM làm cầu nối, danh sách model, vùng/chip; mình đang lấy danh sách này để chọn 100 model có thể kiểm chứng thay vì lấp danh sách bằng suy đoán.\nDanh sách catalog đủ rộng để lập roster 100 model mà không cần nhân bản tên. Mình đang khóa bảng theo model riêng lẻ, ghi riêng mã thay thế G&G và mã OEM cầu nối, đồng thời gắn cảnh báo ở các nhóm có mã theo vùng hoặc thông tin chip để không biến catalog toàn cầu thành cam kết lắp vừa mọi máy nhập khẩu.\nĐã tạo roster **đúng 100 model duy nhất** và lưu các mapping G&G, mã OEM cầu nối, vùng, chip và yield trong [[Mã hộp mực thay thế cho 100 model máy in laser]]. Đã tạo trang URL và ngày truy cập [[Nguồn xác minh hộp mực G&G và mã OEM cho roster laser]], cập nhật `wiki/index.md` và ghi nhật ký trong `wiki/log.md`.\n\nĐã đọc lại các trang, đếm 100 dòng liên tiếp và kiểm tra wikilink trong hai trang mới. Không sửa Excel bảng giá hoặc nội dung YSS. Với máy nhập khẩu hoặc mã OEM theo vùng, trang yêu cầu đối chiếu tem máy và chip trước khi tư vấn; giá chỉ tra từ [[Bang gia ban buon]]. Hai nguồn bị chặn khi kiểm tra trực tiếp bằng HTTP (403/429), nhưng đã được tra cứu và ghi lại URL trong trang nguồn.",
-      "created_at": 1796395803.1019533,
-      "updated_at": 1796656710.1783137,
-      "lane": "",
-      "team_id": "",
-      "team_seq": 0,
-      "team_prio": null,
-      "team_rev": 0,
-      "assignee_key": "",
-      "coordinator_key": "",
-      "source_ref": "",
-      "acceptance_ready": 0,
-      "acceptance_revision": 0,
-      "acceptance_contract_version": 0,
-      "metadata": {
-        "acceptance_fixed": [
-          "Trang Wiki có danh sách đúng 100 model máy in laser dùng hộp mực, không trùng và có cách chọn/giới hạn về mức độ phổ biến.",
-          "Mỗi model có ít nhất một mã hộp mực thay thế tương thích được xác minh bằng nguồn và ghi rõ khu vực/biến thể; nếu không xác minh được thì thay model bằng model khác có nguồn, không để mapping đoán.",
-          "Trang có hướng dẫn dùng cho CSKH: khách chỉ thấy mã thay thế, còn giá tra từ Bảng giá bán buôn; trường hợp không chắc đánh dấu nội bộ, không đoán giá.",
-          "Đã cập nhật và đọc lại wiki/index.md, wiki/log.md, trang tổng hợp và trang nguồn; không sửa Bảng giá YSS hay Excel bảng giá."
-        ],
-        "acceptance": [
-          "Trang Wiki có danh sách đúng 100 model máy in laser dùng hộp mực, không trùng và có cách chọn/giới hạn về mức độ phổ biến.",
-          "Mỗi model có ít nhất một mã hộp mực thay thế tương thích được xác minh bằng nguồn và ghi rõ khu vực/biến thể; nếu không xác minh được thì thay model bằng model khác có nguồn, không để mapping đoán.",
-          "Trang có hướng dẫn dùng cho CSKH: khách chỉ thấy mã thay thế, còn giá tra từ Bảng giá bán buôn; trường hợp không chắc đánh dấu nội bộ, không đoán giá.",
-          "Đã cập nhật và đọc lại wiki/index.md, wiki/log.md, trang tổng hợp và trang nguồn; không sửa Bảng giá YSS hay Excel bảng giá."
-        ],
-        "specifier": "ai",
-        "qa": [
-          {
-            "q": "Bạn có chấp nhận dùng catalog tương thích toàn cầu của G&G kết hợp nguồn nhà phân phối Việt Nam xác nhận mã G&G đang lưu hành, hay cần nguồn bán tại Việt Nam cho từng mã thay thế trong danh sách 100 model?",
-            "asked_at": 1796396325.5991232,
-            "progress": "Tôi sẽ rà `wiki/index.md` và các trang tương thích hiện có trước, rồi lập roster 100 model laser theo tài liệu hãng máy và catalog chính hãng của nhà sản xuất hộp mực thay thế. Sau đó tôi sẽ tạo trang tổng hợp, trang nguồn, cập nhật chỉ mục và nhật ký, rồi đọc lại để kiểm đếm và kiểm tra wikilink.\n[[NEEDS_INPUT]] Bạn có chấp nhận dùng catalog tương thích toàn cầu của G&G kết hợp nguồn nhà phân phối Việt Nam xác nhận mã G&G đang lưu hành, hay cần nguồn bán tại Việt Nam cho từng mã thay thế trong danh sách 100 model?",
-            "a": "chấp nhận",
-            "answered_at": 1796396360.7553422,
-            "by": "owner"
-          }
-        ],
-        "execution_mode": "full",
-        "tool_calls": [
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution",
-          "command_execution"
-        ],
-        "provider": "openai-oauth",
-        "model": "gpt-6-luna",
-        "route": "auto",
-        "capability": "research",
-        "acceptance_check": "ai",
-        "run_seconds": 914
-      },
-      "artifacts": [
-        {
-          "type": "file",
-          "path": "wiki/index.md"
-        },
-        {
-          "type": "file",
-          "path": "wiki/log.md"
-        }
-      ],
-      "deps": [],
-      "log": [
-        {
-          "ts": "2026-12-04 14:50",
-          "msg": "created by chat"
-        },
-        {
-          "ts": "2026-12-04 14:50",
-          "msg": "claimed by worker:7:6a5a52d7"
-        },
-        {
-          "ts": "2026-12-04 14:50",
-          "msg": "capability=research"
-        },
-        {
-          "ts": "2026-12-04 14:50",
-          "msg": "claimed by worker:7:b9ed76b6"
-        },
-        {
-          "ts": "2026-12-04 14:58",
-          "msg": "Bạn có chấp nhận dùng catalog tương thích toàn cầu của G&G kết hợp nguồn nhà phân phối Việt Nam xác nhận mã G&G đang lưu hành, hay cần nguồn bán tại Việt Nam cho từng mã thay thế trong danh sách 100 model?"
-        },
-        {
-          "ts": "2026-12-04 14:59",
-          "msg": "chấp nhận"
-        },
-        {
-          "ts": "2026-12-04 14:59",
-          "msg": "claimed by worker:7:3d45e7f5"
-        },
-        {
-          "ts": "2026-12-04 15:03",
-          "msg": "Máy chủ khởi động lại giữa chừng, việc sẽ tự chạy lại."
-        },
-        {
-          "ts": "2026-12-04 15:03",
-          "msg": "claimed by worker:7:3efcab58"
-        },
-        {
-          "ts": "2026-12-04 15:18",
-          "msg": "done"
-        },
-        {
-          "ts": "2026-12-07 15:18",
+          "ts": "2026-12-10 14:46",
           "msg": "done -> archived: đã kết thúc quá 3 ngày"
         }
       ]
     }
   ],
-  "updated": 1796656710.2125177
+  "updated": 1796914002.0948374
 }

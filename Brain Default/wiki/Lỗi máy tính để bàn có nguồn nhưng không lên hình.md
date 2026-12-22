@@ -33,8 +33,8 @@ Ghi model/service tag, triệu chứng bắt đầu lúc nào, có logo/POST kh�
 
 ## Khi trao đổi với khách
 
-Xin khách cung cấp model máy và màn hình, loại cáp/cổng đang dùng, đèn nguồn màn hình, dòng chữ trên màn hình (ví dụ “No Signal”), thời điểm mất hình và mã nháy/bíp nếu có. Với ca ghi nhận ngày 31/10/2026, máy bàn vẫn quay quạt nhưng thiếu model và dấu hiệu màn hình, nên chưa thể xác định nguyên nhân. [[Zalo TESTBOT 2026-10-31 - triệu chứng kỹ thuật]]
+Xin khách cung cấp model máy và màn hình, loại cáp/cổng đang dùng, đèn nguồn màn hình, dòng chữ trên màn hình (ví dụ “No Signal”), thời điểm mất hình và mã nháy/bíp nếu có. Với ca ghi nhận ngày 31/10/2026, máy bàn vẫn quay quạt nhưng thiếu model và dấu hiệu màn hình, nên chưa thể xác định nguyên nhân.
 
 ## Giới hạn xác minh
 
-Đối chiếu tài liệu Dell và Microsoft trực tuyến ngày 24/11/2026. Đây là hướng khoanh vùng từ xa, không xác nhận linh kiện hỏng. Không mở bộ nguồn, không thao tác phần cứng đang có điện, không reset/cài lại/format ổ trước khi bảo vệ dữ liệu. Mã chẩn đoán và sửa chữa bên trong phụ thuộc đúng model và cần kỹ thuật kiểm tra trực tiếp. [[Nguồn Dell - xử lý máy tính không hình]] [[Nguồn Microsoft - khởi động và phục hồi Windows]] [[Zalo TESTBOT 2026-10-31 - triệu chứng kỹ thuật]]
+Đối chiếu tài liệu Dell và Microsoft trực tuyến ngày 24/11/2026. Đây là hướng khoanh vùng từ xa, không xác nhận linh kiện hỏng. Không mở bộ nguồn, không thao tác phần cứng đang có điện, không reset/cài lại/format ổ trước khi bảo vệ dữ liệu. Mã chẩn đoán và sửa chữa bên trong phụ thuộc đúng model và cần kỹ thuật kiểm tra trực tiếp. [[Nguồn Dell - xử lý máy tính không hình]] [[Nguồn Microsoft - khởi động và phục hồi Windows]]

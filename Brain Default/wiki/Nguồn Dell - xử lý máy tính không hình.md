@@ -4,7 +4,7 @@ status: active
 tags: [wiki, nguồn, dell, máy-tính]
 created: 2026-10-31
 updated: 2026-10-31
-source: [[Dell - Resolve No Power, No POST, No Boot or No Video Issues]]
+source: [[Nguồn Dell - xử lý máy tính không hình]]
 ---
 
 # Nguồn Dell - xử lý máy tính không hình

@@ -24,7 +24,7 @@ Các mô tả trên là bản tóm lược bảng đèn chẩn đoán của Dell
 
 ## Không đồng nhất tiếng bíp với mã đèn
 
-Tin nhắn “bíp dài lặp lại” chưa cho biết số tiếng bíp mỗi chu kỳ và chưa xác nhận đúng biến thể máy. Tài liệu được kiểm tra ở đây là bảng **đèn chẩn đoán**, nên không thể dùng nó để suy ra tiếng bíp chỉ RAM, BIOS hay bo mạch. Cần xác nhận tên model đầy đủ trên tem/BIOS và ghi lại kiểu nháy đèn; nếu chỉ có tiếng bíp, tra hướng dẫn đúng model hoặc chẩn đoán Dell tương ứng. [[Nguồn Dell Inspiron 15 3520 Service Manual]] [[Zalo TESTBOT 2026-10-30 - triệu chứng kỹ thuật]]
+Tin nhắn “bíp dài lặp lại” chưa cho biết số tiếng bíp mỗi chu kỳ và chưa xác nhận đúng biến thể máy. Tài liệu được kiểm tra ở đây là bảng **đèn chẩn đoán**, nên không thể dùng nó để suy ra tiếng bíp chỉ RAM, BIOS hay bo mạch. Cần xác nhận tên model đầy đủ trên tem/BIOS và ghi lại kiểu nháy đèn; nếu chỉ có tiếng bíp, tra hướng dẫn đúng model hoặc chẩn đoán Dell tương ứng. [[Nguồn Dell Inspiron 15 3520 Service Manual]]
 
 ## Giới hạn xác minh
 
