@@ -89,6 +89,198 @@
    "fp": "5d4722d6ded56b6f3584",
    "title": "Dùng mẫu báo giá của công ty",
    "at": "2026-12-22"
+  },
+  {
+   "slug": "theo-doi-phieu-nhap-hang-zalo",
+   "fp": "52b5266eb3f80342d0c2",
+   "title": "Theo dõi phiếu nhập hàng từ nhóm Zalo",
+   "at": "2026-12-22"
+  },
+  {
+   "slug": "khong-nhap-trung-phieu-cung-nha-cung-cap",
+   "fp": "b95e901a9aea4b8528e2",
+   "title": "Không nhập trùng phiếu cùng nhà cung cấp",
+   "at": "2026-12-22"
+  },
+  {
+   "slug": "dung-danh-muc-kiotviet-doi-chieu-phieu-nha-cung-cap",
+   "fp": "f396d001191679327057",
+   "title": "Dùng danh mục KiotViet để đối chiếu phiếu nhà cung cấp",
+   "at": "2026-12-22"
+  },
+  {
+   "slug": "gui-goi-phieu-nhap-hang-hang-ngay-vao-zalo",
+   "fp": "1d6d483c95755177d97c",
+   "title": "Gửi gói phiếu nhập hàng hằng ngày vào Zalo",
+   "at": "2026-12-22"
+  },
+  {
+   "slug": "kiem-tra-ma-kiotviet-truoc-khi-tao-ma-moi",
+   "fp": "1f4ceab337f88514b4b4",
+   "title": "Kiểm tra mã KiotViet trước khi tạo mã mới",
+   "at": "2026-12-22"
+  },
+  {
+   "slug": "doi-chieu-ma-hang-gan-giong-truoc-khi-tao-moi",
+   "fp": "358035096be4d79d5f10",
+   "title": "Đối chiếu mã hàng gần giống trước khi tạo mã mới",
+   "at": "2026-12-22"
+  },
+  {
+   "slug": "xu-ly-phieu-nhap-thieu-thong-tin",
+   "fp": "32da9091d5ad97e75273",
+   "title": "Báo phiếu nhập thiếu thông tin vào nhóm Nhập hàng Victory",
+   "at": "2026-12-22"
+  },
+  {
+   "slug": "thu-tu-uu-tien-ma-hang-phieu-nhap",
+   "fp": "6cb86e100899636a1018",
+   "title": "Thứ tự ưu tiên mã hàng trên phiếu nhập",
+   "at": "2026-12-22"
+  },
+  {
+   "slug": "doi-chieu-tung-dong-phieu-nhap-truoc-khi-gui",
+   "fp": "0bf967c52b1b0e601c6d",
+   "title": "Đối chiếu từng dòng phiếu nhập trước khi gửi",
+   "at": "2026-12-22"
+  },
+  {
+   "slug": "bao-cao-tong-tien-phieu-nhap-theo-nha-cung-cap",
+   "fp": "012c1921137b3ad33601",
+   "title": "Báo cáo tổng tiền phiếu nhập theo nhà cung cấp",
+   "at": "2026-12-22"
+  },
+  {
+   "slug": "gia-nhap-kho-hoa-don-gom-vat",
+   "fp": "961daedd5c10f17eb740",
+   "title": "Đơn giá nhập kho phải gồm thuế GTGT",
+   "at": "2026-12-22"
+  },
+  {
+   "slug": "hoa-don-chua-phat-hanh-van-tong-hop-nhap-kho",
+   "fp": "0dc1e62e4f362e1a6798",
+   "title": "Hàng đã nhập vẫn tổng hợp khi hóa đơn chưa phát hành",
+   "at": "2026-12-22"
+  },
+  {
+   "slug": "minh-tam-khong-can-so-hoa-don",
+   "fp": "762bbcd81ed0cabc7a63",
+   "title": "Phiếu Minh Tâm không bắt buộc có số hóa đơn",
+   "at": "2026-12-22"
+  },
+  {
+   "slug": "cd850-va-lcd850-cung-mat-hang",
+   "fp": "b9de48e1b4b917ecc2d1",
+   "title": "CD850 và LCD850 là cùng một mặt hàng",
+   "at": "2026-12-22"
+  },
+  {
+   "slug": "chi-dung-anh-va-file-trong-nhom-nhap-hang",
+   "fp": "aff45bc4615096387667",
+   "title": "Chỉ dùng ảnh và file trong nhóm nhập hàng",
+   "at": "2026-12-22"
+  },
+  {
+   "slug": "quy-trinh-tra-hang-nha-cung-cap",
+   "fp": "8f0eabd6bca89b07d9ba",
+   "title": "Quy trình lập file trả hàng nhà cung cấp",
+   "at": "2026-12-22"
+  },
+  {
+   "slug": "gia-tren-anh-phieu-tra-hang",
+   "fp": "26a3970b7419d8f353a9",
+   "title": "Giá ghi nhận trên phiếu trả hàng",
+   "at": "2026-12-22"
+  },
+  {
+   "slug": "xac-minh-lai-anh-zalo-truoc-khi-tong-hop",
+   "fp": "a1616a7f0f9dfb6b56bb",
+   "title": "Xác minh lại ảnh Zalo trước khi tổng hợp",
+   "at": "2026-12-22"
+  },
+  {
+   "slug": "mac-dinh-anh-file-nhom-la-chung-tu-nhap-tra",
+   "fp": "5a1ce2e827bdd8a8389e",
+   "title": "Ảnh và file trong nhóm mặc định là chứng từ nhập hoặc trả hàng",
+   "at": "2026-12-22"
+  },
+  {
+   "slug": "quy-tac-ghi-gia-va-tinh-tien-nhap-moi",
+   "fp": "b491cc92d90b6551fda3",
+   "title": "Quy tắc ghi giá và tính tiền nhập mới",
+   "at": "2026-12-22"
+  },
+  {
+   "slug": "khong-nhap-trung-phieu-y-het-nhau",
+   "fp": "b4c3b55272f25ceca37b",
+   "title": "Phiếu nhập y hệt nhau chỉ tổng hợp một lần",
+   "at": "2026-12-22"
+  },
+  {
+   "slug": "xu-ly-chung-tu-nhap-hang-thieu-du-lieu-va-trung",
+   "fp": "1708748f0383319194ec",
+   "title": "xu-ly-chung-tu-nhap-hang-thieu-du-lieu-va-trung",
+   "at": "2026-12-22"
+  },
+  {
+   "slug": "uu-tien-ma-kiotviet-gan-dung-hoac-tuong-duong",
+   "fp": "66434918d17950ab255b",
+   "title": "uu-tien-ma-kiotviet-gan-dung-hoac-tuong-duong",
+   "at": "2026-12-22"
+  },
+  {
+   "slug": "quy-trinh-bien-ban-ban-giao-khi-nhap-hang",
+   "fp": "6fe9db322989a3685316",
+   "title": "quy-trinh-bien-ban-ban-giao-khi-nhap-hang",
+   "at": "2026-12-22"
+  },
+  {
+   "slug": "nhap-hang-nhan-dien-nha-cung-cap-tu-ghi-chu",
+   "fp": "48baee1195a1964fa9be",
+   "title": "nhap-hang-nhan-dien-nha-cung-cap-tu-ghi-chu",
+   "at": "2026-12-22"
+  },
+  {
+   "slug": "moi-hoa-don-mot-bo-ban-giao-xuat-kho",
+   "fp": "733e14e4583cb65486da",
+   "title": "moi-hoa-don-mot-bo-ban-giao-xuat-kho",
+   "at": "2026-12-22"
+  },
+  {
+   "slug": "quy-trinh-nhap-hang-victory",
+   "fp": "f709e87fed873f79be4b",
+   "title": "quy-trinh-nhap-hang-victory",
+   "at": "2026-12-22"
+  },
+  {
+   "slug": "phan-cong-cskh-va-nhap-hang-cho-cong-su",
+   "fp": "ecf122d4eb315931031d",
+   "title": "Phân công CSKH và nhập hàng cho cộng sự",
+   "at": "2026-12-22"
+  },
+  {
+   "slug": "ma-dinh-danh-nhap-hang",
+   "fp": "1a960b73224b150c5531",
+   "title": "ma-dinh-danh-nhap-hang",
+   "at": "2026-12-22"
+  },
+  {
+   "slug": "chon-gpt-6-3-astra-cho-cong-viec-nhap-hang",
+   "fp": "fb9b12120888dd269df3",
+   "title": "chon-gpt-6-3-astra-cho-cong-viec-nhap-hang",
+   "at": "2026-12-22"
+  },
+  {
+   "slug": "chon-chatgpt-high-cho-luna-nhap-hang",
+   "fp": "d67048afed261f0fd8e2",
+   "title": "Chọn ChatGPT mức High cho Luna Vũ - Nhập hàng",
+   "at": "2026-12-22"
+  },
+  {
+   "slug": "ngay-gui-phieu-quyet-dinh-ngay-nhap-hang",
+   "fp": "47e26a34430b5ced3319",
+   "title": "Ngày gửi phiếu quyết định ngày nhập hàng",
+   "at": "2026-12-22"
   }
  ]
 }

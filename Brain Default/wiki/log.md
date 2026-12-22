@@ -151,3 +151,12 @@ Cập nhật [[Đối chiếu và báo cáo phiếu nhập nhà cung cấp]] (gi
 ## [2026-12-19] ingest | Nghiên cứu 30 mã lỗi ThinkPad X13 Detachable Gen 1
 
 Rà Wiki và báo cáo 07/12: 8 mã LED của đúng model đã có, nên không lặp. Đối chiếu Lenovo Hardware Maintenance Manual SG10957 (bản đầu 06/2026, cập nhật 23/09/2026); bổ sung 19 mã POST, 3 mã LED còn lại 0281/0287/0288 và 8 triệu chứng chẩn đoán an toàn. Tạo trang tổng hợp model, trang nguồn HMM và báo cáo; cập nhật trang nguồn mã đèn, wiki/index.md. Xác minh cao theo manual đúng model, chưa kiểm tra máy thực tế; thao tác tháo/thay linh kiện thuộc đơn vị dịch vụ. Đã đủ độ phủ ban đầu theo HMM. Lượt kế tiếp luân phiên sang máy in; ứng viên chưa có trang riêng: HP Color LaserJet Pro M255dw. [[ThinkPad X13 Detachable Gen 1 - 30 mã lỗi và chẩn đoán]] [[Nguồn Lenovo ThinkPad X13 Detachable Gen 1 - HMM chẩn đoán phần cứng]] [[Nghiên cứu thiết bị công nghệ - ThinkPad X13 Detachable Gen 1 - 30 mục - 2026-12-19]]
+
+## [2026-12-22] ingest | tự học từ chat
+
+Đã tạo:
+- [[Chọn công cụ theo mức tối thiểu để hoàn thành nhiệm vụ]]
+
+## [2026-12-22] vận hành | Chốt mốc số báo giá VIC-177-2026
+
+- Cập nhật số gần nhất đã xác minh thành VIC-177-2026, số tiếp theo VIC-178-2026; không lấp các số khuyết theo yêu cầu người dùng. [[Sổ Theo Dõi Số Văn Bản Victory]]

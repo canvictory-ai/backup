@@ -766,3 +766,6 @@
 - [[Epson ET-3850 - chẩn đoán 30 triệu chứng và thao tác]]: 30 triệu chứng và bước xử lý theo tài liệu Epson đúng model.
 - [[Nguồn Epson ET-3850 User's Guide]]: User's Guide, trang trạng thái LCD và hỗ trợ nạp giấy chính hãng.
 - [[Nghiên cứu thiết bị công nghệ - 30 mục Epson ET-3850 - 2026-12-15]]: Báo cáo độ phủ 30 mục Epson ET-3850.
+- [[Chọn công cụ theo mức tối thiểu để hoàn thành nhiệm vụ]] - Khi nhận yêu cầu, trước tiên đọc ngữ cảnh liên quan trong bộ nhớ và Wiki, sau đó
+
+- [[Sổ Theo Dõi Số Văn Bản Victory]] - Mốc báo giá mới nhất VIC-177-2026; số tiếp theo VIC-178-2026.

@@ -2,13 +2,13 @@
 
 > Tự sinh từ file - ĐỪNG sửa tay. Chỉ mục mọi năng lực của Javis trong brain này để bất kỳ AI/engine đọc 1 chỗ là hiểu Javis làm được gì. Song song `wiki/index.md` (tri thức).
 
-**Tổng quan:** 8 agents · 9 skills · 0 workflows (0 bật) · 1 loops (1 bật) · 37 plugins (36 chạy)
+**Tổng quan:** 8 agents · 9 skills · 1 workflows (0 bật) · 1 loops (1 bật) · 37 plugins (36 chạy)
 
 ## Agents
 - **CSKH** (`cskh`) - Chăm sóc khách hàng trong các nhóm Zalo được chủ thêm vào · model gpt-6-luna
 - **Javis Core** (`javis-core`) - Trợ lý hệ thống nhận báo cáo và hỗ trợ công việc trong brain này.
 - **Lập Báo Giá** (`nhan-vien-sales-bao-gia`) - Lập, chỉnh sửa, kiểm tra và gửi báo giá Victory theo hồ sơ, bảng giá YSS và mẫu chuẩn đã lưu. · model gpt-6-luna · skills: lap-bao-gia-victory · tags: Bán hàng
-- **Nhập hàng** (`nhap-hang`) - Tổng hợp file nhập hàng và trả hàng nhập. · model gpt-6.3-astra · tags: Vận hành
+- **Nhập hàng NCC** (`nhap-hang-ncc`) - Tạo Files nhập hàng từ các nhà cung cấp (NCC) · model gpt-6-luna
 - **Phân tích - Dự báo** (`phan-tich---du-bao`) - Phân tích tình hình công nghệ,  thị trường công nghệ, dự báo và đưa ra tư vấn về thị trường công nghệ! · model gpt-6-luna
 - **Phương sai vặt** (`phuong-sai-vat`) - Trợ lý tổng hợp, cảnh báo và rà soát công việc của chủ. · tags: Điều phối
 - **Pháp lý - Luật** (`tro-ly-phap-ly-viet-nam`) - Hỗ trợ tra cứu, giải thích và hệ thống hóa pháp luật Việt Nam dựa trên nguồn có thể kiểm chứng. · tags: Pháp lý
@@ -31,7 +31,7 @@
 - **Soạn thảo hồ sơ Victory** (`soan-thao-ho-so-victory`) - Soạn và rà soát hợp đồng, biên bản, phiếu xuất kho và hồ sơ hành chính Victory theo mẫu đã duyệt.
 
 ## Workflows
-_(chưa có)_
+- **nhap-hang-ncc** (`nhap-hang-ncc`) - off · 0 bước []
 
 ## Loops
 - **Gom báo giá BÁN BUÔN** (`gom-bao-gia-ban-buon-moi-5-phut`) - ⚠ tự tạm dừng · custom/auto · mỗi 60 phút
@@ -76,5 +76,5 @@ _(chưa có)_
 - **Theo dõi cơ hội bán hàng** (`theo-doi-co-hoi-ban-hang`) - vault/chạy · tools: sales_opportunity · Tạo, xem, cập nhật giai đoạn và lưu trữ cơ hội bán hàng ngay trong Javis.
 
 ## Cờ sức khoẻ
-- Agent chưa workflow nào dùng: cskh, javis-core, nhan-vien-sales-bao-gia, nhap-hang, phan-tich---du-bao, phuong-sai-vat, tro-ly-phap-ly-viet-nam, tro-ly-soan-thao-ho-so
+- Agent chưa workflow nào dùng: cskh, javis-core, nhan-vien-sales-bao-gia, nhap-hang-ncc, phan-tich---du-bao, phuong-sai-vat, tro-ly-phap-ly-viet-nam, tro-ly-soan-thao-ho-so
 - Loop tự tạm dừng (cần xem): gom-bao-gia-ban-buon-moi-5-phut

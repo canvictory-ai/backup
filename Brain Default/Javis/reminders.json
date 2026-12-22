@@ -4,7 +4,7 @@
       "id": "r_6101683c31",
       "text": "Mỗi ngày lúc 00:00 giờ Việt Nam, tiếp tục lượt học sâu thiết bị công nghệ từ phần bàn giao mới nhất trong memory/agents/cskh/MEMORY.md và wiki/log.md. Đọc 30 mục mới, cập nhật wiki, index, log; cuối lượt gửi báo cáo ngắn trong chat này gồm số mục hoàn thành, phần chưa xác minh và chủ đề kế tiếp. Nếu nguồn hoặc công cụ không đủ, báo rõ điều còn thiếu thay vì im lặng.",
       "mode": "task",
-      "due_at": 1797958800.0,
+      "due_at": 1798045200.0,
       "chat_id": "web:a9f81312d5df4ff1b00fb9deebbced3e",
       "repeat_min": 0,
       "cron": "0 0 * * *",
@@ -17,11 +17,11 @@
       "call": false,
       "created_by": "javis_schedule",
       "created_at": 1796542052.8772876,
-      "fired_at": 1797872440.1230164,
-      "result": "Lượt này chưa hoàn thành 30 mục: nguồn hãng hiện tra được mới là các trang trợ giúp chung cho HP Color LaserJet Pro M255dw, chưa đủ căn cứ để chắt lọc và cập nhật Wiki theo yêu cầu. Chưa xác minh được bộ 30 mục phù hợp; chủ đề kế tiếp theo nhật ký vẫn là HP Color LaserJet Pro M255dw.",
+      "fired_at": 1797958828.1071687,
+      "result": "Em đã kiểm tra bàn giao và nhật ký. Mốc tiếp theo là Lenovo ThinkPad X13 Detachable Gen 1, nhưng lượt nghiên cứu hiện tại chưa thể hoàn thành: em chưa có nguồn hãng đủ để xác minh 30 mục mới. Chưa cập nhật Wiki; phần cần bổ sung là tài liệu lỗi/chẩn đoán đúng model và các mục chưa học.",
       "error": "",
       "agent": "cskh",
-      "last_slot": 1797872400.0
+      "last_slot": 1797958800.0
     },
     {
       "id": "r_1d38e0123b",
@@ -50,7 +50,7 @@
       "id": "r_f7c7fd5834",
       "text": "22:00 hằng ngày. Rà phiếu nhập/trả mới trong nhóm Zalo Nhập hàng VICTORY sau lượt 18:30. Làm theo agents/nhap-hang.md, tránh trùng, báo chủ nếu có phát sinh.",
       "mode": "task",
-      "due_at": 1797951600.0,
+      "due_at": 1798038000.0,
       "chat_id": "",
       "repeat_min": 0,
       "cron": "0 22 * * *",
@@ -63,9 +63,10 @@
       "call": false,
       "created_by": "dashboard",
       "created_at": 1797945988.1219041,
-      "fired_at": 0.0,
-      "result": "",
-      "error": ""
+      "fired_at": 1797951633.3957467,
+      "result": "[SILENT]",
+      "error": "",
+      "last_slot": 1797951600.0
     },
     {
       "id": "r_785f195b13",
@@ -89,5 +90,5 @@
       "error": ""
     }
   ],
-  "updated": 1797947484.1571894
+  "updated": 1797958828.1080043
 }

@@ -24,7 +24,7 @@ Mẫu này là mẫu mặc định trong phạm vi nêu trên; mẫu riêng cho 
 - Bảng hàng hóa rộng theo vùng nội dung, gồm 4 cột: STT, Tên hàng hóa, ĐVT, Số lượng.
 - Sau hai dòng quốc hiệu, tiêu ngữ chừa một dòng trống trước tiêu đề biên bản. Cột STT chiếm 10% bề rộng bảng để nhãn không xuống dòng.
 - Phần ký chia đều hai bên, không viền; dòng “(Ký, ghi rõ họ tên)” in nghiêng ngay dưới dòng đại diện.
-- Dòng “BÊN NHẬN (BÊN MUA): TÊN KHÁCH HÀNG” được in đậm toàn bộ, cùng định dạng với dòng Bên Giao/Bên Bán; khi lập biên bản, thay placeholder bằng tên pháp lý khách hàng và giữ in đậm.
+- Cả dòng “BÊN GIAO (BÊN BÁN): TÊN CÔNG TY” và “BÊN NHẬN (BÊN MUA): TÊN KHÁCH HÀNG” đều in đậm toàn bộ, cùng định dạng; khi lập biên bản phải giữ định dạng cho cả hai dòng.
 - Bên Giao/Bên Bán điền sẵn “Đại diện: Ông Vũ Đức Cẩn” và “Chức vụ: Giám đốc”. Bên Nhận/Bên Mua giữ riêng dòng “Đại diện” và “Chức vụ”; điền theo dữ liệu khách hàng nếu có, nếu chưa có thì để khoảng chấm dài để viết tay.
 - Số biên bản theo dạng `BBBGNT/YYYY-NN/VIC-ABC`; `YYYY` là năm lập, `NN` tăng tuần tự theo năm từ `01`, `ABC` là mã viết tắt của đối tác. Dãy số dùng chung cho loại biên bản này, không đặt lại theo từng khách hàng hoặc từng ngày. Tra và cập nhật [[Sổ Theo Dõi Số Văn Bản Victory]]. [[memory/facts/quy-tac-danh-so-chung-tu-victory]]
 - Dòng ngày lập trong nội dung biên bản ghi `...` cho ngày, tháng, năm chưa được cung cấp; không tự điền ngày hóa đơn/đơn đặt hàng vào dòng này. Số hóa đơn, PO và đơn đặt hàng không ghép vào số biên bản.
