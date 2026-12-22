@@ -59,9 +59,20 @@
    "source": "self",
    "status": "active",
    "text": "Trước khi nhúng ảnh sản phẩm, xác minh định dạng thực tế của dữ liệu ảnh để đặt đúng MIME type."
+  },
+  {
+   "created_at": 1797912781.4740956,
+   "kind": "method",
+   "revoke_reason": "",
+   "revoked_at": null,
+   "revoked_by": "",
+   "scope": "*",
+   "source": "owner",
+   "status": "active",
+   "text": "Khi chủ đã cung cấp đủ thông tin báo giá, tiếp tục làm đến khi tạo và đọc kiểm tra file HTML thực tế; không dừng ở lời hứa hoặc báo chưa làm nếu có thể tự xử lý."
   }
  ],
  "presentation": [],
- "updated": "2026-10-25T15:19:35Z",
+ "updated": "2026-12-22T04:14:09Z",
  "version": 1
 }

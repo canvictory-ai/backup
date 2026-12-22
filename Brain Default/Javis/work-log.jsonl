@@ -13239,3 +13239,5 @@
 {"ts": 1797824316.7, "kind": "watch", "ref": "w_e8c7f1fc08", "title": "Cập nhật issue #2588: móc kiểm chứng tự động", "status": "ok", "seconds": 0.0}
 {"ts": 1797853094.4, "kind": "reminder", "ref": "r_397162dad3", "title": "Nhập hàng VICTORY - lượt chính 18:30", "status": "ok", "seconds": 472.4, "mode": "task"}
 {"ts": 1797865330.5, "kind": "reminder", "ref": "r_deb63e54b5", "title": "Nhập hàng VICTORY - rà bổ sung 22:00", "status": "ok", "seconds": 121.8, "mode": "task"}
+{"ts": 1797897653.2, "kind": "reminder", "ref": "r_ef5f8da12b", "title": "Theo dõi rủi ro và cơ hội công nghệ cho Victory", "status": "ok", "seconds": 52.0, "mode": "task"}
+{"ts": 1797899761.9, "kind": "reminder", "ref": "r_4e26e22e7f", "title": "Nhập hàng VICTORY - rà sót ngày trước 07:30", "status": "ok", "seconds": 358.4, "mode": "task"}

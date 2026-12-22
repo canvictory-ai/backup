@@ -319,3 +319,6 @@
 - [Báo giá hộp mực Đường Mía VIC-166-2026](facts/bao-gia-hop-muc-duong-mia-vic-166-2026.md) - Ghi nhận hai mặt hàng và mức giá người dùng yêu cầu trong báo giá cho Công ty Đường Mía.
 - [Quy tắc đánh số chứng từ Victory bổ sung](facts/quy-tac-danh-so-chung-tu-victory-cap-nhat-2026-12-21.md) - Bổ sung mã biên bản thanh lý hợp đồng vào quy tắc đánh số chứng từ Victory.
 - [DanhSachSanPham chỉ chứa mặt hàng mới sau khi cập nhật master](facts/danh-sach-san-pham-chi-chua-hang-moi-sau-khi-cap-nhat-master.md) - Khi nhập hàng, chỉ tạo DanhSachSanPham cho mặt hàng chưa có trong master sau khi đồng bộ KiotViet; xóa dữ liệu mẫu cũ trước khi điền.
+- [Quy trình lập biên bản bàn giao khi nhập hàng](facts/quy-trinh-bien-ban-ban-giao-khi-nhap-hang.md) - Khi lập biên bản cho các lần nhập hàng, dùng đúng mẫu đã lưu cho từng hóa đơn và đặt yêu cầu bổ sung của khách vào vị trí phù hợp.
+- [Ưu tiên mã KiotViet gần đúng hoặc tương đương](facts/uu-tien-ma-kiotviet-gan-dung-hoac-tuong-duong.md) - Khi lập file nhập hàng, ưu tiên mã KiotViet gần đúng hoặc mã thay thế tương đương.
+- [Hóa đơn thay thế trong hợp đồng Đông A HĐKT/2026-30/VIC-THA](facts/hoa-don-thay-the-hop-dong-dong-a-2026-30.md) - Hóa đơn 00000106 thay thế hóa đơn 00000105 trong giao dịch của Trường THCS Đông A.

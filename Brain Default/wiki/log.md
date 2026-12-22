@@ -1135,3 +1135,7 @@ Tạo [[Mã hộp mực thay thế cho 100 model máy in laser]] với 100 model
 
 ## [2026-12-21] hồ sơ | Bàn giao Artiverse Apparel mực Hiti CS200e
 - Lập BBBGNT/2026-96/VIC-AAP cho CÔNG TY TNHH ARTIVERSE APPAREL, 1 hộp mực màu máy in thẻ Hiti CS200e; ngày để trống. [[Sổ Theo Dõi Số Văn Bản Victory]]
+
+## [2026-12-22] hồ sơ | Bàn giao hai hóa đơn Bảo Minh
+
+- Lập hai biên bản Word riêng theo hóa đơn 1C26TYY/00000075 và 1C26TYY/00000076 cho CÔNG TY CỔ PHẦN ĐẦU TƯ HẠ TẦNG KHU CÔNG NGHIỆP BẢO MINH. Địa điểm theo địa chỉ bên mua trên hóa đơn; ngày biên bản để trống. Bên Victory ghi sẵn Ông Vũ Đức Cẩn, Giám đốc; đại diện bên mua chưa có trong danh mục nên để chỗ ghi tay. Hóa đơn 00000075: bình nóng lạnh Rossi Sola RSA-20SL, 1 bình, bảo hành 12 tháng. Hóa đơn 00000076: 1 gói dịch vụ gồm bốn hạng mục khách nhắn; trạng thái hoàn thành để hai bên xác nhận khi ký. Cập nhật [[Sổ Theo Dõi Số Văn Bản Victory]]. [[bien-ban/Bien ban ban giao BBBGNT 2026-97 VIC-BMH Bao Minh binh nong lanh HD00000075]] [[bien-ban/Bien ban ban giao BBBGNT 2026-98 VIC-BMH Bao Minh dich vu dieu hoa HD00000076]]

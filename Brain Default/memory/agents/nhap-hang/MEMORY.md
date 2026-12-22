@@ -25,3 +25,6 @@
 - Khi ảnh Zalo báo application/octet-stream, kiểm tra nội dung tệp vì URL vẫn có thể chứa ảnh JPEG hợp lệ.
 - when: tài liệu hãng khác nhau về thông số theo model hoặc revision | do: ghi riêng từng giá trị theo đúng trang và revision, giữ mâu thuẫn mở cho đến khi xác minh được | evidence: FAQ RLC-811A nêu microSD tối đa 256GB, còn trang thông số hãng nêu 512GB
 - when: ảnh cũ không tìm thấy bằng zalo_read_images | do: tra lịch sử theo ngày, tải lại URL gốc và so SHA-256 với ảnh gửi lại trước khi kết luận phiếu sót | evidence: ảnh An Khang ngày 17/12 không tìm thấy trong 100 tin gần nhất nhưng URL lịch sử tải được và SHA-256 trùng ảnh ngày 18/12
+- when: checkpoint còn phiếu chờ sau khi chủ yêu cầu làm lại ZIP | do: kiểm tra lịch sử chat xác nhận đúng ZIP, đối chiếu SHA-256 và từng dòng trước khi ghi sổ một lần | evidence: chủ xác nhận ZIP lúc 00:05, đủ 7 phiếu và 20 dòng, kiểm tra lại trả về new_refs rỗng
+
+- Khi chọn mã, ưu tiên mã KiotViet nếu tên được rút gọn/khác cách ghi nhưng là cùng mặt hàng, hoặc biến thể thay thế tương đương; chỉ dùng mã NCC hay cấp HH.AI nếu không có mã KiotViet gần đúng/tương đương. Xét model, quy cách và khả năng thay thế.

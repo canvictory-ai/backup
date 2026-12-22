@@ -1,7 +1,7 @@
 {
   "files": {
     "skills/html-to-webcake": {
-      "hash": "e6ea4dcd892a6eea593f698f38908d5d17cccc5f97896ba1c0f71c3fc53d6677",
+      "hash": "26fa78f2ad660b5b4f65eda423c7094ac0a4c10726d7e78f799b545e8e03e5bb",
       "status": "managed"
     },
     "skills/html-to-webcake/examples/salepage-16-buoc-spec.json": {
@@ -37,27 +37,27 @@
       "status": "managed"
     },
     "skills/ingest-source": {
-      "hash": "a5ff4dfc1ea5b38a01dce1f6d4f914e75791ac19dd8bc4a63128a2fc994eb138",
+      "hash": "9500f02c3b8d2a35b92120dc9ab5dc86d770685ed78fa5e050a1cee934d5e425",
       "status": "managed"
     },
     "skills/javis-builder": {
-      "hash": "2807c9a1ca0af4889add78c870c80fa7ca148900ca81e6a6b6093c36c9a244ed",
+      "hash": "8725a264906268b46142b0e0b2624c00fe8864cfc593b6630bbc17888f74e906",
       "status": "managed"
     },
     "skills/lint-wiki": {
-      "hash": "ef4e46f9e2dff0230d220436c6a18f9d1a1c61e10a7796a1163f89b2f0af397e",
+      "hash": "acbdfbbed1a2e3a8b657496ed9283252f776010a05cf0f67e0b42b3300f4faa8",
       "status": "managed"
     },
     "skills/notes": {
-      "hash": "1859ac62a878788b25011f6ff2f3142751b2ccb44b34298d5a2b5c19f267c60d",
+      "hash": "b5aa2c820d57bfedd5247ae29bb76c5caabdd2f4b434c99e2db95cb84439caba",
       "status": "managed"
     },
     "skills/query-wiki": {
-      "hash": "7bd28c55ebe765f4bc804194c869577b610ddcd97387f5972c1eb44ec6f47240",
+      "hash": "c6eff663d5fbc2c75428ae428d79c688efc825d66d4f158eaa6a46db197bf2c9",
       "status": "managed"
     },
     "skills/security-audit": {
-      "hash": "708970b763f6293f7c797cb7a1b7a4e392dfde8fb0f90ba790120ad7bcd64859",
+      "hash": "f27708266aa280fd16c060cbc6fae0c96aca18fd077332da797b28cedc47a556",
       "status": "managed"
     },
     "skills/security-audit/AI-AND-LLM.md": {
@@ -141,6 +141,6 @@
       "status": "managed"
     }
   },
-  "app_version": "0.696.0",
-  "synced_at": "2026-12-04T22:03:12+07:00"
+  "app_version": "0.786.0",
+  "synced_at": "2026-12-22T10:52:39+07:00"
 }
