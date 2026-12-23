@@ -23,3 +23,4 @@
 - [Mốc số báo giá VIC-177-2026](facts/moc-so-bao-gia-vic-177-2026.md) - Số tiếp theo là VIC-178-2026; bỏ qua số bị khuyết.
 - [Cách trình bày báo cáo nhập hàng](facts/bao-cao-nhap-hang-chi-neu-sai-lech.md) - Báo cáo nhập hàng cần tách rõ tổng quan, tổng tiền từng nhà cung cấp và chỉ mô tả chi tiết các sai lệch đã xác định.
 - [Mẫu biên bản bàn giao mặc định](facts/mau-bien-ban-ban-giao-mac-dinh.md) - Các biên bản bàn giao sau dùng định dạng mẫu đã thống nhất.
+- [Ưu tiên sửa lỗi thay vì chỉ tạo báo cáo](facts/uu-tien-sua-loi-thay-vi-chi-tao-bao-cao.md) - Khi yêu cầu kiểm tra và sửa lỗi, người dùng muốn Javis thực hiện việc sửa nếu có thể, không dừng ở việc tạo báo cáo lỗi.
