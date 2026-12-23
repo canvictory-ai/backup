@@ -1,32 +1,24 @@
 {
  "version": 1,
  "job": "reminder:r_1d38e0123b",
- "task_sha": "92b370a668f36261e8122bbe",
+ "task_sha": "acc45e0984d479eb6a47ff94",
  "mode": "full",
- "skeleton": "[{\"args\": {\"limit\": 10, \"query\": \"Nhập hàng VICTORY\", \"type\": \"group\"}, \"tool\": \"zalo__zalo_search_threads\"}, {\"args\": {\"limit\": 100, \"since\": \"{{d0}}\", \"threadId\": \"7285020172824046792\", \"threadType\": 1, \"until\": \"{{d1}}T23:59:59+07:00\"}, \"tool\": \"zalo__zalo_get_history\"}]",
+ "skeleton": "[{\"args\": {\"query\": \"Nhập hàng VICTORY\"}, \"tool\": \"zalo__zalo_search_threads\"}, {\"args\": {\"limit\": 200, \"since\": \"{{d0}}\", \"threadId\": \"7285020172824046792\", \"threadType\": 1, \"until\": \"{{d1}}\"}, \"tool\": \"zalo__zalo_get_history\"}]",
  "slots": [
   [
    [
     "literal",
-    "2026-12-21"
+    "2026-12-23"
    ],
    [
     "day",
-    -1
-   ],
-   [
-    "week_start",
-    0
-   ],
-   [
-    "prev_business_day",
     0
    ]
   ],
   [
    [
     "literal",
-    "2026-12-22"
+    "2026-12-23"
    ],
    [
     "day",
@@ -35,11 +27,11 @@
   ]
  ],
  "days": [
-  "2026-12-22"
+  "2026-12-23"
  ],
  "observations": 1,
  "replays": 0,
  "fails": 0,
- "recorded_at": 1797939144,
+ "recorded_at": 1798025456,
  "note": "Read calls Javis repeats for this recurring job before the model starts. Delete this file to forget it."
 }

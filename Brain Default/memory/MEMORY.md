@@ -24,3 +24,6 @@
 - [Cách trình bày báo cáo nhập hàng](facts/bao-cao-nhap-hang-chi-neu-sai-lech.md) - Báo cáo nhập hàng cần tách rõ tổng quan, tổng tiền từng nhà cung cấp và chỉ mô tả chi tiết các sai lệch đã xác định.
 - [Mẫu biên bản bàn giao mặc định](facts/mau-bien-ban-ban-giao-mac-dinh.md) - Các biên bản bàn giao sau dùng định dạng mẫu đã thống nhất.
 - [Ưu tiên sửa lỗi thay vì chỉ tạo báo cáo](facts/uu-tien-sua-loi-thay-vi-chi-tao-bao-cao.md) - Khi yêu cầu kiểm tra và sửa lỗi, người dùng muốn Javis thực hiện việc sửa nếu có thể, không dừng ở việc tạo báo cáo lỗi.
+- [Mã hóa nhà cung cấp chưa xác định](facts/ma-hoa-ncc-chua-xac-dinh.md) - Khi chưa xác định được tên nhà cung cấp trên phiếu, đặt tên tạm NCC1, NCC2...
+- [Rà kỹ trước khi nén và gửi nhóm](facts/ra-ky-truoc-khi-nen-va-gui-nhom.md) - Người dùng muốn Javis làm đúng lịch và quy trình, kiểm tra kỹ trước khi tạo ZIP và gửi nhóm.
+- [Ngày gửi ảnh là căn cứ nhập hàng](facts/ngay-gui-anh-la-can-cu-nhap-hang.md) - Khi xử lý phiếu nhập gửi trong nhóm, lấy ngày gửi ảnh làm ngày nhập.

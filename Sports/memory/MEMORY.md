@@ -35,3 +35,4 @@
 - [Đính chính tỷ số Cẩn – Xuân và Thức – Việt ngày 21/12/2026](facts/ty-so-can-xuan-thang-thuc-viet-2026-12-21-dinh-chinh.md) - Tỷ số được đính chính thành Cẩn – Xuân thắng Thức – Việt 25–14.
 - [Tỷ số Tiệp – Nhất và Xuân – Thành ngày 21/12/2026](facts/ty-so-tiep-nhat-thang-xuan-thanh-2026-12-21.md) - Ngày 21/12/2026, Tiệp – Nhất thắng Xuân – Thành 25–22.
 - [Tỷ số Cẩn – Tiệp và Nhất – Thức ngày 21/12/2026](facts/ty-so-can-tiep-thang-nhat-thuc-2026-12-21.md) - Ngày 21/12/2026, Cẩn – Tiệp thắng Nhất – Thức 25–18.
+- [Tỷ số Xuân – Cẩn và Thành – Thức ngày 23/12/2026](facts/ty-so-xuan-can-thanh-thuc-2026-12-23.md) - Ngày 23/12/2026, Xuân – Cẩn thắng Thành – Thức 25–20.

@@ -27,7 +27,7 @@
       "id": "r_1d38e0123b",
       "text": "18:30 hằng ngày. Tổng hợp phiếu nhập/trả nhóm Nhập hàng VICTORY thành Excel theo mẫu từng nhà cung cấp, từng ngày. Tra KiotViet chỉ đọc để biết mã đã có và hàng mới. Kiểm tra trùng, số lượng, tổng tiền, đóng ZIP báo chủ nhập thủ công. Theo agents/nhap-hang.md.",
       "mode": "task",
-      "due_at": 1798025400.0,
+      "due_at": 1798111800.0,
       "chat_id": "web:a9f81312d5df4ff1b00fb9deebbced3e",
       "repeat_min": 0,
       "cron": "30 18 * * *",
@@ -40,11 +40,11 @@
       "call": false,
       "created_by": "javis_schedule",
       "created_at": 1796782369.935374,
-      "fired_at": 1797939144.2379181,
-      "result": "Hôm nay có **4 chứng từ mới hợp lệ**, tổng phát sinh **3.520.000đ** từ 3 nhà cung cấp. Chưa lập workbook, chạy kiểm định hoặc gửi ZIP: thư mục ngày 22/12 chưa tồn tại, và mình chưa trích xuất đầy đủ nội dung từng chứng từ để đối chiếu chính xác.",
+      "fired_at": 1798025456.4475918,
+      "result": "Chưa tạo được Excel/ZIP ngày 23/12. Nhóm Zalo có **10 ảnh phiếu**, đồng bộ đầy đủ, nhưng công cụ đọc phiếu trả lỗi “Chưa có danh sách ảnh” cả khi chuẩn bị lẫn liệt kê. Chưa thể xác minh nội dung, số lượng hay tổng tiền nên không đóng gói.",
       "error": "",
-      "agent": "luna-vu---ho-tro-ky-thuat-zalo",
-      "last_slot": 1797939000.0
+      "agent": "nhap-hang-ncc",
+      "last_slot": 1798025400.0
     },
     {
       "id": "r_f7c7fd5834",
@@ -91,5 +91,5 @@
       "last_slot": 1797985800.0
     }
   ],
-  "updated": 1797986019.1760511
+  "updated": 1798026952.2277124
 }
