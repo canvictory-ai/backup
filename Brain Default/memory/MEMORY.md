@@ -21,3 +21,5 @@
 - [Người dùng tự quản trị Javis trên VPS](facts/tu-quan-tri-javis-tren-vps.md) - Người dùng tự làm Javis trên VPS và không có đầu mối hỗ trợ quản trị viên.
 
 - [Mốc số báo giá VIC-177-2026](facts/moc-so-bao-gia-vic-177-2026.md) - Số tiếp theo là VIC-178-2026; bỏ qua số bị khuyết.
+- [Cách trình bày báo cáo nhập hàng](facts/bao-cao-nhap-hang-chi-neu-sai-lech.md) - Báo cáo nhập hàng cần tách rõ tổng quan, tổng tiền từng nhà cung cấp và chỉ mô tả chi tiết các sai lệch đã xác định.
+- [Mẫu biên bản bàn giao mặc định](facts/mau-bien-ban-ban-giao-mac-dinh.md) - Các biên bản bàn giao sau dùng định dạng mẫu đã thống nhất.

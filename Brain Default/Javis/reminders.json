@@ -72,7 +72,7 @@
       "id": "r_785f195b13",
       "text": "07:30 hằng ngày. Rà phiếu nhập/trả hôm qua và phần còn thiếu trong nhóm Nhập hàng VICTORY. Theo agents/nhap-hang.md, hoàn thiện Excel theo mẫu từng nhà cung cấp, tránh trùng và báo chủ.",
       "mode": "task",
-      "due_at": 1797985800.0,
+      "due_at": 1798072200.0,
       "chat_id": "",
       "repeat_min": 0,
       "cron": "30 7 * * *",
@@ -85,10 +85,11 @@
       "call": false,
       "created_by": "dashboard",
       "created_at": 1797946031.8290467,
-      "fired_at": 0.0,
-      "result": "",
-      "error": ""
+      "fired_at": 1797986019.173893,
+      "result": "Đã gửi **ZIP cập nhật bản nháp** vào nhóm Nhập hàng VICTORY. Bản này có 9 phiếu từ 5 nhà cung cấp, tổng tạm tính **14.890.001 đồng**.\n\nKiểm tra workbook đạt, nhưng còn thiếu đơn vị ở 3 dòng Hùng Phát và một số chi tiết cần so ảnh. Lịch sử Zalo báo đồng bộ không đầy đủ trước 16:41, nên chưa thể xác nhận đã lấy đủ chứng từ trong ngày. Mình chưa ghi sổ giá hoặc checkpoint; script hiện có không hỗ trợ `--record`.",
+      "error": "",
+      "last_slot": 1797985800.0
     }
   ],
-  "updated": 1797958828.1080043
+  "updated": 1797986019.1760511
 }
