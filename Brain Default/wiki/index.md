@@ -769,3 +769,6 @@
 - [[Chọn công cụ theo mức tối thiểu để hoàn thành nhiệm vụ]] - Khi nhận yêu cầu, trước tiên đọc ngữ cảnh liên quan trong bộ nhớ và Wiki, sau đó
 
 - [[Sổ Theo Dõi Số Văn Bản Victory]] - Mốc báo giá mới nhất VIC-177-2026; số tiếp theo VIC-178-2026.
+- [[HP Color LaserJet Pro M255dw - 30 mục lỗi và chẩn đoán]]: 30 mục chẩn đoán M255dw theo tài liệu HP, gồm kẹt giấy, in và kết nối.
+- [[Nguồn HP Color LaserJet Pro M255-M256 User Guide]]: User Guide, Reference Guide và phạm vi xác minh theo tài liệu hãng.
+- [[Nghiên cứu thiết bị công nghệ - HP Color LaserJet Pro M255dw - 30 mục - 2026-12-23]]: Báo cáo lượt học, giới hạn xác minh và hướng tiếp theo.

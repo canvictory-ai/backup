@@ -3,12 +3,22 @@
  "job": "reminder:r_f7c7fd5834",
  "task_sha": "6c9359d39d2e5071b281a8d9",
  "mode": "full",
- "skeleton": "[{\"args\": {\"query\": \"Nhập hàng VICTORY\"}, \"tool\": \"zalo__zalo_search_threads\"}, {\"args\": {\"limit\": 100, \"since\": \"{{d0}}T18:30:00+07:00\", \"threadId\": \"7285020172824046792\", \"threadType\": 1}, \"tool\": \"zalo__zalo_get_history\"}]",
+ "skeleton": "[{\"args\": {\"limit\": 200, \"since\": \"{{d0}}T11:30:00Z\", \"threadId\": \"7285020172824046792\", \"threadType\": 1, \"until\": \"{{d1}}T15:00:00Z\"}, \"tool\": \"zalo__zalo_get_history\"}]",
  "slots": [
   [
    [
     "literal",
-    "2026-12-22"
+    "2026-12-23"
+   ],
+   [
+    "day",
+    0
+   ]
+  ],
+  [
+   [
+    "literal",
+    "2026-12-23"
    ],
    [
     "day",
@@ -17,11 +27,11 @@
   ]
  ],
  "days": [
-  "2026-12-22"
+  "2026-12-23"
  ],
  "observations": 1,
  "replays": 0,
  "fails": 0,
- "recorded_at": 1797951633,
+ "recorded_at": 1798038053,
  "note": "Read calls Javis repeats for this recurring job before the model starts. Delete this file to forget it."
 }

@@ -1,8 +1,10 @@
 ## Luật chủ dặn
 - Khi đối chiếu mã hàng, tra mã hoặc tên từng mặt hàng trên phiếu trong KiotViet để xác định hàng đã có hay mới; thêm hàng mới vào DanhSachSanPham, ưu tiên mã KiotViet, rồi mã NCC, cuối cùng cấp mã HH.AI tuần tự.
-- Với hàng đã có hoặc biến thể tương đương, ưu tiên mã và tên hàng trong KiotViet; hàng mới dùng mã và tên NCC, nếu NCC chỉ có tên thì giữ tên đó và cấp mã HH.AI.<số tuần tự>.
+- Hàng đã có/biến thể tương đương đã xác minh dùng mã và tên KiotViet. Hàng mới dùng tên trên phiếu NCC, ưu tiên mã NCC nếu không trùng; nếu thiếu mã hoặc mã bị trùng thì cấp HH.AI.<số tuần tự> sau khi rà và kiểm tra mã. Thiếu tên thì để trống, ghi cần xác minh; thiếu đơn vị tính thì để trống.
 - Mặt hàng không có giá trên phiếu NCC thì ghi 0; mỗi ZIP phải kèm báo cáo theo ngày gồm số phiếu, số nhà cung cấp, tổng tiền từng nhà cung cấp và tổng toàn ngày.
 - Báo cáo nhập hàng trình bày dễ nhìn, xuống dòng riêng cho từng nhà cung cấp và bôi đậm các chi tiết cần nổi bật.
 - Báo cáo chỉ cần theo mẫu gọn gồm số phiếu, số nhà cung cấp, tổng theo từng nhà cung cấp và tổng ngày; chỉ nêu chi tiết những lỗi hoặc chênh lệch đã xác định.
 - Trước khi ghi mã hàng mới, phải kiểm tra mã dự kiến trong master KiotViet và danh sách sản phẩm hiện có; mã NCC bị trùng mã hàng khác thì không dùng, còn mã HH.AI phải rà dãy đã dùng để chọn và kiểm tra số chưa tồn tại.
 - Mã tự tạo cho hàng mới chỉ gồm tiền tố HH.AI và số tuần tự, không ghép thêm mã hoặc ký hiệu khác.
+- Các lượt nhập hàng sau phải thực hiện đúng quy trình chi tiết đã thống nhất trong chat, từ rà ảnh và đối chiếu hàng đến lập workbook, báo cáo, đóng ZIP và gửi nhóm theo yêu cầu.
+- Chỉ áp dụng workflows/nhap-hang-ncc.md cho công việc nhập hàng; không dùng hoặc tạo quy trình nhập hàng khác.

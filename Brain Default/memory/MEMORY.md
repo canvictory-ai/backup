@@ -27,3 +27,4 @@
 - [Mã hóa nhà cung cấp chưa xác định](facts/ma-hoa-ncc-chua-xac-dinh.md) - Khi chưa xác định được tên nhà cung cấp trên phiếu, đặt tên tạm NCC1, NCC2...
 - [Rà kỹ trước khi nén và gửi nhóm](facts/ra-ky-truoc-khi-nen-va-gui-nhom.md) - Người dùng muốn Javis làm đúng lịch và quy trình, kiểm tra kỹ trước khi tạo ZIP và gửi nhóm.
 - [Ngày gửi ảnh là căn cứ nhập hàng](facts/ngay-gui-anh-la-can-cu-nhap-hang.md) - Khi xử lý phiếu nhập gửi trong nhóm, lấy ngày gửi ảnh làm ngày nhập.
+- [Xử lý trường thiếu trên phiếu nhập](facts/xu-ly-thieu-truong-tren-phieu-nhap.md) - Khi xử lý phiếu nhập, tạo mã hàng và tên hàng còn thiếu theo quy tắc; đơn vị tính được phép để trống.

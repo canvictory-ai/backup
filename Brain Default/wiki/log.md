@@ -160,3 +160,6 @@ Rà Wiki và báo cáo 07/12: 8 mã LED của đúng model đã có, nên không
 ## [2026-12-22] vận hành | Chốt mốc số báo giá VIC-177-2026
 
 - Cập nhật số gần nhất đã xác minh thành VIC-177-2026, số tiếp theo VIC-178-2026; không lấp các số khuyết theo yêu cầu người dùng. [[Sổ Theo Dõi Số Văn Bản Victory]]
+## [2026-12-23] ingest | Nghiên cứu 30 mục HP Color LaserJet Pro M255dw
+
+Đối chiếu User Guide và Reference Guide chính hãng cho dòng M255-M256; tạo 30 mục về kẹt giấy, hộp mực/chất lượng in, mạng LAN, Wi-Fi và Wi-Fi Direct, cùng trang nguồn và báo cáo lượt. Cập nhật wiki/index.md. Chưa kiểm tra máy thực tế; firmware, khu vực và revision thiết bị cụ thể chưa xác minh. Lượt kế tiếp luân phiên sang camera/đầu ghi, chọn model chưa có trang chuyên biệt. [[HP Color LaserJet Pro M255dw - 30 mục lỗi và chẩn đoán]] [[Nguồn HP Color LaserJet Pro M255-M256 User Guide]] [[Nghiên cứu thiết bị công nghệ - HP Color LaserJet Pro M255dw - 30 mục - 2026-12-23]]
