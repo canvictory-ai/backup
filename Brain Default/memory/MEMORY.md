@@ -30,3 +30,5 @@
 - [Xử lý trường thiếu trên phiếu nhập](facts/xu-ly-thieu-truong-tren-phieu-nhap.md) - Khi xử lý phiếu nhập, tạo mã hàng và tên hàng còn thiếu theo quy tắc; đơn vị tính được phép để trống.
 - [Mã hàng HH.AI tiếp theo](facts/ma-hang-hh-ai-tiep-theo.md) - Người dùng chốt dùng mã HH.AI.0031 vào ngày 25/12/2026.
 - [Sẵn sàng cấp quyền cụ thể để tiếp tục chẩn đoán](facts/cap-quyen-cu-the-khi-can-chan-doan.md) - Khi cần quyền truy cập để tìm nguyên nhân kỹ thuật, người dùng muốn được nêu rõ quyền nào và cấp ở đâu.
+- [Nguyên tắc tính giá thành sản phẩm khi nhập hàng](facts/nguyen-tac-gia-thanh-phieu-nhap-vat-gia-viet-tay.md) - Khi xử lý phiếu nhập, cộng VAT nếu phiếu tách riêng thuế; ưu tiên giá viết tay nếu phiếu đã sửa.
+- [Lịch báo cáo nhập hàng lúc 18:30](facts/lich-bao-cao-nhap-hang-1830.md) - Báo cáo nhập hàng được gửi hằng ngày lúc 18:30 theo mẫu đã thống nhất, kèm file ZIP vào nhóm Nhập hàng VICTORY.

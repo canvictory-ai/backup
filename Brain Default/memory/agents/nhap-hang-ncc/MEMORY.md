@@ -8,6 +8,8 @@
 - Mã tự tạo cho hàng mới chỉ gồm tiền tố HH.AI và số tuần tự, không ghép thêm mã hoặc ký hiệu khác.
 - Các lượt nhập hàng sau phải thực hiện đúng quy trình chi tiết đã thống nhất trong chat, từ rà ảnh và đối chiếu hàng đến lập workbook, báo cáo, đóng ZIP và gửi nhóm theo yêu cầu.
 - Chỉ áp dụng workflows/nhap-hang-ncc.md cho công việc nhập hàng; không dùng hoặc tạo quy trình nhập hàng khác.
+- Giá nhập: nếu phiếu tách riêng dòng thuế GTGT thì cộng thuế vào giá gốc; nếu không tách thuế thì dùng nguyên giá ghi trên phiếu; nếu giá bị sửa và viết tay thì dùng giá viết tay.
+- Lúc 18:30 hằng ngày, gửi vào nhóm Nhập hàng VICTORY báo cáo theo mẫu vừa chốt kèm file ZIP.
 
 ## Bài học (tự học)
 - when: OCR gộp nhiều ảnh từ các ngày khác nhau | do: ghép từng nội dung OCR với message ID và ngày gửi trước khi lập workbook | evidence: lượt này OCR trả 8 ảnh, gồm 2 ảnh gửi 23/12 và 6 ảnh gửi 24/12; các ID nguồn trong workbook cần sửa theo từng phiếu.

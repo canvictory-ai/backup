@@ -4,7 +4,7 @@
       "id": "r_6101683c31",
       "text": "Mỗi ngày lúc 00:00 giờ Việt Nam, tiếp tục lượt học sâu thiết bị công nghệ từ phần bàn giao mới nhất trong memory/agents/cskh/MEMORY.md và wiki/log.md. Đọc 30 mục mới, cập nhật wiki, index, log; cuối lượt gửi báo cáo ngắn trong chat này gồm số mục hoàn thành, phần chưa xác minh và chủ đề kế tiếp. Nếu nguồn hoặc công cụ không đủ, báo rõ điều còn thiếu thay vì im lặng.",
       "mode": "task",
-      "due_at": 1798131600.0,
+      "due_at": 1798218000.0,
       "chat_id": "web:a9f81312d5df4ff1b00fb9deebbced3e",
       "repeat_min": 0,
       "cron": "0 0 * * *",
@@ -17,15 +17,15 @@
       "call": false,
       "created_by": "javis_schedule",
       "created_at": 1796542052.8772876,
-      "fired_at": 1798045350.9527094,
-      "result": "Đã hoàn thành 30 mục về HP Color LaserJet Pro M255dw và cập nhật trang tra cứu, nguồn, index, nhật ký Wiki. Nội dung dựa trên tài liệu HP; chưa thử trên máy thực tế, firmware và khu vực chưa xác minh. Lượt sau tiếp tục nhóm camera/đầu ghi, chọn model còn thiếu trang chuyên biệt.",
+      "fired_at": 1798131765.3462162,
+      "result": "Em đã hoàn thành 30 mục chẩn đoán cho Reolink Duo 3 PoE, đối chiếu theo tài liệu hãng và cập nhật trang Wiki, chỉ mục, nhật ký.\n\nChưa xác minh trên máy thực tế; còn thiếu hardware version/firmware cụ thể, mã service riêng và ma trận tương thích NVR đầy đủ. Chủ đề kế tiếp: máy tính, chọn model chưa có trang nghiên cứu chuyên biệt.",
       "error": "",
       "agent": "cskh",
-      "last_slot": 1798045200.0
+      "last_slot": 1798131600.0
     },
     {
       "id": "r_1d38e0123b",
-      "text": "18:30 hằng ngày. Tổng hợp phiếu nhập/trả nhóm Nhập hàng VICTORY thành Excel theo mẫu từng nhà cung cấp, từng ngày. Tra KiotViet chỉ đọc để biết mã đã có và hàng mới. Kiểm tra trùng, số lượng, tổng tiền, đóng ZIP báo chủ nhập thủ công. Theo agents/nhap-hang.md.",
+      "text": "Mỗi ngày lúc 18:30 giờ Việt Nam, thực hiện duy nhất workflows/nhap-hang-ncc.md: rà ảnh còn trong nhóm Nhập hàng VICTORY theo ngày gửi, tạo workbook nhập hàng và DanhSachSanPham khi cần, tính giá theo quy tắc hiện hành, tạo ZIP và gửi vào nhóm kèm báo cáo theo mẫu đã chốt. Sau khi gửi thành công mới cập nhật checkpoint/sổ. Không dùng agents/nhap-hang.md hoặc quy trình khác.",
       "mode": "task",
       "due_at": 1798198200.0,
       "chat_id": "web:a9f81312d5df4ff1b00fb9deebbced3e",
@@ -91,5 +91,5 @@
       "last_slot": 1797985800.0
     }
   ],
-  "updated": 1798116197.182558
+  "updated": 1798131765.3487282
 }

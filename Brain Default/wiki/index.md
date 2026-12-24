@@ -772,3 +772,6 @@
 - [[HP Color LaserJet Pro M255dw - 30 mục lỗi và chẩn đoán]]: 30 mục chẩn đoán M255dw theo tài liệu HP, gồm kẹt giấy, in và kết nối.
 - [[Nguồn HP Color LaserJet Pro M255-M256 User Guide]]: User Guide, Reference Guide và phạm vi xác minh theo tài liệu hãng.
 - [[Nghiên cứu thiết bị công nghệ - HP Color LaserJet Pro M255dw - 30 mục - 2026-12-23]]: Báo cáo lượt học, giới hạn xác minh và hướng tiếp theo.
+- [[Reolink Duo 3 PoE - chẩn đoán 30 mục]]: 30 mục xử lý an toàn theo tài liệu hãng đúng model.
+- [[Nguồn hãng Reolink Duo 3 PoE - hỗ trợ và thông số]]: Hub hỗ trợ, thông số và giới hạn xác minh cho Duo 3 PoE.
+- [[Nghiên cứu thiết bị công nghệ - Reolink Duo 3 PoE - 30 mục - 2026-12-24]]: Báo cáo độ phủ, mức xác minh và chủ đề tiếp theo.
