@@ -29,3 +29,4 @@
 - [Ngày gửi ảnh là căn cứ nhập hàng](facts/ngay-gui-anh-la-can-cu-nhap-hang.md) - Khi xử lý phiếu nhập gửi trong nhóm, lấy ngày gửi ảnh làm ngày nhập.
 - [Xử lý trường thiếu trên phiếu nhập](facts/xu-ly-thieu-truong-tren-phieu-nhap.md) - Khi xử lý phiếu nhập, tạo mã hàng và tên hàng còn thiếu theo quy tắc; đơn vị tính được phép để trống.
 - [Mã hàng HH.AI tiếp theo](facts/ma-hang-hh-ai-tiep-theo.md) - Người dùng chốt dùng mã HH.AI.0031 vào ngày 25/12/2026.
+- [Sẵn sàng cấp quyền cụ thể để tiếp tục chẩn đoán](facts/cap-quyen-cu-the-khi-can-chan-doan.md) - Khi cần quyền truy cập để tìm nguyên nhân kỹ thuật, người dùng muốn được nêu rõ quyền nào và cấp ở đâu.

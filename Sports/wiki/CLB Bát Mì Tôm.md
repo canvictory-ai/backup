@@ -56,6 +56,7 @@ CLB cầu lông của chủ. Thành viên thường xuyên được ghi nhận: 
 | 2026-12-21 | Cẩn – Tiệp vs Nhất – Thức | 25–18 (1 ván) | Cẩn – Tiệp | Theo tỷ số do chủ cung cấp. |
 | 2026-12-23 | Xuân – Cẩn vs Thành – Thức | 25–20 (1 ván) | Xuân – Cẩn | Theo tỷ số do chủ cung cấp. |
 | 2026-12-23 | Tiệp – Thức vs Xuân – Nhật | 23–25 (1 ván) | Xuân – Nhật | Theo tỷ số do chủ cung cấp. |
+| 2026-12-23 | Tiệp – Cẩn vs Xuân – Nhật | Không ghi tỷ số | Xuân – Nhật | Chủ xác nhận Tiệp – Cẩn thua. |
 
 Nếu chủ cung cấp tỷ số thì ghi tỷ số; nếu không có tỷ số thì chỉ ghi cặp thắng và thua. Hỏi lại nếu ngày, cặp đấu hoặc bên thắng/thua không rõ; không tự suy đoán kết quả.
 
