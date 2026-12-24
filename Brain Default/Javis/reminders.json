@@ -27,7 +27,7 @@
       "id": "r_1d38e0123b",
       "text": "18:30 hằng ngày. Tổng hợp phiếu nhập/trả nhóm Nhập hàng VICTORY thành Excel theo mẫu từng nhà cung cấp, từng ngày. Tra KiotViet chỉ đọc để biết mã đã có và hàng mới. Kiểm tra trùng, số lượng, tổng tiền, đóng ZIP báo chủ nhập thủ công. Theo agents/nhap-hang.md.",
       "mode": "task",
-      "due_at": 1798111800.0,
+      "due_at": 1798198200.0,
       "chat_id": "web:a9f81312d5df4ff1b00fb9deebbced3e",
       "repeat_min": 0,
       "cron": "30 18 * * *",
@@ -40,11 +40,11 @@
       "call": false,
       "created_by": "javis_schedule",
       "created_at": 1796782369.935374,
-      "fired_at": 1798025456.4475918,
-      "result": "Chưa tạo được Excel/ZIP ngày 23/12. Nhóm Zalo có **10 ảnh phiếu**, đồng bộ đầy đủ, nhưng công cụ đọc phiếu trả lỗi “Chưa có danh sách ảnh” cả khi chuẩn bị lẫn liệt kê. Chưa thể xác minh nội dung, số lượng hay tổng tiền nên không đóng gói.",
+      "fired_at": 1798116197.182011,
+      "result": "Đã xử lý **6 ảnh, 6 phiếu, 5 NCC**. Tổng tiền hàng là **146.927.000đ**; cộng VAT tách riêng trên phiếu Việt Thái Dương là **148.015.000đ**.\n\nZIP bản cuối đã gửi thành công vào nhóm **Nhập hàng VICTORY**: [Tải ZIP nhập hàng 24/12/2026](/brains/Brain%20Default/attachments/nhap-hang-victory/NhapHang_Victory_2026-12-24/NhapHang_Victory_2026-12-24.zip). ZIP gồm 5 workbook NCC, báo cáo và DanhSachSanPham bản nháp cho 4 mã chưa thấy trong master lưu tại vault. Sổ lịch sử giá nhập và checkpoint đã cập nhật sau khi gửi.\n\nCần kiểm tra 4 mã đề xuất với KiotViet live do API tra cứu bị lỗi. Phiếu Việt Com DH0874615 có giá gạt từ viết tay **14.000đ** thay cho giá in **16.000đ**, chênh **40.000đ**; workbook đang giữ giá in để khớp tổng phiếu.",
       "error": "",
       "agent": "nhap-hang-ncc",
-      "last_slot": 1798025400.0
+      "last_slot": 1798115316.7160847
     },
     {
       "id": "r_f7c7fd5834",
@@ -91,5 +91,5 @@
       "last_slot": 1797985800.0
     }
   ],
-  "updated": 1798045350.9537191
+  "updated": 1798116197.182558
 }
