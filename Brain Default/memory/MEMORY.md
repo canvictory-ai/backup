@@ -28,3 +28,4 @@
 - [Rà kỹ trước khi nén và gửi nhóm](facts/ra-ky-truoc-khi-nen-va-gui-nhom.md) - Người dùng muốn Javis làm đúng lịch và quy trình, kiểm tra kỹ trước khi tạo ZIP và gửi nhóm.
 - [Ngày gửi ảnh là căn cứ nhập hàng](facts/ngay-gui-anh-la-can-cu-nhap-hang.md) - Khi xử lý phiếu nhập gửi trong nhóm, lấy ngày gửi ảnh làm ngày nhập.
 - [Xử lý trường thiếu trên phiếu nhập](facts/xu-ly-thieu-truong-tren-phieu-nhap.md) - Khi xử lý phiếu nhập, tạo mã hàng và tên hàng còn thiếu theo quy tắc; đơn vị tính được phép để trống.
+- [Mã hàng HH.AI tiếp theo](facts/ma-hang-hh-ai-tiep-theo.md) - Người dùng chốt dùng mã HH.AI.0031 vào ngày 25/12/2026.
