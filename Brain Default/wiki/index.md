@@ -298,6 +298,7 @@
 - [[Brother MFC-J1010DW và MFC-J1012DW - lỗi cơ bản và xử lý]]: Tra cứu lỗi, hướng dẫn hoặc nguồn tham khảo theo thiết bị.
 - [[Brother MFC-J1012DW - tra cứu lỗi theo model]]: Tra cứu lỗi, hướng dẫn hoặc nguồn tham khảo theo thiết bị.
 - [[Brother MFC-J1170DW - tra cứu lỗi theo model]]: Tra cứu lỗi, hướng dẫn hoặc nguồn tham khảo theo thiết bị.
+… [đã đọc dòng 1-300 trên tổng 777. Đọc tiếp: gọi lại với offset=301]
 - [[Brother MFC-J3540DW - tra cứu lỗi theo model]]: Tra cứu lỗi, hướng dẫn hoặc nguồn tham khảo theo thiết bị.
 - [[Brother MFC-J3540DW và cùng dòng - lỗi cơ bản và xử lý]]: Tra cứu lỗi, hướng dẫn hoặc nguồn tham khảo theo thiết bị.
 - [[Brother MFC-J3940DW - tra cứu lỗi theo model]]: Tra cứu lỗi, hướng dẫn hoặc nguồn tham khảo theo thiết bị.
@@ -598,6 +599,7 @@
 - [[HP DeskJet 2722 - tra cứu lỗi cơ bản]]: Tra cứu lỗi, hướng dẫn hoặc nguồn tham khảo theo thiết bị.
 - [[HP DeskJet 2722e - tra cứu lỗi cơ bản]]: Tra cứu lỗi, hướng dẫn hoặc nguồn tham khảo theo thiết bị.
 - [[HP DeskJet 2723 - tra cứu lỗi cơ bản]]: Tra cứu lỗi, hướng dẫn hoặc nguồn tham khảo theo thiết bị.
+… [đã đọc dòng 301-600 trên tổng 777. Đọc tiếp: gọi lại với offset=601]
 - [[HP DeskJet 2723e - tra cứu lỗi cơ bản]]: Tra cứu lỗi, hướng dẫn hoặc nguồn tham khảo theo thiết bị.
 - [[HP DeskJet 2724 - tra cứu lỗi cơ bản]]: Tra cứu lỗi, hướng dẫn hoặc nguồn tham khảo theo thiết bị.
 - [[HP DeskJet 2732 - tra cứu lỗi cơ bản]]: Tra cứu lỗi, hướng dẫn hoặc nguồn tham khảo theo thiết bị.
@@ -775,3 +777,8 @@
 - [[Reolink Duo 3 PoE - chẩn đoán 30 mục]]: 30 mục xử lý an toàn theo tài liệu hãng đúng model.
 - [[Nguồn hãng Reolink Duo 3 PoE - hỗ trợ và thông số]]: Hub hỗ trợ, thông số và giới hạn xác minh cho Duo 3 PoE.
 - [[Nghiên cứu thiết bị công nghệ - Reolink Duo 3 PoE - 30 mục - 2026-12-24]]: Báo cáo độ phủ, mức xác minh và chủ đề tiếp theo.
+
+### Máy tính
+
+- [[ThinkPad T14 Gen 5 - 30 mục lỗi và chẩn đoán]]: Mã POST, lỗi đèn, triệu chứng và chẩn đoán an toàn theo HMM Lenovo.
+- [[Nguồn Lenovo ThinkPad T14 Gen 5 - HMM và hướng dẫn người dùng]]: HMM và User Guide chính hãng, phạm vi machine type và giới hạn xác minh.

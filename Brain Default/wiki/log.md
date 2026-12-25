@@ -78,6 +78,7 @@ Mở rộng quy tắc từ trường hợp Xigmatek sang mọi mặt hàng: tìm
 ## [2026-12-09] ingest | Nghiên cứu 30 mục ThinkPad T14 Gen 4/P14s Gen 4
 
 Rà Wiki và các lượt nghiên cứu 06-08/12; chưa có trang cho ThinkPad T14 Gen 4/P14s Gen 4. Đối chiếu Hardware Maintenance Manual Lenovo đúng machine type 21HD/21HE/21K3/21K4 và 21HF/21HG/21K5/21K6; chắt lọc 19 mã POST, 3 thông báo nguồn/nhiệt, SmartBeep, chẩn đoán UEFI, màn hình đen, tự phục hồi BIOS và kiểm tra treo máy. Tạo trang model, nguồn hãng và báo cáo 30 mục; cập nhật wiki/index.md. Còn thiếu: xác nhận machine type/CPU trên thiết bị thực tế, kiểm tra phần cứng và quy trình service FRU do kỹ thuật viên thực hiện.
+… [đã đọc dòng 1-80 trên tổng 168. Đọc tiếp: gọi lại với offset=81]
 
 ## [2026-12-10] update | Đồng bộ mã hàng mới SP019163 từ KiotViet
 
@@ -158,6 +159,7 @@ Rà Wiki và báo cáo 07/12: 8 mã LED của đúng model đã có, nên không
 - [[Chọn công cụ theo mức tối thiểu để hoàn thành nhiệm vụ]]
 
 ## [2026-12-22] vận hành | Chốt mốc số báo giá VIC-177-2026
+… [đã đọc dòng 81-160 trên tổng 168. Đọc tiếp: gọi lại với offset=161]
 
 - Cập nhật số gần nhất đã xác minh thành VIC-177-2026, số tiếp theo VIC-178-2026; không lấp các số khuyết theo yêu cầu người dùng. [[Sổ Theo Dõi Số Văn Bản Victory]]
 ## [2026-12-23] ingest | Nghiên cứu 30 mục HP Color LaserJet Pro M255dw
@@ -166,3 +168,7 @@ Rà Wiki và báo cáo 07/12: 8 mã LED của đúng model đã có, nên không
 ## [2026-12-24] ingest | Nghiên cứu 30 mục Reolink Duo 3 PoE
 
 Rà nhật ký: lượt gần nhất là HP Color LaserJet Pro M255dw ngày 23/12; luân phiên sang camera và chọn Duo 3 PoE, chưa có trang chuyên model. Đối chiếu hub hỗ trợ, thông số và hướng dẫn chính hãng; tạo trang nguồn, trang chẩn đoán 30 mục và báo cáo; cập nhật wiki/index.md. Xác minh theo tài liệu hãng, chưa thử máy thực tế. Còn thiếu hardware version/firmware của thiết bị cụ thể, mã service riêng và ma trận tương thích NVR đầy đủ. Lượt kế tiếp: máy tính, chọn model chưa có nghiên cứu chuyên biệt. [[Reolink Duo 3 PoE - chẩn đoán 30 mục]] [[Nguồn hãng Reolink Duo 3 PoE - hỗ trợ và thông số]] [[Nghiên cứu thiết bị công nghệ - Reolink Duo 3 PoE - 30 mục - 2026-12-24]]
+
+## [2026-12-25] ingest | Nghiên cứu 30 mục ThinkPad T14 Gen 5
+
+Rà bàn giao và nhật ký; sau Reolink Duo 3 PoE ngày 24/12, luân phiên sang máy tính. Đối chiếu HMM Lenovo 2025-2026 và User Guide; hoàn thành 30 mục gồm 19 mã POST, 3 thông báo pin/nhiệt và 8 quy trình/triệu chứng. Tạo nguồn hãng, trang model và báo cáo; cập nhật wiki/index.md. Phạm vi T14 Gen 5 Intel 21ML/21MM và AMD 21MC/21MD; xác minh theo tài liệu, chưa kiểm tra máy thực tế. Tháo máy/thay FRU chuyển kỹ thuật viên; khác biệt firmware/cấu hình của máy thực tế chưa xác minh. Lượt kế tiếp: máy in, chọn model Wiki còn mỏng hoặc chưa có nghiên cứu chuyên biệt. [[ThinkPad T14 Gen 5 - 30 mục lỗi và chẩn đoán]] [[Nguồn Lenovo ThinkPad T14 Gen 5 - HMM và hướng dẫn người dùng]] [[Nghiên cứu thiết bị công nghệ - ThinkPad T14 Gen 5 - 30 mục - 2026-12-25]]
