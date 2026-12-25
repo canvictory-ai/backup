@@ -32,3 +32,6 @@
 - [Sẵn sàng cấp quyền cụ thể để tiếp tục chẩn đoán](facts/cap-quyen-cu-the-khi-can-chan-doan.md) - Khi cần quyền truy cập để tìm nguyên nhân kỹ thuật, người dùng muốn được nêu rõ quyền nào và cấp ở đâu.
 - [Nguyên tắc tính giá thành sản phẩm khi nhập hàng](facts/nguyen-tac-gia-thanh-phieu-nhap-vat-gia-viet-tay.md) - Khi xử lý phiếu nhập, cộng VAT nếu phiếu tách riêng thuế; ưu tiên giá viết tay nếu phiếu đã sửa.
 - [Lịch báo cáo nhập hàng lúc 18:30](facts/lich-bao-cao-nhap-hang-1830.md) - Báo cáo nhập hàng được gửi hằng ngày lúc 18:30 theo mẫu đã thống nhất, kèm file ZIP vào nhóm Nhập hàng VICTORY.
+- [Đối chiếu từng dòng Excel với ảnh, nhà cung cấp và hàng hóa](facts/doi-chieu-tung-dong-excel-voi-anh-nha-cung-cap-va-hang-hoa.md) - Khi xử lý nhập hàng, mỗi dòng Excel phải khớp đồng thời với ảnh nguồn, đúng nhà cung cấp và mã/tên in trên dòng hàng.
+- [Kiểm chứng độc lập theo dõi quy trình cộng sự](facts/kiem-chung-doc-lap-theo-doi-quy-trinh-cong-su.md) - Người dùng muốn agent Kiểm chứng độc lập nắm quy trình của các cộng sự và theo dõi cập nhật quy trình.
+- [Yêu cầu gỡ agent Kiểm chứng độc lập](facts/yeu-cau-go-bo-agent-kiem-chung-doc-lap.md) - Người dùng yêu cầu xóa agent Kiểm chứng độc lập cùng các nội dung vừa tạo gắn với agent.

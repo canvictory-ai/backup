@@ -7,5 +7,14 @@
     "last_status": "✗ Chưa đạt: Lịch sử MCP báo sync.complete=false, trái với kết quả nói đồng bộ đầy đủ; ảnh 8575039056801 cũng chưa được ghi trong bản nháp.",
     "runs_today": 8,
     "day": "2026-12-09"
+  },
+  "theo-doi-quy-trinh-cac-cong-su": {
+    "auto_paused_reason": "",
+    "fail_streak": 0,
+    "last_run": 1798182393.1910782,
+    "last_summary": "Đã cập nhật bản đồ để bổ sung **Kiểm chứng độc lập**, cộng sự có trong `Javis/index.md` nhưng chưa được liệt kê trong bản đồ. Tôi cũng thêm liên kết nguồn chuẩn đến hồ sơ agent.\n\nĐã đọc chỉ mục, hồ sơ agent, skill, workflow, bản đồ và danh sách câu hỏi mở. Không thấy mâu thuẫn cần ghi thêm; ngoài phần vừa bổ sung, chưa phát hiện cập nhật nào khác.\n\nFile đã sửa: [Bản đồ quy trình các cộng sự.md](/brains/Brain%20Default/wiki/B%E1%BA%A3n%20%C4%91%E1%BB%93%20quy%20tr%C3%ACnh%20c%C3%A1c%20c%E1%BB%99ng%20s%E1%BB%B1.md:7).",
+    "last_status": "✓ Đạt: Đạt: mục Kiểm chứng độc lập có trong bản đồ, liên kết tới hồ sơ agent mở được và các phạm vi, bước kiểm tra cùng giới hạn hành động khớp hồ sơ nguồn.",
+    "runs_today": 1,
+    "day": "2026-12-25"
   }
 }

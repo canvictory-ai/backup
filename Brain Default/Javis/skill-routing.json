@@ -3,17 +3,17 @@
  "skills": {
   "lint-wiki": {
    "learned": [],
-   "shown": 11,
+   "shown": 15,
    "used": 0
   },
   "security-audit": {
    "learned": [],
-   "shown": 8,
+   "shown": 21,
    "used": 0
   },
   "javis-builder": {
    "learned": [],
-   "shown": 6,
+   "shown": 7,
    "used": 0
   },
   "ingest-source": {
@@ -33,12 +33,17 @@
   },
   "lap-bao-gia-victory": {
    "learned": [],
-   "shown": 3,
+   "shown": 15,
    "used": 0
   },
   "soan-thao-ho-so-victory": {
    "learned": [],
-   "shown": 3,
+   "shown": 7,
+   "used": 0
+  },
+  "query-wiki": {
+   "learned": [],
+   "shown": 2,
    "used": 0
   }
  }
