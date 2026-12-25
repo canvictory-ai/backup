@@ -35,3 +35,4 @@
 - [Đối chiếu từng dòng Excel với ảnh, nhà cung cấp và hàng hóa](facts/doi-chieu-tung-dong-excel-voi-anh-nha-cung-cap-va-hang-hoa.md) - Khi xử lý nhập hàng, mỗi dòng Excel phải khớp đồng thời với ảnh nguồn, đúng nhà cung cấp và mã/tên in trên dòng hàng.
 - [Kiểm chứng độc lập theo dõi quy trình cộng sự](facts/kiem-chung-doc-lap-theo-doi-quy-trinh-cong-su.md) - Người dùng muốn agent Kiểm chứng độc lập nắm quy trình của các cộng sự và theo dõi cập nhật quy trình.
 - [Yêu cầu gỡ agent Kiểm chứng độc lập](facts/yeu-cau-go-bo-agent-kiem-chung-doc-lap.md) - Người dùng yêu cầu xóa agent Kiểm chứng độc lập cùng các nội dung vừa tạo gắn với agent.
+- [Cách xưng hô bạn/mình](facts/xung-ho-ban-minh.md) - Người dùng thường xưng tôi và gọi Javis là bạn; có thể đáp lại theo cặp bạn/mình.

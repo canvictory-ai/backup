@@ -38,3 +38,7 @@
 - [Tỷ số Xuân – Cẩn và Thành – Thức ngày 23/12/2026](facts/ty-so-xuan-can-thanh-thuc-2026-12-23.md) - Ngày 23/12/2026, Xuân – Cẩn thắng Thành – Thức 25–20.
 - [Xuân – Nhật thắng Tiệp – Thức ngày 23/12/2026](facts/tran-xuan-nhat-thang-tiep-thuc-2026-12-23.md) - Ngày 23/12/2026, Xuân – Nhật thắng Tiệp – Thức 25–23.
 - [Xuân – Nhật thắng Tiệp – Cẩn ngày 23/12/2026](facts/tran-xuan-nhat-thang-tiep-can-2026-12-23.md) - Ngày 23/12/2026, Xuân – Nhật thắng Tiệp – Cẩn; không có tỷ số.
+- [Thức – Tiệp thắng Xuân – Thành ngày 25/12/2026](facts/tran-thuc-tiep-thang-xuan-thanh-2026-12-25.md) - Ngày 25/12/2026, Thức – Tiệp thắng Xuân – Thành 25–22.
+- [Cẩn – Thức thắng Tiệp – Lợi ngày 25/12/2026](facts/tran-can-thuc-thang-tiep-loi-2026-12-25.md) - Ngày 25/12/2026, Cẩn – Thức thắng Tiệp – Lợi 25–21.
+- [Cẩn – Xuân thắng Nhật – Trưởng ngày 25/12/2026](facts/tran-can-xuan-thang-nhat-truong-2026-12-25.md) - Ngày 25/12/2026, Cẩn – Xuân thắng Nhật – Trưởng, không có tỷ số.
+- [Xuân – Trưởng thắng Thành – Nhật ngày 25/12/2026](facts/ty-so-xuan-truong-thang-thanh-nhat-2026-12-25.md) - Ngày 25/12/2026, Xuân – Trưởng thắng Thành – Nhật 25–20.

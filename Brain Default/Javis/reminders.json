@@ -27,7 +27,7 @@
       "id": "r_1d38e0123b",
       "text": "Mỗi ngày lúc 18:30 giờ Việt Nam, thực hiện workflows/nhap-hang-ncc.md: rà ảnh còn trong nhóm Nhập hàng VICTORY theo ngày gửi, tạo workbook nhập hàng và DanhSachSanPham khi cần, tính giá theo quy tắc hiện hành, tạo ZIP và gửi vào nhóm kèm báo cáo theo mẫu đã chốt. Sau khi gửi thành công mới cập nhật checkpoint/sổ.",
       "mode": "task",
-      "due_at": 1798198200.0,
+      "due_at": 1798284600.0,
       "chat_id": "web:a9f81312d5df4ff1b00fb9deebbced3e",
       "repeat_min": 0,
       "cron": "30 18 * * *",
@@ -40,11 +40,11 @@
       "call": false,
       "created_by": "javis_schedule",
       "created_at": 1796782369.935374,
-      "fired_at": 1798116197.182011,
-      "result": "Đã xử lý **6 ảnh, 6 phiếu, 5 NCC**. Tổng tiền hàng là **146.927.000đ**; cộng VAT tách riêng trên phiếu Việt Thái Dương là **148.015.000đ**.\n\nZIP bản cuối đã gửi thành công vào nhóm **Nhập hàng VICTORY**: [Tải ZIP nhập hàng 24/12/2026](/brains/Brain%20Default/attachments/nhap-hang-victory/NhapHang_Victory_2026-12-24/NhapHang_Victory_2026-12-24.zip). ZIP gồm 5 workbook NCC, báo cáo và DanhSachSanPham bản nháp cho 4 mã chưa thấy trong master lưu tại vault. Sổ lịch sử giá nhập và checkpoint đã cập nhật sau khi gửi.\n\nCần kiểm tra 4 mã đề xuất với KiotViet live do API tra cứu bị lỗi. Phiếu Việt Com DH0874615 có giá gạt từ viết tay **14.000đ** thay cho giá in **16.000đ**, chênh **40.000đ**; workbook đang giữ giá in để khớp tổng phiếu.",
+      "fired_at": 1798198592.405292,
+      "result": "Hôm nay nhóm có **8 ảnh** gửi ngày 25/12, đồng bộ đầy đủ. Em đã tạo bản nháp 4 workbook theo NCC, tổng cộng 7 dòng, tại [thư mục bản nháp](/brains/Brain%20Default/attachments/nhap-hang-victory/NhapHang_Victory_2026-12-25/BanNhap_2f434d68).\n\nChưa gửi nhóm và chưa cập nhật checkpoint: OCR chỉ nhận dạng được 4/8 ảnh và không ánh xạ rõ từng phiếu với ID ảnh nguồn; công cụ `prepare`/`list` cũng báo thiếu danh sách ảnh. Các workbook còn vài dòng gắn nguồn “OCR batch”, nên chưa đủ căn cứ để lập ZIP đáng tin cậy.\n\nCần kiểm tra lại ID ảnh cho các phiếu HTL, Sao Mai và Quang Hà; đồng thời xác minh ngày in/số phiếu còn chưa rõ. Không có ZIP được gửi trong lượt này.",
       "error": "",
       "agent": "nhap-hang-ncc",
-      "last_slot": 1798115316.7160847
+      "last_slot": 1798198200.0
     },
     {
       "id": "r_f7c7fd5834",
@@ -91,5 +91,5 @@
       "last_slot": 1797985800.0
     }
   ],
-  "updated": 1798154171.310537
+  "updated": 1798198592.4064906
 }

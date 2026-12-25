@@ -1,14 +1,14 @@
 {
  "version": 1,
  "job": "reminder:r_1d38e0123b",
- "task_sha": "acc45e0984d479eb6a47ff94",
+ "task_sha": "0bb73501bed7aee560f74f90",
  "mode": "full",
- "skeleton": "[{\"args\": {\"limit\": 10, \"query\": \"Nhập hàng VICTORY\", \"type\": \"group\"}, \"tool\": \"zalo__zalo_search_threads\"}, {\"args\": {\"limit\": 200, \"since\": \"{{d0}}\", \"threadId\": \"7285020172824046792\", \"threadType\": 1, \"until\": \"{{d1}}\"}, \"tool\": \"zalo__zalo_get_history\"}, {\"args\": {\"currentItem\": 0, \"pageSize\": 100}, \"tool\": \"kiotviet__kiotviet_products_list\"}, {\"args\": {\"ref\": \"{{ref2}}\", \"sql\": \"SELECT code,name,fullName FROM records WHERE code IN ('CAP.COM.CAT6CS31','11.00TTUH1010PM00','11.00GMCH5000NO01','11.00GTUH5200NO00','04TROH5200ESKO','881457-B21','CF276A','CF230A') OR name LIKE '%SSD 120%' OR name LIKE '%L18D4PF0%' OR name LIKE '%Dây Nguồn Laptop zin%' LIMIT 100\"}, \"tool\": \"javis_query\"}, {\"args\": {\"args\": {\"currentItem\": 0, \"pageSize\": 100}, \"fields\": [\"code\", \"name\", \"fullName\", \"unit\"], \"pages\": 108, \"path\": \"/data\", \"tool\": \"kiotviet__kiotviet_products_list\"}, \"tool\": \"javis_query\"}, {\"args\": {\"args\": {\"currentItem\": 0, \"pageSize\": 100}, \"fields\": [\"code\", \"name\", \"fullName\", \"unit\"], \"page_param\": \"currentItem\", \"pages\": 108, \"tool\": \"kiotviet__kiotviet_products_list\"}, \"tool\": \"javis_query\"}, {\"args\": {\"ref\": \"{{ref5}}\", \"search\": \"CAP.COM.CAT6CS31\"}, \"tool\": \"javis_query\"}, {\"args\": {\"ref\": \"{{ref5}}\", \"sql\": \"SELECT code,name,fullName,unit FROM records WHERE code LIKE '%CF276A%' OR code LIKE '%CF230A%' OR code LIKE '%881457-B21%' OR code LIKE '%CAP.COM.CAT6CS31%' OR name LIKE '%SSD 120Gb%' OR name LIKE '%L18D4PF0%' OR name LIKE '%Commscope Cat6%' OR name LIKE '%Trục từ 1010%' OR name LIKE '%M404%' LIMIT 100\"}, \"tool\": \"javis_query\"}, {\"args\": {\"limit\": 50, \"since\": \"{{d2}}T18:00:00+07:00\", \"threadId\": \"7285020172824046792\", \"threadType\": 1}, \"tool\": \"zalo__zalo_get_history\"}, {\"args\": {\"limit\": 20, \"since\": \"{{d3}}T12:39:00Z\", \"threadId\": \"7285020172824046792\", \"threadType\": 1}, \"tool\": \"zalo__zalo_get_history\"}]",
+ "skeleton": "[{\"args\": {\"limit\": 10, \"query\": \"Nhập hàng VICTORY\", \"type\": \"group\"}, \"tool\": \"zalo__zalo_search_threads\"}, {\"args\": {\"limit\": 200, \"since\": \"{{d0}}\", \"threadId\": \"7285020172824046792\", \"threadType\": 1, \"until\": \"{{d1}}\"}, \"tool\": \"zalo__zalo_get_history\"}, {\"args\": {\"currentItem\": 0, \"pageSize\": 100}, \"tool\": \"kiotviet__kiotviet_products_list\"}, {\"args\": {\"currentItem\": 0, \"orderBy\": \"id\", \"orderDirection\": \"ASC\", \"pageSize\": 100}, \"tool\": \"kiotviet__kiotviet_products_list\"}]",
  "slots": [
   [
    [
     "literal",
-    "2026-12-24"
+    "2026-12-25"
    ],
    [
     "day",
@@ -18,27 +18,7 @@
   [
    [
     "literal",
-    "2026-12-24"
-   ],
-   [
-    "day",
-    0
-   ]
-  ],
-  [
-   [
-    "literal",
-    "2026-12-24"
-   ],
-   [
-    "day",
-    0
-   ]
-  ],
-  [
-   [
-    "literal",
-    "2026-12-24"
+    "2026-12-25"
    ],
    [
     "day",
@@ -47,11 +27,11 @@
   ]
  ],
  "days": [
-  "2026-12-24"
+  "2026-12-25"
  ],
  "observations": 1,
  "replays": 0,
  "fails": 0,
- "recorded_at": 1798116197,
+ "recorded_at": 1798198592,
  "note": "Read calls Javis repeats for this recurring job before the model starts. Delete this file to forget it."
 }
