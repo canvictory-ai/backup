@@ -25,7 +25,7 @@
     },
     {
       "id": "r_1d38e0123b",
-      "text": "Mỗi ngày lúc 18:30 giờ Việt Nam, thực hiện duy nhất workflows/nhap-hang-ncc.md: rà ảnh còn trong nhóm Nhập hàng VICTORY theo ngày gửi, tạo workbook nhập hàng và DanhSachSanPham khi cần, tính giá theo quy tắc hiện hành, tạo ZIP và gửi vào nhóm kèm báo cáo theo mẫu đã chốt. Sau khi gửi thành công mới cập nhật checkpoint/sổ. Không dùng agents/nhap-hang.md hoặc quy trình khác.",
+      "text": "Mỗi ngày lúc 18:30 giờ Việt Nam, thực hiện workflows/nhap-hang-ncc.md: rà ảnh còn trong nhóm Nhập hàng VICTORY theo ngày gửi, tạo workbook nhập hàng và DanhSachSanPham khi cần, tính giá theo quy tắc hiện hành, tạo ZIP và gửi vào nhóm kèm báo cáo theo mẫu đã chốt. Sau khi gửi thành công mới cập nhật checkpoint/sổ.",
       "mode": "task",
       "due_at": 1798198200.0,
       "chat_id": "web:a9f81312d5df4ff1b00fb9deebbced3e",
@@ -91,5 +91,5 @@
       "last_slot": 1797985800.0
     }
   ],
-  "updated": 1798131765.3487282
+  "updated": 1798154171.310537
 }
