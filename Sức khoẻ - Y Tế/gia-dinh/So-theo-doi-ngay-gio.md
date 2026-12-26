@@ -14,6 +14,12 @@
 | 02/11 | Ông ngoại của Cẩn | Bên ngoại của Cẩn |  |  |  |
 | 18/11 | Ông nội của Phương | Bên nội của vợ |  |  |  |
 
+| 20/09 | Ông Giang | Ông nội của Cẩn |  |  |  |
+
+| 21/09 | Ông nội của ông nội Cẩn | Bên nội của Cẩn |  |  |  |
+
+| 22/09 | Ông Xiển | Chồng bà Xiển, anh trai ông nội của Cẩn |  |  |  |
+
 ## Việc chuẩn bị cho mỗi ngày giỗ
 
 - [ ] Xác nhận ngày và giờ với người thân

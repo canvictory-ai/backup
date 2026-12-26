@@ -782,3 +782,8 @@
 
 - [[ThinkPad T14 Gen 5 - 30 mục lỗi và chẩn đoán]]: Mã POST, lỗi đèn, triệu chứng và chẩn đoán an toàn theo HMM Lenovo.
 - [[Nguồn Lenovo ThinkPad T14 Gen 5 - HMM và hướng dẫn người dùng]]: HMM và User Guide chính hãng, phạm vi machine type và giới hạn xác minh.
+### Máy in
+
+- [[HP LaserJet M209dw - 30 mục lỗi và chẩn đoán]]: 30 mục về đèn, giấy, chất lượng in, kết nối và kiểm tra theo hướng dẫn HP dòng M207-M212.
+- [[Nguồn HP LaserJet M207-M212 - hướng dẫn và xử lý]]: Tài liệu hãng về lỗi giấy, đèn, chất lượng, thiết lập, cartridge và báo cáo.
+- [[Nghiên cứu thiết bị công nghệ - HP LaserJet M209dw - 30 mục - 2026-12-26]]: Báo cáo lượt học, phần chưa xác minh và chủ đề kế tiếp.

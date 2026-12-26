@@ -41,3 +41,5 @@
 - [Quỹ Tín dụng Nhân dân Hải Trung đã có hợp đồng trước đây](facts/quy-tin-dung-hai-trung-da-co-hop-dong-truoc-day.md) - Đây là đối tác đã có nhiều hợp đồng kinh tế trước đó.
 - [Quy tắc chuẩn hóa quy định soạn hồ sơ](facts/quy-tac-chuan-hoa-quy-dinh-soan-ho-so.md) - Dùng mẫu đã lưu làm chuẩn định dạng và tập trung quy tắc chung tại một trang Wiki.
 - [Tự gửi báo cáo nhập hàng khi hoàn tất](facts/gui-bao-cao-nhap-hang-ngay-khi-xong.md) - Báo cáo nhập hàng xong thì gửi vào nhóm Nhập hàng VICTORY kèm ZIP, không đợi người dùng nhắc.
+- [Tự xử lý điểm nghẽn quy trình nhập hàng](facts/tu-xu-ly-diem-nghen-quy-trinh-nhap-hang.md) - Khi quy trình nhập hàng bị dừng hoặc bỏ sót ảnh, cần rà nguyên nhân và xử lý để lượt sau tự động làm đủ, nhanh.
+- [Cập nhật sổ lịch làm việc cá nhân](facts/cap-nhat-so-lich-lam-viec-ca-nhan.md) - Người dùng sẽ cung cấp dần các lịch để cập nhật vào sổ theo dõi lịch làm việc cá nhân.

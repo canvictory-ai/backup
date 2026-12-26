@@ -4,7 +4,7 @@
       "id": "r_6101683c31",
       "text": "Mỗi ngày lúc 00:00 giờ Việt Nam, tiếp tục lượt học sâu thiết bị công nghệ từ phần bàn giao mới nhất trong memory/agents/cskh/MEMORY.md và wiki/log.md. Đọc 30 mục mới, cập nhật wiki, index, log; cuối lượt gửi báo cáo ngắn trong chat này gồm số mục hoàn thành, phần chưa xác minh và chủ đề kế tiếp. Nếu nguồn hoặc công cụ không đủ, báo rõ điều còn thiếu thay vì im lặng.",
       "mode": "task",
-      "due_at": 1798304400.0,
+      "due_at": 1798390800.0,
       "chat_id": "web:a9f81312d5df4ff1b00fb9deebbced3e",
       "repeat_min": 0,
       "cron": "0 0 * * *",
@@ -17,15 +17,15 @@
       "call": false,
       "created_by": "javis_schedule",
       "created_at": 1796542052.8772876,
-      "fired_at": 1798218205.0943768,
-      "result": "Hoàn thành 30 mục ThinkPad T14 Gen 5 theo tài liệu Lenovo; đã cập nhật trang model, nguồn, báo cáo, Wiki index và nhật ký. Chưa xác minh trên máy thực tế, firmware và cấu hình cụ thể. Chủ đề tiếp theo: máy in, chọn model Wiki còn mỏng.",
+      "fired_at": 1798304595.9460168,
+      "result": "Đã hoàn thành **30 mục** về HP LaserJet M209dw và cập nhật trang model, nguồn hãng, `wiki/index.md` cùng `wiki/log.md`.\n\nCác mục được đối chiếu theo tài liệu HP dùng chung dòng M207–M212; chưa thử trên máy thực tế. SKU/khu vực, firmware, cartridge và mã service của máy cụ thể còn chưa xác minh.\n\nLượt kế tiếp: camera hoặc đầu ghi, chọn model chưa có trang nghiên cứu riêng.",
       "error": "",
       "agent": "cskh",
-      "last_slot": 1798218000.0
+      "last_slot": 1798304400.0
     },
     {
       "id": "r_1d38e0123b",
-      "text": "Đến 18:30 giờ Việt Nam mỗi ngày, tự thực hiện trọn workflow/nhap-hang-ncc cho ngày hiện tại và KHÔNG chờ chủ nhắc: rà lịch sử nhóm Zalo Nhập hàng VICTORY từ 00:00 đến thời điểm chạy; bỏ ảnh đã thu hồi; tải/mở từng ảnh còn lại và đọc đủ, đếm ảnh và phiếu riêng, xác định NCC. Đối chiếu từng dòng với đúng ảnh nguồn, đúng NCC, đúng mã/tên trên phiếu và danh mục KiotViet live; hàng đã có dùng mã/tên KiotViet, hàng mới dùng mã NCC nếu có và không trùng, nếu NCC không ghi mã thì rà dãy mã HH.AI trong live rồi cấp số tiếp theo. Tạo workbook theo NCC từ mẫu, DanhSachSanPham nếu có hàng mới, báo cáo theo mẫu đã lưu gồm số ảnh/phiếu/NCC, tổng từng NCC và tổng ngày; giá theo workflow, không cộng công nợ cũ. Đọc lại workbook và báo cáo, chạy validator, sửa lỗi xử lý được, đóng ZIP chứa workbook, danh sách sản phẩm nếu có và báo cáo. Gửi tin báo cáo và đính kèm ZIP vào đúng nhóm Nhập hàng VICTORY. Chỉ sau khi xác nhận gửi thành công mới cập nhật checkpoint/sổ theo workflow; tuyệt đối không chờ chủ xác nhận gửi. Nếu nguồn/tool lỗi thì dùng đường đọc thay thế đã kết nối, hoàn thành phần làm được và báo rõ thiếu gì, không kết thúc bằng kết quả trống.",
+      "text": "18:30 mỗi ngày giờ Việt Nam: chạy liền mạch workflow nhập hàng NCC cho toàn bộ ngày hiện tại và gửi báo cáo + ZIP vào nhóm Nhập hàng VICTORY, không đợi chủ nhắc. BẮT BUỘC rà hết lịch sử Zalo từ 00:00 đến 18:30, phân trang đến hết/hasMore=false; đếm chat.photo theo ID, bỏ ảnh thu hồi. Tool đọc tối đa 8 ảnh/lượt thì chia lô, không coi 8 là tổng. Đọc từng ảnh, gộp ảnh trùng theo số phiếu và NCC, nhưng giữ phiếu khác số riêng dù cùng NCC/diễn giải. Ngày gửi quyết định ngày nhập kể cả phiếu in ngày khác. Đối chiếu từng dòng với đúng ảnh+NCC+mã/tên; tra KiotViet live bằng phân trang sản phẩm khi get_by_code lỗi; dùng mã/tên KiotViet nếu khớp, mã NCC nếu hàng mới và có mã không trùng, nếu không mã NCC thì rà dãy live rồi cấp HH.AI kế tiếp. Tạo workbook NCC, DanhSachSanPham nếu có hàng mới, báo cáo theo mẫu với tổng từng NCC/tổng ngày, loại công nợ cũ, giá theo workflow; đọc lại, chạy validator, sửa lỗi; tạo ZIP. Gửi báo cáo và tệp ZIP vào nhóm. Sau xác nhận gửi thành công mới ghi checkpoint/sổ; kết thúc bằng kết quả và link trong chat. Nếu tool lỗi thì dùng zalo_get_history + zalo_read_images theo từng message_id, tiếp tục các bước còn lại và báo đúng giới hạn; tuyệt đối không kết luận 0 vì chưa lấy đủ lô, không kết thúc rỗng.",
       "mode": "task",
       "due_at": 1798371000.0,
       "chat_id": "web:a9f81312d5df4ff1b00fb9deebbced3e",
@@ -91,5 +91,5 @@
       "last_slot": 1797985800.0
     }
   ],
-  "updated": 1798294138.9548404
+  "updated": 1798304595.9470804
 }

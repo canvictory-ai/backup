@@ -1,4 +1,5 @@
 ---
+superseded_by: ngay-gio-am-lich-gia-dinh-cap-nhat-2026-12-26
 type: reference
 provenance: user
 origin: javis-learned
@@ -12,3 +13,7 @@ Theo hội thoại ngày 2026-12-22, các ngày giỗ được ghi gồm:
 - 24/03: bà nội của Phương.
 - 29/03: bố Tuyến, bố đẻ của Phương.
 - 05/04: bà Xiển.
+
+
+## Lịch sử
+- [2026-12-26] Bị thay thế bởi [[ngay-gio-am-lich-gia-dinh-cap-nhat-2026-12-26]] (user đổi thông tin).

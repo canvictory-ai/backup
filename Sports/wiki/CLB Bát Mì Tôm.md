@@ -9,7 +9,7 @@ source: [[CLB Bát Mì Tôm - Ghi chú của chủ]], [[CLB Bát Mì Tôm - Tỷ
 
 # CLB Bát Mì Tôm
 
-CLB cầu lông của chủ. Thành viên thường xuyên được ghi nhận: Cẩn, Xuân, Tiệp, Nhật, Nhất, Việt, Thành và Thức. Thỉnh thoảng có vận động viên khác đến giao lưu. [[CLB Bát Mì Tôm - Ghi chú của chủ]]
+CLB cầu lông của chủ. Thành viên thường xuyên được ghi nhận: Cẩn, Xuân, Tiệp, Nhật, Nhất, Việt, Thành, Thức và Lợi. Thỉnh thoảng có vận động viên khác đến giao lưu. [[CLB Bát Mì Tôm - Ghi chú của chủ]]
 
 ## Nhật ký tỷ số
 
