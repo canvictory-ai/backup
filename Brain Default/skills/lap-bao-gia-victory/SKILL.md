@@ -8,8 +8,7 @@ updated: '2026-12-22'
 Dùng khi người dùng yêu cầu lập mới hoặc sửa báo giá Victory. Câu hỏi giá đơn giản không cần tạo báo giá thì trả lời trực tiếp.
 
 ## Quy tắc quyết định
-- Làm liền mạch từ yêu cầu đến file HTML cuối. Không dừng ở khâu tra cứu, kế hoạch hoặc lời hứa.
-- Tận dụng thông tin khách hàng, mặt hàng và điều khoản đã có trong danh mục, mẫu và ghi nhớ. Không hỏi lại dữ kiện đã rõ.
+- Áp dụng một nguyên tắc điều phối duy nhất: [[Quy tắc thực hiện báo giá khi đã đủ dữ kiện]].
 - Giá người dùng ghi rõ trong yêu cầu là giá áp dụng cho báo giá đó. Nếu người dùng không ghi giá, tra đúng mặt hàng/biến thể trong `Bang_gia_ban_buon.xlsx`. Không lấy giá của báo giá khách khác làm giá chung và không tự bịa giá.
 - Mặc định số lượng 1 nếu không nêu; VAT 8% nếu người dùng không chỉ định khác; dùng điều khoản và thông tin khách hàng đã lưu.
 - Chỉ hỏi một câu ngắn khi mặt hàng có nhiều biến thể thật sự khác nhau và yêu cầu không cho biết chọn biến thể nào, hoặc có mâu thuẫn làm thay đổi khách hàng, mặt hàng hay giá. Nếu có thể xác định duy nhất từ dữ liệu hiện có thì tự làm tiếp.

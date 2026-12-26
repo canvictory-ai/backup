@@ -172,3 +172,20 @@ Rà nhật ký: lượt gần nhất là HP Color LaserJet Pro M255dw ngày 23/1
 ## [2026-12-25] ingest | Nghiên cứu 30 mục ThinkPad T14 Gen 5
 
 Rà bàn giao và nhật ký; sau Reolink Duo 3 PoE ngày 24/12, luân phiên sang máy tính. Đối chiếu HMM Lenovo 2025-2026 và User Guide; hoàn thành 30 mục gồm 19 mã POST, 3 thông báo pin/nhiệt và 8 quy trình/triệu chứng. Tạo nguồn hãng, trang model và báo cáo; cập nhật wiki/index.md. Phạm vi T14 Gen 5 Intel 21ML/21MM và AMD 21MC/21MD; xác minh theo tài liệu, chưa kiểm tra máy thực tế. Tháo máy/thay FRU chuyển kỹ thuật viên; khác biệt firmware/cấu hình của máy thực tế chưa xác minh. Lượt kế tiếp: máy in, chọn model Wiki còn mỏng hoặc chưa có nghiên cứu chuyên biệt. [[ThinkPad T14 Gen 5 - 30 mục lỗi và chẩn đoán]] [[Nguồn Lenovo ThinkPad T14 Gen 5 - HMM và hướng dẫn người dùng]] [[Nghiên cứu thiết bị công nghệ - ThinkPad T14 Gen 5 - 30 mục - 2026-12-25]]
+## [2026-12-26] quy trình | Chuẩn hóa nguồn mẫu, vai trò giao dịch và sổ số
+- Chốt tệp mẫu hiện hành đã duyệt là nguồn chuẩn duy nhất về bố cục/định dạng; Wiki và skill chỉ hướng dẫn điền.
+- Bổ sung bước chốt vai trò mua/bán từ chứng từ và yêu cầu rõ của người dùng, kiểm tra vai trò xuyên suốt bộ hồ sơ.
+- Bổ sung đối chiếu số với cả sổ và hồ sơ đã phát hành; khi lệch phải rà file thực tế, hòa giải sổ rồi mới cấp số tiếp theo.
+- Sổ ghi nhận HĐKT/2026-37/VIC-HTR và BBBGNT/2026-108/VIC-NHA là số gần nhất đã phát hành; số kế tiếp tương ứng 38 và 109.
+[[Quy Trình Chuẩn Hóa Hồ Sơ Victory]] [[Sổ Theo Dõi Số Văn Bản Victory]]
+
+## [2026-12-26] vận hành | Gộp nguyên tắc báo giá và cập nhật số kế tiếp
+
+- Skill báo giá dẫn chiếu nguyên tắc điều phối duy nhất trong Wiki để tránh lặp.
+- Cập nhật sổ: VIC-181-2026 là số lớn nhất đã phát hành; số tiếp theo VIC-182-2026; bỏ qua số khuyết theo yêu cầu người dùng. [[Sổ Theo Dõi Số Văn Bản Victory]]
+
+## [2026-12-26] quy tắc | Bỏ qua số văn bản bị khuyết
+- Quy tắc mới: trong từng dãy, lấy số lớn nhất hiện đã cấp rồi tăng 1; bỏ qua khoảng khuyết/số bị xóa/bỏ sót, không lấp lại và không truy nguyên. [[Quy Trình Chuẩn Hóa Hồ Sơ Victory]] [[Sổ Theo Dõi Số Văn Bản Victory]]
+
+## [2026-12-26] quy trình | Gom quy tắc chung về một trang Wiki
+- Đặt [[Quy Trình Chuẩn Hóa Hồ Sơ Victory]] làm nơi duy nhất ghi quy tắc chung. Skill và memory rút còn liên kết; quy tắc riêng từng loại chứng từ vẫn ở trang chuyên biệt. Cập nhật quy tắc lấy số lớn nhất hiện cấp cộng 1.

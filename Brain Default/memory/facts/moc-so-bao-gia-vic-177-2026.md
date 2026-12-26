@@ -6,4 +6,4 @@ created: 2026-12-22
 updated: 2026-12-22
 source: chat 2026-12-22 (b9f7cbfe)
 ---
-Người dùng chốt VIC-177-2026 làm mốc đánh số báo giá. Báo giá tiếp theo dùng VIC-178-2026; không lấp các số bị khuyết. [[wiki/Sổ Theo Dõi Số Văn Bản Victory]]
+Quy tắc hiện hành: chọn số lớn nhất đã phát hành rồi cộng 1; bỏ qua số bị khuyết, không lấp lại. Tính đến 2026-12-26, số lớn nhất là VIC-181-2026, số kế tiếp là VIC-182-2026. [[wiki/Sổ Theo Dõi Số Văn Bản Victory]]

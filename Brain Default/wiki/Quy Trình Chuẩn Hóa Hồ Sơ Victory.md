@@ -3,13 +3,19 @@ type: wiki
 status: active
 tags: [wiki, vận-hành, hồ-sơ, Victory]
 created: 2026-11-21
-updated: 2026-11-24
+updated: 2026-12-26
 source: [[memory/facts/du-lieu-thieu-dung-dau-cham]]
 ---
 
 # Quy Trình Chuẩn Hóa Hồ Sơ Victory
 
 Quy trình áp dụng khi lập hợp đồng, báo giá, biên bản và phiếu kho theo mẫu hiện hành đã duyệt. Mỗi loại chứng từ có mẫu mặc định cho tình huống phổ biến; có thể có thêm biến thể theo khách hàng/quy trình. Một bộ hồ sơ cho cùng một việc có thể gồm nhiều loại chứng từ. Ghi rõ phạm vi mẫu trong Wiki; không lấy hồ sơ giao dịch cũ làm mẫu hoặc mang thông tin khách cũ sang. [[Nguyên tắc giữ nguyên mẫu đã duyệt]]
+
+## Thứ tự chuẩn khi soạn
+
+- Tệp mẫu hiện hành đã duyệt là nguồn chuẩn duy nhất cho bố cục, kiểu chữ, cỡ chữ, bảng và phần ký. Wiki/skill chỉ là chỉ dẫn điền dữ liệu; không tự dựng lại hoặc lấy hồ sơ giao dịch làm mẫu. Khi mẫu được sửa, cập nhật trực tiếp tệp mẫu rồi đọc lại xác minh. [[Mẫu Biên Bản Bàn Giao Nghiệm Thu Hàng Hóa Victory]] [[Mẫu Hợp Đồng Mua Bán Victory Bán Ra]]
+- Trước khi điền, lập rõ bảng vai trò: bên mua, bên bán, bên giao, bên nhận. Lấy theo chứng từ giao dịch; chỉ đảo khi người dùng yêu cầu rõ. Soát lại nhãn vai trò và thông tin pháp nhân ở mọi phần, đặc biệt khi Victory là bên mua. [[memory/facts/xac-dinh-vai-tro-hop-dong-theo-hoa-don]]
+- Với mỗi dãy, lấy số lớn nhất hiện đã được cấp trong sổ/hồ sơ rồi tăng 1; bỏ qua số khuyết, bị xóa hoặc bị bỏ sót, không lấp lại hay truy nguyên. Cập nhật sổ sau khi tạo file thành công rồi đọc lại để xác nhận. [[Sổ Theo Dõi Số Văn Bản Victory]]
 
 ## Tiếp nhận và đối chiếu
 

@@ -20,7 +20,7 @@
 - [Giao việc học kỹ thuật cho cộng sự CSKH](facts/giao-viec-hoc-ky-thuat-cho-cskh.md) - Người dùng muốn chuyển toàn bộ việc học kỹ thuật sang cộng sự CSKH.
 - [Người dùng tự quản trị Javis trên VPS](facts/tu-quan-tri-javis-tren-vps.md) - Người dùng tự làm Javis trên VPS và không có đầu mối hỗ trợ quản trị viên.
 
-- [Mốc số báo giá VIC-177-2026](facts/moc-so-bao-gia-vic-177-2026.md) - Số tiếp theo là VIC-178-2026; bỏ qua số bị khuyết.
+- [Mốc số báo giá VIC-177-2026](facts/moc-so-bao-gia-vic-177-2026.md) - Lấy số lớn nhất đã phát hành cộng 1, bỏ qua số bị khuyết; mốc hiện tại VIC-181-2026, kế tiếp VIC-182-2026.
 - [Cách trình bày báo cáo nhập hàng](facts/bao-cao-nhap-hang-chi-neu-sai-lech.md) - Báo cáo nhập hàng cần tách rõ tổng quan, tổng tiền từng nhà cung cấp và chỉ mô tả chi tiết các sai lệch đã xác định.
 - [Mẫu biên bản bàn giao mặc định](facts/mau-bien-ban-ban-giao-mac-dinh.md) - Các biên bản bàn giao sau dùng định dạng mẫu đã thống nhất.
 - [Ưu tiên sửa lỗi thay vì chỉ tạo báo cáo](facts/uu-tien-sua-loi-thay-vi-chi-tao-bao-cao.md) - Khi yêu cầu kiểm tra và sửa lỗi, người dùng muốn Javis thực hiện việc sửa nếu có thể, không dừng ở việc tạo báo cáo lỗi.
@@ -38,3 +38,6 @@
 - [Cách xưng hô bạn/mình](facts/xung-ho-ban-minh.md) - Người dùng thường xưng tôi và gọi Javis là bạn; có thể đáp lại theo cặp bạn/mình.
 - [Mã HH.AI đã cấp cho lô nhập ngày 25/12/2026](facts/ma-hh-ai-da-cap-cho-lo-hang-2026-12-25.md) - Javis báo đã gán HH.AI.0031–0033 cho ba mặt hàng trong lô nhập ngày 25/12/2026.
 - [Thông tin nhà cung cấp Công ty Ngân Hà](facts/nha-cung-cap-cong-ty-ngan-ha.md) - Thông tin bên bán Công ty TNHH Xây dựng và Dịch vụ Thương mại Ngân Hà để dùng khi lập hồ sơ mua bán.
+- [Quỹ Tín dụng Nhân dân Hải Trung đã có hợp đồng trước đây](facts/quy-tin-dung-hai-trung-da-co-hop-dong-truoc-day.md) - Đây là đối tác đã có nhiều hợp đồng kinh tế trước đó.
+- [Quy tắc chuẩn hóa quy định soạn hồ sơ](facts/quy-tac-chuan-hoa-quy-dinh-soan-ho-so.md) - Dùng mẫu đã lưu làm chuẩn định dạng và tập trung quy tắc chung tại một trang Wiki.
+- [Tự gửi báo cáo nhập hàng khi hoàn tất](facts/gui-bao-cao-nhap-hang-ngay-khi-xong.md) - Báo cáo nhập hàng xong thì gửi vào nhóm Nhập hàng VICTORY kèm ZIP, không đợi người dùng nhắc.

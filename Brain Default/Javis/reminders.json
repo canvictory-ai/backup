@@ -25,9 +25,9 @@
     },
     {
       "id": "r_1d38e0123b",
-      "text": "Mỗi ngày lúc 18:30 giờ Việt Nam, thực hiện workflows/nhap-hang-ncc.md: rà ảnh còn trong nhóm Nhập hàng VICTORY theo ngày gửi, tạo workbook nhập hàng và DanhSachSanPham khi cần, tính giá theo quy tắc hiện hành, tạo ZIP và gửi vào nhóm kèm báo cáo theo mẫu đã chốt. Sau khi gửi thành công mới cập nhật checkpoint/sổ.",
+      "text": "Đến 18:30 giờ Việt Nam mỗi ngày, tự thực hiện trọn workflow/nhap-hang-ncc cho ngày hiện tại và KHÔNG chờ chủ nhắc: rà lịch sử nhóm Zalo Nhập hàng VICTORY từ 00:00 đến thời điểm chạy; bỏ ảnh đã thu hồi; tải/mở từng ảnh còn lại và đọc đủ, đếm ảnh và phiếu riêng, xác định NCC. Đối chiếu từng dòng với đúng ảnh nguồn, đúng NCC, đúng mã/tên trên phiếu và danh mục KiotViet live; hàng đã có dùng mã/tên KiotViet, hàng mới dùng mã NCC nếu có và không trùng, nếu NCC không ghi mã thì rà dãy mã HH.AI trong live rồi cấp số tiếp theo. Tạo workbook theo NCC từ mẫu, DanhSachSanPham nếu có hàng mới, báo cáo theo mẫu đã lưu gồm số ảnh/phiếu/NCC, tổng từng NCC và tổng ngày; giá theo workflow, không cộng công nợ cũ. Đọc lại workbook và báo cáo, chạy validator, sửa lỗi xử lý được, đóng ZIP chứa workbook, danh sách sản phẩm nếu có và báo cáo. Gửi tin báo cáo và đính kèm ZIP vào đúng nhóm Nhập hàng VICTORY. Chỉ sau khi xác nhận gửi thành công mới cập nhật checkpoint/sổ theo workflow; tuyệt đối không chờ chủ xác nhận gửi. Nếu nguồn/tool lỗi thì dùng đường đọc thay thế đã kết nối, hoàn thành phần làm được và báo rõ thiếu gì, không kết thúc bằng kết quả trống.",
       "mode": "task",
-      "due_at": 1798284600.0,
+      "due_at": 1798371000.0,
       "chat_id": "web:a9f81312d5df4ff1b00fb9deebbced3e",
       "repeat_min": 0,
       "cron": "30 18 * * *",
@@ -40,11 +40,11 @@
       "call": false,
       "created_by": "javis_schedule",
       "created_at": 1796782369.935374,
-      "fired_at": 1798198592.405292,
-      "result": "Hôm nay nhóm có **8 ảnh** gửi ngày 25/12, đồng bộ đầy đủ. Em đã tạo bản nháp 4 workbook theo NCC, tổng cộng 7 dòng, tại [thư mục bản nháp](/brains/Brain%20Default/attachments/nhap-hang-victory/NhapHang_Victory_2026-12-25/BanNhap_2f434d68).\n\nChưa gửi nhóm và chưa cập nhật checkpoint: OCR chỉ nhận dạng được 4/8 ảnh và không ánh xạ rõ từng phiếu với ID ảnh nguồn; công cụ `prepare`/`list` cũng báo thiếu danh sách ảnh. Các workbook còn vài dòng gắn nguồn “OCR batch”, nên chưa đủ căn cứ để lập ZIP đáng tin cậy.\n\nCần kiểm tra lại ID ảnh cho các phiếu HTL, Sao Mai và Quang Hà; đồng thời xác minh ngày in/số phiếu còn chưa rõ. Không có ZIP được gửi trong lượt này.",
+      "fired_at": 1798284814.5089667,
+      "result": "Chưa tạo hoặc gửi được gói nhập hàng ngày 26/12. Nhóm có **13 ảnh**, nhưng công cụ chuẩn bị phiếu bị lỗi lặp “chưa có danh sách ảnh”; đọc trực tiếp mới lấy được 8 ảnh, chưa đủ để đối chiếu và lập bộ hồ sơ an toàn. Vì chưa gửi ZIP thành công, mình **chưa cập nhật checkpoint hoặc sổ**.",
       "error": "",
       "agent": "nhap-hang-ncc",
-      "last_slot": 1798198200.0
+      "last_slot": 1798284600.0
     },
     {
       "id": "r_f7c7fd5834",
@@ -91,5 +91,5 @@
       "last_slot": 1797985800.0
     }
   ],
-  "updated": 1798218205.0955281
+  "updated": 1798294138.9548404
 }
