@@ -1,0 +1,23 @@
+{
+ "agent": {
+  "slug": "nhap-hang-ncc"
+ },
+ "judge": {},
+ "kind": "agent",
+ "lessons": [
+  {
+   "created_at": 1798248799.4698024,
+   "kind": "method",
+   "revoke_reason": "",
+   "revoked_at": null,
+   "revoked_by": "",
+   "scope": "dm",
+   "source": "self",
+   "status": "active",
+   "text": "when: cập nhật báo cáo từ nhiều workbook NCC | do: cộng lại tổng ngày từ tổng từng workbook trước khi đóng ZIP và so với tổng đang ghi trong báo cáo | evidence: tổng sáu workbook là 41.023.000đ, còn báo cáo cũ ghi 40.993.000đ, lệch 30.000đ"
+  }
+ ],
+ "presentation": [],
+ "updated": "2026-12-26T01:34:19Z",
+ "version": 1
+}

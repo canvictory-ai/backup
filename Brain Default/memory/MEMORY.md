@@ -36,3 +36,4 @@
 - [Kiểm chứng độc lập theo dõi quy trình cộng sự](facts/kiem-chung-doc-lap-theo-doi-quy-trinh-cong-su.md) - Người dùng muốn agent Kiểm chứng độc lập nắm quy trình của các cộng sự và theo dõi cập nhật quy trình.
 - [Yêu cầu gỡ agent Kiểm chứng độc lập](facts/yeu-cau-go-bo-agent-kiem-chung-doc-lap.md) - Người dùng yêu cầu xóa agent Kiểm chứng độc lập cùng các nội dung vừa tạo gắn với agent.
 - [Cách xưng hô bạn/mình](facts/xung-ho-ban-minh.md) - Người dùng thường xưng tôi và gọi Javis là bạn; có thể đáp lại theo cặp bạn/mình.
+- [Mã HH.AI đã cấp cho lô nhập ngày 25/12/2026](facts/ma-hh-ai-da-cap-cho-lo-hang-2026-12-25.md) - Javis báo đã gán HH.AI.0031–0033 cho ba mặt hàng trong lô nhập ngày 25/12/2026.
