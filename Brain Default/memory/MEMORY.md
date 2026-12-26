@@ -37,3 +37,4 @@
 - [Yêu cầu gỡ agent Kiểm chứng độc lập](facts/yeu-cau-go-bo-agent-kiem-chung-doc-lap.md) - Người dùng yêu cầu xóa agent Kiểm chứng độc lập cùng các nội dung vừa tạo gắn với agent.
 - [Cách xưng hô bạn/mình](facts/xung-ho-ban-minh.md) - Người dùng thường xưng tôi và gọi Javis là bạn; có thể đáp lại theo cặp bạn/mình.
 - [Mã HH.AI đã cấp cho lô nhập ngày 25/12/2026](facts/ma-hh-ai-da-cap-cho-lo-hang-2026-12-25.md) - Javis báo đã gán HH.AI.0031–0033 cho ba mặt hàng trong lô nhập ngày 25/12/2026.
+- [Thông tin nhà cung cấp Công ty Ngân Hà](facts/nha-cung-cap-cong-ty-ngan-ha.md) - Thông tin bên bán Công ty TNHH Xây dựng và Dịch vụ Thương mại Ngân Hà để dùng khi lập hồ sơ mua bán.
