@@ -2,7 +2,7 @@
 type: workflow
 status: active
 created: 2026-12-23
-updated: 2026-12-25
+updated: 2026-12-27
 ---
 
 # Quy trình nhập hàng NCC
@@ -10,13 +10,14 @@ updated: 2026-12-25
 ## Quy trình áp dụng
 
 1. Rà tin và ảnh trong nhóm **Nhập hàng VICTORY** theo ngày giờ Việt Nam. Bỏ qua ảnh đã thu hồi; đếm riêng ảnh và phiếu. Ngày gửi ảnh quyết định ngày nhập; ngày in khác thì ghi chú.
-2. Đọc từng ảnh, lấy nhà cung cấp, tên hàng, mã, đơn vị, số lượng, giá, VAT và tổng. Thiếu số phiếu hoặc đơn vị không làm dừng lượt; thông tin không có thì để trống, không đoán. Giá không ghi trên phiếu = 0; không cộng công nợ cũ.
-3. Đối chiếu từng tên/mã hàng với master KiotViet. Nếu hàng đã có hoặc biến thể tương đương đã xác minh, dùng tên và mã KiotViet. Nếu hàng mới, dùng tên và mã NCC khi có; nếu NCC không ghi mã thì cấp HH.AI.<số tuần tự>, sau khi kiểm tra dãy mã đã dùng. Thêm mọi hàng mới vào DanhSachSanPham.xlsx. Thiếu đơn vị thì để trống.
-4. Tạo workbook nhập/trả theo từng nhà cung cấp từ mẫu. **Mỗi dòng Excel phải được đối chiếu đồng thời với đúng ảnh nguồn, đúng nhà cung cấp và đúng mã/tên in trên dòng hàng.** Chỉ ghi dòng sau khi cả ba thông tin khớp; gắn ID ảnh nguồn để truy lại. Không cần số phiếu trong file. Tạo DanhSachSanPham chỉ khi có hàng mới.
-5. Tính tổng theo phiếu, nhà cung cấp và ngày từ tiền hàng trên chứng từ; ghi rõ chênh lệch hoặc thông tin chưa rõ trong báo cáo. Báo cáo gồm ngày, số ảnh, số phiếu, số nhà cung cấp, tổng từng NCC và tổng ngày.
-6. Chạy validator, sửa lỗi có thể tự xử lý. Cảnh báo hoặc trường phụ thiếu được ghi chú nhưng không chặn bản nháp. Đóng ZIP gồm workbook, DanhSachSanPham nếu có và báo cáo; ảnh gốc ở ngoài ZIP.
-7. Vào 18:30 hằng ngày, gửi tin báo cáo theo đúng mẫu báo cáo đã chốt tại khung chat, kèm file ZIP vào nhóm **Nhập hàng VICTORY**. Xác nhận kết quả gửi; sau khi gửi thành công mới cập nhật checkpoint và sổ theo công cụ. Không gửi lặp ZIP nếu bước ghi sổ lỗi.
-8. Báo chủ số ảnh/phiếu/NCC, tổng theo NCC và ngày, link ZIP, tình trạng gửi và các điểm cần kiểm tra.
+2. Mặc định, mọi phiếu gửi vào nhóm là phiếu nhà cung cấp bán hàng cho bên mình, kể cả chứng từ mang tên “phiếu xuất kho” hoặc “phiếu giao hàng” của NCC; đó là NCC xuất hàng bán cho công ty mình. Chỉ loại khỏi nhập hàng khi chứng từ thể hiện rõ đây là hàng bên mình xuất bán/hoàn trả theo chiều ngược lại. Ghi chú loại chứng từ nếu cần.
+3. Đọc từng ảnh, lấy nhà cung cấp, tên hàng, mã, đơn vị, số lượng, giá, VAT và tổng. Thiếu số phiếu hoặc đơn vị không làm dừng lượt; thông tin không có thì để trống, không đoán. Giá không ghi trên phiếu = 0; không cộng công nợ cũ.
+4. Đối chiếu từng tên/mã hàng với hàng hóa đang kinh doanh trong KiotViet. Không dùng hàng đã ngừng kinh doanh để xác nhận mã/tên tương đương. Khi cần xác nhận trạng thái live, tìm mã trong danh mục hàng hóa để lấy ID rồi gọi chi tiết theo ID và đọc `isActive`; `true` là đang kinh doanh, `false` là đã ngừng kinh doanh. Nếu endpoint tra trực tiếp theo mã lỗi, dùng cách tìm trong danh mục rồi tra theo ID, không suy luận từ lỗi đó. Nếu hàng đang kinh doanh đã có hoặc biến thể tương đương đã xác minh, dùng tên và mã KiotViet. Nếu hàng mới, dùng tên và mã NCC khi có; nếu NCC không ghi mã thì cấp HH.AI.<số tuần tự>, sau khi kiểm tra dãy mã đã dùng. Thêm mọi hàng mới vào DanhSachSanPham.xlsx theo đúng mẫu. Thiếu đơn vị thì để trống.
+5. Tạo workbook nhập/trả theo từng nhà cung cấp và DanhSachSanPham từ đúng các file mẫu đã được cấp. Với tất cả file mẫu, không tự tạo file thay thế hoặc đổi cấu trúc, bố cục hay định dạng; giữ nguyên sheet, tiêu đề, cột và kiểu trình bày, chỉ xóa dữ liệu mẫu và điền dữ liệu cần thiết. **Mỗi dòng Excel phải được đối chiếu đồng thời với đúng ảnh nguồn, đúng nhà cung cấp và đúng mã/tên in trên dòng hàng.** Chỉ ghi dòng sau khi cả ba thông tin khớp; gắn ID ảnh nguồn để truy lại. Không cần số phiếu trong file. Tạo DanhSachSanPham chỉ khi có hàng mới.
+6. Tính tổng theo phiếu, nhà cung cấp và ngày từ tiền hàng trên chứng từ; ghi rõ chênh lệch hoặc thông tin chưa rõ trong báo cáo. Báo cáo gồm ngày, số ảnh, số phiếu, số nhà cung cấp, tổng từng NCC và tổng ngày.
+7. Chạy validator, sửa lỗi có thể tự xử lý. Cảnh báo hoặc trường phụ thiếu được ghi chú nhưng không chặn bản nháp. Đóng ZIP gồm workbook, DanhSachSanPham nếu có và báo cáo; ảnh gốc ở ngoài ZIP.
+8. Vào 18:30 hằng ngày, gửi tin báo cáo theo đúng mẫu báo cáo đã chốt tại khung chat, kèm file ZIP vào nhóm **Nhập hàng VICTORY**. Xác nhận kết quả gửi; sau khi gửi thành công mới cập nhật checkpoint và sổ theo công cụ. Không gửi lặp ZIP nếu bước ghi sổ lỗi.
+9. Báo chủ số ảnh/phiếu/NCC, tổng theo NCC và ngày, link ZIP, tình trạng gửi và các điểm cần kiểm tra.
 
 ## Lịch
 

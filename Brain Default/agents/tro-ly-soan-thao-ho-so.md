@@ -10,13 +10,14 @@ tags:
 skills:
 - soan-thao-ho-so-victory
 model: ''
-updated: '2026-11-15'
+updated: '2026-12-27'
 group: Văn bản
 reasoning: medium
 avatar:
   shape: cloud
   palette: pink
   eye: den
+  image: f06a73f9af309861708a.webp
 model_provider: ''
 pinned: true
 ---

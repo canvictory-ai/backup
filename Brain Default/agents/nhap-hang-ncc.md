@@ -10,8 +10,9 @@ avatar:
   shape: square
   palette: honey
   eye: trang
+  image: 08d55867e879c457fa88.webp
 model_provider: openai-oauth
-updated: '2026-12-23'
+updated: '2026-12-27'
 tags: []
 pinned: true
 ---

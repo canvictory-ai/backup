@@ -11,8 +11,9 @@ avatar:
   shape: star
   palette: blue
   eye: den
+  image: 129d4f1973c9c40291aa.webp
 model_provider: openai-oauth
-updated: '2026-12-06'
+updated: '2026-12-27'
 tags: []
 ---
 

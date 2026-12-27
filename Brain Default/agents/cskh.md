@@ -10,24 +10,25 @@ avatar:
   shape: star
   palette: honey
   eye: den
-  image: 5f80d55acea3ab5413c4.webp
+  image: a03937e19bd432006d88.webp
 model_provider: openai-oauth
-updated: '2026-12-05'
+updated: '2026-12-27'
 tags: []
 assets:
   files:
-    - id: e58fecfe3df3451f83569e76c0e35f2f
-      path: Bang_gia_ban_buon.xlsx
-      name: Bang_gia_ban_buon.xlsx
-      pinned: true
-      added_at: 1796531324.0
-      description: Bảng giá bán buôn dùng tra giá các mặt hàng đã được xác nhận.
-    - id: ef495ce08e0b451c944654b443ae4cc3
-      path: Bang_gia_ban_buon_tra_cuu.md
-      name: Bang_gia_ban_buon_tra_cuu.md
-      pinned: true
-      added_at: 1796531873.8898895
-      description: Bản Markdown trích từ bảng Excel để bot tra cứu; Excel vẫn là nguồn gốc.
+  - id: e58fecfe3df3451f83569e76c0e35f2f
+    path: Bang_gia_ban_buon.xlsx
+    name: Bang_gia_ban_buon.xlsx
+    pinned: true
+    added_at: 1796531324.0
+    description: Bảng giá bán buôn dùng tra giá các mặt hàng đã được xác nhận.
+  - id: ef495ce08e0b451c944654b443ae4cc3
+    path: Bang_gia_ban_buon_tra_cuu.md
+    name: Bang_gia_ban_buon_tra_cuu.md
+    pinned: true
+    added_at: 1796531873.8898895
+    description: Bản Markdown trích từ bảng Excel để bot tra cứu; Excel vẫn là nguồn
+      gốc.
   links: []
 ---
 

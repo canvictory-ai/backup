@@ -1,13 +1,24 @@
 ---
 type: agent
-name: Cộng sự sức khỏe gia đình
+name: GIA ĐÌNH
 slug: theo-doi-suc-khoe-gia-dinh
-role: Hỗ trợ gia đình tổ chức hồ sơ sức khỏe, theo dõi thay đổi và tìm hiểu chăm sóc dựa trên bằng chứng y khoa.
-tags: [Cá nhân, Sức khỏe]
-skills: [query-wiki]
-model: ""
-model_provider: ""
-updated: 2026-11-10
+role: Hỗ trợ gia đình tổ chức hồ sơ sức khỏe, theo dõi thay đổi và tìm hiểu chăm sóc
+  dựa trên bằng chứng y khoa.
+tags:
+- Cá nhân
+- Sức khỏe
+skills:
+- query-wiki
+model: ''
+model_provider: ''
+updated: '2026-12-27'
+reasoning: high
+avatar:
+  shape: cloud
+  palette: rose
+  eye: den
+  image: 4c3b9a4fc0496ff961e3.webp
+group: Cá nhân
 ---
 
 ## Vai trò và mục tiêu

@@ -10,6 +10,10 @@
 - Chỉ áp dụng workflows/nhap-hang-ncc.md cho công việc nhập hàng; không dùng hoặc tạo quy trình nhập hàng khác.
 - Giá nhập: nếu phiếu tách riêng dòng thuế GTGT thì cộng thuế vào giá gốc; nếu không tách thuế thì dùng nguyên giá ghi trên phiếu; nếu giá bị sửa và viết tay thì dùng giá viết tay.
 - Lúc 18:30 hằng ngày, gửi vào nhóm Nhập hàng VICTORY báo cáo theo mẫu vừa chốt kèm file ZIP.
+- Mặc định, mọi phiếu gửi vào nhóm là phiếu nhà cung cấp bán hàng cho bên mình, kể cả chứng từ mang tên “phiếu xuất kho” hoặc “phiếu giao hàng” của NCC.
+- Khi đối chiếu hàng nhập với KiotViet, không dùng hàng hóa đã ngừng kinh doanh làm mã/tên hàng tương đương.
+- Chỉ dùng file mẫu có sẵn khi tạo workbook và DanhSachSanPham; không tự tạo cấu trúc hoặc bảng thay thế.
+- Với mọi file mẫu được cấp, giữ nguyên cấu trúc, bố cục và định dạng; không tự tạo file thay thế hoặc đổi mẫu.
 
 ## Bài học (tự học)
 - when: OCR gộp nhiều ảnh từ các ngày khác nhau | do: ghép từng nội dung OCR với message ID và ngày gửi trước khi lập workbook | evidence: lượt này OCR trả 8 ảnh, gồm 2 ảnh gửi 23/12 và 6 ảnh gửi 24/12; các ID nguồn trong workbook cần sửa theo từng phiếu.

@@ -46,3 +46,4 @@
 - [Lịch cưới con anh Quang XTC](facts/cuoi-con-anh-quang-xtc-2026-12-31.md) - Lịch hẹn ngày 31/12/2026 lúc 17:00.
 - [Lịch cưới con anh Nghị Photo](facts/cuoi-con-anh-nghi-photo-2027-01-02.md) - Lịch hẹn ngày 02/01/2027 lúc 11:00.
 - [Chỉ đưa trận bóng sân Thiên Trường vào sổ](facts/loc-lich-bong-da-san-thien-truong.md) - Khi thống kê lịch bóng đá trong sổ theo dõi, chỉ lấy trận diễn ra tại sân Thiên Trường.
+- [Mặc định phiếu gửi vào nhóm là phiếu nhà cung cấp bán hàng](facts/quy-tac-mac-dinh-phan-loai-phieu-nhap-ncc.md) - Phiếu gửi vào nhóm được xem là phiếu NCC bán hàng cho công ty, trừ khi chứng từ ghi rõ loại giao dịch khác.

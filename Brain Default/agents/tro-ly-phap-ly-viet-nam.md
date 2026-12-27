@@ -8,14 +8,14 @@ tags:
 - Pháp lý
 skills: []
 model: ''
-updated: '2026-12-22'
+updated: '2026-12-27'
 group: Pháp lý
 reasoning: medium
 avatar:
   shape: cloud
   palette: nang
   eye: den
-  image: a26a78c13b7ab4150b21.webp
+  image: 4199fdefbb4eeb186a22.webp
 model_provider: ''
 ---
 

@@ -1,37 +1,59 @@
 {
  "version": 1,
  "job": "reminder:r_1d38e0123b",
- "task_sha": "0bb73501bed7aee560f74f90",
+ "task_sha": "2b152299139c8ffd35e581c3",
  "mode": "full",
- "skeleton": "[{\"args\": {\"limit\": 5, \"query\": \"Nhập hàng VICTORY\", \"type\": \"group\"}, \"tool\": \"zalo__zalo_search_threads\"}, {\"args\": {\"limit\": 200, \"since\": \"{{d0}}\", \"threadId\": \"7285020172824046792\", \"threadType\": 1, \"until\": \"{{d1}}\"}, \"tool\": \"zalo__zalo_get_history\"}]",
+ "skeleton": "[{\"args\": {\"limit\": 10, \"query\": \"Nhập hàng VICTORY\", \"type\": \"group\"}, \"tool\": \"zalo__zalo_search_threads\"}, {\"args\": {\"limit\": 200, \"since\": \"{{d0}}T00:00:00+07:00\", \"threadId\": \"7285020172824046792\", \"threadType\": 1, \"until\": \"{{d1}}T18:30:00+07:00\"}, \"tool\": \"zalo__zalo_get_history\"}, {\"args\": {\"currentItem\": 0, \"includeInventory\": false, \"orderBy\": \"id\", \"orderDirection\": \"ASC\", \"pageSize\": 100}, \"tool\": \"kiotviet__kiotviet_products_list\"}, {\"args\": {\"limit\": 50, \"since\": \"{{d2}}T18:30:00+07:00\", \"threadId\": \"7285020172824046792\", \"threadType\": 1}, \"tool\": \"zalo__zalo_get_history\"}]",
  "slots": [
   [
    [
     "literal",
-    "2026-12-26"
+    "2026-12-27"
    ],
    [
     "day",
+    0
+   ],
+   [
+    "week_end",
     0
    ]
   ],
   [
    [
     "literal",
-    "2026-12-26"
+    "2026-12-27"
    ],
    [
     "day",
+    0
+   ],
+   [
+    "week_end",
+    0
+   ]
+  ],
+  [
+   [
+    "literal",
+    "2026-12-27"
+   ],
+   [
+    "day",
+    0
+   ],
+   [
+    "week_end",
     0
    ]
   ]
  ],
  "days": [
-  "2026-12-26"
+  "2026-12-27"
  ],
  "observations": 1,
  "replays": 0,
  "fails": 0,
- "recorded_at": 1798284814,
+ "recorded_at": 1798371479,
  "note": "Read calls Javis repeats for this recurring job before the model starts. Delete this file to forget it."
 }

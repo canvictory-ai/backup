@@ -6,7 +6,7 @@
 
 ## Agents
 - **Bác sỹ gia đình** (`javis-core`) - Trợ lý hệ thống nhận báo cáo và hỗ trợ công việc trong brain này.
-- **Cộng sự sức khỏe gia đình** (`theo-doi-suc-khoe-gia-dinh`) - Hỗ trợ gia đình tổ chức hồ sơ sức khỏe, theo dõi thay đổi và tìm hiểu chăm sóc dựa trên bằng chứng y khoa. · skills: query-wiki · tags: Cá nhân, Sức khỏe
+- **GIA ĐÌNH** (`theo-doi-suc-khoe-gia-dinh`) - Hỗ trợ gia đình tổ chức hồ sơ sức khỏe, theo dõi thay đổi và tìm hiểu chăm sóc dựa trên bằng chứng y khoa. · skills: query-wiki · tags: Cá nhân, Sức khỏe
 
 ## Skills
 ### AI

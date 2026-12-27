@@ -10,8 +10,9 @@ avatar:
   shape: cloud
   palette: slate
   eye: trang
+  image: aefafb52389441c044f7.webp
 model_provider: ''
-updated: '2026-11-27'
+updated: '2026-12-27'
 tags: []
 ---
 

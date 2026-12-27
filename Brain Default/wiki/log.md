@@ -193,3 +193,7 @@ Rà bàn giao và nhật ký; sau Reolink Duo 3 PoE ngày 24/12, luân phiên sa
 ## [2026-12-26] ingest | Nghiên cứu 30 mục HP LaserJet M209dw
 
 Rà nhật ký: sau ThinkPad T14 Gen 5 ngày 25/12, luân phiên sang máy in; chọn M209dw vì chưa thấy nghiên cứu chuyên model. Đối chiếu tài liệu HP dòng M207-M212 về đèn, giấy, chất lượng in, kết nối Wi-Fi, báo cáo và cartridge; tạo trang nguồn, trang model 30 mục và báo cáo lượt; cập nhật wiki/index.md. Xác minh theo tài liệu hãng dùng chung dòng, chưa thử máy thực tế. Còn thiếu SKU/khu vực, firmware, cartridge và mã service của máy cụ thể; thao tác đáy máy/firmware cần đúng điều kiện an toàn. Lượt kế tiếp: camera hoặc đầu ghi, chọn model chưa có trang chuyên biệt. [[HP LaserJet M209dw - 30 mục lỗi và chẩn đoán]] [[Nguồn HP LaserJet M207-M212 - hướng dẫn và xử lý]] [[Nghiên cứu thiết bị công nghệ - HP LaserJet M209dw - 30 mục - 2026-12-26]]
+
+## [2026-12-27] vận hành | Lập biên bản bàn giao Smart Shirts Hải Hậu
+
+Lập riêng BBBGNT/2026-113 cho dịch vụ sửa máy in Zebra ZT231 theo ảnh người dùng cung cấp và BBBGNT/2026-114 cho hóa đơn 1C26TYY/00000123 gồm 23 dòng hàng. Địa chỉ và MST bên nhận khớp danh mục khách hàng; đại diện bên nhận để trống do chưa có căn cứ. Số tiếp theo 115. [[Sổ Theo Dõi Số Văn Bản Victory]] [[bien-ban/Bien ban ban giao BBBGNT 2026-113 VIC-SSH Smart Shirts Hai Hau Zebra ZT231]] [[bien-ban/Bien ban ban giao BBBGNT 2026-114 VIC-SSH Smart Shirts Hai Hau hoa don 00000123]]

@@ -9,11 +9,12 @@ tags:
 skills:
 - lap-bao-gia-victory
 model: gpt-6-luna
-updated: '2026-11-21'
+updated: '2026-12-27'
 avatar:
   shape: pentagon
   palette: bacha
   eye: den
+  image: 4c6ac6524918bd9900c6.webp
 model_provider: openai-oauth
 group: Bán hàng
 reasoning: medium
