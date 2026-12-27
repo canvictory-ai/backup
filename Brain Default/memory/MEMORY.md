@@ -43,3 +43,6 @@
 - [Tự gửi báo cáo nhập hàng khi hoàn tất](facts/gui-bao-cao-nhap-hang-ngay-khi-xong.md) - Báo cáo nhập hàng xong thì gửi vào nhóm Nhập hàng VICTORY kèm ZIP, không đợi người dùng nhắc.
 - [Tự xử lý điểm nghẽn quy trình nhập hàng](facts/tu-xu-ly-diem-nghen-quy-trinh-nhap-hang.md) - Khi quy trình nhập hàng bị dừng hoặc bỏ sót ảnh, cần rà nguyên nhân và xử lý để lượt sau tự động làm đủ, nhanh.
 - [Cập nhật sổ lịch làm việc cá nhân](facts/cap-nhat-so-lich-lam-viec-ca-nhan.md) - Người dùng sẽ cung cấp dần các lịch để cập nhật vào sổ theo dõi lịch làm việc cá nhân.
+- [Lịch cưới con anh Quang XTC](facts/cuoi-con-anh-quang-xtc-2026-12-31.md) - Lịch hẹn ngày 31/12/2026 lúc 17:00.
+- [Lịch cưới con anh Nghị Photo](facts/cuoi-con-anh-nghi-photo-2027-01-02.md) - Lịch hẹn ngày 02/01/2027 lúc 11:00.
+- [Chỉ đưa trận bóng sân Thiên Trường vào sổ](facts/loc-lich-bong-da-san-thien-truong.md) - Khi thống kê lịch bóng đá trong sổ theo dõi, chỉ lấy trận diễn ra tại sân Thiên Trường.
