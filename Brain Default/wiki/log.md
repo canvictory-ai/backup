@@ -197,3 +197,8 @@ Rà nhật ký: sau ThinkPad T14 Gen 5 ngày 25/12, luân phiên sang máy in; c
 ## [2026-12-27] vận hành | Lập biên bản bàn giao Smart Shirts Hải Hậu
 
 Lập riêng BBBGNT/2026-113 cho dịch vụ sửa máy in Zebra ZT231 theo ảnh người dùng cung cấp và BBBGNT/2026-114 cho hóa đơn 1C26TYY/00000123 gồm 23 dòng hàng. Địa chỉ và MST bên nhận khớp danh mục khách hàng; đại diện bên nhận để trống do chưa có căn cứ. Số tiếp theo 115. [[Sổ Theo Dõi Số Văn Bản Victory]] [[bien-ban/Bien ban ban giao BBBGNT 2026-113 VIC-SSH Smart Shirts Hai Hau Zebra ZT231]] [[bien-ban/Bien ban ban giao BBBGNT 2026-114 VIC-SSH Smart Shirts Hai Hau hoa don 00000123]]
+
+
+## [2026-12-27] ingest | Nghiên cứu 30 mục Reolink TrackMix PoE
+
+Sau HP LaserJet M209dw ngày 26/12, luân phiên sang camera và chọn TrackMix PoE vì chưa có trang chuyên model. Đối chiếu Support Hub, User Manual và FAQ hãng; tạo nguồn, trang 30 mục và báo cáo, cập nhật wiki/index.md. Xác minh theo tài liệu, chưa thử thiết bị thực tế. Hub có khối thông số không đồng nhất về Auto Tracking/tốc độ PTZ và firmware phụ thuộc hardware version; chưa xác minh revision/firmware cụ thể, mã service và ma trận NVR/Hub đầy đủ. Lượt kế tiếp chuyển sang máy tính, chọn model chưa có trang chuyên hoặc còn mỏng, tránh lặp ThinkPad T14 Gen 5 và X13 Detachable Gen 1. [[Reolink TrackMix PoE - 30 mục lỗi và chẩn đoán]] [[Nguồn hãng Reolink TrackMix PoE - hỗ trợ và FAQ]] [[Nghiên cứu thiết bị công nghệ - Reolink TrackMix PoE - 30 mục - 2026-12-27]]

@@ -787,3 +787,5 @@
 - [[HP LaserJet M209dw - 30 mục lỗi và chẩn đoán]]: 30 mục về đèn, giấy, chất lượng in, kết nối và kiểm tra theo hướng dẫn HP dòng M207-M212.
 - [[Nguồn HP LaserJet M207-M212 - hướng dẫn và xử lý]]: Tài liệu hãng về lỗi giấy, đèn, chất lượng, thiết lập, cartridge và báo cáo.
 - [[Nghiên cứu thiết bị công nghệ - HP LaserJet M209dw - 30 mục - 2026-12-26]]: Báo cáo lượt học, phần chưa xác minh và chủ đề kế tiếp.
+
+- [[Reolink TrackMix PoE - 30 mục lỗi và chẩn đoán]]: 30 mục khoanh vùng theo tài liệu hãng; lưu ý khác biệt thông số giữa các khối/revision.
