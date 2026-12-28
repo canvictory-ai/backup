@@ -206,3 +206,7 @@ Sau HP LaserJet M209dw ngày 26/12, luân phiên sang camera và chọn TrackMix
 ## [2026-12-28] vận hành | Lập biên bản bàn giao Artiverse Apparel
 
 Lập BBBGNT/2026-115/VIC-AAP theo đơn hàng KH001320 và hóa đơn HD041917: máy quét mã vạch 2D Honeywell 1472GHD (mã 66221274), số lượng 1 cái. Dùng địa chỉ và MST theo hồ sơ khách hàng; để trống ngày lập và đại diện bên nhận. Số tiếp theo 116. [[Sổ Theo Dõi Số Văn Bản Victory]] [[bien-ban/Bien ban ban giao BBBGNT 2026-115 VIC-AAP Artiverse Apparel Honeywell 1472GHD HD041917]]
+
+## [2026-12-28] ingest | Nghiên cứu 30 mục Dell Latitude 5450
+
+Sau Reolink TrackMix PoE ngày 27/12, luân phiên sang máy tính; rà Wiki chưa có nghiên cứu chuyên model Dell Latitude 5450. Đối chiếu manual Latitude 5450, system guide và hướng dẫn hỗ trợ Dell; hoàn thành 30 mục gồm 22 mã đèn đúng model và 8 mục chẩn đoán/khôi phục an toàn. Tạo nguồn hãng, trang model và báo cáo; cập nhật wiki/index.md. Xác minh theo tài liệu, chưa thử máy thực tế; chưa có service tag, cấu hình/firmware và kết quả máy cụ thể. Mã LED dành cho kỹ thuật viên; không hướng dẫn khách tự mở máy. Lượt kế tiếp luân phiên sang máy in, chọn model chưa có nghiên cứu chuyên biệt hoặc Wiki còn mỏng. [[Dell Latitude 5450 - 30 mục lỗi và chẩn đoán]] [[Nguồn Dell Latitude 5450 - manual và hỗ trợ]] [[Nghiên cứu thiết bị công nghệ - Dell Latitude 5450 - 30 mục - 2026-12-28]]

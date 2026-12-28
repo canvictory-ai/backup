@@ -4,7 +4,7 @@
       "id": "r_6101683c31",
       "text": "Mỗi ngày lúc 00:00 giờ Việt Nam, tiếp tục lượt học sâu thiết bị công nghệ từ phần bàn giao mới nhất trong memory/agents/cskh/MEMORY.md và wiki/log.md. Đọc 30 mục mới, cập nhật wiki, index, log; cuối lượt gửi báo cáo ngắn trong chat này gồm số mục hoàn thành, phần chưa xác minh và chủ đề kế tiếp. Nếu nguồn hoặc công cụ không đủ, báo rõ điều còn thiếu thay vì im lặng.",
       "mode": "task",
-      "due_at": 1798477200.0,
+      "due_at": 1798563600.0,
       "chat_id": "web:a9f81312d5df4ff1b00fb9deebbced3e",
       "repeat_min": 0,
       "cron": "0 0 * * *",
@@ -17,11 +17,11 @@
       "call": false,
       "created_by": "javis_schedule",
       "created_at": 1796542052.8772876,
-      "fired_at": 1798390982.3328652,
-      "result": "Đã hoàn thành **30 mục Reolink TrackMix PoE** và cập nhật Wiki, chỉ mục cùng nhật ký. Nội dung được đối chiếu tài liệu hãng, chưa thử trên máy thực tế. Phần chưa xác minh: hardware version/firmware cụ thể, khác biệt thông số Auto Tracking/PTZ giữa các khối tài liệu và ma trận tương thích NVR/Hub. Lượt kế tiếp: máy tính, chọn model chưa nghiên cứu chuyên biệt hoặc còn mỏng.",
+      "fired_at": 1798477369.368776,
+      "result": "Đã hoàn thành 30 mục về Dell Latitude 5450: 22 mã đèn và 8 mục chẩn đoán/khôi phục. Em đã cập nhật trang model, nguồn, báo cáo, [wiki/index.md](/brains/Brain%20Default/wiki/index.md:785) và [wiki/log.md](/brains/Brain%20Default/wiki/log.md:210).\n\nChưa xác minh trên máy thực tế; còn thiếu service tag, cấu hình và firmware của máy cụ thể. Lượt kế tiếp: máy in, chọn model chưa có nghiên cứu riêng hoặc Wiki còn mỏng.",
       "error": "",
       "agent": "cskh",
-      "last_slot": 1798390800.0
+      "last_slot": 1798477200.0
     },
     {
       "id": "r_1d38e0123b",
@@ -115,5 +115,5 @@
       "last_slot": 1798416000.0
     }
   ],
-  "updated": 1798458105.7446547
+  "updated": 1798477369.370379
 }

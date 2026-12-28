@@ -782,6 +782,9 @@
 
 - [[ThinkPad T14 Gen 5 - 30 mục lỗi và chẩn đoán]]: Mã POST, lỗi đèn, triệu chứng và chẩn đoán an toàn theo HMM Lenovo.
 - [[Nguồn Lenovo ThinkPad T14 Gen 5 - HMM và hướng dẫn người dùng]]: HMM và User Guide chính hãng, phạm vi machine type và giới hạn xác minh.
+- [[Dell Latitude 5450 - 30 mục lỗi và chẩn đoán]]: 22 mã đèn đúng model và 8 mục chẩn đoán/khôi phục theo tài liệu Dell.
+- [[Nguồn Dell Latitude 5450 - manual và hỗ trợ]]: Manual model, system guide và hướng dẫn hỗ trợ Dell.
+- [[Nghiên cứu thiết bị công nghệ - Dell Latitude 5450 - 30 mục - 2026-12-28]]: Báo cáo lượt học, giới hạn xác minh và chủ đề kế tiếp.
 ### Máy in
 
 - [[HP LaserJet M209dw - 30 mục lỗi và chẩn đoán]]: 30 mục về đèn, giấy, chất lượng in, kết nối và kiểm tra theo hướng dẫn HP dòng M207-M212.
