@@ -17,3 +17,4 @@
 
 ## Bài học (tự học)
 - when: OCR gộp nhiều ảnh từ các ngày khác nhau | do: ghép từng nội dung OCR với message ID và ngày gửi trước khi lập workbook | evidence: lượt này OCR trả 8 ảnh, gồm 2 ảnh gửi 23/12 và 6 ảnh gửi 24/12; các ID nguồn trong workbook cần sửa theo từng phiếu.
+- when: công cụ chuẩn bị OCR không tạo danh sách ảnh | do: đọc lịch sử, lấy đủ ID ảnh rồi gọi đọc ảnh theo từng message_id và kiểm đếm kết quả | evidence: prepare báo “Chưa có danh sách ảnh”; đọc theo ID thành công cho đủ 7 ảnh trong lượt này.
