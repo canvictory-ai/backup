@@ -47,3 +47,5 @@
 - [Lịch cưới con anh Nghị Photo](facts/cuoi-con-anh-nghi-photo-2027-01-02.md) - Lịch hẹn ngày 02/01/2027 lúc 11:00.
 - [Chỉ đưa trận bóng sân Thiên Trường vào sổ](facts/loc-lich-bong-da-san-thien-truong.md) - Khi thống kê lịch bóng đá trong sổ theo dõi, chỉ lấy trận diễn ra tại sân Thiên Trường.
 - [Mặc định phiếu gửi vào nhóm là phiếu nhà cung cấp bán hàng](facts/quy-tac-mac-dinh-phan-loai-phieu-nhap-ncc.md) - Phiếu gửi vào nhóm được xem là phiếu NCC bán hàng cho công ty, trừ khi chứng từ ghi rõ loại giao dịch khác.
+- [Giữ nguyên mọi file mẫu được cấp](facts/giu-nguyen-moi-file-mau-duoc-cap.md) - Khi làm việc với file mẫu, giữ nguyên cấu trúc và định dạng đã cấp.
+- [Xác minh trạng thái hàng hóa KiotViet qua ID](facts/xac-minh-trang-thai-hang-live-qua-id.md) - Chỉ dùng hàng đang kinh doanh để đối chiếu mã và tên.

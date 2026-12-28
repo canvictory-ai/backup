@@ -202,3 +202,7 @@ Lập riêng BBBGNT/2026-113 cho dịch vụ sửa máy in Zebra ZT231 theo ản
 ## [2026-12-27] ingest | Nghiên cứu 30 mục Reolink TrackMix PoE
 
 Sau HP LaserJet M209dw ngày 26/12, luân phiên sang camera và chọn TrackMix PoE vì chưa có trang chuyên model. Đối chiếu Support Hub, User Manual và FAQ hãng; tạo nguồn, trang 30 mục và báo cáo, cập nhật wiki/index.md. Xác minh theo tài liệu, chưa thử thiết bị thực tế. Hub có khối thông số không đồng nhất về Auto Tracking/tốc độ PTZ và firmware phụ thuộc hardware version; chưa xác minh revision/firmware cụ thể, mã service và ma trận NVR/Hub đầy đủ. Lượt kế tiếp chuyển sang máy tính, chọn model chưa có trang chuyên hoặc còn mỏng, tránh lặp ThinkPad T14 Gen 5 và X13 Detachable Gen 1. [[Reolink TrackMix PoE - 30 mục lỗi và chẩn đoán]] [[Nguồn hãng Reolink TrackMix PoE - hỗ trợ và FAQ]] [[Nghiên cứu thiết bị công nghệ - Reolink TrackMix PoE - 30 mục - 2026-12-27]]
+
+## [2026-12-28] vận hành | Lập biên bản bàn giao Artiverse Apparel
+
+Lập BBBGNT/2026-115/VIC-AAP theo đơn hàng KH001320 và hóa đơn HD041917: máy quét mã vạch 2D Honeywell 1472GHD (mã 66221274), số lượng 1 cái. Dùng địa chỉ và MST theo hồ sơ khách hàng; để trống ngày lập và đại diện bên nhận. Số tiếp theo 116. [[Sổ Theo Dõi Số Văn Bản Victory]] [[bien-ban/Bien ban ban giao BBBGNT 2026-115 VIC-AAP Artiverse Apparel Honeywell 1472GHD HD041917]]
