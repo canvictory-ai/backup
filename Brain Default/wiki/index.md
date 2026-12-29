@@ -792,3 +792,8 @@
 - [[Nghiên cứu thiết bị công nghệ - HP LaserJet M209dw - 30 mục - 2026-12-26]]: Báo cáo lượt học, phần chưa xác minh và chủ đề kế tiếp.
 
 - [[Reolink TrackMix PoE - 30 mục lỗi và chẩn đoán]]: 30 mục khoanh vùng theo tài liệu hãng; lưu ý khác biệt thông số giữa các khối/revision.
+
+### Máy in
+- [[Nguồn Canon LBP246dw - User Guide]]: User's Guide chính hãng cho LBP246dw/LBP243dw và phạm vi đối chiếu.
+- [[Canon imageCLASS LBP246dw - 30 mục lỗi và chẩn đoán]]: 30 mục về in, mạng, giấy, cartridge và thông báo theo manual.
+- [[Nghiên cứu thiết bị công nghệ - Canon imageCLASS LBP246dw - 30 mục - 2026-12-29]]: Báo cáo lượt học, phần chưa xác minh và chủ đề kế tiếp.
