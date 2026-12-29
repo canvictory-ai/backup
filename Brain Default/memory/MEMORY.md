@@ -49,3 +49,5 @@
 - [Mặc định phiếu gửi vào nhóm là phiếu nhà cung cấp bán hàng](facts/quy-tac-mac-dinh-phan-loai-phieu-nhap-ncc.md) - Phiếu gửi vào nhóm được xem là phiếu NCC bán hàng cho công ty, trừ khi chứng từ ghi rõ loại giao dịch khác.
 - [Giữ nguyên mọi file mẫu được cấp](facts/giu-nguyen-moi-file-mau-duoc-cap.md) - Khi làm việc với file mẫu, giữ nguyên cấu trúc và định dạng đã cấp.
 - [Xác minh trạng thái hàng hóa KiotViet qua ID](facts/xac-minh-trang-thai-hang-live-qua-id.md) - Chỉ dùng hàng đang kinh doanh để đối chiếu mã và tên.
+- [Cách thu phần tăng thêm giữa giá xuất hàng và giá hóa đơn](facts/cach-thu-phan-tang-chenh-lech-gia-va-thue.md) - Người dùng mô tả đang thu thêm từ khách khi giá xuất hàng và giá hóa đơn khác nhau.
+- [Không tăng giá bán cho khách so với giá mua](facts/ban-dung-gia-mua-khong-tang-them.md) - Người dùng quyết định không cộng thêm khoản chênh lệch vào giá khách trả.
