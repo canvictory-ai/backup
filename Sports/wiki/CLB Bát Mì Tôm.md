@@ -66,6 +66,12 @@ CLB cầu lông của chủ. Thành viên thường xuyên được ghi nhận: 
 | 2026-12-28 | Xuân – Thành vs Tiệp – Thức | 25–21 (1 ván) | Xuân – Thành | Theo tỷ số do chủ cung cấp. |
 | 2026-12-28 | Cẩn – Thành vs Nhật – Việt con | 25–23 (1 ván) | Cẩn – Thành | Theo tỷ số do chủ cung cấp. |
 | 2026-12-28 | Xuân – Thành vs Thức – Tiệp | 25–20 (1 ván) | Xuân – Thành | Theo tỷ số do chủ cung cấp. |
+| 2026-12-29 | Xuân – Nhật vs Thức – Tiệp | 25–18 (1 ván) | Xuân – Nhật | Theo tỷ số do chủ cung cấp. |
+| 2026-12-29 | Cẩn – Việt vs Thành – Tuấn Lan | 25–17 (1 ván) | Cẩn – Việt | Theo tỷ số do chủ cung cấp. |
+| 2026-12-29 | Cẩn – Nhật vs Xuân – Lợi | 25–18 (1 ván) | Cẩn – Nhật | Theo tỷ số do chủ cung cấp. |
+| 2026-12-29 | Linh – Thành vs Tiệp – Thức | 25–18 (1 ván) | Linh – Thành | Linh đến giao lưu. Theo tỷ số do chủ cung cấp. |
+| 2026-12-29 | Cẩn – Tiệp vs Linh – Lợi | 25–23 (1 ván) | Cẩn – Tiệp | Linh đến giao lưu. Theo tỷ số do chủ cung cấp. |
+| 2026-12-29 | Linh – Thành vs Tiệp – Thức | 25–15 (1 ván) | Linh – Thành | Linh đến giao lưu. Theo tỷ số do chủ cung cấp. |
 
 Nếu chủ cung cấp tỷ số thì ghi tỷ số; nếu không có tỷ số thì chỉ ghi cặp thắng và thua. Hỏi lại nếu ngày, cặp đấu hoặc bên thắng/thua không rõ; không tự suy đoán kết quả.
 
