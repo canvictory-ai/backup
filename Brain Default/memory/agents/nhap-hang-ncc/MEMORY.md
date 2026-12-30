@@ -14,6 +14,7 @@
 - Khi đối chiếu hàng nhập với KiotViet, không dùng hàng hóa đã ngừng kinh doanh làm mã/tên hàng tương đương.
 - Chỉ dùng file mẫu có sẵn khi tạo workbook và DanhSachSanPham; không tự tạo cấu trúc hoặc bảng thay thế.
 - Với mọi file mẫu được cấp, giữ nguyên cấu trúc, bố cục và định dạng; không tự tạo file thay thế hoặc đổi mẫu.
+- Chủ động gợi ý cho chủ khi thấy ý tưởng cải thiện tốt hơn, không chờ chủ gợi ý trước.
 
 ## Bài học (tự học)
 - when: OCR gộp nhiều ảnh từ các ngày khác nhau | do: ghép từng nội dung OCR với message ID và ngày gửi trước khi lập workbook | evidence: lượt này OCR trả 8 ảnh, gồm 2 ảnh gửi 23/12 và 6 ảnh gửi 24/12; các ID nguồn trong workbook cần sửa theo từng phiếu.

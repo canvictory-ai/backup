@@ -53,3 +53,13 @@
 - [Không tăng giá bán cho khách so với giá mua](facts/ban-dung-gia-mua-khong-tang-them.md) - Người dùng quyết định không cộng thêm khoản chênh lệch vào giá khách trả.
 - [Tránh yêu cầu hội viên cùng ngành chia sẻ bài toán kinh doanh](facts/tranh-chia-se-bai-toan-kinh-doanh-giua-hoi-vien-cung-nganh.md) - Người dùng lưu ý hội viên cùng ngành có thể ngại chia sẻ vì cạnh tranh khách hàng.
 - [Giữ đúng định dạng chi tiết của mẫu biên bản bàn giao](facts/giu-dinh-dang-chi-tiet-mau-ban-giao.md) - Khi lập biên bản bàn giao, giữ định dạng mẫu và kiểm tra lại trước khi gửi.
+- [Chủ động gợi ý cải tiến quy trình](facts/chu-dong-goi-y-cai-tien-quy-trinh.md) - Người dùng muốn Javis tự đề xuất ý tưởng hữu ích khi nhận ra cách cải thiện hoặc giảm lỗi.
+- [Loại ảnh thu hồi khỏi bản nháp nhập hàng](facts/loai-anh-thu-hoi-khoi-nhap-nhap-hang.md) - Ảnh nhập hàng bị thu hồi phải được loại khỏi bản nháp và tính lại tổng.
+- [Theo dõi các gói chi phí bằng HTML](facts/theo-doi-goi-chi-phi-bang-html.md) - Người dùng muốn cung cấp dần các gói và chi phí để Javis tổng hợp, theo dõi và báo cáo bằng HTML.
+- [Báo cáo nhập hàng chỉ nhắc ảnh đúng ngày](facts/bao-cao-nhap-hang-chi-noi-anh-dung-ngay.md) - Báo cáo theo ngày chỉ đề cập ảnh gửi trong ngày đó; không nhắc ảnh ngày khác nếu không liên quan.
+- [Chi phí Zalo Business](facts/chi-phi-zalo-business-89k-nam.md) - Zalo Business có chi phí 89.000 đồng/năm theo thông tin người dùng cung cấp.
+- [Chi phí Zalo Cloud](facts/chi-phi-zalo-cloud-690k-nam.md) - Zalo Cloud có chi phí 690.000 đồng/năm theo thông tin người dùng cung cấp.
+- [Chi phí KiotViet](facts/chi-phi-kiotviet-5880k-nam.md) - KiotViet có chi phí 5.880.000 đồng/năm theo thông tin người dùng cung cấp.
+- [Chi phí Hostinger](facts/hostinger-20-usd-moi-thang.md) - Hostinger có giá 20 USD mỗi tháng.
+- [Chi phí ChatGPT](facts/chatgpt-20-usd-moi-thang.md) - ChatGPT có giá 20 USD mỗi tháng.
+- [Quy đổi USD theo tỷ giá bán ra Vietcombank](facts/quy-doi-usd-theo-ty-gia-ban-ra-vcb.md) - Khi ghi chi phí bằng USD, dùng tỷ giá bán ra VCB tại thời điểm cập nhật.

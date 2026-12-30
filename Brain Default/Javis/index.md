@@ -2,7 +2,7 @@
 
 > Tự sinh từ file - ĐỪNG sửa tay. Chỉ mục mọi năng lực của Javis trong brain này để bất kỳ AI/engine đọc 1 chỗ là hiểu Javis làm được gì. Song song `wiki/index.md` (tri thức).
 
-**Tổng quan:** 8 agents · 9 skills · 1 workflows (1 bật) · 1 loops (1 bật) · 38 plugins (37 chạy)
+**Tổng quan:** 8 agents · 9 skills · 2 workflows (2 bật) · 2 loops (2 bật) · 38 plugins (37 chạy)
 
 ## Agents
 - **CSKH** (`cskh`) - Chăm sóc khách hàng trong các nhóm Zalo được chủ thêm vào · model gpt-6-luna
@@ -31,10 +31,12 @@
 - **Soạn thảo hồ sơ Victory** (`soan-thao-ho-so-victory`) - Soạn và rà soát hợp đồng, biên bản, phiếu xuất kho và hồ sơ hành chính Victory theo mẫu đã duyệt.
 
 ## Workflows
+- **nhap-hang-ncc-draft-2026-12-30** (`nhap-hang-ncc-draft-2026-12-30`) - active · 0 bước []
 - **nhap-hang-ncc** (`nhap-hang-ncc`) - active · 0 bước []
 
 ## Loops
 - **Gom báo giá BÁN BUÔN** (`gom-bao-gia-ban-buon-moi-5-phut`) - bật · custom/auto · mỗi 60 phút
+- **Rà và lưu nháp nhập hàng mỗi 2 tiếng** (`ra-va-luu-nhap-nhap-hang-moi-2-tieng`) - bật · custom/auto · mỗi 120 phút
 
 ## Plugins (tool/hook native cho mọi engine)
 - **Thời gian & ngày** (`datetime-vn`) - bundled/chạy · tools: javis_now, javis_date_add · Xem ngày giờ hiện tại theo múi giờ chọn ở Cài đặt và tính ngày tương đối (mai, mốt, N ngày nữa, tuần trước). Thuần stdlib, chỉ đọc, không cần mạng.

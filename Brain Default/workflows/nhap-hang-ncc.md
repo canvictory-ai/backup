@@ -16,12 +16,13 @@ updated: 2026-12-27
 5. Tạo workbook nhập/trả theo từng nhà cung cấp và DanhSachSanPham từ đúng các file mẫu đã được cấp. Với tất cả file mẫu, không tự tạo file thay thế hoặc đổi cấu trúc, bố cục hay định dạng; giữ nguyên sheet, tiêu đề, cột và kiểu trình bày, chỉ xóa dữ liệu mẫu và điền dữ liệu cần thiết. **Mỗi dòng Excel phải được đối chiếu đồng thời với đúng ảnh nguồn, đúng nhà cung cấp và đúng mã/tên in trên dòng hàng.** Chỉ ghi dòng sau khi cả ba thông tin khớp; gắn ID ảnh nguồn để truy lại. Không cần số phiếu trong file. Tạo DanhSachSanPham chỉ khi có hàng mới.
 6. Tính tổng theo phiếu, nhà cung cấp và ngày từ tiền hàng trên chứng từ; ghi rõ chênh lệch hoặc thông tin chưa rõ trong báo cáo. Báo cáo gồm ngày, số ảnh, số phiếu, số nhà cung cấp, tổng từng NCC và tổng ngày.
 7. Chạy validator, sửa lỗi có thể tự xử lý. Cảnh báo hoặc trường phụ thiếu được ghi chú nhưng không chặn bản nháp. Đóng ZIP gồm workbook, DanhSachSanPham nếu có và báo cáo; ảnh gốc ở ngoài ZIP.
-8. Vào 18:30 hằng ngày, gửi tin báo cáo theo đúng mẫu báo cáo đã chốt tại khung chat, kèm file ZIP vào nhóm **Nhập hàng VICTORY**. Xác nhận kết quả gửi; sau khi gửi thành công mới cập nhật checkpoint và sổ theo công cụ. Không gửi lặp ZIP nếu bước ghi sổ lỗi.
+8. Cứ mỗi 2 tiếng, rà ảnh mới và trạng thái tin trong nhóm rồi cập nhật bản nháp theo ngày, giữ ID ảnh, NCC, dòng hàng và trạng thái xử lý để chống trùng; không gửi bản nháp. Nếu ảnh đã thu hồi sau khi từng được đưa vào nháp, xóa các dòng và số tiền chỉ dựa trên ảnh đó khỏi nháp, rồi tính lại tổng. Vào 18:30, rà lại toàn bộ ảnh còn trong nhóm, loại ảnh thu hồi khỏi workbook/báo cáo, chốt bộ cuối, đóng ZIP và gửi báo cáo kèm ZIP vào nhóm **Nhập hàng VICTORY**. Xác nhận kết quả gửi; sau khi gửi thành công mới cập nhật checkpoint và sổ theo công cụ. Không gửi lặp ZIP nếu bước ghi sổ lỗi.
 9. Báo chủ số ảnh/phiếu/NCC, tổng theo NCC và ngày, link ZIP, tình trạng gửi và các điểm cần kiểm tra.
 
 ## Lịch
 
-- Lượt nhập hàng duy nhất: 18:30 hằng ngày theo giờ Việt Nam; gửi báo cáo theo mẫu đã chốt kèm file ZIP vào nhóm **Nhập hàng VICTORY**. Không dùng lịch 22:00 hoặc 07:30.
+- Lượt rà nháp: mỗi 2 tiếng theo giờ Việt Nam, chỉ cập nhật nháp nội bộ.
+- Lượt chốt: 18:30 hằng ngày theo giờ Việt Nam, gửi báo cáo theo mẫu đã chốt kèm file ZIP vào nhóm **Nhập hàng VICTORY**.
 
 ## Quy tắc mã, tên và báo cáo
 
