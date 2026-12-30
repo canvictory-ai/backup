@@ -51,3 +51,5 @@
 - [Xác minh trạng thái hàng hóa KiotViet qua ID](facts/xac-minh-trang-thai-hang-live-qua-id.md) - Chỉ dùng hàng đang kinh doanh để đối chiếu mã và tên.
 - [Cách thu phần tăng thêm giữa giá xuất hàng và giá hóa đơn](facts/cach-thu-phan-tang-chenh-lech-gia-va-thue.md) - Người dùng mô tả đang thu thêm từ khách khi giá xuất hàng và giá hóa đơn khác nhau.
 - [Không tăng giá bán cho khách so với giá mua](facts/ban-dung-gia-mua-khong-tang-them.md) - Người dùng quyết định không cộng thêm khoản chênh lệch vào giá khách trả.
+- [Tránh yêu cầu hội viên cùng ngành chia sẻ bài toán kinh doanh](facts/tranh-chia-se-bai-toan-kinh-doanh-giua-hoi-vien-cung-nganh.md) - Người dùng lưu ý hội viên cùng ngành có thể ngại chia sẻ vì cạnh tranh khách hàng.
+- [Giữ đúng định dạng chi tiết của mẫu biên bản bàn giao](facts/giu-dinh-dang-chi-tiet-mau-ban-giao.md) - Khi lập biên bản bàn giao, giữ định dạng mẫu và kiểm tra lại trước khi gửi.

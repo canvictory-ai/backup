@@ -94,7 +94,7 @@
       "id": "r_607aa96752",
       "text": "Mỗi ngày hãy rà soát tin mới trong 24–72 giờ về thị trường phần mềm tại Việt Nam và quốc tế chỉ khi có ảnh hưởng thực tế đến Công ty Victory: phần mềm bản quyền, Microsoft 365/Windows/Office/Server, thay đổi giá và chính sách cấp phép, thực thi bản quyền, SaaS/AI trong phần mềm, bảo mật và nhu cầu doanh nghiệp. Ưu tiên nguồn chính thức và nguồn báo chí đáng tin, dẫn link nguồn. Phân biệt sự kiện đã xác nhận với dự báo; phân biệt giá niêm yết, giá nhà phân phối và giá hợp đồng. Nêu tác động cụ thể đến Victory, mức khẩn, thời hạn và độ tin cậy. Nếu không có tín hiệu mới đáng kể, nói rõ không có thay đổi đáng kể thay vì lặp lại tin cũ. Trả lời ngắn bằng tiếng Việt trong cuộc trò chuyện này.",
       "mode": "task",
-      "due_at": 1798588800.0,
+      "due_at": 1798675200.0,
       "chat_id": "web:e9bb65818b0149a8af26a749ec95da89",
       "repeat_min": 0,
       "cron": "0 7 * * *",
@@ -107,13 +107,13 @@
       "call": false,
       "created_by": "javis_schedule",
       "created_at": 1798380005.8776371,
-      "fired_at": 1798502455.6448238,
-      "result": "Có **1 tín hiệu khẩn**: PaperCut xác nhận NG/MF có thể bị khai thác để thực thi mã từ xa; đã có báo cáo tấn công máy chủ lộ Internet. Bản vá **26.0.8 / 25.0.15 đã phát hành ngày 29/12**. [Thông báo bảo mật chính thức](https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/)\n\n**Tác động đến Victory:** nếu Victory hoặc khách hàng đang dùng PaperCut NG/MF, cần rà soát máy chủ ngay, ưu tiên máy từng lộ Internet; cài bản vá và kiểm tra dấu hiệu xâm nhập. Bản 24.x trở xuống cần nâng lên 26.0.8. Nếu chưa thể nâng cấp, giữ chặn truy cập Internet. Mức khẩn: **cao, xử lý ngay**. Độ tin cậy: **cao** (nguồn nhà cung cấp). Chưa có dữ liệu xác nhận Victory có triển khai PaperCut.\n\nChưa thấy tín hiệu mới đáng kể trong lượt rà soát về giá hoặc cấp phép Microsoft 365/Windows.",
+      "fired_at": 1798588861.8748536,
+      "result": "Có 1 tín hiệu bảo mật AI đáng chú ý trong 24–72 giờ qua: Mistral xác nhận một số sandbox của Vibe bị truy cập trái phép hồi tháng 11. Mã nguồn, tệp tải lên, lịch sử phiên và thông tin xác thực *có thể* đã bị lộ, nhưng hãng chưa xác nhận dữ liệu nào thực sự bị sao chép. [AFP qua TV5MONDE](https://information.tv5monde.com/economie/incident-de-securite-en-novembre-chez-mistral-qui-depuis-renforce-sa-plateforme-2850529), [BleepingComputer](https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/amp/)\n\n**Tác động đến Victory:** chỉ áp dụng nếu nhân sự dùng Mistral Vibe. Mức khẩn trung bình: kiểm tra người dùng có làm việc trên Vibe ngày 3–4/11 không; nếu có, thay khóa API, token và thông tin xác thực từng đưa vào sandbox, đồng thời rà quyền GitHub. Độ tin cậy cao về việc xảy ra truy cập trái phép; chưa rõ phạm vi dữ liệu bị lấy.\n\nTrong khoảng thời gian rà soát, chưa thấy thay đổi mới đáng kể về giá hoặc chính sách cấp phép Microsoft có ảnh hưởng trực tiếp đến doanh nghiệp tại Việt Nam.",
       "error": "",
       "origin_chat": "web:e9bb65818b0149a8af26a749ec95da89",
       "agent": "phan-tich---du-bao",
-      "last_slot": 1798502400.0
+      "last_slot": 1798588800.0
     }
   ],
-  "updated": 1798563751.590774
+  "updated": 1798588861.8759573
 }
