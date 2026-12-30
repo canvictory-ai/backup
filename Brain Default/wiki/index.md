@@ -797,3 +797,8 @@
 - [[Nguồn Canon LBP246dw - User Guide]]: User's Guide chính hãng cho LBP246dw/LBP243dw và phạm vi đối chiếu.
 - [[Canon imageCLASS LBP246dw - 30 mục lỗi và chẩn đoán]]: 30 mục về in, mạng, giấy, cartridge và thông báo theo manual.
 - [[Nghiên cứu thiết bị công nghệ - Canon imageCLASS LBP246dw - 30 mục - 2026-12-29]]: Báo cáo lượt học, phần chưa xác minh và chủ đề kế tiếp.
+
+### Camera
+- [[Nguồn hãng Reolink Argus PT Ultra - hỗ trợ và thông số]]: Hub hỗ trợ đúng model; ghi nhận khác biệt dung lượng microSD theo nguồn.
+- [[Argus PT Ultra - chẩn đoán 30 mục]]: 30 mục theo chức năng, thao tác an toàn và giới hạn hardware version.
+- [[Nghiên cứu thiết bị công nghệ - Reolink Argus PT Ultra - 30 mục - 2026-12-30]]: Báo cáo lượt học, phần chưa xác minh và chủ đề kế tiếp.

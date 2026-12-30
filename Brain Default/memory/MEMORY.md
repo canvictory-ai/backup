@@ -63,3 +63,4 @@
 - [Chi phí Hostinger](facts/hostinger-20-usd-moi-thang.md) - Hostinger có giá 20 USD mỗi tháng.
 - [Chi phí ChatGPT](facts/chatgpt-20-usd-moi-thang.md) - ChatGPT có giá 20 USD mỗi tháng.
 - [Quy đổi USD theo tỷ giá bán ra Vietcombank](facts/quy-doi-usd-theo-ty-gia-ban-ra-vcb.md) - Khi ghi chi phí bằng USD, dùng tỷ giá bán ra VCB tại thời điểm cập nhật.
+- [Hóa đơn chỉ dùng làm nguồn nội dung cho báo giá](facts/hoa-don-chi-la-nguon-noi-dung-bao-gia.md) - Khi lập báo giá từ hóa đơn, không đưa chữ hoặc thông tin tham chiếu hóa đơn vào báo giá.
