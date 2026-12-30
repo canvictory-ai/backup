@@ -27,7 +27,7 @@
       "id": "r_1d38e0123b",
       "text": "18:30 mỗi ngày giờ Việt Nam: chạy liền mạch workflow nhập hàng NCC cho toàn bộ ngày hiện tại và gửi báo cáo + ZIP vào nhóm Nhập hàng VICTORY, không đợi chủ nhắc. BẮT BUỘC rà hết lịch sử Zalo từ 00:00 đến 18:30, phân trang đến hết/hasMore=false; đếm chat.photo theo ID, bỏ ảnh thu hồi. Tool đọc tối đa 8 ảnh/lượt thì chia lô, không coi 8 là tổng. Đọc từng ảnh, gộp ảnh trùng theo số phiếu và NCC, nhưng giữ phiếu khác số riêng dù cùng NCC/diễn giải. Ngày gửi quyết định ngày nhập kể cả phiếu in ngày khác. Đối chiếu từng dòng với đúng ảnh+NCC+mã/tên; tra KiotViet live bằng phân trang sản phẩm khi get_by_code lỗi; dùng mã/tên KiotViet nếu khớp, mã NCC nếu hàng mới và có mã không trùng, nếu không mã NCC thì rà dãy live rồi cấp HH.AI kế tiếp. Tạo workbook NCC, DanhSachSanPham nếu có hàng mới, báo cáo theo mẫu với tổng từng NCC/tổng ngày, loại công nợ cũ, giá theo workflow; đọc lại, chạy validator, sửa lỗi; tạo ZIP. Gửi báo cáo và tệp ZIP vào nhóm. Sau xác nhận gửi thành công mới ghi checkpoint/sổ; kết thúc bằng kết quả và link trong chat. Nếu tool lỗi thì dùng zalo_get_history + zalo_read_images theo từng message_id, tiếp tục các bước còn lại và báo đúng giới hạn; tuyệt đối không kết luận 0 vì chưa lấy đủ lô, không kết thúc rỗng.",
       "mode": "task",
-      "due_at": 1798630200.0,
+      "due_at": 1798716600.0,
       "chat_id": "web:a9f81312d5df4ff1b00fb9deebbced3e",
       "repeat_min": 0,
       "cron": "30 18 * * *",
@@ -40,11 +40,11 @@
       "call": false,
       "created_by": "javis_schedule",
       "created_at": 1796782369.935374,
-      "fired_at": 1798545764.527362,
-      "result": "Đã gửi **báo cáo và ZIP cập nhật** vào nhóm Nhập hàng VICTORY. Bản đầu ghi 8 phiếu; đã đính chính thành **9 phiếu** vì Tân Thành An có hai phiếu riêng, số 205 và 495. Tổng tiền không đổi.\n\n**Kết quả:** 9 ảnh, 9 phiếu, 8 NCC, 12 dòng hàng, 7 sản phẩm mới. Tổng ngày **34.000.000 đồng**. Công nợ cũ của Nam Trường và USS đã loại khỏi tổng.\n\n- Sao Mai: **5.250.000 đồng**\n- Việt Com: **240.000 đồng**\n- Tân Thành An: **12.400.000 đồng**\n- Minh An: **65.000 đồng**\n- Tuấn Hòa: **2.500.000 đồng**\n- Điện máy PQ: **10.600.000 đồng**\n- Nam Trường: **185.000 đồng**\n- USS: **2.760.000 đồng**\n\n[ZIP nhập hàng 29/12/2026](/brains/Brain%20Default/attachments/nhap-hang-victory/NhapHang_Victory_2026-12-29/NhapHang_Victory_2026-12-29.zip) · [Báo cáo tổng hợp](/brains/Brain%20Default/attachments/nhap-hang-victory/NhapHang_Victory_2026-12-29/BaoCaoTongHop_2026-12-29.md)\n\nZalo xác nhận bản đính chính và ZIP cập nhật đã gửi. Đã cập nhật checkpoint và sổ giá nhập. Các model/biến thể cần rà lại được ghi trong ZIP.",
+      "fired_at": 1798630742.843371,
+      "result": "Đã rà hết lịch sử Zalo ngày 30/12 đến 18:30 giờ Việt Nam: **17 tin**, gồm **16 ảnh**, trong đó **1 ảnh đã thu hồi**, còn **15 ảnh hợp lệ**. Đồng bộ đầy đủ, không có khoảng trống hay trang tiếp.\n\nĐã đọc lại ảnh Sao Mai và xác nhận có **3 phiếu khác số**, tổng **13.170.000đ**. Nháp trước ghi thiếu 520.000đ; tổng ngày tạm cập nhật thành **181.019.000đ**. Phiếu 3S còn chênh 110.000đ giữa dòng hàng và tổng in trên phiếu.\n\n**Chưa tạo workbook/ZIP và chưa gửi nhóm**: chưa đối chiếu xong toàn bộ mặt hàng với KiotViet live và chưa chạy validator. Vì chưa gửi thành công, mình không cập nhật checkpoint hay sổ.",
       "error": "",
       "agent": "nhap-hang-ncc",
-      "last_slot": 1798543800.0
+      "last_slot": 1798630200.0
     },
     {
       "id": "r_f7c7fd5834",
@@ -115,5 +115,5 @@
       "last_slot": 1798588800.0
     }
   ],
-  "updated": 1798588861.8759573
+  "updated": 1798630742.844439
 }

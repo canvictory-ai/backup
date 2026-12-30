@@ -51,3 +51,7 @@
 - [Tỷ số Cẩn – Nhật và Xuân – Lợi ngày 29/12/2026](facts/ty-so-can-nhat-xuan-loi-2026-12-29.md) - Ngày 29/12/2026, Cẩn – Nhật thắng Xuân – Lợi 25–18.
 - [Tỷ số Linh – Thành và Tiệp – Thức ngày 29/12/2026](facts/ty-so-linh-thanh-tiep-thuc-2026-12-29.md) - Ngày 29/12/2026, Linh – Thành thắng Tiệp – Thức 25–18.
 - [Tỷ số Cẩn – Tiệp và Linh – Lợi ngày 29/12/2026](facts/ty-so-can-tiep-linh-loi-2026-12-29.md) - Ngày 29/12/2026, Cẩn – Tiệp thắng Linh – Lợi 25–23.
+- [Tỷ số Linh – Thành và Tiệp – Thức ngày 30/12/2026](facts/ty-so-linh-thanh-tiep-thuc-2026-12-30.md) - Ngày 30/12/2026, Linh – Thành thắng Tiệp – Thức 25–15.
+- [Tỷ số Cẩn – Việt và Xuân – Tuấn Lan ngày 30/12/2026](facts/ty-so-can-viet-xuan-tuan-lan-2026-12-30.md) - Ngày 30/12/2026, Cẩn – Việt thắng Xuân – Tuấn Lan 25–17.
+- [Tiệp – Thành thắng Xuân – Nhật ngày 30/12/2026](facts/tran-tiep-thanh-thang-xuan-nhat-2026-12-30.md) - Ngày 30/12/2026, Tiệp – Thành thắng Xuân – Nhật 25–22.
+- [Cẩn – Tiệp thua Thành – Việt con ngày 30/12/2026](facts/tran-can-tiep-thua-thanh-viet-con-2026-12-30.md) - Ngày 30/12/2026, Thành – Việt con thắng Cẩn – Tiệp, không có tỷ số.
