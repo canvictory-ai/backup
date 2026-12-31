@@ -11,3 +11,4 @@
 - [Ngày giỗ âm lịch trong gia đình](facts/ngay-gio-am-lich-gia-dinh-cap-nhat-2026-12-26.md) - Sổ gia đình ghi các ngày giỗ âm lịch và quan hệ họ hàng đã được Cẩn xác nhận hoặc đính chính.
 - [Ưu tiên sổ theo dõi ngày giỗ dạng HTML](facts/uu-tien-so-ngay-gio-html.md) - Cẩn muốn sổ ngày giỗ ở dạng HTML và sắp xếp ngày tăng dần.
 - [Phiếu siêu âm của Quỳnh Anh ngày 28/12/2026](facts/ho-so-sieu-am-quynh-anh-2026-12-28.md) - Phiếu siêu âm đính kèm của Quỳnh Anh ghi nhận hạch mạc treo cạnh rốn.
+- [Quỳnh Anh còn ho nhiều ngày 31/12/2026](facts/quynh-anh-con-ho-nhieu-2026-12-31.md) - Cẩn cho biết Quỳnh Anh vẫn ho nhiều trong lúc đang uống thuốc được kê.

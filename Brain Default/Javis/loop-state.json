@@ -1,11 +1,11 @@
 {
   "gom-bao-gia-ban-buon-moi-5-phut": {
     "auto_paused_reason": "",
-    "fail_streak": 1,
-    "last_run": 1798661059.5548842,
-    "last_summary": "Đã đọc lịch sử nhóm “Báo giá BÁN BUÔN” và đối chiếu bản nháp. Lịch sử đồng bộ đầy đủ, hiện có 0 tin nhắn mới.\n\nKhông có nội dung báo giá mới được thêm hoặc sửa trong bản nháp.",
-    "last_status": "✗ Chưa đạt: Source fidelity: kết quả lịch sử Zalo ghi `sync.complete: false` và nói một phần thời gian trước khi bắt đầu ghi nhận có thể thiếu tin nhắn, trái với kết luận “lịch sử đồng bộ đầy đủ”.",
-    "runs_today": 4,
+    "fail_streak": 0,
+    "last_run": 1798683042.8581681,
+    "last_summary": "Em đã đọc lịch sử nhóm Zalo “Báo giá BÁN BUÔN”: hiện có 0 tin nhắn mới, đồng bộ đầy đủ. Em đã đối chiếu file [Bản nháp báo giá cũ](/brains/Brain%20Default/wiki/B%C3%A1o%20gi%C3%A1%20b%C3%A1n%20bu%C3%B4n%20-%20ch%E1%BB%9D%20duy%E1%BB%87t.md).\n\nKhông có nội dung báo giá mới được thêm hoặc sửa trong bản nháp.",
+    "last_status": "✓ Đạt: Đạt: lịch sử nhóm trả 0 tin nhắn và sync.complete=true; tệp được dẫn mở được, không có thay đổi nào được báo cáo.",
+    "runs_today": 10,
     "day": "2026-12-31"
   },
   "theo-doi-quy-trinh-cac-cong-su": {
@@ -18,12 +18,12 @@
     "day": "2026-12-25"
   },
   "ra-va-luu-nhap-nhap-hang-moi-2-tieng": {
-    "auto_paused_reason": "",
-    "fail_streak": 1,
-    "last_run": 1798657159.7425506,
-    "last_summary": "Đã rà lịch sử nhóm **Nhập hàng VICTORY** và cập nhật [nháp nhập hàng ngày 30/12/2026](/brains/Brain%20Default/workflows/nhap-hang-ncc-draft-2026-12-30.md).\n\nLịch sử đồng bộ đầy đủ, không có ảnh mới sau `8655982552412`. Ảnh `8655883713100` đã bị thu hồi nên tiếp tục không tính vào nháp. Công cụ `prepare` và `list` vẫn không trả danh sách ảnh; các tổng đã ghi nhận được giữ nguyên. Lượt nháp này chưa tạo ZIP và không gửi nhóm.",
-    "last_status": "✗ Chưa đạt: Không đạt tiêu chí 4 (nhất quán nội bộ): nháp vừa ghi “không có ảnh mới sau ID 8655982552412”, vừa ghi “Chưa xác minh ảnh mới/thu hồi sau ID 8655982552412”.",
-    "runs_today": 1,
+    "auto_paused_reason": "Tự tạm dừng 31/12 06:03: 3 lần lỗi/kiểm chứng không đạt liên tiếp",
+    "fail_streak": 3,
+    "last_run": 1798671781.113752,
+    "last_summary": "Đã rà lịch sử nhóm ngày 30/12/2026: có **16 ảnh**, trong đó **1 ảnh đã thu hồi** (`8655883713100`), còn **15 ảnh hợp lệ**. Lịch sử đồng bộ đầy đủ, không có tin mới sau ID `8655982552412`.\n\nEm thử đọc lại ảnh cuối để kiểm tra, nhưng đây là ảnh đã có trong lượt trước, không phải ảnh mới. Công cụ OCR theo ngày vẫn báo chưa có danh sách ảnh. File nháp hiện trả về nội dung lỗi `[Javis: identical to another result ...]`, nên em chưa ghi đè để tránh làm mất các dòng hàng và tổng đã có. Lượt này chưa tạo ZIP, chưa gửi nhóm và chưa cập nhật checkpoint.",
+    "last_status": "✗ Chưa đạt: Không đạt tiêu chí 1 và 6: quy trình yêu cầu cập nhật bản nháp mỗi 2 giờ, nhưng file `workflows/nhap-hang-ncc-draft-2026-12-30.md` chỉ chứa thông báo lỗi `[Javis: identical to another result ...]`; lượt này không tạo được bản nháp dùng được.",
+    "runs_today": 3,
     "day": "2026-12-31"
   }
 }

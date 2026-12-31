@@ -94,7 +94,7 @@
       "id": "r_607aa96752",
       "text": "Mỗi ngày hãy rà soát tin mới trong 24–72 giờ về thị trường phần mềm tại Việt Nam và quốc tế chỉ khi có ảnh hưởng thực tế đến Công ty Victory: phần mềm bản quyền, Microsoft 365/Windows/Office/Server, thay đổi giá và chính sách cấp phép, thực thi bản quyền, SaaS/AI trong phần mềm, bảo mật và nhu cầu doanh nghiệp. Ưu tiên nguồn chính thức và nguồn báo chí đáng tin, dẫn link nguồn. Phân biệt sự kiện đã xác nhận với dự báo; phân biệt giá niêm yết, giá nhà phân phối và giá hợp đồng. Nêu tác động cụ thể đến Victory, mức khẩn, thời hạn và độ tin cậy. Nếu không có tín hiệu mới đáng kể, nói rõ không có thay đổi đáng kể thay vì lặp lại tin cũ. Trả lời ngắn bằng tiếng Việt trong cuộc trò chuyện này.",
       "mode": "task",
-      "due_at": 1798675200.0,
+      "due_at": 1798761600.0,
       "chat_id": "web:e9bb65818b0149a8af26a749ec95da89",
       "repeat_min": 0,
       "cron": "0 7 * * *",
@@ -107,13 +107,13 @@
       "call": false,
       "created_by": "javis_schedule",
       "created_at": 1798380005.8776371,
-      "fired_at": 1798588861.8748536,
-      "result": "Có 1 tín hiệu bảo mật AI đáng chú ý trong 24–72 giờ qua: Mistral xác nhận một số sandbox của Vibe bị truy cập trái phép hồi tháng 11. Mã nguồn, tệp tải lên, lịch sử phiên và thông tin xác thực *có thể* đã bị lộ, nhưng hãng chưa xác nhận dữ liệu nào thực sự bị sao chép. [AFP qua TV5MONDE](https://information.tv5monde.com/economie/incident-de-securite-en-novembre-chez-mistral-qui-depuis-renforce-sa-plateforme-2850529), [BleepingComputer](https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/amp/)\n\n**Tác động đến Victory:** chỉ áp dụng nếu nhân sự dùng Mistral Vibe. Mức khẩn trung bình: kiểm tra người dùng có làm việc trên Vibe ngày 3–4/11 không; nếu có, thay khóa API, token và thông tin xác thực từng đưa vào sandbox, đồng thời rà quyền GitHub. Độ tin cậy cao về việc xảy ra truy cập trái phép; chưa rõ phạm vi dữ liệu bị lấy.\n\nTrong khoảng thời gian rà soát, chưa thấy thay đổi mới đáng kể về giá hoặc chính sách cấp phép Microsoft có ảnh hưởng trực tiếp đến doanh nghiệp tại Việt Nam.",
+      "fired_at": 1798675258.9673736,
+      "result": "Trong 24–72 giờ qua, chưa thấy thông báo mới đáng kể về giá hoặc chính sách cấp phép Microsoft 365/Windows/Office/Server có thể ảnh hưởng trực tiếp đến Victory.\n\nCó hai tín hiệu bảo mật cần lưu ý:\n\n- **Ivanti ITSM Cloud vẫn gián đoạn sau sự cố lộ thông tin xác thực tích hợp**. Nếu Victory dùng dịch vụ này, cần rà soát và thay các thông tin xác thực đã chia sẻ, nhất là kết nối Microsoft 365 và Entra ID; kiểm tra nhật ký đăng nhập ứng dụng. **Khẩn: cao nếu đang dùng; hạn: ngay; tin cậy: cao về sự cố, chưa rõ Victory có bị ảnh hưởng.** [TechRadar](https://www.techradar.com/pro/security/ivanti-forced-to-take-down-itsm-cloud-environments-after-microsoft-flags-attackers-using-artex-hacks), [Microsoft](https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/)\n\n- **Báo chí đưa tin ứng dụng Claude có công cụ theo dõi hoạt động trên máy tính mà người dùng không được thông báo rõ**. Đây là thông tin từ điều tra của Axios; phạm vi dữ liệu đã thu thập chưa được xác nhận. Nếu Victory cho nhân viên dùng Claude trên máy công ty, nên rà soát chính sách và quyền truy cập. **Khẩn: trung bình; hạn: sớm; tin cậy: trung bình.** [Axios](https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool)\n\nKhông thấy tín hiệu phần mềm mới đáng kể tại Việt Nam trong khoảng thời gian rà soát.",
       "error": "",
       "origin_chat": "web:e9bb65818b0149a8af26a749ec95da89",
       "agent": "phan-tich---du-bao",
-      "last_slot": 1798588800.0
+      "last_slot": 1798675200.0
     }
   ],
-  "updated": 1798650172.1863267
+  "updated": 1798675258.9687006
 }
