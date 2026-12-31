@@ -55,3 +55,6 @@
 - [Tỷ số Cẩn – Việt và Xuân – Tuấn Lan ngày 30/12/2026](facts/ty-so-can-viet-xuan-tuan-lan-2026-12-30.md) - Ngày 30/12/2026, Cẩn – Việt thắng Xuân – Tuấn Lan 25–17.
 - [Tiệp – Thành thắng Xuân – Nhật ngày 30/12/2026](facts/tran-tiep-thanh-thang-xuan-nhat-2026-12-30.md) - Ngày 30/12/2026, Tiệp – Thành thắng Xuân – Nhật 25–22.
 - [Cẩn – Tiệp thua Thành – Việt con ngày 30/12/2026](facts/tran-can-tiep-thua-thanh-viet-con-2026-12-30.md) - Ngày 30/12/2026, Thành – Việt con thắng Cẩn – Tiệp, không có tỷ số.
+- [Thức – Tiệp thắng Xuân – Nhật ngày 31/12/2026](facts/tran-thuc-tiep-thang-xuan-nhat-2026-12-31.md) - Ngày 31/12/2026, Thức – Tiệp thắng Xuân – Nhật 25–19.
+- [Linh – Thành thắng Xuân – Tiệp ngày 31/12/2026](facts/tran-linh-thanh-thang-xuan-tiep-2026-12-31.md) - Ngày 31/12/2026, Linh – Thành thắng Xuân – Tiệp 25–24.
+- [Nhật – Việt thắng Cẩn – Thức ngày 31/12/2026](facts/tran-nhat-viet-thang-can-thuc-2026-12-31.md) - Ngày 31/12/2026, Nhật – Việt thắng Cẩn – Thức 25–23.

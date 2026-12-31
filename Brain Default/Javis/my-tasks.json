@@ -20,7 +20,8 @@
    "habit": null,
    "created_at": 1798299348.8677893,
    "updated_at": 1798299348.8677893,
-   "from_javis": false
+   "from_javis": false,
+   "reminded": "2026-12-31"
   },
   {
    "id": "m_c50439e1b2",
@@ -91,7 +92,7 @@
   }
  ],
  "projects": [],
- "rev": 67,
+ "rev": 68,
  "log": {
   "handoffs": [
    1794041482.4615192

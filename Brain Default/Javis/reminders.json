@@ -27,7 +27,7 @@
       "id": "r_1d38e0123b",
       "text": "18:30 mỗi ngày giờ Việt Nam: chạy liền mạch workflow nhập hàng NCC cho toàn bộ ngày hiện tại và gửi báo cáo + ZIP vào nhóm Nhập hàng VICTORY, không đợi chủ nhắc. BẮT BUỘC rà hết lịch sử Zalo từ 00:00 đến 18:30, phân trang đến hết/hasMore=false; đếm chat.photo theo ID, bỏ ảnh thu hồi. Tool đọc tối đa 8 ảnh/lượt thì chia lô, không coi 8 là tổng. Đọc từng ảnh, gộp ảnh trùng theo số phiếu và NCC, nhưng giữ phiếu khác số riêng dù cùng NCC/diễn giải. Ngày gửi quyết định ngày nhập kể cả phiếu in ngày khác. Đối chiếu từng dòng với đúng ảnh+NCC+mã/tên; tra KiotViet live bằng phân trang sản phẩm khi get_by_code lỗi; dùng mã/tên KiotViet nếu khớp, mã NCC nếu hàng mới và có mã không trùng, nếu không mã NCC thì rà dãy live rồi cấp HH.AI kế tiếp. Tạo workbook NCC, DanhSachSanPham nếu có hàng mới, báo cáo theo mẫu với tổng từng NCC/tổng ngày, loại công nợ cũ, giá theo workflow; đọc lại, chạy validator, sửa lỗi; tạo ZIP. Gửi báo cáo và tệp ZIP vào nhóm. Sau xác nhận gửi thành công mới ghi checkpoint/sổ; kết thúc bằng kết quả và link trong chat. Nếu tool lỗi thì dùng zalo_get_history + zalo_read_images theo từng message_id, tiếp tục các bước còn lại và báo đúng giới hạn; tuyệt đối không kết luận 0 vì chưa lấy đủ lô, không kết thúc rỗng.",
       "mode": "task",
-      "due_at": 1798716600.0,
+      "due_at": 1798803000.0,
       "chat_id": "web:a9f81312d5df4ff1b00fb9deebbced3e",
       "repeat_min": 0,
       "cron": "30 18 * * *",
@@ -40,11 +40,11 @@
       "call": false,
       "created_by": "javis_schedule",
       "created_at": 1796782369.935374,
-      "fired_at": 1798630742.843371,
-      "result": "Đã rà hết lịch sử Zalo ngày 30/12 đến 18:30 giờ Việt Nam: **17 tin**, gồm **16 ảnh**, trong đó **1 ảnh đã thu hồi**, còn **15 ảnh hợp lệ**. Đồng bộ đầy đủ, không có khoảng trống hay trang tiếp.\n\nĐã đọc lại ảnh Sao Mai và xác nhận có **3 phiếu khác số**, tổng **13.170.000đ**. Nháp trước ghi thiếu 520.000đ; tổng ngày tạm cập nhật thành **181.019.000đ**. Phiếu 3S còn chênh 110.000đ giữa dòng hàng và tổng in trên phiếu.\n\n**Chưa tạo workbook/ZIP và chưa gửi nhóm**: chưa đối chiếu xong toàn bộ mặt hàng với KiotViet live và chưa chạy validator. Vì chưa gửi thành công, mình không cập nhật checkpoint hay sổ.",
+      "fired_at": 1798717321.0699208,
+      "result": "Đã gửi báo cáo và ZIP vào nhóm **Nhập hàng VICTORY**, tin gửi thành công (ID `8660215086871`).\n\nNgày 31/12 có **7 ảnh, 7 phiếu, 5 NCC**, tổng tiền hàng **62.350.000đ**. Đã loại công nợ cũ HTL và Nam Trường. Workbook NCC, DanhSachSanPham và báo cáo đã được kiểm tra tổng tiền, cấu trúc và ZIP.\n\n- [Tải ZIP nhập hàng](</brains/Brain Default/attachments/nhap-hang-victory/NhapHang_Victory_2026-12-31/NhapHang_Victory_2026-12-31.zip>)\n- [Xem báo cáo tổng hợp](</brains/Brain Default/attachments/nhap-hang-victory/NhapHang_Victory_2026-12-31/BaoCaoTongHop_2026-12-31.md>)\n\nCần kiểm tra mã **KEY11** và **Ugreen_10111_HDMI_15M** trước khi nhập KiotViet; tra trực tiếp trả lỗi 400 và master không có mã tương ứng. Checkpoint và sổ giá nhập đã cập nhật sau khi gửi thành công.",
       "error": "",
       "agent": "nhap-hang-ncc",
-      "last_slot": 1798630200.0
+      "last_slot": 1798716600.0
     },
     {
       "id": "r_f7c7fd5834",
@@ -115,5 +115,5 @@
       "last_slot": 1798675200.0
     }
   ],
-  "updated": 1798675258.9687006
+  "updated": 1798717321.070566
 }
