@@ -65,3 +65,6 @@
 - [Quy đổi USD theo tỷ giá bán ra Vietcombank](facts/quy-doi-usd-theo-ty-gia-ban-ra-vcb.md) - Khi ghi chi phí bằng USD, dùng tỷ giá bán ra VCB tại thời điểm cập nhật.
 - [Hóa đơn chỉ dùng làm nguồn nội dung cho báo giá](facts/hoa-don-chi-la-nguon-noi-dung-bao-gia.md) - Khi lập báo giá từ hóa đơn, không đưa chữ hoặc thông tin tham chiếu hóa đơn vào báo giá.
 - [Khoản chênh lệch được xác định là tiền thuế](facts/chenh-lech-gia-la-thue-va-gia-da-gom-thue.md) - Người dùng xác nhận khoản chênh lệch đang nói đến là tiền thuế và giá đã bao gồm thuế.
+- [Chỉ giữ lịch nhập hàng 18:30](facts/giu-lich-nhap-hang-1830.md) - Lịch nhập hàng định kỳ chỉ còn 18:30 hằng ngày; đã bỏ lịch rà soát mỗi 2 tiếng.
+- [Thiết kế ảnh dùng logo và màu công ty](facts/anh-thiet-ke-dung-logo-va-mau-cong-ty.md) - Khi thiết kế ảnh theo yêu cầu, người dùng muốn có logo và thông tin công ty, màu chủ đạo theo logo.
+- [Nhận diện Victory Technology](facts/victory-technology-nhan-dien-mau-xanh-la.md) - Tên công ty là Victory Technology, màu chủ đạo dùng khi thiết kế ảnh là xanh lá.

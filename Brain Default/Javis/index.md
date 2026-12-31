@@ -2,7 +2,7 @@
 
 > Tự sinh từ file - ĐỪNG sửa tay. Chỉ mục mọi năng lực của Javis trong brain này để bất kỳ AI/engine đọc 1 chỗ là hiểu Javis làm được gì. Song song `wiki/index.md` (tri thức).
 
-**Tổng quan:** 8 agents · 9 skills · 2 workflows (1 bật) · 2 loops (2 bật) · 38 plugins (37 chạy)
+**Tổng quan:** 8 agents · 9 skills · 2 workflows (1 bật) · 1 loops (1 bật) · 38 plugins (37 chạy)
 
 ## Agents
 - **CSKH** (`cskh`) - Chăm sóc khách hàng trong các nhóm Zalo được chủ thêm vào · model gpt-6-luna
@@ -36,7 +36,6 @@
 
 ## Loops
 - **Gom báo giá BÁN BUÔN** (`gom-bao-gia-ban-buon-moi-5-phut`) - bật · custom/auto · mỗi 60 phút
-- **Rà và lưu nháp nhập hàng mỗi 2 tiếng** (`ra-va-luu-nhap-nhap-hang-moi-2-tieng`) - ⚠ tự tạm dừng · custom/auto · mỗi 120 phút
 
 ## Plugins (tool/hook native cho mọi engine)
 - **Thời gian & ngày** (`datetime-vn`) - bundled/chạy · tools: javis_now, javis_date_add · Xem ngày giờ hiện tại theo múi giờ chọn ở Cài đặt và tính ngày tương đối (mai, mốt, N ngày nữa, tuần trước). Thuần stdlib, chỉ đọc, không cần mạng.
@@ -80,4 +79,3 @@
 
 ## Cờ sức khoẻ
 - Agent chưa workflow nào dùng: cskh, javis-core, nhan-vien-sales-bao-gia, nhap-hang-ncc, phan-tich---du-bao, phuong-sai-vat, tro-ly-phap-ly-viet-nam, tro-ly-soan-thao-ho-so
-- Loop tự tạm dừng (cần xem): ra-va-luu-nhap-nhap-hang-moi-2-tieng
