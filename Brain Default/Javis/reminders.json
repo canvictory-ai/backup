@@ -27,7 +27,7 @@
       "id": "r_1d38e0123b",
       "text": "18:30 giờ Việt Nam: xử lý chứng từ nhập hàng NCC từ nhóm Zalo Nhập hàng VICTORY theo workflow nhap-hang-ncc. Dùng checkpoint bền để lấy tin mới sau mốc xử lý thành công gần nhất; phân trang đến hết, đọc đủ ảnh mới còn hiệu lực và không quét lại các ngày đã chốt. Chống trùng theo NCC + số phiếu, hoặc message_id khi phiếu không có số. Chỉ tạo/cập nhật workbook cho phiếu mới hoặc có thay đổi, tính báo cáo và ZIP từ dữ liệu đã ghi nhận. Nếu không có phát sinh mới, không tạo ZIP và không gửi tin. Nếu có lỗi hoặc chưa đọc hết, giữ phần chưa xử lý để tiếp tục, không kết luận đủ và không vượt checkpoint qua dữ liệu chưa xử lý. Sau khi xử lý hết, gửi báo cáo + ZIP vào nhóm; chỉ ghi checkpoint hoàn tất sau khi gửi thành công. Báo kết quả ngắn cùng số ảnh/phiếu/NCC, tổng tiền và điểm còn vướng.",
       "mode": "task",
-      "due_at": 1798803000.0,
+      "due_at": 1798889400.0,
       "chat_id": "web:a9f81312d5df4ff1b00fb9deebbced3e",
       "repeat_min": 0,
       "cron": "30 18 * * *",
@@ -40,11 +40,11 @@
       "call": false,
       "created_by": "javis_schedule",
       "created_at": 1796782369.935374,
-      "fired_at": 1798717321.0699208,
-      "result": "Đã gửi báo cáo và ZIP vào nhóm **Nhập hàng VICTORY**, tin gửi thành công (ID `8660215086871`).\n\nNgày 31/12 có **7 ảnh, 7 phiếu, 5 NCC**, tổng tiền hàng **62.350.000đ**. Đã loại công nợ cũ HTL và Nam Trường. Workbook NCC, DanhSachSanPham và báo cáo đã được kiểm tra tổng tiền, cấu trúc và ZIP.\n\n- [Tải ZIP nhập hàng](</brains/Brain Default/attachments/nhap-hang-victory/NhapHang_Victory_2026-12-31/NhapHang_Victory_2026-12-31.zip>)\n- [Xem báo cáo tổng hợp](</brains/Brain Default/attachments/nhap-hang-victory/NhapHang_Victory_2026-12-31/BaoCaoTongHop_2026-12-31.md>)\n\nCần kiểm tra mã **KEY11** và **Ugreen_10111_HDMI_15M** trước khi nhập KiotViet; tra trực tiếp trả lỗi 400 và master không có mã tương ứng. Checkpoint và sổ giá nhập đã cập nhật sau khi gửi thành công.",
+      "fired_at": 1798803047.51497,
+      "result": "Hôm nay chưa có ảnh hoặc phiếu nhập mới sau ZIP ngày 31/12. Lịch sử nhóm đồng bộ đầy đủ, không có khoảng trống; không tạo ZIP và không gửi tin. Công cụ đọc phiếu lỗi “Chưa có danh sách ảnh”, nhưng lịch sử nhóm xác nhận không có tin mới cần đọc.",
       "error": "",
       "agent": "nhap-hang-ncc",
-      "last_slot": 1798716600.0
+      "last_slot": 1798803000.0
     },
     {
       "id": "r_607aa96752",
@@ -71,5 +71,5 @@
       "last_slot": 1798761600.0
     }
   ],
-  "updated": 1798786044.8475885
+  "updated": 1798803047.5170825
 }

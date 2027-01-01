@@ -1,9 +1,9 @@
 {
  "version": 1,
  "job": "reminder:r_1d38e0123b",
- "task_sha": "2b152299139c8ffd35e581c3",
+ "task_sha": "9b4e551ed9eb6c3b6228540d",
  "mode": "full",
- "skeleton": "[{\"args\": {\"query\": \"Nhập hàng VICTORY\"}, \"tool\": \"zalo__zalo_search_threads\"}, {\"args\": {\"limit\": 200, \"since\": \"{{d0}}T00:00:00+07:00\", \"threadId\": \"7285020172824046792\", \"threadType\": 1, \"until\": \"{{d1}}T18:30:00+07:00\"}, \"tool\": \"zalo__zalo_get_history\"}, {\"args\": {\"currentItem\": 0, \"orderBy\": \"id\", \"orderDirection\": \"ASC\", \"pageSize\": 100}, \"tool\": \"kiotviet__kiotviet_products_list\"}, {\"args\": {\"args\": {\"currentItem\": 0, \"orderBy\": \"id\", \"orderDirection\": \"ASC\", \"pageSize\": 100}, \"describe\": true, \"pages\": 109, \"tool\": \"kiotviet__kiotviet_products_list\"}, \"tool\": \"javis_query\"}, {\"args\": {\"args\": {\"currentItem\": 0, \"orderBy\": \"id\", \"orderDirection\": \"ASC\", \"pageSize\": 100}, \"describe\": true, \"page_param\": \"currentItem\", \"pages\": 109, \"tool\": \"kiotviet__kiotviet_products_list\"}, \"tool\": \"javis_query\"}, {\"args\": {\"ref\": \"{{ref4}}\", \"sql\": \"SELECT code,name,fullName,unit,isActive,id FROM records WHERE lower(code) IN ('key11','sskm0012','key_logitech_k120','ugreen_10111_hdmi_15m','switch_tplink_8p_sg1008d') OR lower(name) LIKE '%switch%sg1008d%' OR lower(name) LIKE '%windows 11 pro%' OR lower(name) LIKE '%ssd kingmax siv32%' OR lower(name) LIKE '%logitech k120%' OR lower(name) LIKE '%ugreen 10111%' LIMIT 100\"}, \"tool\": \"javis_query\"}, {\"args\": {\"fields\": [\"code\", \"name\", \"fullName\", \"unit\", \"isActive\"], \"limit\": 5, \"ref\": \"{{ref4}}\"}, \"tool\": \"javis_query\"}, {\"args\": {\"ref\": \"{{ref4}}\", \"sql\": \"SELECT code,name,unit,isActive FROM records WHERE code = 'KEY11' LIMIT 20\"}, \"tool\": \"javis_query\"}, {\"args\": {\"ref\": \"{{ref4}}\", \"search\": \"KEY11\"}, \"tool\": \"javis_query\"}, {\"args\": {\"ref\": \"{{ref4}}\", \"sql\": \"SELECT COUNT(*) AS n, MIN(code) AS cmin, MAX(code) AS cmax FROM records\"}, \"tool\": \"javis_query\"}, {\"args\": {\"fields\": [\"code\", \"name\", \"isActive\"], \"limit\": 10, \"offset\": 10700, \"ref\": \"{{ref4}}\"}, \"tool\": \"javis_query\"}, {\"args\": {\"currentItem\": 100, \"orderBy\": \"id\", \"orderDirection\": \"ASC\", \"pageSize\": 100}, \"tool\": \"kiotviet__kiotviet_products_list\"}]",
+ "skeleton": "[{\"args\": {\"limit\": 200, \"since\": \"{{d0}}T11:30:00Z\", \"threadId\": \"7285020172824046792\", \"threadType\": 1, \"until\": \"{{d1}}T11:30:00Z\"}, \"tool\": \"zalo__zalo_get_history\"}, {\"args\": {\"limit\": 200, \"since\": \"{{d2}}T12:00:00Z\", \"threadId\": \"7285020172824046792\", \"threadType\": 1, \"until\": \"{{d3}}T11:30:00Z\"}, \"tool\": \"zalo__zalo_get_history\"}]",
  "slots": [
   [
    [
@@ -12,18 +12,44 @@
    ],
    [
     "day",
-    0
+    -1
    ],
    [
     "month_end",
-    0
+    -1
    ],
    [
     "year_end",
-    0
+    -1
    ],
    [
     "quarter_end",
+    -1
+   ],
+   [
+    "prev_business_day",
+    0
+   ]
+  ],
+  [
+   [
+    "literal",
+    "2027-01-01"
+   ],
+   [
+    "day",
+    0
+   ],
+   [
+    "month_start",
+    0
+   ],
+   [
+    "year_start",
+    0
+   ],
+   [
+    "quarter_start",
     0
    ]
   ],
@@ -34,28 +60,54 @@
    ],
    [
     "day",
-    0
+    -1
    ],
    [
     "month_end",
-    0
+    -1
    ],
    [
     "year_end",
-    0
+    -1
    ],
    [
     "quarter_end",
+    -1
+   ],
+   [
+    "prev_business_day",
+    0
+   ]
+  ],
+  [
+   [
+    "literal",
+    "2027-01-01"
+   ],
+   [
+    "day",
+    0
+   ],
+   [
+    "month_start",
+    0
+   ],
+   [
+    "year_start",
+    0
+   ],
+   [
+    "quarter_start",
     0
    ]
   ]
  ],
  "days": [
-  "2026-12-31"
+  "2027-01-01"
  ],
  "observations": 1,
  "replays": 0,
  "fails": 0,
- "recorded_at": 1798717321,
+ "recorded_at": 1798803047,
  "note": "Read calls Javis repeats for this recurring job before the model starts. Delete this file to forget it."
 }
