@@ -227,3 +227,7 @@ Sau Reolink Argus PT Ultra ngày 30/12, luân phiên sang máy tính; rà Wiki k
 
 Đã tạo:
 - [[Đọc đủ ảnh theo lô khi xử lý phiếu nhập]]
+
+## [2027-01-01] ingest | Nghiên cứu 30 dấu hiệu Canon LBP6230dw
+
+Tiếp nối lượt máy tính ThinkPad X1 Carbon Gen 13 ngày 31/12, luân phiên sang máy in. Rà Wiki thấy LBP6230dw có trang tra cứu cơ bản nhưng chưa có báo cáo đào sâu 30 mục. Đối chiếu User's Guide chính hãng đúng model, bổ sung 30 tình huống về chất lượng in, giấy, kẹt giấy, kết nối và tác vụ in; cập nhật trang model, nguồn hãng, báo cáo nghiên cứu và wiki/index.md. Xác minh theo tài liệu, chưa thử máy thực tế; hệ điều hành/driver hiện tại, firmware và tình trạng máy cụ thể chưa xác minh. Các thao tác reset cấu hình hoặc xử lý bên trong cần xác nhận điều kiện an toàn và sao lưu trước. Lượt kế tiếp: camera/đầu ghi, chọn model chưa có nghiên cứu chuyên biệt hoặc còn mỏng. [[Canon LBP6230dw - tra cứu lỗi cơ bản]] [[Nguồn Canon LBP6230dw - User Guide]] [[Nghiên cứu Canon LBP6230dw - 30 dấu hiệu và hướng xử lý - 2027-01-01]]

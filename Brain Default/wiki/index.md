@@ -808,3 +808,6 @@
 - [[ThinkPad X1 Carbon Gen 13 - 30 mục lỗi và chẩn đoán]]: 30 dấu hiệu, mã đèn và bước kiểm tra an toàn theo Lenovo.
 - [[Nghiên cứu thiết bị công nghệ - ThinkPad X1 Carbon Gen 13 - 30 mục - 2026-12-31]]: Báo cáo lượt học, độ xác minh và chủ đề tiếp theo.
 - [[Đọc đủ ảnh theo lô khi xử lý phiếu nhập]] - Quy trình xử lý ảnh phiếu nhập cần chia toàn bộ ảnh còn hiệu lực thành các lô, đ
+- [[Canon LBP6230dw - tra cứu lỗi cơ bản]]: Cập nhật hướng xử lý và dẫn tới nghiên cứu 30 dấu hiệu theo đúng model.
+- [[Nguồn Canon LBP6230dw - User Guide]]: Hướng dẫn hãng về lỗi in, giấy, kết nối và an toàn cho LBP6230dw.
+- [[Nghiên cứu Canon LBP6230dw - 30 dấu hiệu và hướng xử lý - 2027-01-01]]: 30 tình huống chất lượng in, giấy, kết nối và tác vụ in; chưa thử máy thực tế.

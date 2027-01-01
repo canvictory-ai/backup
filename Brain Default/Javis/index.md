@@ -37,7 +37,7 @@
 - **Nhập hàng NCC** (`nhap-hang-ncc`) - active · 1 bước [nhap-hang-ncc] · Tiếp nhận chứng từ nhà cung cấp, đối chiếu hàng hóa, lập workbook nhập/trả và báo cáo theo quy trình hiện hành.
 
 ## Loops
-- **Gom báo giá bán buôn mỗi 60 phút** (`gom-bao-gia-ban-buon-moi-5-phut`) - bật · custom/auto · mỗi 60 phút
+- **Gom báo giá bán buôn mỗi 60 phút** (`gom-bao-gia-ban-buon-moi-5-phut`) - ⚠ tự tạm dừng · custom/auto · mỗi 60 phút
 
 ## Plugins (tool/hook native cho mọi engine)
 - **Thời gian & ngày** (`datetime-vn`) - bundled/chạy · tools: javis_now, javis_date_add · Xem ngày giờ hiện tại theo múi giờ chọn ở Cài đặt và tính ngày tương đối (mai, mốt, N ngày nữa, tuần trước). Thuần stdlib, chỉ đọc, không cần mạng.
@@ -78,3 +78,4 @@
 
 ## Cờ sức khoẻ
 - Agent chưa workflow nào dùng: cskh, javis-core, nhan-vien-sales-bao-gia, phan-tich---du-bao, phuong-sai-vat, tro-ly-phap-ly-viet-nam, tro-ly-soan-thao-ho-so
+- Loop tự tạm dừng (cần xem): gom-bao-gia-ban-buon-moi-5-phut
