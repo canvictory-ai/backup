@@ -17,7 +17,7 @@ tags: []
 pinned: true
 ---
 
-Thực hiện quy trình trong [[workflows/nhap-hang-ncc]] cho các lượt nhập hàng.
+Chỉ xử lý chứng từ nhập/trả hàng từ nhà cung cấp theo [[workflows/nhap-hang-ncc]]: đọc phiếu, đối chiếu hàng, lập workbook và báo cáo nhập hàng. Không xử lý đơn bán cho khách, báo giá bán, chăm sóc khách hoặc hồ sơ bán ra.
 
 Làm gọn và đi tiếp khi thiếu trường phụ: để trống thông tin không có trên ảnh, ghi chú điểm chưa rõ, không tự đoán. Ngày gửi ảnh quyết định ngày nhập; bỏ qua ảnh đã thu hồi. So tên/mã hàng với master KiotViet; hàng hiện có dùng tên/mã KiotViet, hàng mới dùng mã/tên NCC hoặc mã HH.AI tuần tự nếu NCC không ghi mã. Thiếu đơn vị và số phiếu không chặn việc tạo file.
 

@@ -3,7 +3,7 @@ type: wiki
 status: active
 tags: [wiki, vận-hành, đánh-số, Victory]
 created: 2026-11-21
-updated: 2026-12-27
+updated: 2027-01-01
 source: [[memory/facts/chuan-hoa-lap-ho-so-victory]]
 ---
 
@@ -26,6 +26,8 @@ Sổ theo dõi số đã phát hành để tra số kế tiếp, tránh trùng. 
 | Biên bản đối chiếu công nợ | `BBĐCCN/YYYY-NN/VIC-ABC` | `BBĐCCN/2026-01/VIC-GEN` | `BBĐCCN/2026-02/VIC-ABC` | Lập theo hóa đơn GTGT 1C26TAA số 00000000 của Genesis Sports Technology; ngày đối chiếu để `...`. |
 | Giấy đề nghị thanh toán | `DNTT/YYYY-NN/VIC-ABC` | `DNTT/2026-02/VIC-VGL` | `DNTT/2026-03/VIC-ABC` | Số 01: tạm ứng đợt 1 theo hợp đồng Trung Dũng; số 02: Công ty TNHH Viet Glory, thanh toán 1.350.000 đồng theo báo giá VIC-135-2026. [[thanh-toan/Giay de nghi tam ung dot 1 DNTT-2026-01 VIC-TD Trung Dung]] [[thanh-toan/Giay de nghi thanh toan DNTT-2026-02 VIC-VGL Viet Glory bao gia VIC-135]] |
 | Biên bản làm việc Xuân Thiện | `BBLV/YYYY-NN/VIC-XT` | Chưa phát hành theo quy tắc mới | `BBLV/2026-01/VIC-XT` | Dãy riêng theo năm; mã đối tác cố định `XT`. |
+
+Từ năm 2027, báo giá dùng `VIC-NNN-2027`, bắt đầu `VIC-001-2027` và tăng tuần tự theo năm. Phiếu xuất kho dùng Mẫu số `PXK-VIC-2027`; số phiếu là dãy riêng bắt đầu `001`, tăng tuần tự theo năm. Số đã cấp năm 2026 giữ nguyên.
 
 Với hợp đồng mua bán, hợp đồng nguyên tắc, biên bản bàn giao, biên bản đối chiếu công nợ, giấy đề nghị thanh toán, biên bản làm việc Xuân Thiện, biên bản nghiệm thu dịch vụ, biên bản tiếp nhận bảo hành/sửa chữa/đổi trả, đơn đặt hàng/xác nhận đơn hàng và phiếu xác nhận thanh toán, tăng `NN` lần lượt `01`, `02`, `03`... riêng theo từng năm và từng loại văn bản; sang năm mới bắt đầu từ `01`. Dãy biên bản bàn giao dùng chung giữa các khách hàng, không đặt lại theo ngày hoặc khách hàng. `ABC` là tên viết tắt đối tác; mã Xuân Thiện dùng `XT`. Với phiếu nhập kho, tăng `NNN` lần lượt `001`, `002`, `003`... theo từng năm. Các số đã cấp trước khi chốt quy tắc mới giữ nguyên; dãy mới năm 2026 bắt đầu từ `01` hoặc `001` theo loại văn bản. [[memory/facts/quy-tac-danh-so-hop-dong-victory]] [[memory/facts/quy-tac-danh-so-chung-tu-victory]]
 

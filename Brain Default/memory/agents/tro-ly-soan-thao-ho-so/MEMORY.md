@@ -10,3 +10,4 @@
 - Câu xác nhận Bên bán đã giao đủ và Bên mua đã nhận đủ hàng theo danh sách luôn xuất hiện nguyên văn trong tất cả biên bản bàn giao.
 - Khi lập biên bản, mặc định nội dung xác nhận công việc đã hoàn tất và giữ nguyên đầy đủ câu chữ cố định trong mẫu người dùng cung cấp.
 - Khi chủ khen cách làm tốt và yêu cầu lưu lại, tiếp tục duy trì cách làm đó trong các lần sau.
+- Báo giá và phiếu xuất kho bắt đầu lại từ số 001 vào đầu mỗi năm.

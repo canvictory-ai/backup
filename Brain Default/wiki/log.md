@@ -222,3 +222,8 @@ Sau Canon imageCLASS LBP246dw ngày 29/12, luân phiên sang camera và chọn R
 ## [2026-12-31] ingest | Nghiên cứu 30 mục ThinkPad X1 Carbon Gen 13
 
 Sau Reolink Argus PT Ultra ngày 30/12, luân phiên sang máy tính; rà Wiki không thấy nghiên cứu chuyên model X1 Carbon Gen 13. Đối chiếu User Guide, FAQ, trang Diagnostics, bảng LED và HMM Lenovo; tạo nguồn hãng, trang 30 mục và báo cáo; cập nhật wiki/index.md. Xác minh theo tài liệu, chưa thử máy thực tế. Còn chưa xác minh machine type/cấu hình/firmware, mã service và tình trạng máy cụ thể; HMM dùng chung X1 Carbon Gen 13 và X1 2-in-1 Gen 10, thay linh kiện dành cho dịch vụ. Lượt kế tiếp luân phiên sang máy in, chọn model chưa có nghiên cứu chuyên biệt hoặc Wiki còn mỏng. [[Nguồn Lenovo ThinkPad X1 Carbon Gen 13 - User Guide và HMM]] [[ThinkPad X1 Carbon Gen 13 - 30 mục lỗi và chẩn đoán]] [[Nghiên cứu thiết bị công nghệ - ThinkPad X1 Carbon Gen 13 - 30 mục - 2026-12-31]]
+
+## [2027-01-01] ingest | tự học từ chat
+
+Đã tạo:
+- [[Đọc đủ ảnh theo lô khi xử lý phiếu nhập]]

@@ -807,3 +807,4 @@
 - [[Nguồn Lenovo ThinkPad X1 Carbon Gen 13 - User Guide và HMM]]: User Guide, FAQ, công cụ chẩn đoán, mã LED và giới hạn HMM chính hãng.
 - [[ThinkPad X1 Carbon Gen 13 - 30 mục lỗi và chẩn đoán]]: 30 dấu hiệu, mã đèn và bước kiểm tra an toàn theo Lenovo.
 - [[Nghiên cứu thiết bị công nghệ - ThinkPad X1 Carbon Gen 13 - 30 mục - 2026-12-31]]: Báo cáo lượt học, độ xác minh và chủ đề tiếp theo.
+- [[Đọc đủ ảnh theo lô khi xử lý phiếu nhập]] - Quy trình xử lý ảnh phiếu nhập cần chia toàn bộ ảnh còn hiệu lực thành các lô, đ

@@ -68,3 +68,4 @@
 - [Chỉ giữ lịch nhập hàng 18:30](facts/giu-lich-nhap-hang-1830.md) - Lịch nhập hàng định kỳ chỉ còn 18:30 hằng ngày; đã bỏ lịch rà soát mỗi 2 tiếng.
 - [Thiết kế ảnh dùng logo và màu công ty](facts/anh-thiet-ke-dung-logo-va-mau-cong-ty.md) - Khi thiết kế ảnh theo yêu cầu, người dùng muốn có logo và thông tin công ty, màu chủ đạo theo logo.
 - [Nhận diện Victory Technology](facts/victory-technology-nhan-dien-mau-xanh-la.md) - Tên công ty là Victory Technology, màu chủ đạo dùng khi thiết kế ảnh là xanh lá.
+- [Đọc đủ ảnh nhập hàng theo lô](facts/chia-du-anh-nhap-hang-thanh-lo-va-doi-chieu.md) - Khi xử lý phiếu nhập, người dùng yêu cầu đọc hết các lô ảnh còn hiệu lực và đối chiếu số ảnh đã xử lý trước khi chốt.

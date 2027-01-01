@@ -3,7 +3,7 @@ type: wiki
 status: active
 tags: [wiki, vận-hành, hồ-sơ, Victory]
 created: 2026-11-21
-updated: 2026-12-26
+updated: 2027-01-01
 source: [[memory/facts/du-lieu-thieu-dung-dau-cham]]
 ---
 
@@ -32,6 +32,8 @@ Trong mọi giấy tờ phát hành, trường dữ liệu chưa được cung c
 
 Tra số kế tiếp trong [[Sổ Theo Dõi Số Văn Bản Victory]] trước khi lập. Chỉ tăng/cập nhật sổ sau khi tệp đã tạo thành công; nếu không có quy tắc đánh số đã chốt thì không tự tạo quy tắc mới, ghi `...` ở trường số.
 
+- Báo giá: `VIC-NNN-YYYY`, tăng tuần tự từ `001` theo từng năm.
+- Phiếu xuất kho: mẫu số `PXK-VIC-YYYY`; số phiếu là dãy riêng, tăng tuần tự từ `001` theo từng năm.
 - Phiếu nhập kho: `PNK-VIC-YYYY-NNN`, tăng tuần tự từ `001` theo từng năm.
 - Biên bản đối chiếu công nợ: `BBĐCCN/YYYY-NN/VIC-ABC`.
 - Giấy đề nghị thanh toán: `DNTT/YYYY-NN/VIC-ABC`.

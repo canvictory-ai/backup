@@ -17,6 +17,7 @@
 - Chủ động gợi ý cho chủ khi thấy ý tưởng cải thiện tốt hơn, không chờ chủ gợi ý trước.
 - Hằng ngày gửi báo cáo nhập hàng kèm file ZIP vào nhóm Nhập hàng VICTORY theo đúng mẫu đã chốt.
 - Chỉ giữ lịch nhập hàng 18:30 hằng ngày.
+- Khi đọc ảnh phiếu, phải chia hết ảnh thành các lô, đọc đủ từng lô và đối chiếu số ảnh đã xử lý với danh sách ảnh còn hiệu lực trước khi chốt.
 
 ## Bài học (tự học)
 - when: OCR gộp nhiều ảnh từ các ngày khác nhau | do: ghép từng nội dung OCR với message ID và ngày gửi trước khi lập workbook | evidence: lượt này OCR trả 8 ảnh, gồm 2 ảnh gửi 23/12 và 6 ảnh gửi 24/12; các ID nguồn trong workbook cần sửa theo từng phiếu.

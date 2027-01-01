@@ -35,7 +35,7 @@
 - **nhap-hang-ncc** (`nhap-hang-ncc`) - active · 0 bước []
 
 ## Loops
-- **Gom báo giá BÁN BUÔN** (`gom-bao-gia-ban-buon-moi-5-phut`) - bật · custom/auto · mỗi 60 phút
+- **Gom báo giá bán buôn mỗi 60 phút** (`gom-bao-gia-ban-buon-moi-5-phut`) - bật · custom/auto · mỗi 60 phút
 
 ## Plugins (tool/hook native cho mọi engine)
 - **Thời gian & ngày** (`datetime-vn`) - bundled/chạy · tools: javis_now, javis_date_add · Xem ngày giờ hiện tại theo múi giờ chọn ở Cài đặt và tính ngày tương đối (mai, mốt, N ngày nữa, tuần trước). Thuần stdlib, chỉ đọc, không cần mạng.

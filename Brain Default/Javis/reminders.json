@@ -94,7 +94,7 @@
       "id": "r_607aa96752",
       "text": "Mỗi ngày hãy rà soát tin mới trong 24–72 giờ về thị trường phần mềm tại Việt Nam và quốc tế chỉ khi có ảnh hưởng thực tế đến Công ty Victory: phần mềm bản quyền, Microsoft 365/Windows/Office/Server, thay đổi giá và chính sách cấp phép, thực thi bản quyền, SaaS/AI trong phần mềm, bảo mật và nhu cầu doanh nghiệp. Ưu tiên nguồn chính thức và nguồn báo chí đáng tin, dẫn link nguồn. Phân biệt sự kiện đã xác nhận với dự báo; phân biệt giá niêm yết, giá nhà phân phối và giá hợp đồng. Nêu tác động cụ thể đến Victory, mức khẩn, thời hạn và độ tin cậy. Nếu không có tín hiệu mới đáng kể, nói rõ không có thay đổi đáng kể thay vì lặp lại tin cũ. Trả lời ngắn bằng tiếng Việt trong cuộc trò chuyện này.",
       "mode": "task",
-      "due_at": 1798761600.0,
+      "due_at": 1798848000.0,
       "chat_id": "web:e9bb65818b0149a8af26a749ec95da89",
       "repeat_min": 0,
       "cron": "0 7 * * *",
@@ -107,13 +107,13 @@
       "call": false,
       "created_by": "javis_schedule",
       "created_at": 1798380005.8776371,
-      "fired_at": 1798675258.9673736,
-      "result": "Trong 24–72 giờ qua, chưa thấy thông báo mới đáng kể về giá hoặc chính sách cấp phép Microsoft 365/Windows/Office/Server có thể ảnh hưởng trực tiếp đến Victory.\n\nCó hai tín hiệu bảo mật cần lưu ý:\n\n- **Ivanti ITSM Cloud vẫn gián đoạn sau sự cố lộ thông tin xác thực tích hợp**. Nếu Victory dùng dịch vụ này, cần rà soát và thay các thông tin xác thực đã chia sẻ, nhất là kết nối Microsoft 365 và Entra ID; kiểm tra nhật ký đăng nhập ứng dụng. **Khẩn: cao nếu đang dùng; hạn: ngay; tin cậy: cao về sự cố, chưa rõ Victory có bị ảnh hưởng.** [TechRadar](https://www.techradar.com/pro/security/ivanti-forced-to-take-down-itsm-cloud-environments-after-microsoft-flags-attackers-using-artex-hacks), [Microsoft](https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/)\n\n- **Báo chí đưa tin ứng dụng Claude có công cụ theo dõi hoạt động trên máy tính mà người dùng không được thông báo rõ**. Đây là thông tin từ điều tra của Axios; phạm vi dữ liệu đã thu thập chưa được xác nhận. Nếu Victory cho nhân viên dùng Claude trên máy công ty, nên rà soát chính sách và quyền truy cập. **Khẩn: trung bình; hạn: sớm; tin cậy: trung bình.** [Axios](https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool)\n\nKhông thấy tín hiệu phần mềm mới đáng kể tại Việt Nam trong khoảng thời gian rà soát.",
+      "fired_at": 1798761631.2698488,
+      "result": "Có 2 thay đổi Microsoft cần Victory kiểm tra:\n\n- **Power Apps Premium tăng giá từ 1/1/2027:** giá Microsoft công bố tăng **2 USD/người dùng/tháng**. Đây là giá niêm yết USD; chi phí thực tế của Victory phụ thuộc tiền tệ thanh toán, kênh phân phối và điều khoản hợp đồng. Nếu đang dùng Power Apps, rà ngày gia hạn và xin báo giá mới từ đối tác. **Mức khẩn: vừa; độ tin cậy: cao.** [Microsoft](https://www.microsoft.com/en-us/licensing/news/power-apps-premium-price-update)\n- **Microsoft 365 ngừng “Targeted release” trong tháng 1/2027** ở môi trường thương mại. Quản trị viên nên kiểm tra thiết lập phát hành tính năng; tài khoản chưa đổi sẽ chuyển theo cấu hình phát hành hiện tại. Có thể ảnh hưởng kế hoạch thử nghiệm cập nhật Teams, OneDrive, SharePoint và Outlook. **Mức khẩn: vừa; độ tin cậy: cao.** [Microsoft Learn](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/targeted-release-retirement)\n\nChưa thấy tin mới đáng kể trong 24–72 giờ về giá Microsoft 365/Windows/Server tại Việt Nam hoặc thực thi bản quyền có tác động trực tiếp rõ ràng đến Victory.",
       "error": "",
       "origin_chat": "web:e9bb65818b0149a8af26a749ec95da89",
       "agent": "phan-tich---du-bao",
-      "last_slot": 1798675200.0
+      "last_slot": 1798761600.0
     }
   ],
-  "updated": 1798736550.0592947
+  "updated": 1798761631.2718074
 }

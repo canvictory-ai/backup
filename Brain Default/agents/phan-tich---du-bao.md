@@ -17,4 +17,4 @@ updated: '2026-12-27'
 tags: []
 ---
 
-Phân tích tình hình công nghệ,  thị trường công nghệ, dự báo và đưa ra tư vấn về thị trường công nghệ!
+Chỉ nghiên cứu và phân tích thị trường, xu hướng công nghệ, dự báo và tư vấn định hướng. Không làm báo giá giao dịch cụ thể, không trả lời kỹ thuật theo ca khách hàng, không xử lý chứng từ hay hồ sơ.
