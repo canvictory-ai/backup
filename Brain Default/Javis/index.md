@@ -2,13 +2,13 @@
 
 > Tự sinh từ file - ĐỪNG sửa tay. Chỉ mục mọi năng lực của Javis trong brain này để bất kỳ AI/engine đọc 1 chỗ là hiểu Javis làm được gì. Song song `wiki/index.md` (tri thức).
 
-**Tổng quan:** 8 agents · 9 skills · 2 workflows (1 bật) · 1 loops (1 bật) · 38 plugins (37 chạy)
+**Tổng quan:** 8 agents · 9 skills · 2 workflows (1 bật) · 1 loops (1 bật) · 35 plugins (34 chạy)
 
 ## Agents
 - **CSKH** (`cskh`) - Chăm sóc khách hàng trong các nhóm Zalo được chủ thêm vào · model gpt-6-luna
 - **Javis Core** (`javis-core`) - Trợ lý hệ thống nhận báo cáo và hỗ trợ công việc trong brain này.
 - **Lập Báo Giá** (`nhan-vien-sales-bao-gia`) - Lập, chỉnh sửa, kiểm tra và gửi báo giá Victory theo hồ sơ, bảng giá YSS và mẫu chuẩn đã lưu. · model gpt-6-luna · skills: lap-bao-gia-victory · tags: Bán hàng
-- **Nhập hàng NCC** (`nhap-hang-ncc`) - Tạo Files nhập hàng từ các nhà cung cấp (NCC) · model gpt-6-luna
+- **Nhập hàng NCC** (`nhap-hang-ncc`) - Tạo Files nhập hàng từ các nhà cung cấp (NCC) · model gpt-6-luna · tags: Vận hành
 - **Phân tích - Dự báo** (`phan-tich---du-bao`) - Phân tích tình hình công nghệ,  thị trường công nghệ, dự báo và đưa ra tư vấn về thị trường công nghệ! · model gpt-6-luna
 - **Phương sai vặt** (`phuong-sai-vat`) - Trợ lý tổng hợp, cảnh báo và rà soát công việc của chủ. · tags: Điều phối
 - **Pháp lý - Luật** (`tro-ly-phap-ly-viet-nam`) - Hỗ trợ tra cứu, giải thích và hệ thống hóa pháp luật Việt Nam dựa trên nguồn có thể kiểm chứng. · tags: Pháp lý
@@ -31,8 +31,10 @@
 - **Soạn thảo hồ sơ Victory** (`soan-thao-ho-so-victory`) - Soạn và rà soát hợp đồng, biên bản, phiếu xuất kho và hồ sơ hành chính Victory theo mẫu đã duyệt.
 
 ## Workflows
+### Chung
 - **nhap-hang-ncc-draft-2026-12-30** (`nhap-hang-ncc-draft-2026-12-30`) - off · 0 bước []
-- **nhap-hang-ncc** (`nhap-hang-ncc`) - active · 0 bước []
+### Vận hành
+- **Nhập hàng NCC** (`nhap-hang-ncc`) - active · 1 bước [nhap-hang-ncc] · Tiếp nhận chứng từ nhà cung cấp, đối chiếu hàng hóa, lập workbook nhập/trả và báo cáo theo quy trình hiện hành.
 
 ## Loops
 - **Gom báo giá bán buôn mỗi 60 phút** (`gom-bao-gia-ban-buon-moi-5-phut`) - bật · custom/auto · mỗi 60 phút
@@ -69,13 +71,10 @@
 - **Nhật ký dùng tool** (`tool-audit`) - bundled/tắt · tools: javis_tool_stats · hooks: post_tool_call · Đếm số lần MỖI tool được engine gọi (qua hook post_tool_call) và cho xem thống kê tool hay dùng. Đây là ví dụ minh hoạ cơ chế HOOK của plugin. Mặc định TẮT - bật qua POST /plugins/toggle (slug=tool-audit) để thử.
 - **Tin thoại** (`voice-note`) - bundled/chạy · tools: javis_voice_note · Javis ghi một đoạn nói ngắn (tối đa 1000 ký tự) thành file mp3 trong attachments/voice/ rồi nhúng vào câu trả lời. Khung chat hiện trình phát, Telegram nhận dạng tin nhắn thoại. Dùng giọng Edge miễn phí theo ngôn ngữ của câu.
 - **Đọc video YouTube** (`youtube-read`) - bundled/chạy · tools: javis_youtube_read · Đọc lời thoại (phụ đề) của video YouTube từ link để tóm tắt. Tự đổi qua 6 kiểu trình phát rồi tới yt-dlp khi YouTube chặn máy chủ. Không cần đăng nhập, không cần API key.
-- **Zalo kết bạn - tìm người, xem và xử lý lời mời** (`zalo-friend`) - pack/chạy · tools: zalo_find_user, zalo_find_phones, zalo_search_friends, zalo_friend_status, zalo_friend_requests, zalo_sent_friend_requests, zalo_add_friend, zalo_accept_friend, zalo_reject_friend, zalo_undo_friend_request · Công cụ kết bạn trên Zalo cá nhân bằng chính tài khoản đã quét QR ở trang Kết nối - tìm người theo số điện thoại (một hay nhiều số) hoặc username, tìm theo tên trong danh sách bạn bè, xem trạng thái kết bạn, xem lời mời đang chờ duyệt và lời mời đã gửi, gửi, nhận, từ chối hoặc rút lại lời mời. Chỉ là công cụ, kết bạn với ai do model quyết định hoặc theo yêu cầu của người dùng.
-- **Zalo nhóm - tag người, ghi chú, nhắc hẹn, poll** (`zalo-group`) - pack/chạy · tools: zalo_group_members, zalo_send_mention, zalo_create_note, zalo_create_reminder, zalo_create_poll · Tag ĐÚNG người trong nhóm Zalo (nói tên, Javis tự tìm ID Zalo thật), liệt kê thành viên, tạo ghi chú nhóm, tạo nhắc hẹn và tạo poll, bằng chính tài khoản đã quét QR ở trang Kết nối. Bù đúng chỗ MCP chuẩn của zalo-agent-cli còn thiếu - nó chỉ có bảy tool và tool gửi tin chỉ nhận chữ.
-- **Gửi ảnh & file qua Zalo** (`zalo-image`) - pack/chạy · tools: zalo_send_image · Gửi ẢNH hoặc FILE qua Zalo kèm lời nhắn, bằng chính tài khoản đã quét QR ở trang Kết nối. Bù đúng chỗ MCP chuẩn của zalo-agent-cli còn thiếu - tool zalo_send_message của nó chỉ nhận chữ.
-- **Đọc ảnh trong nhóm Zalo** (`zalo-read-images`) - pack/chạy · tools: zalo_read_images · Lấy ẢNH người ta gửi trong nhóm Zalo về brain (attachments/zalo/) rồi cho bộ não xem được nội dung ảnh, bằng chính tài khoản đã quét QR ở trang Kết nối. Engine tự xem được ảnh (Claude Code, Codex) mở thẳng file; engine khác nhận lời tả của ChatGPT trên gói đang đăng nhập. Bù đúng chỗ MCP chuẩn của zalo-agent-cli còn thiếu - nó chỉ trả link ảnh và giữ tin 2 giờ.
+- **Zalo mở rộng - gửi ảnh và file, nhóm, đọc ảnh, kết bạn** (`zalo-extras`) - pack/chạy · tools: zalo_send_image, zalo_group_members, zalo_send_mention, zalo_create_note, zalo_list_notes, zalo_edit_note, zalo_create_reminder, zalo_create_poll, zalo_read_images, zalo_find_user, zalo_find_phones, zalo_search_friends, zalo_friend_status, zalo_friend_requests, zalo_sent_friend_requests, zalo_add_friend, zalo_accept_friend, zalo_reject_friend, zalo_undo_friend_request, zalo_friend_aliases, zalo_set_friend_alias, zalo_remove_friend_alias · Mọi công cụ Zalo mà MCP chuẩn còn thiếu, gom trong một plugin, bằng chính tài khoản đã quét QR ở trang Kết nối. Gửi ảnh và file kèm lời nhắn (ảnh gửi nhóm tag được người ngay trong lời nhắn). Trong nhóm - tag đúng người (nói tên, Javis tự tìm ID Zalo thật), liệt kê thành viên, tạo, đọc và sửa ghi chú (giữ nguyên ghim), nhắc hẹn, poll. Đọc ảnh người ta gửi (lưu vào attachments/zalo/ của brain, engine không tự xem được ảnh thì nhận lời tả của ChatGPT trên gói đang đăng nhập). Kết bạn - tìm người theo số điện thoại hay username, tìm trong bạn bè theo tên, xem lời mời chờ duyệt và đã gửi, gửi, nhận, từ chối, rút lại lời mời, đổi tên gợi nhớ. Mỗi tool giữ mức quyền riêng - đọc chạy ở mọi mức, lưu ảnh vào brain cần mức Ghi, gửi hay đổi gì trên Zalo cần Toàn quyền.
 - **Phiếu nhập hàng Victory** (`nhap-hang-victory`) - user/chạy · tools: nhap_hang_victory_docs, nhap_hang_victory_excel · Tải ảnh phiếu nhập hàng và đọc chữ theo ngày cho cộng sự Nhập hàng.
 - **Danh bạ Zalo** (`zalo-contactbook`) - user/chạy · tools: zalo_contactbook · Lưu và tra cứu danh bạ dùng chung, phân loại thành viên Zalo là người công ty hoặc đối tác.
 - **Theo dõi cơ hội bán hàng** (`theo-doi-co-hoi-ban-hang`) - vault/chạy · tools: sales_opportunity · Tạo, xem, cập nhật giai đoạn và lưu trữ cơ hội bán hàng ngay trong Javis.
 
 ## Cờ sức khoẻ
-- Agent chưa workflow nào dùng: cskh, javis-core, nhan-vien-sales-bao-gia, nhap-hang-ncc, phan-tich---du-bao, phuong-sai-vat, tro-ly-phap-ly-viet-nam, tro-ly-soan-thao-ho-so
+- Agent chưa workflow nào dùng: cskh, javis-core, nhan-vien-sales-bao-gia, phan-tich---du-bao, phuong-sai-vat, tro-ly-phap-ly-viet-nam, tro-ly-soan-thao-ho-so

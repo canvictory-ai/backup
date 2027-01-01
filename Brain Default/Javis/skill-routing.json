@@ -3,47 +3,47 @@
  "skills": {
   "lint-wiki": {
    "learned": [],
-   "shown": 21,
+   "shown": 37,
    "used": 0
   },
   "security-audit": {
    "learned": [],
-   "shown": 25,
+   "shown": 39,
    "used": 0
   },
   "javis-builder": {
    "learned": [],
-   "shown": 7,
+   "shown": 17,
    "used": 0
   },
   "ingest-source": {
    "learned": [],
-   "shown": 3,
+   "shown": 7,
    "used": 0
   },
   "notes": {
    "learned": [],
-   "shown": 9,
+   "shown": 14,
    "used": 0
   },
   "html-to-webcake": {
    "learned": [],
-   "shown": 5,
+   "shown": 7,
    "used": 0
   },
   "lap-bao-gia-victory": {
    "learned": [],
-   "shown": 17,
+   "shown": 27,
    "used": 0
   },
   "soan-thao-ho-so-victory": {
    "learned": [],
-   "shown": 7,
+   "shown": 12,
    "used": 0
   },
   "query-wiki": {
    "learned": [],
-   "shown": 2,
+   "shown": 6,
    "used": 0
   }
  }

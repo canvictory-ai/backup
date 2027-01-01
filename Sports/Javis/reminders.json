@@ -68,7 +68,29 @@
       "error": "",
       "agent": "cau-long",
       "last_slot": 1795827480.6822162
+    },
+    {
+      "id": "r_1f484b3352",
+      "text": "Nhắc anh Cẩn rằng ngày mai Thép Xanh Nam Định gặp Bắc Ninh lúc 18:00 tại sân Thiên Trường.",
+      "mode": "notify",
+      "due_at": 1798855200.0,
+      "chat_id": "web:1be4c38144fe4d33a005b3106c04fea3",
+      "repeat_min": 0,
+      "cron": "",
+      "script": "",
+      "label": "Nhắc trận Nam Định",
+      "status": "pending",
+      "muc_quyen": "full",
+      "remember_last": false,
+      "speak": false,
+      "call": false,
+      "created_by": "javis_schedule",
+      "created_at": 1798774461.2418082,
+      "fired_at": 0.0,
+      "result": "",
+      "error": "",
+      "origin_chat": "web:1be4c38144fe4d33a005b3106c04fea3"
     }
   ],
-  "updated": 1795827506.412194
+  "updated": 1798774461.2422943
 }

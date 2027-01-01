@@ -58,3 +58,5 @@
 - [Thức – Tiệp thắng Xuân – Nhật ngày 31/12/2026](facts/tran-thuc-tiep-thang-xuan-nhat-2026-12-31.md) - Ngày 31/12/2026, Thức – Tiệp thắng Xuân – Nhật 25–19.
 - [Linh – Thành thắng Xuân – Tiệp ngày 31/12/2026](facts/tran-linh-thanh-thang-xuan-tiep-2026-12-31.md) - Ngày 31/12/2026, Linh – Thành thắng Xuân – Tiệp 25–24.
 - [Nhật – Việt thắng Cẩn – Thức ngày 31/12/2026](facts/tran-nhat-viet-thang-can-thuc-2026-12-31.md) - Ngày 31/12/2026, Nhật – Việt thắng Cẩn – Thức 25–23.
+- [Thành – Xuân thắng Tiệp – Thức ngày 31/12/2026](facts/ty-so-thanh-xuan-thang-tiep-thuc-2026-12-31.md) - Ngày 31/12/2026, Thành – Xuân thắng Tiệp – Thức 25–17.
+- [Ưu tiên xếp sổ cầu lông theo tỷ lệ thắng](facts/sap-xep-so-cau-long-theo-ty-le-thang.md) - Cẩn muốn sổ nhật ký cầu lông xếp theo tỷ lệ thắng từ cao xuống thấp.

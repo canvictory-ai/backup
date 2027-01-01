@@ -69,3 +69,9 @@
 - [Thiết kế ảnh dùng logo và màu công ty](facts/anh-thiet-ke-dung-logo-va-mau-cong-ty.md) - Khi thiết kế ảnh theo yêu cầu, người dùng muốn có logo và thông tin công ty, màu chủ đạo theo logo.
 - [Nhận diện Victory Technology](facts/victory-technology-nhan-dien-mau-xanh-la.md) - Tên công ty là Victory Technology, màu chủ đạo dùng khi thiết kế ảnh là xanh lá.
 - [Đọc đủ ảnh nhập hàng theo lô](facts/chia-du-anh-nhap-hang-thanh-lo-va-doi-chieu.md) - Khi xử lý phiếu nhập, người dùng yêu cầu đọc hết các lô ảnh còn hiệu lực và đối chiếu số ảnh đã xử lý trước khi chốt.
+- [Gộp các mảng phân tích vào bản tin hằng ngày](facts/gom-cac-mang-phan-tich-vao-ban-tin-hang-ngay.md) - Người dùng muốn một bản tin hằng ngày gộp các lĩnh vực phân tích và dự báo đã nêu.
+- [Dự phòng đọc ảnh phiếu nhập từ lịch sử Zalo](facts/du-phong-doc-anh-phieu-nhap-tu-lich-su-zalo.md) - Khi công cụ xử lý phiếu nhập bỏ sót ảnh, đọc trực tiếp ảnh từ lịch sử nhóm Zalo làm phương án dự phòng.
+- [Phạm vi dịch vụ công ty công nghệ thông tin](facts/pham-vi-dich-vu-cong-ty-cong-nghe-thong-tin.md) - Công ty cung cấp giải pháp, thiết bị và nhiều dịch vụ công nghệ thông tin.
+- [Giữ Nhập hàng NCC, tách biệt cộng sự Nhập hàng cũ](facts/giu-nhap-hang-ncc-va-tach-biet-nhap-hang-cu.md) - Giữ cấu hình Nhập hàng NCC hiện tại; cộng sự Nhập hàng cũ là đối tượng riêng và người dùng yêu cầu xóa dấu vết của cộng sự cũ.
+- [Lịch 18:30 chỉ xử lý dữ liệu mới theo checkpoint](facts/lich-1830-xu-ly-theo-checkpoint.md) - Người dùng duyệt hướng giảm tải lịch 18:30 bằng checkpoint và chỉ xử lý tin mới.
+- [Hoàn tất việc đã đủ dữ liệu trong một lượt](facts/hoan-tat-viec-da-du-du-lieu-trong-mot-luot.md) - Khi yêu cầu đã đủ dữ liệu và có thể thực hiện, người dùng muốn Javis làm trọn việc ngay, không dừng ở kết luận chưa làm được rồi chờ nhắc.

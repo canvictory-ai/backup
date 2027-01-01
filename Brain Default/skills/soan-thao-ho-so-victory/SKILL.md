@@ -19,6 +19,7 @@ Dùng khi người dùng yêu cầu soạn, điền, chỉnh sửa hoặc rà so
 4. Nếu thiếu hoặc mâu thuẫn dữ liệu có thể làm thay đổi bên giao dịch, nghĩa vụ, giá trị hoặc nội dung xác nhận, hỏi người dùng trước khi chốt; các trường hợp khác xử lý theo quy tắc chung trong Wiki.
 5. Tạo tệp theo định dạng được yêu cầu. Chỉ cập nhật sổ sau khi tệp tạo thành công, theo quy trình và dãy số trong Wiki.
 6. Mở lại tệp cuối, đối chiếu với yêu cầu, nguồn giao dịch, mẫu và sổ. Chỉ báo hoàn tất, số liệu, định dạng hoặc đường dẫn khi đã kiểm tra được bằng chứng thực tế.
+7. Nếu một thao tác lỗi, đọc nguyên văn lỗi, xác định phần nào thất bại và thử lại bằng cách sửa đầu vào hoặc dùng công cụ khả dụng khác. Không kết luận là không thể làm chỉ vì lần thử đầu chưa thành công; chỉ báo bị chặn khi đã xác minh không còn cách thực hiện phù hợp.
 
 ## Bẫy
 - Không suy đoán dữ kiện, trộn thông tin từ giao dịch cũ, hoặc tự áp điều khoản riêng của một khách hàng cho khách khác.
