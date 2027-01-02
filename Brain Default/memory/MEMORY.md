@@ -75,3 +75,4 @@
 - [Giữ Nhập hàng NCC, tách biệt cộng sự Nhập hàng cũ](facts/giu-nhap-hang-ncc-va-tach-biet-nhap-hang-cu.md) - Giữ cấu hình Nhập hàng NCC hiện tại; cộng sự Nhập hàng cũ là đối tượng riêng và người dùng yêu cầu xóa dấu vết của cộng sự cũ.
 - [Lịch 18:30 chỉ xử lý dữ liệu mới theo checkpoint](facts/lich-1830-xu-ly-theo-checkpoint.md) - Người dùng duyệt hướng giảm tải lịch 18:30 bằng checkpoint và chỉ xử lý tin mới.
 - [Hoàn tất việc đã đủ dữ liệu trong một lượt](facts/hoan-tat-viec-da-du-du-lieu-trong-mot-luot.md) - Khi yêu cầu đã đủ dữ liệu và có thể thực hiện, người dùng muốn Javis làm trọn việc ngay, không dừng ở kết luận chưa làm được rồi chờ nhắc.
+- [Khách hàng TDP Liên Bảo 3 Phường Trường Thi](facts/khach-hang-tdp-lien-bao-3-truong-thi.md) - Tên khách hàng được xác nhận là TDP Liên Bảo 3 Phường Trường Thi.
