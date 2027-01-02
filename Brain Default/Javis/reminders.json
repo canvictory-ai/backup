@@ -50,7 +50,7 @@
       "id": "r_607aa96752",
       "text": "Mỗi ngày hãy rà soát tin mới trong 24–72 giờ về các diễn biến công nghệ có thể ảnh hưởng thực tế đến Công ty Victory tại Việt Nam. Bao quát: (1) phần cứng máy tính, RAM/SSD, máy in/vật tư, thiết bị mạng, giá và nguồn cung; (2) phần mềm bản quyền, Microsoft 365/Windows/Office/Server, SaaS, điều chỉnh giá/cấp phép và thực thi bản quyền; (3) AI và ứng dụng phần mềm; (4) an ninh mạng, lỗ hổng và sự cố liên quan; (5) chính sách, quy định và cơ hội kinh doanh công nghệ liên quan đến danh mục, khách hàng hoặc hoạt động của Victory. Ưu tiên nguồn chính thức và báo chí đáng tin, dẫn link nguồn. Phân biệt rõ sự kiện đã xác nhận với dự báo; phân biệt giá giao ngay, giá hợp đồng, báo giá nhà phân phối trong nước và giá bán lẻ. Với mỗi tín hiệu, nêu tác động cụ thể đến Victory, mức khẩn, thời hạn hành động và độ tin cậy. Chỉ đưa tin mới hoặc thay đổi đáng kể, không lặp lại tin cũ; nếu không có tín hiệu đáng kể thì nói rõ. Trả lời ngắn bằng tiếng Việt trong cuộc trò chuyện này.",
       "mode": "task",
-      "due_at": 1798848000.0,
+      "due_at": 1798934400.0,
       "chat_id": "web:e9bb65818b0149a8af26a749ec95da89",
       "repeat_min": 0,
       "cron": "0 7 * * *",
@@ -63,13 +63,13 @@
       "call": false,
       "created_by": "javis_schedule",
       "created_at": 1798380005.8776371,
-      "fired_at": 1798761631.2698488,
-      "result": "Có 2 thay đổi Microsoft cần Victory kiểm tra:\n\n- **Power Apps Premium tăng giá từ 1/1/2027:** giá Microsoft công bố tăng **2 USD/người dùng/tháng**. Đây là giá niêm yết USD; chi phí thực tế của Victory phụ thuộc tiền tệ thanh toán, kênh phân phối và điều khoản hợp đồng. Nếu đang dùng Power Apps, rà ngày gia hạn và xin báo giá mới từ đối tác. **Mức khẩn: vừa; độ tin cậy: cao.** [Microsoft](https://www.microsoft.com/en-us/licensing/news/power-apps-premium-price-update)\n- **Microsoft 365 ngừng “Targeted release” trong tháng 1/2027** ở môi trường thương mại. Quản trị viên nên kiểm tra thiết lập phát hành tính năng; tài khoản chưa đổi sẽ chuyển theo cấu hình phát hành hiện tại. Có thể ảnh hưởng kế hoạch thử nghiệm cập nhật Teams, OneDrive, SharePoint và Outlook. **Mức khẩn: vừa; độ tin cậy: cao.** [Microsoft Learn](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/targeted-release-retirement)\n\nChưa thấy tin mới đáng kể trong 24–72 giờ về giá Microsoft 365/Windows/Server tại Việt Nam hoặc thực thi bản quyền có tác động trực tiếp rõ ràng đến Victory.",
+      "fired_at": 1798848054.8674123,
+      "result": "Điểm đáng chú ý trong 24–72 giờ qua:\n\n- **RAM/SSD:** TrendForce dự báo giá hợp đồng DRAM phổ thông tăng 3–8% theo quý trong Q1/2027; NAND giảm 3–8%, còn SSD doanh nghiệp có thể đi ngang. Đây là **dự báo giá hợp đồng**, không phải giá bán lẻ hay báo giá nhà phân phối Việt Nam. Victory nên rà soát tồn kho và giá đầu vào, tránh áp một chiều mức giảm NAND cho mọi dòng SSD. **Khẩn: vừa | Hạn: trong 1–2 tuần | Tin cậy: khá cao.** [TrendForce, 29/12](https://www.trendforce.com/presscenter/news/20261229-13376.html)\n\n- **An ninh VMware:** Broadcom đã phát hành bản vá cho nhiều lỗi VMware; CVE-2026-149566 trên vCenter được ghi nhận đang bị khai thác. Nếu Victory hoặc khách hàng đang vận hành vCenter, cần kiểm tra phiên bản và ưu tiên vá sớm. Mốc 02/01 là hạn của CISA cho cơ quan liên bang Mỹ, không phải hạn pháp lý tại Việt Nam. **Khẩn: cao nếu có hệ thống bị ảnh hưởng | Hạn: ngay | Tin cậy: cao.** [Thông báo Broadcom](https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39937), [cảnh báo NHS England](https://digital.nhs.uk/cyber-alerts/2026/cc-4933)\n\n- **Cơ hội công nghệ trong nước:** Cần Thơ khởi công tổ hợp công nghệ số hơn 2.109 tỷ đồng, nhắm tới AI, trung tâm dữ liệu, robot, bán dẫn và an ninh mạng. Đây là tín hiệu về dự án và hệ sinh thái đang hình thành, chưa phải bằng chứng về gói mua sắm cụ thể. Victory có thể theo dõi thông báo đối tác, thiết bị và dịch vụ liên quan tại khu vực. **Khẩn: thấp | Hạn: theo dõi trong quý I | Tin cậy: cao về sự kiện, thấp về cơ hội doanh thu cụ thể.** [Báo Chính phủ](https://cms.baochinhphu.vn/can-tho-khoi-cong-to-hop-cong-nghe-so-hon-2109-ty-dong-10226123012304181.htm)\n\n- **Định hướng chính sách:** Ngày 31/12, Phó Thủ tướng yêu cầu thúc đẩy thương mại hóa kết quả nghiên cứu và giao xây dựng quỹ đầu tư mạo hiểm. Đây là chỉ đạo, chưa phải cơ chế cấp vốn đã hoàn tất; theo dõi hướng dẫn triển khai năm 2027 nếu Victory có hoạt động cung cấp giải pháp cho doanh nghiệp đổi mới sáng tạo. [VietnamPlus/VNA](https://en.vietnamplus.vn/deputy-pm-urges-acceleration-of-scientific-research-commercialisation-post358146.vnp)\n\nTrong cửa sổ rà soát này, tôi chưa thấy thay đổi mới đáng kể được xác nhận về bản quyền Microsoft/SaaS, máy in-vật tư hoặc thiết bị mạng.",
       "error": "",
       "origin_chat": "web:e9bb65818b0149a8af26a749ec95da89",
       "agent": "phan-tich---du-bao",
-      "last_slot": 1798761600.0
+      "last_slot": 1798848000.0
     }
   ],
-  "updated": 1798823028.8843336
+  "updated": 1798848054.8687117
 }

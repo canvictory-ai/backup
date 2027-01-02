@@ -79,18 +79,19 @@
       "cron": "",
       "script": "",
       "label": "Nhắc trận Nam Định",
-      "status": "pending",
+      "status": "done",
       "muc_quyen": "full",
       "remember_last": false,
       "speak": false,
       "call": false,
       "created_by": "javis_schedule",
       "created_at": 1798774461.2418082,
-      "fired_at": 0.0,
+      "fired_at": 1798855216.774903,
       "result": "",
       "error": "",
-      "origin_chat": "web:1be4c38144fe4d33a005b3106c04fea3"
+      "origin_chat": "web:1be4c38144fe4d33a005b3106c04fea3",
+      "last_slot": 1798855200.0
     }
   ],
-  "updated": 1798774461.2422943
+  "updated": 1798855216.7749104
 }
